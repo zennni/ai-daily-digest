@@ -1,241 +1,118 @@
 {
   "meta": {
-    "date": "2026-11-28",
-    "week": "星期六",
-    "note": "今日主题词：反诉开打，邻电建算。采集窗口约为上海时间 11 月 27 日 06:00 至 28 日 06:00。本窗内，《金融时报》报道，OpenAI 已在与 Apple 的商业秘密诉讼中提起反诉，指称 Apple 通过一名先从 Apple 加入 OpenAI、工作约六个月后又回到 Apple 的员工，带走其硬件设备相关资料，并指控 Apple 胁迫或威胁同时为两家供货的供应商，以阻挠 OpenAI 自有设备竞争。AppleInsider 11 月 27 日转述了这份报道，并回顾：Apple 于 2026 年 7 月起诉 OpenAI，指前员工把商业秘密带到 OpenAI；庭审定于 2027 年 7 月 19 日。上述内容均为诉状中的指控，并非法院已认定的事实；本期未见 Apple 就反诉本身的回应。日本经济新闻 11 月 27 日报道，日本最大发电商 JERA 正与 Anthropic、Meta 等美国科技公司洽谈，在东京一带的发电厂旁建设数据中心。路透社引述日经称，JERA 全球首席执行官兼董事长可儿行夫还表示，集团也在与 Amazon、Microsoft 和 Google 商谈。JERA 发言人说，市场推广由合作方 RHAELM 负责，该公司被告知 RHAELM 正在与多家超大规模云厂商洽谈；RHAELM 当时未能置评。Anthropic、Meta、Amazon、Microsoft 与 Google 均未立即回应路透社的置评请求。报道同时回顾，JERA 已在 10 月与戴尔及 RHAELM 签署备忘录，计划从千叶一座估算约 150 亿美元的超大规模数据中心起步；这是已公布的合作背景，不是本次新签署的合同。新加坡副总理兼贸工部（贸易）部长颜金勇 11 月 27 日在亚洲未来峰会上，被问及有报道称英伟达已停止向包括新加坡在内的东南亚发运芯片时表示：「我们尚未确认。」他称政府正接触企业，评估对其业务的影响；新加坡企业也在组织起来，与各方合作以继续获得芯片。他同时表示，新加坡将与美国合作，回应任何关切，并正在检视部分流程，以加强监管和监测，避免新加坡成为非法芯片交易的通道。这是对昨日《金融时报》有关英伟达暂停向马、新、泰、印尼发运 AI 服务器报道的官方回应，并非对停运本身的证实。波兰国防部 11 月 27 日宣布，当天在华沙与 Palantir 签署合同，采购用于决策支援的人工智能软件，以更快分析信息、识别威胁并向指挥官提供可选行动方案。官方称，软件将在军队封闭基础设施中运行，数据、服务器与加密密钥由波兰武装力量掌握，Palantir 不能访问数据、加密密钥，也没有系统的远程访问权；行动决定仍由获得授权的人员作出。国防部同时表示，正自主发展 AIRON 与 NEFRYT，未来或可替代供应商工具。Politico 报道称，该合同为期五年、金额约 3 亿美元，并指产品为 Maven 系统；波兰国防部官网稿未写金额与产品名称。作为昨日 Apple 全球下架 MiniMax 应用 Talkie 的后续，澳大利亚广播公司 11 月 27 日报道，Talkie 已开始阻止澳大利亚和英国的网页访客，页面提示该服务「目前在你所在地区不可用」；MiniMax 未回应为何开始实施地区限制。报道写明，该应用在澳大利亚 Google Play 仍可取得，但 Google 此前曾向 ABC 表示仅向核验后的成年人开放。澳大利亚信息专员提到将于 12 月 10 日生效的《儿童在线隐私守则》；电子安全专员办公室称正在调查 Talkie，并已与运营方沟通。阿联酋政府 11 月 27 日在迪拜王储兼副总理、国防部长谢赫·哈姆丹·本·穆罕默德出席的场合，公布国家智能体人工智能技术生态（FedAI）的首批合作伙伴，包括 G42、Inception42、Presight、Core42、Etisalat、du、Moro Hub、Microsoft、IBM、Oracle、Google、Amazon Web Services、Cohere、SAAL、Open Innovation、Arabic.AI 和 EDC。官方称，FedAI 是统一国家平台，供联邦机构在顾及网络安全、数据保护与治理的环境中开发、采用和运行智能体方案，并支持对开源模型做主权托管。国家智能体项目的目标是在两年内把 50% 的政府服务与运行转向由智能体人工智能支持的模式。补记昨日窗口或早八未收的条目：加拿大创新、科学与经济发展部 11 月 26 日宣布，通过国家人工智能战略「AI for All」，向 AI Compute Access Fund 追加 7 亿加元，使基金总规模由起初的 3 亿加元增至 10 亿加元；同步开放健康与生命科学方向的新一轮申请，并公布向 45 家公司提供逾 5200 万加元支持，累计承诺逾 1.18 亿加元、覆盖 89 家加拿大企业。基金还鼓励使用在加拿大拥有、运营并接受治理的算力。彭博社 11 月 26 日报道，华为将在 2027 年 2 月 16 日于旧金山举行的国际固态电路会议（ISSCC）上宣读一篇定制高带宽存储器论文。TechTimes 核对会议草稿节目单第 22.6 项，标题为「A 64-Channel 4096-DQ Custom HBM with Memory Controllers and 5-Layer Wafer-on-Wafer Hybrid Bonding」，作者单位为深圳华为。4096 个数据引脚是 JEDEC HBM4 标准 2048 引脚的两倍；节目单没有摘要，也未给出数据速率、带宽、容量或良率。华为当时未立即回应彭博社的置评请求。报道提醒，会议论文常常展示构想或实验室结果，不等于已经能量产。荷兰外贸与发展合作大臣 Sjoerd Sjoerdsma 11 月 26 日在议会表示，荷兰不会接受美国国会提出的 MATCH 法案对其发号施令。该法案要求盟国与美国对华出口管制对齐，否则美国可单方面限制其芯片制造设备。他称拟议限制「走得太远」，正与欧盟委员会协调，并争取把该案从美国国防授权法案中拿掉；表决约在 12 月中旬。NL Times 转述 ANP 称，中国约占阿斯麦营收的两成。法案尚未通过，也尚未进入实施。本窗适逢美国感恩节周末，arXiv 未见 11 月 27 日新目次，论文选自 11 月 26 日批次中昨日未收录的篇目。模型与生态方面，补记窗前未收的 KRAFTON Raon-1 mini 与英伟达 Nemotron-Labs-Image-30B-A3B 开源权重，以及腾讯开源的 DFly2／AngelSpec 与 VS Code 1.148；窗内还有 Langfuse 上线组织级模型与定价定义。早八核漏后补入：内阁府人工智能战略专门调查会「制度应有状态研讨工作组」11 月 27 日召开第 4 次会议，出示并大体同意《汇总（案）》，拟对在日本有一定利用规模的高性能 AI 服务提供者课以安全确保措施与重大影响报告义务，对不响应报告征收或违反命令者设罚则；日经称政府拟经意见公募后于 2027 年通常国会提出改正案，这不是已经通过的法律。同日，防卫省公布 Defense AI Vision，把「最终指挥与责任由人承担」写为基本原则。彭博社根据中国监管备案报道，与 Alice Huang／Megaspeed 有关联的上海数据中心出现 GB300 NVL72 机柜与 GB200 服务器等 Blackwell 设备；报道写明尚未说明设备如何到达该场地，也未证明是否持有美国出口许可。补记昨日窗口或早八未收的条目：CNBC 11 月 26 日引述知情人士称，芯片卖方已告知新兴云厂商，若有任何算力租给中国企业将无法采购英伟达芯片；DeepSeek 自 11 月 26 日起在网页与移动端灰度测试显示每轮 Token 消耗及按 API 价估算的金额，个人对话服务仍免费。一句话：OpenAI 与 Apple 的硬件争端升至反诉，日本发电商把数据中心接到厂门口，新加坡则说尚未确认停运、先核对通道；早八再补入日本拟对高性能 AI 课以安全与报告义务，以及上海数据中心出现受限 Blackwell 设备的报道。"
+    "date": "2026-11-29",
+    "week": "星期日",
+    "note": "今日主题词：加租意向，反诉有答。采集窗口约为上海时间 11 月 28 日 06:00 至 29 日 06:00。本窗正值美国感恩节后的周末，公开议程偏少。窗内新事实主要有两件。CNBC 11 月 28 日 5:50 AM EST（上海时间 18:50）报道，埃隆·马斯克当天在 X 发文称，Google 有意再向 SpaceX 租用更多人工智能算力，但未说明扩租规模、价格或起始时间。马斯克、SpaceX 与 Google 均未立即回应路透社的置评请求。报道同时回顾已公布的背景：SpaceX 在今年 6 月宣布的多年云服务协议中，Google 将于 2026 年 10 月至 2029 年 6 月每月向 SpaceX 支付 9.20 亿美元，算力约包括 11 万块英伟达 GPU 以及 CPU、内存等配套；今年 5 月 Anthropic 也达成使用 SpaceX 算力的协议；SpaceX 6 月的监管文件称，与 Anthropic 和 Google 的算力协议合计超过 700 亿美元。这些是已公布合同，不是本次新签署的扩租。作为昨日日报的后续：昨日早六写明「本期未见 Apple 就反诉本身的回应」。9to5Mac 11 月 27 日 10:42 PT 报道 OpenAI 反诉后，Apple 向该站发表声明，称本案关乎 OpenAI 员工蓄意窃取、获取并使用 Apple 有关未发布技术、工艺和产品的秘密与保密信息，而不是无意中留存 Apple 信息；并称 OpenAI 的反诉是「企图转移人们对 Apple 诉讼实质的明显做法，在该案中 OpenAI 已被责令停止使用 Apple 的保密信息」。TechCrunch 11 月 28 日 9:46 AM PST（上海时间 29 日 01:46）亦引述 Apple 对《金融时报》的同一口径。上述内容均为双方在诉讼中的主张或一方声明，并非法院已认定的事实；「已被责令停止使用」出自 Apple 的声明，本期未见独立的法院文书核对。补记昨日窗口未收的条目：肯尼亚数据保护专员办公室（ODPC）公布 2026 年 11 月《人工智能指导说明》。官方 PDF 封面署「November 2026」，数据专员 Immaculate Kassait 的序言署 11 月 11 日。PPC Land 11 月 27 日报道了这份相对于 7 月征求意见稿的 11 月文本。指导说明写明，实体应将本说明视为最低标准；通篇多用 should，它不是新通过的法律，也未另行给出新的施行起始日。对可产生法律效果或类似重大影响的智能体行动，包括订立交易、转移资金、暂停账户或向第三方披露个人数据，实体应在执行前要求有记录的人工核准，并实施、测试可暂停、中断和逆转该行动的有效控制。洛杉矶时报 11 月 27 日 3 AM PT（上海时间 19:00）报道，洛杉矶联合学区（LAUSD）已用第三方过滤工具，在学生设备上暂时停用 Google 搜索中的 AI Overviews；学区声明称「Google 的 AI overview 被暂时停用」，并写明尽管与 Google 保持对话，但「他们并未参与这些近期改进」。学区没有公布过滤工具的厂商或技术细节。独立的「AI mode」此前已在向学生提供的学区电脑上关闭。学区本学年对学生在学区设备上使用生成式人工智能实行暂停。Google 未直接回应关于此次屏蔽及其与学区互动的问题，但在声明中表示理解家长和教师对用人工智能走捷径的担忧，并称目标是帮助学生学。本窗适逢感恩节周末，arXiv 仍未见 11 月 27 日或 28 日新目次，论文继续选自 11 月 26 日批次中此前未收录的篇目。模型与生态方面，窗内未见新的官方旗舰权重或框架版本发布；补记 11 月 25 日 Sakana AI 宣布的 Namazu Small。一句话：马斯克说 Google 还想加租，但扩租并未落成；Apple 则就反诉给出了公开回应。"
   },
   "highlights": [
     {
-      "title": "《金融时报》：OpenAI 就商业秘密与供应商施压向 Apple 提起反诉；所述为诉状指控，并非已裁决事实"
+      "title": "马斯克在 X 称 Google 有意再向 SpaceX 租用更多 AI 算力；未披露规模与价格，SpaceX 与 Google 未立即回应路透置评"
     },
     {
-      "title": "日经：日本最大发电商 JERA 正与 Anthropic、Meta 等洽谈在东京一带发电厂旁建设数据中心；相关公司未立即回应路透社置评"
+      "title": "后续：Apple 回应 OpenAI 反诉，称之为「企图转移人们对 Apple 诉讼实质的明显做法」；所述为声明口径，并非已裁决事实"
     },
     {
-      "title": "新加坡副总理颜金勇：尚未确认英伟达暂停向东南亚发运芯片的报道，正接触企业评估影响，并将与美方沟通"
+      "title": "补记：肯尼亚数据保护专员办公室公布 11 月《人工智能指导说明》，要求智能体在付款、转账、停用账户或对外披露个人数据前应有书面人工核准；这是指导说明，不是新法律"
     },
     {
-      "title": "波兰国防部宣布与 Palantir 签署人工智能决策支援软件合同；Politico 称约 3 亿美元、为期五年。官方稿未写金额"
+      "title": "补记：洛杉矶联合学区用第三方工具在学生设备上暂时停用 Google AI Overviews；学区称 Google 未参与此次改进"
     },
     {
-      "title": "后续：MiniMax 的 Talkie 已对澳大利亚和英国网页访客实施地区限制；公司未说明原因"
-    },
-    {
-      "title": "阿联酋政府公布国家智能体技术生态 FedAI 首批合作伙伴"
-    },
-    {
-      "title": "内阁府有识者会议大体同意 AI 法改正汇总案：拟对高性能 AI 服务提供者课以安全确保与事故报告义务，命令违反可处罚则；尚非已通过的法律"
-    },
-    {
-      "title": "彭博社：与 Alice Huang／Megaspeed 有关联的上海数据中心出现英伟达受限 Blackwell 设备；报道未证明如何入境，也未证明是否持有出口许可"
-    },
-    {
-      "title": "日本防卫省公布 Defense AI Vision：强调最终指挥与责任由人承担，并避免过度依赖单一供应商"
-    },
-    {
-      "title": "补记：加拿大向 AI Compute Access Fund 追加 7 亿加元，基金总规模达到 10 亿加元"
-    },
-    {
-      "title": "补记：彭博社称华为将在 ISSCC 宣读 4096 数据引脚定制 HBM 论文，节目单未披露速率、带宽或良率"
-    },
-    {
-      "title": "论文：DFly2／OS-Omni／REE／模型自管上下文／Tokenisation is not in APX／CARE-OPD"
+      "title": "论文：TASK Memory／理论对解题模型的价值／Crucible／ZeroHero／MeterRouter／LoopTitan"
     }
   ],
   "news": [
     {
-      "title": "《金融时报》：OpenAI 就商业秘密与供应商施压向 Apple 提起反诉；所述为诉状指控",
-      "summary": "《金融时报》报道，OpenAI 已在与 Apple 的商业秘密诉讼中提起反诉。AppleInsider 11 月 27 日 14:35 ET（上海时间 28 日 03:35）转述称，OpenAI 指称 Apple 通过一名先从 Apple 加入 OpenAI、在 OpenAI 工作约六个月后又回到 Apple 的员工，经其个人账户带走与一款 OpenAI 硬件设备有关的资料，据称包括图像、工程信息、供应商细节、制造数据，以及外观处理与密封材料标准。OpenAI 还指控 Apple「胁迫并威胁」同时为两家供货的供应商，以不公平手段阻碍其自有设备竞争。AppleInsider 写明，OpenAI 在 10 月已向法院提出过类似主张。回顾背景：Apple 于 2026 年 7 月起诉 OpenAI，指前员工 Tang Tan 与 Chang Liu 把商业秘密带到 OpenAI；庭审定于 2027 年 7 月 19 日上午 9 时。上述内容均为诉状中的指控，并非法院已认定的事实。本期未见 Apple 就反诉本身的公开回应。",
-      "date": "2026-11-27",
-      "source": "Financial Times / AppleInsider",
-      "link": "https://appleinsider.com/articles/26/11/27/openai-counter-sues-apple-over-trade-secret-theft",
-      "models": []
-    },
-    {
-      "title": "日经：日本最大发电商 JERA 正与 Anthropic、Meta 等洽谈在东京一带发电厂旁建设数据中心",
-      "summary": "日本经济新闻 11 月 27 日报道，日本最大发电商 JERA 正与 Anthropic、Meta 等美国科技公司洽谈，在东京一带的发电厂旁建设数据中心。路透社引述日经称，JERA 全球首席执行官兼董事长可儿行夫还表示，集团也在与 Amazon、Microsoft 和 Google 商谈。JERA 发言人说，市场推广由合作方 RHAELM 负责，该公司被告知 RHAELM 正在与多家超大规模云厂商洽谈；RHAELM 当时未能置评。Anthropic、Meta、Amazon、Microsoft 与 Google 均未立即回应路透社的置评请求。报道同时回顾，JERA 已在 10 月与戴尔及英国人工智能基础设施开发商 RHAELM 签署备忘录，计划以标准化方式在全国建设人工智能基础设施，并从千叶一座估算约 150 亿美元的超大规模数据中心起步。这是已公布的合作背景，不是本次新签署的租约或供电合同。路透社稿件时间戳约为 11 月 26 日 22:13 UTC（上海时间 27 日 06:13）。",
-      "date": "2026-11-27",
-      "source": "Nikkei / Reuters / CNA",
-      "link": "https://www.channelnewsasia.com/business/japans-jera-enters-talks-anthropic-meta-build-data-centres-nikkei-reports-6586021",
-      "models": []
-    },
-    {
-      "title": "新加坡副总理颜金勇：尚未确认英伟达暂停向东南亚发运芯片，正接触企业评估影响并将与美方沟通",
-      "summary": "新加坡副总理兼贸工部（贸易）部长颜金勇 11 月 27 日在亚洲未来峰会上，被问及有报道称英伟达已停止向包括新加坡在内的东南亚发运芯片。他回答：「我们尚未确认。我们正在接触企业，了解对其业务的影响。」他称，新加坡企业也在组织起来，与各方合作以继续获得芯片，并强调新加坡将与美国合作，回应任何关切。他同时表示，新加坡多次申明不愿成为任何形式非法贸易的通道，正在检视部分流程，以加强监管和监测。CNA 于当天 09:51（新加坡时间，与上海时区相同）首发，晚间有更新。这是对昨日《金融时报》有关英伟达要求合作伙伴暂停向马来西亚、新加坡、泰国和印度尼西亚发运 AI 服务器报道的官方回应，并不构成对停运本身的证实。",
-      "date": "2026-11-27",
-      "source": "CNA",
-      "link": "https://www.channelnewsasia.com/singapore/economic-nationalism-asean-partnership-nvidia-chips-dpm-gan-6585321",
-      "models": []
-    },
-    {
-      "title": "波兰国防部宣布与 Palantir 签署人工智能决策支援软件合同；Politico 称约 3 亿美元、为期五年",
-      "summary": "波兰国防部 11 月 27 日宣布，当天在华沙与 Palantir 签署合同，采购用于决策支援的人工智能软件，目标是更快分析信息、识别威胁，并向指挥官提供可选行动方案。国防部长 Władysław Kosiniak-Kamysz 称，软件将在军队封闭基础设施中运行；「所有密钥、服务器和信息现在并将继续由波兰武装力量独家掌握」，Palantir 不能访问数据、加密密钥，也没有系统的远程访问权。他同时强调，人工智能可以协助发现威胁和评估风险，但行动决定仍由获得授权的人员作出。国防部称正自主发展 AIRON 与 NEFRYT，未来或可替代供应商工具。Politico 当天报道称，该合同为期五年、金额约 3 亿美元，并指产品为已在乌克兰和北约使用的 Maven 系统；波兰国防部官网稿未写合同金额与产品名称。金额与产品名以 Politico 的转述为准，官方未在同一篇稿件中确认。",
-      "date": "2026-11-27",
-      "source": "波兰国防部 / Politico",
-      "link": "https://www.gov.pl/web/obrona-narodowa/wojsko-polskie-siega-po-nowoczesne-i-sprawdzone-technologie-wykorzystujace-sztuczna-inteligencje",
-      "models": []
-    },
-    {
-      "title": "后续：MiniMax 的 Talkie 已对澳大利亚和英国网页访客实施地区限制，公司未说明原因",
-      "summary": "澳大利亚广播公司 11 月 27 日报道，在 Apple 全球下架 MiniMax 角色扮演应用 Talkie 数日之后，该服务已开始阻止澳大利亚和英国的网页访客，页面提示其「目前在你所在地区不可用」。MiniMax 未回应为何开始实施地区限制。ABC 写明，Talkie 在澳大利亚 Google Play 仍可取得，但 Google 此前曾向该台表示仅向核验后的成年人开放。澳大利亚信息专员 Elizabeth Tydd 提到，将于 12 月 10 日生效的《儿童在线隐私守则》允许其寻求每次违规最高 5000 万澳元的民事处罚；电子安全专员办公室称正在调查 Talkie，并已与运营方沟通，「如果该服务回来，eSafety 将继续评估其是否履行《在线安全法》义务」。这是对昨日日报所记 Apple 下架一事的实质性后续，不是简单重复。",
-      "date": "2026-11-27",
-      "source": "ABC News",
-      "link": "https://www.abc.net.au/news/2026-11-27/talkie-ai-app-blocked-taken-off-apple-store/107433834",
-      "models": []
-    },
-    {
-      "title": "阿联酋政府公布国家智能体技术生态 FedAI 首批合作伙伴",
-      "summary": "阿联酋政府新闻署发布，11 月 27 日在迪拜王储兼副总理、国防部长谢赫·哈姆丹·本·穆罕默德出席的场合，政府公布国家智能体人工智能技术生态（FedAI）的首批合作伙伴：G42、Inception42、Presight、Core42、Etisalat、du、Moro Hub、Microsoft、IBM、Oracle、Google、Amazon Web Services、Cohere、SAAL、Open Innovation、Arabic.AI 和 EDC。官方称，FedAI 在国家智能体项目的人工智能技术与数据工作流下开发，是统一国家平台，供联邦机构在顾及网络安全、数据保护与治理要求的环境中开发、采用和运行智能体方案，并支持对开源模型做主权托管。内阁事务部长、国家智能体项目委员会主席 Mohammad Al Gergawi，以及人工智能、数字经济与远程办公应用国务部长 Omar Sultan Al Olama 出席并讲话。项目目标是在两年内把 50% 的政府服务与运行转向由智能体人工智能支持的模式。名单与目标均来自这篇官方稿，不是本站汇总。",
-      "date": "2026-11-27",
-      "source": "UAE Media Office",
-      "link": "https://www.mediaoffice.ae/en/news/2026/novemebr/27-11/hamdan-bin-mohammed-witnessed-the-uae-governments-announcement",
-      "models": []
-    },
-    {
-      "title": "补记：加拿大向 AI Compute Access Fund 追加 7 亿加元，基金总规模达到 10 亿加元",
-      "summary": "加拿大创新、科学与经济发展部 11 月 26 日在多伦多宣布，人工智能与数字创新部长 Evan Solomon 公布 AI Compute Access Fund 的下一阶段：通过国家人工智能战略「AI for All」追加 7 亿加元，使基金总规模由主权人工智能算力战略下起初的 3 亿加元增至 10 亿加元。官方称，扩容后的基金将开放以优先行业为目标的定向申请，首轮面向健康与生命科学，申请即日起可提交。部长同时公布，在基金初始阶段向 45 家公司提供逾 5200 万加元支持，使累计承诺逾 1.18 亿加元、覆盖 89 家加拿大企业。稿件还写明，基金鼓励使用在加拿大拥有、运营并接受治理的算力，以呼应 2026 年预算中建设 500 兆瓦主权人工智能算力的承诺。数字与口径均来自这篇政府新闻稿。此条落在昨日采集窗内但早六、早八未收，本期补记。",
-      "date": "2026-11-26",
-      "source": "加拿大创新、科学与经济发展部",
-      "link": "https://www.canada.ca/en/innovation-science-economic-development/news/2026/11/government-of-canada-boosts-the-ai-compute-access-fund-with-700-million-expansion.html",
-      "models": []
-    },
-    {
-      "title": "补记：彭博社称华为将在 ISSCC 宣读 4096 数据引脚定制 HBM 论文，节目单未披露速率与带宽",
-      "summary": "彭博社 11 月 26 日报道，华为将在 2027 年 2 月 16 日于旧金山举行的 IEEE 国际固态电路会议（ISSCC）上，介绍一种定制高带宽存储器设计。TechTimes 随后核对会议草稿节目单第 22.6 项，标题为「A 64-Channel 4096-DQ Custom HBM with Memory Controllers and 5-Layer Wafer-on-Wafer Hybrid Bonding」，作者为 W. Zhang、Z. Wang、T. Huang、R. Liu、S. Zhang、J. Xia 和 H. Liao，单位写明为深圳华为；场次安排在 2 月 16 日下午的「SRAM, HBM and DRAM」环节。4096 个数据引脚是 JEDEC HBM4 标准 2048 引脚的两倍。节目单没有这篇论文的摘要，也未给出数据速率、带宽、容量或良率，因此还不能据此判断实际性能。华为当时未立即回应彭博社的置评请求。TechTimes 并提醒：会议论文常常展示构想或实验室结果，不等于已经能量产。此条落在昨日采集窗内但早六、早八未收，本期补记。",
-      "date": "2026-11-26",
-      "source": "Bloomberg / TechTimes",
-      "link": "https://www.techtimes.com/articles/331658/20261127/huawei-lists-4096-pin-hbm-memory-chip-conference-twice-hbm4-width-no-speed-disclosed.htm",
-      "models": []
-    },
-    {
-      "title": "补记：荷兰外贸大臣称将抵制美国 MATCH 法案对阿斯麦对华出口的连带限制",
-      "summary": "NL Times 11 月 26 日转述荷兰通讯社 ANP 报道，外贸与发展合作大臣 Sjoerd Sjoerdsma 当天在议会表示，「荷兰不会接受别人发号施令」，并称美国国会提出的 MATCH 法案所设想的限制「走得太远」。该法案要求包括荷兰、日本在内的盟国与美国对华出口管制对齐，否则美国可单方面限制其芯片制造设备。他称此事涉及国家利益，正与欧盟委员会协调，并争取把该案从美国国防授权法案中拿掉；表决约在 12 月中旬。他同时批评，美方一边寻求进一步限制盟友，一边仍允许「非常先进的人工智能芯片」输往中国。报道称，中国约占阿斯麦营收的两成。Sjoerdsma 还说，与中方官员的接触并未让他觉得，若法案通过，北京会对荷兰采取报复。法案尚未通过，也尚未进入实施。此条落在昨日采集窗内但早六、早八未收，本期补记。",
-      "date": "2026-11-26",
-      "source": "NL Times / ANP",
-      "link": "https://nltimes.nl/2026/11/26/netherlands-draws-line-us-plan-restrict-asml-exports-china",
-      "models": []
-    },
-    {
-      "title": "内阁府有识者会议大体同意 AI 法改正汇总案：拟对高性能 AI 服务提供者课以安全确保与事故报告义务，命令违反可处罚则；尚非已通过的法律",
-      "summary": "内阁府人工智能战略专门调查会下设的「制度应有状态研讨工作组」11 月 27 日 17:00–18:30 召开第 4 次会议，并在会上出示《汇总（案）》。读卖新闻当晚 22:17 报道，会议大体同意了写入改正案概要的这份汇总案。官方资料写明：拟对高性能、且在日本被广泛提供的 AI 服务提供者，规定防止重大恶劣影响（包括网络攻击、CBRNE 以及意外行为造成的重大事故等）的义务，规定重大恶劣影响发生等情形下向国家报告的义务，并规定国家的劝告、命令权限，以及对违反命令等情形的罚则。工作组公开页提供了资料 1《汇总（案）》PDF。日本经济新闻 20:24 报道称，政府拟经意见公募后，目指于 2027 年通常国会提出改正案。每日新闻 21:04 报道称，规制对象设想为提供高性能 AI、在国内拥有一定利用者的事业者。读卖新闻并引述会议开头内阁府副大臣盐崎彰久的说明：现行法下要求提供信息时出现被拒绝的事例，希望填补空白；政府将据此着手法案起草。官方草案还写明，是否增设实地检查仍待继续讨论；技术评估拟由日本 AI 安全研究所（AISI）承担。这是工作组的汇总案，不是已经通过或已经向国会提出的法律。",
-      "date": "2026-11-27",
-      "source": "内阁府 / 日本经济新闻 / 读卖新闻 / 每日新闻",
-      "link": "https://www8.cao.go.jp/cstp/ai/ai_expert_wg/seido_4kai/seido_4kai.html",
-      "models": []
-    },
-    {
-      "title": "彭博社：与 Alice Huang／Megaspeed 有关联的上海数据中心出现英伟达受限 Blackwell 设备；报道未证明如何入境，也未证明是否持有出口许可",
-      "summary": "彭博社 11 月 27 日（星期五）报道，提交给中国监管机构的贷款文件显示，两家中国公司在上海的 Yangtze River Delta Project 数据中心安装了英伟达 Blackwell 硬件。The Next Web 于当天 14:37 GMT（上海时间 22:37）转述称，Shanghai Shuoyao 将一台 GB300 NVL72 机柜作为抵押，向 Shanghai Innovation Bank 贷款 9600 万元人民币（报道折合约 1400 万美元）；彭博社把文件中的序列号输入公开质保数据库后，识别该机柜由台湾技嘉组装。另一家公司 Shanghai Kezhan 在与一家由上海地方机构全资拥有的融资租赁公司相关的 9000 万元贷款文件中，描述了同一场地的一台 GB200 服务器，并列出 32 台搭载 H200 芯片的服务器。向中国运送 Blackwell 一向需要美国出口许可；报道写明，文件并未说明这些设备如何到达该场地，也未证明是否持有美国出口许可。Shanghai Shuoyao 本月确认自己是 Megaspeed 的服务提供商，并称合作「仅限于普通商业合作」。Megaspeed 由 Alice Huang 于 2023 年创立，特朗普政府本月以其存在芯片转移的重大风险为由将其列入贸易黑名单；Megaspeed 否认不当行为。技嘉对彭博社称公司「所有业务均遵守适用法律法规」，但拒绝说明机柜的首任买家。报道称，英伟达与 Megaspeed 均未回答彭博社关于该项目的提问。黄仁勋此前曾表示，标准 GB300 NVL72 机柜重逾 1500 公斤、高约两米，体积太大难以走私。本站未能打开彭博社原文全文，以上事实转述自 The Next Web 与 Investing.com 对这篇报道的引述。",
-      "date": "2026-11-27",
-      "source": "Bloomberg / The Next Web",
-      "link": "https://thenextweb.com/news/nvidia-blackwell-chips-alice-huang-shanghai-data-centre-bloomberg",
-      "models": []
-    },
-    {
-      "title": "日本防卫省公布 Defense AI Vision：强调最终指挥与责任由人承担，并避免过度依赖单一供应商",
-      "summary": "日本防卫省 11 月 27 日宣布制订「Defense AI Vision」，旨在把人工智能与数据同防卫能力强化结合起来，并公布了摘要与全文。共同社当天 10:51 报道称，这份文件是对防卫省 2024 年 7 月《人工智能利用推进基本方针》的修订，把「人承担最终指挥与责任」写为基本原则，较此前「必须确保人的参与」的表述有所加强。防卫省资料列出五项原则，其中包括：由人做最终判断，并按用途与风险监督人工智能；研发与实战部署须遵守国际人道法和国内法，文件并重申日本无意开发超出人的参与的完全自主致命武器；持续确保安全、可靠、透明与问责；避免过度依赖特定技术、产品或供应商，由防卫省自行决定更新、改进、停止与迁移；以及按任务需求迅速采用。摘要还写明，智能体只应获得最低权限，重要操作须由人确认，并在人工智能或通信不可用时保有替代方案。首席数字官将同时担任首席人工智能官与首席数据官，实施计划将明确优先项目；摘要未列预算数字。共同社并称，日本将在使用人工智能时寻求与同盟国及理念相近国家的互操作，同时保持对关键数据的自主决定与管理权。",
-      "date": "2026-11-27",
-      "source": "日本防卫省 / 共同社",
-      "link": "https://www.mod.go.jp/j/press/news/2026/11/27a.html",
-      "models": []
-    },
-    {
-      "title": "补记：CNBC 引述知情人士称，芯片卖方已告知新兴云厂商，若有任何算力租给中国企业将无法采购英伟达芯片",
-      "summary": "CNBC 11 月 26 日 10:34 ET（上海时间 23:34，当日 12:04 ET 有更新）引述两名知情人士报道，芯片卖方已告知新兴云厂商（neoclouds）：如果任何算力将被租给中国企业，将不再向其供应英伟达芯片。报道称，这一表态出现在特朗普政府 11 月 16 日宣布、19 日生效的临时最终规则之后；该规则由美国商务部工业与安全局（BIS）发布，旨在堵住中国企业通过海外数据中心远程租用先进美国算力的漏洞。美国贸易代表 Jamieson Greer 在 CNBC《Squawk Box》上表示，新规意在关闭「漏洞」。CNBC 并回顾，新规宣布前，英伟达曾表示不会向把超过 50% 的 GPU 租给中国企业的客户出售芯片。报道强调，这是知情人士转述的卖方沟通，不是英伟达或商务部就此单独发布的新一份公开声明。此条落在昨日采集窗内但早六、早八均未收，本期补记。",
-      "date": "2026-11-26",
+      "title": "马斯克称 Google 有意再向 SpaceX 租用更多 AI 算力；未披露规模，相关方未立即回应路透置评",
+      "summary": "CNBC 11 月 28 日 5:50 AM EST（上海时间 18:50）报道，埃隆·马斯克当天在 X 发文称，Google 有意再向 SpaceX 租用更多计算能力，但没有提供进一步细节。马斯克、SpaceX 与 Google 均未立即回应路透社的置评请求。这是当事人的口头意向表述，不是已经签署的扩租合同，报道也未给出扩租的规模、单价或起始时间。同一篇报道回顾了已公布的背景：在 SpaceX 上市前签署的多年云服务协议中，Google 将于 2026 年 10 月至 2029 年 6 月每月向 SpaceX 支付 9.20 亿美元，算力约包括 11 万块英伟达 GPU 以及 CPU、内存等配套，协议条款于今年 6 月公布。今年 5 月，Anthropic 也达成使用 SpaceX 算力的协议；SpaceX 6 月的监管文件称，与 Anthropic 和 Google 的算力协议合计超过 700 亿美元。CNBC 还写到，SpaceX 本月表示将在得州 Starbase（格兰德河河谷）的新超级计算设施和亚利桑那州 Cochise County 的第二座园区计划投资超过 740 亿美元。后一组数字是产能扩张背景，不是本次与 Google 的新合同。",
+      "date": "2026-11-28",
       "source": "CNBC",
-      "link": "https://www.cnbc.com/2026/11/26/neoclouds-nvidia-china-ai.html",
+      "link": "https://www.cnbc.com/2026/11/28/musk-says-google-wants-to-rent-more-computing-capacity-from-spacex.html",
+      "models": []
+    },
+    {
+      "title": "后续：Apple 就 OpenAI 反诉发表声明，称之为转移对自身诉讼实质的做法；所述为声明口径",
+      "summary": "昨日早六日报依据《金融时报》与 AppleInsider 的转述，记录了 OpenAI 就商业秘密和供应商施压向 Apple 提起反诉，并写明「本期未见 Apple 就反诉本身的回应」。9to5Mac 11 月 27 日 10:42 PT 报道该反诉后，Apple 向该站发表声明：「本案关乎 OpenAI 员工蓄意窃取、获取并使用 Apple 有关未发布技术、工艺和产品的秘密与保密信息，而不是无意中留存 Apple 信息。OpenAI 的反诉是企图转移人们对 Apple 诉讼实质的明显做法，在该案中 OpenAI 已被责令停止使用 Apple 的保密信息。」TechCrunch 11 月 28 日 9:46 AM PST（上海时间 29 日 01:46）亦引述 Apple 对《金融时报》的同一口径，并转述彭博社对诉状的归纳：OpenAI 指称 Apple 在其准备进入硬件市场时「非法施压供应商不与 OpenAI 合作，并使用宽泛的雇佣限制来限制 OpenAI 获得优秀工程师」。庭审此前已定于 2027 年 7 月 19 日。上述内容均为诉状主张或一方声明，并非法院已认定的事实；声明中「已被责令停止使用 Apple 的保密信息」出自 Apple，本期未见独立的法院文书核对。",
+      "date": "2026-11-28",
+      "source": "9to5Mac / TechCrunch / Financial Times",
+      "link": "https://9to5mac.com/2026/11/27/openai-countersues-apple-alleging-trade-secret-theft-and-supplier-threats/",
+      "models": []
+    },
+    {
+      "title": "补记：肯尼亚数据保护专员办公室公布 11 月《人工智能指导说明》，智能体付款等行动前应有书面人工核准",
+      "summary": "肯尼亚数据保护专员办公室（ODPC）公布《Guidance Note on Artificial Intelligence》。官方 PDF 封面署「November 2026」，数据专员 Immaculate Kassait, SC, MBS 的序言署 2026 年 11 月 11 日。PPC Land 11 月 27 日报道了这份 11 月文本，并与 7 月征求意见稿对照，称篇幅由约 36 页增至编号 56 页，并新增智能体、推荐系统和公共部门专节。序言写明，部署人工智能系统的实体应将本说明视为最低标准，并鼓励再辅以行业措施；指导说明通篇多用 should，它不是新通过的法律，文本也未另行给出新的施行起始日。关于智能体，说明要求：若系统能够采取对数据主体产生法律效果或类似重大影响的行动，包括订立交易、转移资金、暂停账户或向第三方披露个人数据，实体应在执行前要求有记录的人工核准，并实施、测试可暂停、中断和逆转该行动的有效控制。专节还要求界定系统被允许采取的行动范围、保存完整且不可篡改的行动与核准日志，并评估提示注入、检索来源或工具被篡改等风险。对推荐系统，实体应告知数据主体内容或要约已经被个性化，说明用于个性化的主要个人数据类别与标准，提供有效反对画像的途径，并在可行时提供非个性化替代。官方文件：https://www.odpc.go.ke/wp-content/uploads/2026/11/GUIDANCE-NOTE-ON-ARTIFICIAL-INTELLIGENCE-.pdf 。此条落在昨日采集窗内但早六、早八未收，本期补记。",
+      "date": "2026-11-27",
+      "source": "ODPC / PPC Land",
+      "link": "https://www.odpc.go.ke/wp-content/uploads/2026/11/GUIDANCE-NOTE-ON-ARTIFICIAL-INTELLIGENCE-.pdf",
+      "models": []
+    },
+    {
+      "title": "补记：洛杉矶联合学区用第三方工具在学生设备上暂时停用 Google AI Overviews，学区称 Google 未参与",
+      "summary": "洛杉矶时报 11 月 27 日 3 AM PT（上海时间 19:00）报道，洛杉矶联合学区（LAUSD）已借助一家非 Google 的第三方过滤工具，在学生设备上屏蔽 Google 搜索结果中附带的 AI Overviews。学区声明称：「Google 的 AI overview 被暂时停用。」「尽管我们与 Google 保持开放对话，但他们并未参与这些近期改进……暂时停用 Google 的 AI Overviews，是学区持续管理学生接触新兴技术、确保其网上体验适龄且安全的一部分。」学区没有公布该过滤工具的厂商，也没有说明技术细节。报道写明，这项措施针对用户在 Google 搜索提示后出现的 AI overview；名为 AI mode、可更深入使用人工智能的独立搜索选项，此前已在向学生提供的学区电脑上关闭。学区本学年对学生在学区设备上使用生成式人工智能实行暂停：学生可以了解人工智能，但不应在课堂或学区作业中使用。报道称，Google 曾表示不会向学校提供单独关闭 AI overview 的办法，认为该功能已与搜索不可分割。Google 未直接回应关于此次屏蔽及其与学区互动的问题，但在声明中表示理解家长和教师对学生用人工智能走捷径的担忧，并称与学区一样，目标是帮助学生学。学区称这次停用是暂时的；报道也提醒，这一结果日后仍可能变化。此条落在昨日采集窗内但早六、早八未收，本期补记。",
+      "date": "2026-11-27",
+      "source": "Los Angeles Times",
+      "link": "https://www.latimes.com/california/story/2026-11-27/lausd-blocks-google-ai-search",
       "models": []
     }
   ],
   "papers": [
     {
-      "title": "DFly2：不自建草稿 KV，而是共用目标模型已经选好的稀疏位置来做推测解码",
-      "titleEn": "DFly2: Turbocharging Long-Context Speculative Decoding by Sharing the Target’s Sparsity",
-      "summary": "腾讯作者针对 DeepSeek-V4、GLM-5、Hy4 这类原生稀疏注意力模型指出：现有块并行草稿模型仍按稠密目标的思路，自己保存一份上下文缓存，既占内存，也会随目标进一步压缩 KV 而变得更不合算。DFly2 让每个草稿层直接读取所配对目标层已经缓存的 KV，并且只在该层索引器已经选出的位置上计算，草稿侧不再做单独的选位，也不再保留自己的缓存。作者称，在 DS-V4.1-Flash 上，提前一步做出的选择仍能覆盖后续块内约九成的位置。在 DS-V4.1-Flash、GLM-5.3-Flash 与 Hy4 flash 上，按同一配方训练的对照中，DFly2 的每步接受长度高于 DFlash 与 DSpark；相对更强基线的优势在通用任务上为 3.9%–10.5%，在最长 128K 的长上下文与智能体任务上扩大到 10.0%–31.5%。在高并发、对齐到相同每用户解码速度时，作者称在 64K 的长上下文与智能体集合上，吞吐分别比该基线高 62% 和 81%。这些数字是论文自报。训练代码在论文中指向 GitHub 仓库 Tencent/AngelSpec。",
-      "authors": "Hong Liu, Rui Cen, Junhan Shi, Lin Niu, Runzhi Fan, Zhaojing Zhou, Haodi Lei, Jiebin Zhang, Saiyong Yang, Junqiang Zheng, Zhenghai Xue, Guanghua Yu, Jianchen Zhu",
-      "link": "https://arxiv.org/abs/2611.34776"
+      "title": "TASK Memory：用激活导向和知识编辑，抑制「明明检索到了却用错记忆」的幻觉",
+      "titleEn": "TASK Memory: Beyond Text-Only Memory with Activation Steering and Knowledge Editing against Memory Hallucination",
+      "summary": "北京航空航天大学作者指出，智能体即使用了外部记忆，仍会在使用阶段出现幻觉：正确记忆已经被检索并放进提示，回答却与之矛盾，或把记忆用到了错误的问题上。他们把这类现象称为使用时记忆幻觉，并在五个开源模型上观察到三种形态。记忆忽略：尽管提示里有新事实，模型仍回到参数里的旧事实，最高约占 46% 的查询；记忆误用：把记忆安到相邻的无关实体上，最高约占 24%，若再叠加权重编辑可到约 49%；版本混淆：新旧两版都还存着时，约 53% 的回答仍主张已被取代的旧值。TASK Memory 让每条记忆同时带有文本说明、可移除的局部知识编辑，以及一对激活导向向量：后者按查询决定采用这条记忆还是保留模型自己的答案，并不把新内容写进参数。作者称，在预先登记、只测一次的协议下，TASK 把十个模型–数据集单元中的记忆忽略幻觉降至不超过 1.5%，并把邻居误用从 39.2% 降到 7.5%；在 300 条记忆的库上比 BM25 RAG 高 16.4 个百分点，该优势在 3,000 条时仍在。这些数字是论文自报。",
+      "authors": "Jinkun Zhao, Wenjun Wu",
+      "link": "https://arxiv.org/abs/2611.34762"
     },
     {
-      "title": "OS-Omni：在 Windows、Ubuntu、macOS、iOS、Android 与网页上评测跨平台计算机使用智能体",
-      "titleEn": "OS-Omni: Benchmarking Generalist Computer-Using Agents on Long-Horizon Workflows Across Platforms",
-      "summary": "现有计算机使用评测往往把网页、手机或桌面环境拆开，难以判断同一个通才智能体能否完成跨操作系统、并保持应用状态的长程工作流。OS-Omni 提供一套可复现的跨平台基准与执行环境，覆盖 Windows、Ubuntu、macOS、iOS、Android 与网页；本版 v1 共 300 道任务，其中每个平台 48 道，另有 12 道把桌面与 Android 手机配对的跨平台流程。作者称，人类完成这些任务平均需要 67.54 步交互，明显高于 OSWorld 文献中的 15.0 步。在 v1 上，评测中最强的智能体 Claude Opus 5.5 平均成功率为 68.5%，比人类参考值 77.3% 低 8.8 个百分点；差距并不均匀，前沿模型在 Linux 上超过人类，但在 iOS 和 macOS 上落后超过 25 个百分点。数字来自论文自报。",
-      "authors": "Hui Shen, Yunta Hsieh, Jianing Ma, Zhuoran Yin, Zhuhan Bao 等",
-      "link": "https://arxiv.org/abs/2611.34232"
+      "title": "一段写对的理论，对解题模型值多少？测量、归纳再合并上下文里的理论",
+      "titleEn": "What Is a Theory Worth to an LLM Solver? Measuring, Inducing, and Merging Theories in Context",
+      "summary": "Meta 的作者问：给解题用的大模型提供一段正确的理论陈述，能换来多少准确率和更短的推理，模型自己又能不能从题目中归纳出这样的理论。在长度对齐的对照里，把正确理论写入 Qwen3-14B 的上下文后，模式等待时间问题上的 pass@1 从 0.37 升到 0.83，答对解的中位 token 数从 10.2k 降到 6.3k；同等长度的解题示例没有带来同样帮助。随着解题模型和 token 预算变大，收益缩小（+0.46、+0.26、+0.07）；在长预算下，收益几乎完全来自「能在预算内写完」——凡写完的解，各条件下正确率都在 98%–100%。为把归纳与回忆分开，作者在自定义概率族里植入尚未发表的定理，看模型归纳出的理论能挽回多少「神谕理论」的收益。一个较强的开源模型被要求先用代码探索训练题再写理论：在三个植入族上分别挽回约 60%、48% 和几乎为 0 的收益；第三族里它找到了正确形式，但没找到使该形式可计算的条件。单篇归纳笔记都不完整，但用较强模型合并多篇笔记后，在经典族上挽回约 61%，高于最好的单篇（47%）。这些数字是论文自报。",
+      "authors": "Jun Gao, Shuchao Bi",
+      "link": "https://arxiv.org/abs/2611.34751"
     },
     {
-      "title": "REE：用 100 道需迭代改进的开放科研题，给科研智能体做「入学考试」",
-      "titleEn": "REE: A Scientific Research Entrance Exam for AI Agents",
-      "summary": "TokenWave AI、东京大学等提出 REE（Research Entrance Exam），包含 100 道开放式科研问题，覆盖五个大方向、23 个领域；每道题均来自所在领域的活跃研究，并由领域专家单独审过。设定不是一次性作答，而是在最多 12 小时内改进一份可运行的起步方案，再按同一尺度与可比条件下的专家方案对照打分。作者报告，在评测的四个前沿智能体中，Claude Opus 5.5 与 GPT-6.1 Sol 分别在 86% 和 81% 的题目上超过专家方案，且平均在前两小时内就已超过；其最佳方案大多是对已有方法的改写或组合。这些结果是论文自报，不是对「已能自主做出新科学发现」的断言。",
-      "authors": "Zeqi Zhou, Minghao Liu, Jiarui Liu, Qingcheng Zeng, Rui Yang, Tianyu Liu, Zetao Yang, Wenqiang Zu, Enduo Zhao, Heng-Jui Chang 等",
-      "link": "https://arxiv.org/abs/2611.34646"
+      "title": "Crucible：在可执行的化学研究环境里评测智能体，跑通工具不等于结果化学上成立",
+      "titleEn": "Crucible: Evaluating LLM Agents in Executable Chemistry Research Environments",
+      "summary": "穆罕默德·本·扎耶德人工智能大学等作者认为，现有化学知识基准多考查问答和孤立任务，而真正的化学研究需要调用专业工具并解释其输出。他们发布 Crucible Bench，按设计–制备–测试–分析（DMTA）全周期评测这一能力：1,078 道题、12 个题族，整理自 18 个已发表数据集，覆盖分子设计、合成规划、实验执行、闭环优化、模拟和分析表征。智能体通过 MCP 在七个隔离环境中使用 75 个领域工具；沙箱评分器核验合成路线、实验方案等输出，实验室类任务使用机器人模拟器或既有测量数据。作者用 14 个大模型作为智能体评测，称最好的整体得分为 0.545，合成规划与闭环优化最难；整体排名并不能很好地预测优化表现：总榜第十二的模型在闭环优化上反而最高。错误分析还显示，智能体常常已经成功调用工具，却提交化学上不成立的结果。更强的模型从工具接入中获益更大，但可靠使用化学软件仍是挑战。这些数字是论文自报。",
+      "authors": "Yinjun Liu, Xinye Li, Ruisen Peng, Lang Gao, Zixiang Xu, Zirui Song, Xiuying Chen",
+      "link": "https://arxiv.org/abs/2611.34254"
     },
     {
-      "title": "让模型自己管理上下文：在 NVIDIA 开源智能体框架 NOOA 里比较「框架压缩」与「模型压缩」",
-      "titleEn": "Letting Models Manage Their Own Context: Where We Stand",
-      "summary": "今日常见做法是由智能体框架在窗口将满时触发摘要压缩。NVIDIA 的作者在开源框架 NOOA 里改让模型通过上下文 API 自己决定何时、压缩什么，并在 8K 到 512K 的预算下比较文档研究与机器学习工程任务。作者称，能够有效使用该 API 的模型往往准确率更高，且常用更少的输入 token，在紧预算下尤为明显：GPT-6.1 在 32K 预算的 OfficeQA Pro v2 上分数接近翻三倍（21%→56%），Kimi 的输入 token 最多减少 41%。不同模型调用 API 的频率、压缩力度和起始时机差异很大，提示词也会改变时机。作者还显示，推理引擎若在编辑后复用未改后缀的 KV 缓存，单次请求的预填充计算最多可降约 15%，且未测到准确率变化。数字为论文自报。",
-      "authors": "Alessio Devoto, Avinash Vem, Tara Safavi, Sanjay Kariyappa, Yu-Hsuan Tseng, Paul Furgale, Ricardo Silveira Cabral",
-      "link": "https://arxiv.org/abs/2611.34147"
+      "title": "ZeroHero：从零训练不到 5,000 万参数的小型语言智能体",
+      "titleEn": "ZeroHero: Training Small Language Agents from Scratch",
+      "summary": "作者提出 ZeroHero，用来回答「专用语言智能体到底需要多大容量」。在每个环境里，先由大模型充当专家并收集成功轨迹，再预训练参数少于 5,000 万的小型语言智能体，使其根据交互历史预测专家回复，随后用近端策略优化（PPO）在自身交互上做后训练；后训练阶段的推理对齐，会在环境奖励之外，用专家监督来约束智能体伴随动作生成的语言。评测放在三个需要理解并生成语言的多步环境：Crafter（解读文本观察并在行动前生成推理）、WebShop（把购物指令写成搜索查询）和 Alfworld-Dialogue（提出澄清问题并用回答指导家务动作）。作者称，这些智能体在 WebShop 上接近专家表现，并在 Crafter 的训练回放以及留出的 Alfworld-Dialogue 任务上超过各自的示范专家。数字是论文自报。交互演示指向 https://zoyav.github.io/-ZoyaV-zerohero-demo 。",
+      "authors": "Nikita Sorokin, Zoya Volovikova, Alexey Skrynnik, Aleksandr Panov",
+      "link": "https://arxiv.org/abs/2611.34635"
     },
     {
-      "title": "Tokenisation is not in APX：除非 P=NP，否则不存在任何常数近似比的多项式时间分词算法",
-      "titleEn": "Tokenisation is not in APX",
-      "summary": "ETH Zürich 的作者证明：在 P≠NP 的前提下，不存在多项式时间算法能保证找到的分词器目标值落在最优值的任意常数倍之内，也就是说分词优化问题不属于 APX。结论同时覆盖直接分词与自底向上分词，目标可以是压缩或 unigram 对数似然，字母表可以是二进制或更大。作者还证明，即便在一元字母表上，直接分词也是 APX 难的，因而没有多项式时间近似方案。这是复杂性结果，并不直接给出新的实用分词器。",
-      "authors": "Violeta Kastreva, Philip Whittington, Dennis Komm, Tiago Pimentel",
-      "link": "https://arxiv.org/abs/2611.34938"
+      "title": "MeterRouter：按每条查询的金钱预算，动态搭多智能体协作图",
+      "titleEn": "MeterRouter: Budget-Aware Dynamic Routing for Multi-Agent Systems",
+      "summary": "明尼苏达大学等作者指出，基于大模型的多智能体系统往往强于单智能体，但智能体之间的通信会带来可观的 token 开销；若给每个角色都配上大模型，资源利用也不在帕累托前沿上。一条查询的成本，取决于招募多少智能体、各自的角色与模型，以及它们之间的通信拓扑。现有路由器多半只隐式考虑成本，也无法表达调用方愿意为某一查询付出多少。MeterRouter 是一种有预算意识的动态路由器：根据查询和这条查询的货币预算，逐步选择每个智能体的角色、所用模型、入边和终止条件，从而合成协作图。路由器先模仿成功的执行图做初始化，再用一种群体相对策略优化（GRPO）变体联合微调，其奖励偏好答对，并惩罚花费和超支。作者称，在五个基准和三档模型池上，MeterRouter 的准确率可与最强多智能体系统相比，达到该准确率的成本比最强多智能体路由器低 82%，并把准确率–成本前沿推到单智能体系统的上限之外；同时能按指定预算调整花费，且很少超支。这些数字是论文自报。",
+      "authors": "Yue Xu, Leikun Yin, Ruiming Min, Yufeng Lai, Justin Andrew Johnson, Sitao Luan, Xiaotong Shen",
+      "link": "https://arxiv.org/abs/2611.34327"
     },
     {
-      "title": "CARE-OPD：为长程智能体的在策略蒸馏补上「覆盖式采集」和「按证据回放」",
-      "titleEn": "Collect for Coverage, Replay with Evidence: Adaptive and Efficient On-Policy Distillation for Long-Horizon Agents",
-      "summary": "上海交通大学、上海创智学院与京东的作者分析认为，现有前缀回放虽然能减少长尾环境交互，但采集阶段若只用教师轨迹，会错过学生自己走出的历史；回放阶段若按固定位置取样，又可能抓不住轨迹中任何深度都可能出现的关键决策。CARE-OPD 用学生先走、教师再补全，并加响应级置信门控来扩大历史覆盖、滤掉不可靠更新；再用后续执行证据来选择更关键的回合做回放。作者称，在软件工程与深度研究等长程任务上，该方法优于在线在策略蒸馏和此前的前缀回放；在 SWE-bench Verified 上，任务成功率提高到 59.5%，相对异步在线在策略蒸馏，端到端训练时间减少 45%，环境动作减少 44%。数字为论文自报。",
-      "authors": "Haowen Hou, Gen Li, Ruilin Li, Yicheng Liu, Zhen Huang, Shuai Dong, Congcong Wang, Kaiwen Tuo, Hongrui Wu, Zelin Peng 等",
-      "link": "https://arxiv.org/abs/2611.34756"
+      "title": "LoopTitan：在对照实验里，参数重访本身几乎买不到额外收益",
+      "titleEn": "LoopTitan: What Does Parameter Revisit Buy a Mixture-of-Experts?",
+      "summary": "作者要回答：把混合专家（MoE）做成循环结构、让同一组层参数被多次重访，这件事本身到底买到了什么。用匹配的「不重访」对照后，他们的结论是：参数重访本身几乎买不到额外收益；循环只是给了 MoE 本来就有的一种自由度，即在参数量固定时用深度换专家数（更多层、每层更少专家）。在匹配预算下，把当前最强循环配方拆成关键设计、并把重访放在最后时，不重访的对照仍保留全部收益；收益大部分来自网络形状（更深、更窄、专家更细），其余来自残差缩放。他们证明，这种缩放下相当于给被重访的层一个更小的学习率，在 AdamW 各层步长不均时有帮助，但在几乎拉齐各层步长的 Muon 优化器下消失。在固定参数、额外增加计算时，多访一次的收益大于把专家数加倍；但若不用重访，一个同等参数和计算量、只是更深的标准 MoE，在 Muon 下能拿到该收益的 90.2%。作者据此提出更强的 MoE 基线 LoopTitan-Base，称在 Muon 下可在不使用重访或残差缩放的情况下匹配最强循环配方，并开源 LoopTitan 基础设施与 17 个预训练模型。这是第一阶段技术报告，数字是论文自报。",
+      "authors": "Zichen Tian, Yudong Lu, Xuansheng Wu, Na Zou, Xia Hu, Guanchu Wang, Qianru Sun",
+      "link": "https://arxiv.org/abs/2611.34821"
     }
   ],
   "models": [
     {
-      "name": "Raon-1 mini",
-      "vendor": "KRAFTON AI",
-      "highlight": "补记：KRAFTON AI 在 Hugging Face 发布 Raon-1 mini（仓库 KRAFTON/Raon-1-mini），Apache 2.0 许可。模型卡标题写作 30B-A4B，规格表则写总参数 28.8B、每 token 激活 4.3B（128 个专家中激活 6 个 routed 专家加 1 个共享专家），原生上下文 262,144 token。架构为 25 层混合专家：18 层 Raon Delta Attention、7 层门控 MLA，并支持 none 到 max 共六档推理力度，以及工具调用。仓库创建于 11 月 24 日，韩国媒体报道正式发布在 11 月 25 日；模型卡自报了 AIME 2026、HMMT、GPQA Diamond 等分数，这是厂商自评，不是本站或 Artificial Analysis 的同口径评分，不入主榜。此条落在昨日或前日窗口但早六、早八未收，本期补记。",
-      "link": "https://huggingface.co/KRAFTON/Raon-1-mini"
-    },
-    {
-      "name": "Nemotron-Labs-Image-30B-A3B",
-      "vendor": "NVIDIA",
-      "highlight": "补记：英伟达在 Hugging Face 放出 Nemotron-Labs-Image-30B-A3B，作为 Nemotron-Labs-VisualCreation（「Pixel as Code」）框架中的光栅图像生成组件，总参数 300 亿、每 token 激活 30 亿，从 Nemotron 3 Nano 初始化。随模型提供约 6.42 亿参数的视觉分词器，把 16×16 图块量化到 196,560 个 Leech 格点码本。模型卡写明，本次发布覆盖图像生成器及其捆绑分词器；用于可编辑 SVG、HTML/CSS、图表和文档标记的 VisionCode 等组件仍标为「等待法律许可」，因此不能把框架级评测分数单独记在这一份检查点上。配套论文为 arXiv:2611.31358。仓库 LICENSE 的 3.3 节规定，作品及其衍生作品仅可非商业使用，并写明「non-commercially」指研究或评估；英伟达及其关联公司不受此限。Hugging Face 记录的最近修改时间为 11 月 25 日 18:57 UTC（上海时间 26 日 02:57）。此条昨日未收，本期补记。",
-      "link": "https://huggingface.co/nvidia/Nemotron-Labs-Image-30B-A3B"
-    },
-    {
-      "name": "DeepSeek 对话额度显示（灰度）",
-      "vendor": "DeepSeek",
-      "highlight": "IT之家 11 月 27 日 8:21 报道，自 11 月 26 日起，有部分用户反馈 DeepSeek 网页端与移动端 App 正在灰度测试「显示本轮消耗额度」：完成一轮对话后，界面会弹出详情页，展示本次交互消耗的 Token 数量及按与 API 持平价格估算的金额。IT之家所引用户截图按「空闲时段」计价，拆分为输入缓存命中、输入缓存未命中与输出三项，并在底部提示「截止到本轮，上下文已占用…」。报道写明，面向个人用户的对话服务当前仍免费，该功能是让单次对话背后的计算成本可见，而非当场扣费。观点网转述称，安卓 2.10.0 增加了查看每轮资费的按钮，iOS 端当时未见相应更新；页面标有「免费」。本站未见 DeepSeek 官方博客就本次灰度发布说明，以上均来自用户反馈与媒体转述，不能据此认定即将对个人用户收费。此条落在今日采集窗早段，早六未收，本期补记。",
-      "link": "https://www.ithome.com/1/033/157.htm"
+      "name": "Sakana Namazu Small",
+      "vendor": "Sakana AI",
+      "highlight": "补记：Sakana AI 11 月 25 日在官网宣布 Sakana Namazu Small，称这是在英伟达开源的 Nemotron 3 Nano 预训练底模上，由该公司自行完成持续预训练和事后训练的 300 亿参数语言模型，定位为推理模型，侧重日常对话、结合网页搜索的调查，以及长文档阅读并依据材料作答。官网写明，还计划提供可在客户自有环境运行的本地部署，细节拟于 12 月上半月公布。页面上将该模型与同规模的 Nemotron 3 Nano（30B-A3B）以及总参数约四倍的 Nemotron 3 Super（120B-A12B）做了对比，所列为厂商自评，不是本站或 Artificial Analysis 的同口径评分，不入主榜。本期未见官网同步放出可公开下载的权重地址，也因此不把它写成已经开源。此条落在前日窗口，昨日早六、早八未收，本期补记。",
+      "link": "https://sakana.ai/namazu-small/"
     }
   ],
   "ecosystem": [
     {
-      "title": "Langfuse 上线组织级模型与定价定义，项目可覆盖，并提供组织 Models API",
-      "summary": "Langfuse 11 月 27 日更新日志宣布，组织的所有者和管理员可以在 Organization Settings > Models 里为所有项目统一填写模型定义，而不必在每个项目里重复维护自定义条目。自定义或谈判后的费率只需定义一次（也可从 Langfuse 默认项克隆），各项目据此推断成本。匹配顺序是项目、再组织、再 Langfuse 默认；若要只改一个项目，可在 Project Settings > Models 克隆组织级定义后覆盖。组织级定义也可通过 Organization Models API 同步；项目 Models API 现在为每条模型返回 scope 字段，并开始弃用 isLangfuseManaged。",
-      "source": "Langfuse",
-      "link": "https://langfuse.com/changelog/2026-11-27-organization-model-definitions",
-      "models": []
-    },
-    {
-      "title": "补记：腾讯开源面向原生稀疏模型的推测解码草稿器 DFly2，并放出训练框架 AngelSpec",
-      "summary": "MarkTechPost 11 月 26 日报道，腾讯开源 DFly2：一种为 DeepSeek-V4.1-Flash、GLM-5.3-Flash 和 Hy4 flash 等原生稀疏大模型设计的块并行推测解码草稿器。方法细节见同期论文 arXiv:2611.34776，核心是草稿层复用目标层已有的稀疏 KV 缓存和索引器选位，从而不再自建草稿 KV。该文给出的吞吐与接受长度数字是论文自报，本期已在论文栏收录。报道称，训练代码放在 GitHub 仓库 Tencent/AngelSpec；Hy4 flash 的 vLLM / SGLang 配方中可启用相应推测解码方法。此条落在昨日采集窗内但早六、早八未收，本期补记。",
-      "source": "MarkTechPost / arXiv",
-      "link": "https://www.marktechpost.com/2026/11/26/tencent-dfly2-speculative-decoding-sparse-models/",
-      "models": [
-        "GLM-5.3-Flash",
-        "DeepSeek-V4.1-Flash-1017",
-        "Hy4 flash"
-      ]
-    },
-    {
-      "title": "补记：Visual Studio Code 1.148 发布，智能体宿主对话更快，并支持全屏 MCP Apps",
-      "summary": "Visual Studio Code 1.148 稳定版于 11 月 25 日发布。官方更新说明称，Agent Host 中对话开始响应的平均时间比上一稳定版快 30%，并已接近旧版 Local harness 约 5% 的差距。预览功能 sessions.keepAwakeWhileWorking 可在智能体工作期间阻止受支持主机进入空闲休眠，默认在插电时生效。MCP 方面，MCP Apps 增加全屏按钮，可把应用移到编辑器区域或 Agents 窗口的次侧栏。实验功能还包括为智能体会话创建 Dev Container、为远程主机配置沙箱配置，以及在远程主机上清理工作树。Agent Host Protocol 更新到 1.1.0，说明中写明支持 SEP-2640 Skills over MCP。此条落在前日窗口，昨日早六、早八未收，本期补记。",
-      "source": "Visual Studio Code",
-      "link": "https://code.visualstudio.com/updates/v1_148",
+      "title": "今日暂无窗内新的 Agent / MCP / Skill 版本发布",
+      "summary": "本采集窗为感恩节后的周六至周日清晨，核对官方博客与更新日志后，未见新的 Agent 框架、MCP 服务器或 Skill 目录正式版本在窗内发布。近几日已落站、此处仅作索引、不再展开的条目包括：Google 11 月 24 日把 Workspace MCP 服务器与官方 CLI 推到正式可用（技术执行自 2027 年 2 月 1 日起）；Anthropic 的 Claude Ship 测试版；Langfuse 的组织级模型定义，以及经 MCP 分发的捆绑技能。早八将再核一次窗内漏项。",
+      "source": "本站核对",
+      "link": "https://zennni.github.io/ai-daily-digest/list.html",
       "models": []
     }
   ]

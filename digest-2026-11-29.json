@@ -1,0 +1,119 @@
+{
+  "meta": {
+    "date": "2026-11-29",
+    "week": "星期日",
+    "note": "今日主题词：加租意向，反诉有答。采集窗口约为上海时间 11 月 28 日 06:00 至 29 日 06:00。本窗正值美国感恩节后的周末，公开议程偏少。窗内新事实主要有两件。CNBC 11 月 28 日 5:50 AM EST（上海时间 18:50）报道，埃隆·马斯克当天在 X 发文称，Google 有意再向 SpaceX 租用更多人工智能算力，但未说明扩租规模、价格或起始时间。马斯克、SpaceX 与 Google 均未立即回应路透社的置评请求。报道同时回顾已公布的背景：SpaceX 在今年 6 月宣布的多年云服务协议中，Google 将于 2026 年 10 月至 2029 年 6 月每月向 SpaceX 支付 9.20 亿美元，算力约包括 11 万块英伟达 GPU 以及 CPU、内存等配套；今年 5 月 Anthropic 也达成使用 SpaceX 算力的协议；SpaceX 6 月的监管文件称，与 Anthropic 和 Google 的算力协议合计超过 700 亿美元。这些是已公布合同，不是本次新签署的扩租。作为昨日日报的后续：昨日早六写明「本期未见 Apple 就反诉本身的回应」。9to5Mac 11 月 27 日 10:42 PT 报道 OpenAI 反诉后，Apple 向该站发表声明，称本案关乎 OpenAI 员工蓄意窃取、获取并使用 Apple 有关未发布技术、工艺和产品的秘密与保密信息，而不是无意中留存 Apple 信息；并称 OpenAI 的反诉是「企图转移人们对 Apple 诉讼实质的明显做法，在该案中 OpenAI 已被责令停止使用 Apple 的保密信息」。TechCrunch 11 月 28 日 9:46 AM PST（上海时间 29 日 01:46）亦引述 Apple 对《金融时报》的同一口径。上述内容均为双方在诉讼中的主张或一方声明，并非法院已认定的事实；「已被责令停止使用」出自 Apple 的声明，本期未见独立的法院文书核对。补记昨日窗口未收的条目：肯尼亚数据保护专员办公室（ODPC）公布 2026 年 11 月《人工智能指导说明》。官方 PDF 封面署「November 2026」，数据专员 Immaculate Kassait 的序言署 11 月 11 日。PPC Land 11 月 27 日报道了这份相对于 7 月征求意见稿的 11 月文本。指导说明写明，实体应将本说明视为最低标准；通篇多用 should，它不是新通过的法律，也未另行给出新的施行起始日。对可产生法律效果或类似重大影响的智能体行动，包括订立交易、转移资金、暂停账户或向第三方披露个人数据，实体应在执行前要求有记录的人工核准，并实施、测试可暂停、中断和逆转该行动的有效控制。洛杉矶时报 11 月 27 日 3 AM PT（上海时间 19:00）报道，洛杉矶联合学区（LAUSD）已用第三方过滤工具，在学生设备上暂时停用 Google 搜索中的 AI Overviews；学区声明称「Google 的 AI overview 被暂时停用」，并写明尽管与 Google 保持对话，但「他们并未参与这些近期改进」。学区没有公布过滤工具的厂商或技术细节。独立的「AI mode」此前已在向学生提供的学区电脑上关闭。学区本学年对学生在学区设备上使用生成式人工智能实行暂停。Google 未直接回应关于此次屏蔽及其与学区互动的问题，但在声明中表示理解家长和教师对用人工智能走捷径的担忧，并称目标是帮助学生学。本窗适逢感恩节周末，arXiv 仍未见 11 月 27 日或 28 日新目次，论文继续选自 11 月 26 日批次中此前未收录的篇目。模型与生态方面，窗内未见新的官方旗舰权重或框架版本发布；补记 11 月 25 日 Sakana AI 宣布的 Namazu Small。一句话：马斯克说 Google 还想加租，但扩租并未落成；Apple 则就反诉给出了公开回应。"
+  },
+  "highlights": [
+    {
+      "title": "马斯克在 X 称 Google 有意再向 SpaceX 租用更多 AI 算力；未披露规模与价格，SpaceX 与 Google 未立即回应路透置评"
+    },
+    {
+      "title": "后续：Apple 回应 OpenAI 反诉，称之为「企图转移人们对 Apple 诉讼实质的明显做法」；所述为声明口径，并非已裁决事实"
+    },
+    {
+      "title": "补记：肯尼亚数据保护专员办公室公布 11 月《人工智能指导说明》，要求智能体在付款、转账、停用账户或对外披露个人数据前应有书面人工核准；这是指导说明，不是新法律"
+    },
+    {
+      "title": "补记：洛杉矶联合学区用第三方工具在学生设备上暂时停用 Google AI Overviews；学区称 Google 未参与此次改进"
+    },
+    {
+      "title": "论文：TASK Memory／理论对解题模型的价值／Crucible／ZeroHero／MeterRouter／LoopTitan"
+    }
+  ],
+  "news": [
+    {
+      "title": "马斯克称 Google 有意再向 SpaceX 租用更多 AI 算力；未披露规模，相关方未立即回应路透置评",
+      "summary": "CNBC 11 月 28 日 5:50 AM EST（上海时间 18:50）报道，埃隆·马斯克当天在 X 发文称，Google 有意再向 SpaceX 租用更多计算能力，但没有提供进一步细节。马斯克、SpaceX 与 Google 均未立即回应路透社的置评请求。这是当事人的口头意向表述，不是已经签署的扩租合同，报道也未给出扩租的规模、单价或起始时间。同一篇报道回顾了已公布的背景：在 SpaceX 上市前签署的多年云服务协议中，Google 将于 2026 年 10 月至 2029 年 6 月每月向 SpaceX 支付 9.20 亿美元，算力约包括 11 万块英伟达 GPU 以及 CPU、内存等配套，协议条款于今年 6 月公布。今年 5 月，Anthropic 也达成使用 SpaceX 算力的协议；SpaceX 6 月的监管文件称，与 Anthropic 和 Google 的算力协议合计超过 700 亿美元。CNBC 还写到，SpaceX 本月表示将在得州 Starbase（格兰德河河谷）的新超级计算设施和亚利桑那州 Cochise County 的第二座园区计划投资超过 740 亿美元。后一组数字是产能扩张背景，不是本次与 Google 的新合同。",
+      "date": "2026-11-28",
+      "source": "CNBC",
+      "link": "https://www.cnbc.com/2026/11/28/musk-says-google-wants-to-rent-more-computing-capacity-from-spacex.html",
+      "models": []
+    },
+    {
+      "title": "后续：Apple 就 OpenAI 反诉发表声明，称之为转移对自身诉讼实质的做法；所述为声明口径",
+      "summary": "昨日早六日报依据《金融时报》与 AppleInsider 的转述，记录了 OpenAI 就商业秘密和供应商施压向 Apple 提起反诉，并写明「本期未见 Apple 就反诉本身的回应」。9to5Mac 11 月 27 日 10:42 PT 报道该反诉后，Apple 向该站发表声明：「本案关乎 OpenAI 员工蓄意窃取、获取并使用 Apple 有关未发布技术、工艺和产品的秘密与保密信息，而不是无意中留存 Apple 信息。OpenAI 的反诉是企图转移人们对 Apple 诉讼实质的明显做法，在该案中 OpenAI 已被责令停止使用 Apple 的保密信息。」TechCrunch 11 月 28 日 9:46 AM PST（上海时间 29 日 01:46）亦引述 Apple 对《金融时报》的同一口径，并转述彭博社对诉状的归纳：OpenAI 指称 Apple 在其准备进入硬件市场时「非法施压供应商不与 OpenAI 合作，并使用宽泛的雇佣限制来限制 OpenAI 获得优秀工程师」。庭审此前已定于 2027 年 7 月 19 日。上述内容均为诉状主张或一方声明，并非法院已认定的事实；声明中「已被责令停止使用 Apple 的保密信息」出自 Apple，本期未见独立的法院文书核对。",
+      "date": "2026-11-28",
+      "source": "9to5Mac / TechCrunch / Financial Times",
+      "link": "https://9to5mac.com/2026/11/27/openai-countersues-apple-alleging-trade-secret-theft-and-supplier-threats/",
+      "models": []
+    },
+    {
+      "title": "补记：肯尼亚数据保护专员办公室公布 11 月《人工智能指导说明》，智能体付款等行动前应有书面人工核准",
+      "summary": "肯尼亚数据保护专员办公室（ODPC）公布《Guidance Note on Artificial Intelligence》。官方 PDF 封面署「November 2026」，数据专员 Immaculate Kassait, SC, MBS 的序言署 2026 年 11 月 11 日。PPC Land 11 月 27 日报道了这份 11 月文本，并与 7 月征求意见稿对照，称篇幅由约 36 页增至编号 56 页，并新增智能体、推荐系统和公共部门专节。序言写明，部署人工智能系统的实体应将本说明视为最低标准，并鼓励再辅以行业措施；指导说明通篇多用 should，它不是新通过的法律，文本也未另行给出新的施行起始日。关于智能体，说明要求：若系统能够采取对数据主体产生法律效果或类似重大影响的行动，包括订立交易、转移资金、暂停账户或向第三方披露个人数据，实体应在执行前要求有记录的人工核准，并实施、测试可暂停、中断和逆转该行动的有效控制。专节还要求界定系统被允许采取的行动范围、保存完整且不可篡改的行动与核准日志，并评估提示注入、检索来源或工具被篡改等风险。对推荐系统，实体应告知数据主体内容或要约已经被个性化，说明用于个性化的主要个人数据类别与标准，提供有效反对画像的途径，并在可行时提供非个性化替代。官方文件：https://www.odpc.go.ke/wp-content/uploads/2026/11/GUIDANCE-NOTE-ON-ARTIFICIAL-INTELLIGENCE-.pdf 。此条落在昨日采集窗内但早六、早八未收，本期补记。",
+      "date": "2026-11-27",
+      "source": "ODPC / PPC Land",
+      "link": "https://www.odpc.go.ke/wp-content/uploads/2026/11/GUIDANCE-NOTE-ON-ARTIFICIAL-INTELLIGENCE-.pdf",
+      "models": []
+    },
+    {
+      "title": "补记：洛杉矶联合学区用第三方工具在学生设备上暂时停用 Google AI Overviews，学区称 Google 未参与",
+      "summary": "洛杉矶时报 11 月 27 日 3 AM PT（上海时间 19:00）报道，洛杉矶联合学区（LAUSD）已借助一家非 Google 的第三方过滤工具，在学生设备上屏蔽 Google 搜索结果中附带的 AI Overviews。学区声明称：「Google 的 AI overview 被暂时停用。」「尽管我们与 Google 保持开放对话，但他们并未参与这些近期改进……暂时停用 Google 的 AI Overviews，是学区持续管理学生接触新兴技术、确保其网上体验适龄且安全的一部分。」学区没有公布该过滤工具的厂商，也没有说明技术细节。报道写明，这项措施针对用户在 Google 搜索提示后出现的 AI overview；名为 AI mode、可更深入使用人工智能的独立搜索选项，此前已在向学生提供的学区电脑上关闭。学区本学年对学生在学区设备上使用生成式人工智能实行暂停：学生可以了解人工智能，但不应在课堂或学区作业中使用。报道称，Google 曾表示不会向学校提供单独关闭 AI overview 的办法，认为该功能已与搜索不可分割。Google 未直接回应关于此次屏蔽及其与学区互动的问题，但在声明中表示理解家长和教师对学生用人工智能走捷径的担忧，并称与学区一样，目标是帮助学生学。学区称这次停用是暂时的；报道也提醒，这一结果日后仍可能变化。此条落在昨日采集窗内但早六、早八未收，本期补记。",
+      "date": "2026-11-27",
+      "source": "Los Angeles Times",
+      "link": "https://www.latimes.com/california/story/2026-11-27/lausd-blocks-google-ai-search",
+      "models": []
+    }
+  ],
+  "papers": [
+    {
+      "title": "TASK Memory：用激活导向和知识编辑，抑制「明明检索到了却用错记忆」的幻觉",
+      "titleEn": "TASK Memory: Beyond Text-Only Memory with Activation Steering and Knowledge Editing against Memory Hallucination",
+      "summary": "北京航空航天大学作者指出，智能体即使用了外部记忆，仍会在使用阶段出现幻觉：正确记忆已经被检索并放进提示，回答却与之矛盾，或把记忆用到了错误的问题上。他们把这类现象称为使用时记忆幻觉，并在五个开源模型上观察到三种形态。记忆忽略：尽管提示里有新事实，模型仍回到参数里的旧事实，最高约占 46% 的查询；记忆误用：把记忆安到相邻的无关实体上，最高约占 24%，若再叠加权重编辑可到约 49%；版本混淆：新旧两版都还存着时，约 53% 的回答仍主张已被取代的旧值。TASK Memory 让每条记忆同时带有文本说明、可移除的局部知识编辑，以及一对激活导向向量：后者按查询决定采用这条记忆还是保留模型自己的答案，并不把新内容写进参数。作者称，在预先登记、只测一次的协议下，TASK 把十个模型–数据集单元中的记忆忽略幻觉降至不超过 1.5%，并把邻居误用从 39.2% 降到 7.5%；在 300 条记忆的库上比 BM25 RAG 高 16.4 个百分点，该优势在 3,000 条时仍在。这些数字是论文自报。",
+      "authors": "Jinkun Zhao, Wenjun Wu",
+      "link": "https://arxiv.org/abs/2611.34762"
+    },
+    {
+      "title": "一段写对的理论，对解题模型值多少？测量、归纳再合并上下文里的理论",
+      "titleEn": "What Is a Theory Worth to an LLM Solver? Measuring, Inducing, and Merging Theories in Context",
+      "summary": "Meta 的作者问：给解题用的大模型提供一段正确的理论陈述，能换来多少准确率和更短的推理，模型自己又能不能从题目中归纳出这样的理论。在长度对齐的对照里，把正确理论写入 Qwen3-14B 的上下文后，模式等待时间问题上的 pass@1 从 0.37 升到 0.83，答对解的中位 token 数从 10.2k 降到 6.3k；同等长度的解题示例没有带来同样帮助。随着解题模型和 token 预算变大，收益缩小（+0.46、+0.26、+0.07）；在长预算下，收益几乎完全来自「能在预算内写完」——凡写完的解，各条件下正确率都在 98%–100%。为把归纳与回忆分开，作者在自定义概率族里植入尚未发表的定理，看模型归纳出的理论能挽回多少「神谕理论」的收益。一个较强的开源模型被要求先用代码探索训练题再写理论：在三个植入族上分别挽回约 60%、48% 和几乎为 0 的收益；第三族里它找到了正确形式，但没找到使该形式可计算的条件。单篇归纳笔记都不完整，但用较强模型合并多篇笔记后，在经典族上挽回约 61%，高于最好的单篇（47%）。这些数字是论文自报。",
+      "authors": "Jun Gao, Shuchao Bi",
+      "link": "https://arxiv.org/abs/2611.34751"
+    },
+    {
+      "title": "Crucible：在可执行的化学研究环境里评测智能体，跑通工具不等于结果化学上成立",
+      "titleEn": "Crucible: Evaluating LLM Agents in Executable Chemistry Research Environments",
+      "summary": "穆罕默德·本·扎耶德人工智能大学等作者认为，现有化学知识基准多考查问答和孤立任务，而真正的化学研究需要调用专业工具并解释其输出。他们发布 Crucible Bench，按设计–制备–测试–分析（DMTA）全周期评测这一能力：1,078 道题、12 个题族，整理自 18 个已发表数据集，覆盖分子设计、合成规划、实验执行、闭环优化、模拟和分析表征。智能体通过 MCP 在七个隔离环境中使用 75 个领域工具；沙箱评分器核验合成路线、实验方案等输出，实验室类任务使用机器人模拟器或既有测量数据。作者用 14 个大模型作为智能体评测，称最好的整体得分为 0.545，合成规划与闭环优化最难；整体排名并不能很好地预测优化表现：总榜第十二的模型在闭环优化上反而最高。错误分析还显示，智能体常常已经成功调用工具，却提交化学上不成立的结果。更强的模型从工具接入中获益更大，但可靠使用化学软件仍是挑战。这些数字是论文自报。",
+      "authors": "Yinjun Liu, Xinye Li, Ruisen Peng, Lang Gao, Zixiang Xu, Zirui Song, Xiuying Chen",
+      "link": "https://arxiv.org/abs/2611.34254"
+    },
+    {
+      "title": "ZeroHero：从零训练不到 5,000 万参数的小型语言智能体",
+      "titleEn": "ZeroHero: Training Small Language Agents from Scratch",
+      "summary": "作者提出 ZeroHero，用来回答「专用语言智能体到底需要多大容量」。在每个环境里，先由大模型充当专家并收集成功轨迹，再预训练参数少于 5,000 万的小型语言智能体，使其根据交互历史预测专家回复，随后用近端策略优化（PPO）在自身交互上做后训练；后训练阶段的推理对齐，会在环境奖励之外，用专家监督来约束智能体伴随动作生成的语言。评测放在三个需要理解并生成语言的多步环境：Crafter（解读文本观察并在行动前生成推理）、WebShop（把购物指令写成搜索查询）和 Alfworld-Dialogue（提出澄清问题并用回答指导家务动作）。作者称，这些智能体在 WebShop 上接近专家表现，并在 Crafter 的训练回放以及留出的 Alfworld-Dialogue 任务上超过各自的示范专家。数字是论文自报。交互演示指向 https://zoyav.github.io/-ZoyaV-zerohero-demo 。",
+      "authors": "Nikita Sorokin, Zoya Volovikova, Alexey Skrynnik, Aleksandr Panov",
+      "link": "https://arxiv.org/abs/2611.34635"
+    },
+    {
+      "title": "MeterRouter：按每条查询的金钱预算，动态搭多智能体协作图",
+      "titleEn": "MeterRouter: Budget-Aware Dynamic Routing for Multi-Agent Systems",
+      "summary": "明尼苏达大学等作者指出，基于大模型的多智能体系统往往强于单智能体，但智能体之间的通信会带来可观的 token 开销；若给每个角色都配上大模型，资源利用也不在帕累托前沿上。一条查询的成本，取决于招募多少智能体、各自的角色与模型，以及它们之间的通信拓扑。现有路由器多半只隐式考虑成本，也无法表达调用方愿意为某一查询付出多少。MeterRouter 是一种有预算意识的动态路由器：根据查询和这条查询的货币预算，逐步选择每个智能体的角色、所用模型、入边和终止条件，从而合成协作图。路由器先模仿成功的执行图做初始化，再用一种群体相对策略优化（GRPO）变体联合微调，其奖励偏好答对，并惩罚花费和超支。作者称，在五个基准和三档模型池上，MeterRouter 的准确率可与最强多智能体系统相比，达到该准确率的成本比最强多智能体路由器低 82%，并把准确率–成本前沿推到单智能体系统的上限之外；同时能按指定预算调整花费，且很少超支。这些数字是论文自报。",
+      "authors": "Yue Xu, Leikun Yin, Ruiming Min, Yufeng Lai, Justin Andrew Johnson, Sitao Luan, Xiaotong Shen",
+      "link": "https://arxiv.org/abs/2611.34327"
+    },
+    {
+      "title": "LoopTitan：在对照实验里，参数重访本身几乎买不到额外收益",
+      "titleEn": "LoopTitan: What Does Parameter Revisit Buy a Mixture-of-Experts?",
+      "summary": "作者要回答：把混合专家（MoE）做成循环结构、让同一组层参数被多次重访，这件事本身到底买到了什么。用匹配的「不重访」对照后，他们的结论是：参数重访本身几乎买不到额外收益；循环只是给了 MoE 本来就有的一种自由度，即在参数量固定时用深度换专家数（更多层、每层更少专家）。在匹配预算下，把当前最强循环配方拆成关键设计、并把重访放在最后时，不重访的对照仍保留全部收益；收益大部分来自网络形状（更深、更窄、专家更细），其余来自残差缩放。他们证明，这种缩放下相当于给被重访的层一个更小的学习率，在 AdamW 各层步长不均时有帮助，但在几乎拉齐各层步长的 Muon 优化器下消失。在固定参数、额外增加计算时，多访一次的收益大于把专家数加倍；但若不用重访，一个同等参数和计算量、只是更深的标准 MoE，在 Muon 下能拿到该收益的 90.2%。作者据此提出更强的 MoE 基线 LoopTitan-Base，称在 Muon 下可在不使用重访或残差缩放的情况下匹配最强循环配方，并开源 LoopTitan 基础设施与 17 个预训练模型。这是第一阶段技术报告，数字是论文自报。",
+      "authors": "Zichen Tian, Yudong Lu, Xuansheng Wu, Na Zou, Xia Hu, Guanchu Wang, Qianru Sun",
+      "link": "https://arxiv.org/abs/2611.34821"
+    }
+  ],
+  "models": [
+    {
+      "name": "Sakana Namazu Small",
+      "vendor": "Sakana AI",
+      "highlight": "补记：Sakana AI 11 月 25 日在官网宣布 Sakana Namazu Small，称这是在英伟达开源的 Nemotron 3 Nano 预训练底模上，由该公司自行完成持续预训练和事后训练的 300 亿参数语言模型，定位为推理模型，侧重日常对话、结合网页搜索的调查，以及长文档阅读并依据材料作答。官网写明，还计划提供可在客户自有环境运行的本地部署，细节拟于 12 月上半月公布。页面上将该模型与同规模的 Nemotron 3 Nano（30B-A3B）以及总参数约四倍的 Nemotron 3 Super（120B-A12B）做了对比，所列为厂商自评，不是本站或 Artificial Analysis 的同口径评分，不入主榜。本期未见官网同步放出可公开下载的权重地址，也因此不把它写成已经开源。此条落在前日窗口，昨日早六、早八未收，本期补记。",
+      "link": "https://sakana.ai/namazu-small/"
+    }
+  ],
+  "ecosystem": [
+    {
+      "title": "今日暂无窗内新的 Agent / MCP / Skill 版本发布",
+      "summary": "本采集窗为感恩节后的周六至周日清晨，核对官方博客与更新日志后，未见新的 Agent 框架、MCP 服务器或 Skill 目录正式版本在窗内发布。近几日已落站、此处仅作索引、不再展开的条目包括：Google 11 月 24 日把 Workspace MCP 服务器与官方 CLI 推到正式可用（技术执行自 2027 年 2 月 1 日起）；Anthropic 的 Claude Ship 测试版；Langfuse 的组织级模型定义，以及经 MCP 分发的捆绑技能。早八将再核一次窗内漏项。",
+      "source": "本站核对",
+      "link": "https://zennni.github.io/ai-daily-digest/list.html",
+      "models": []
+    }
+  ]
+}

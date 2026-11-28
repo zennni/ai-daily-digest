@@ -1,5 +1,37 @@
 [
   {
+    "t": "马斯克称 Google 有意再向 SpaceX 租用更多 AI 算力；未披露规模，相关方未立即回应路透置评",
+    "s": "CNBC 11 月 28 日 5:50 AM EST（上海时间 18:50）报道，埃隆·马斯克当天在 X 发文称，Google 有意再向 SpaceX 租用更多计算能力，但没有提供进一步细节。马斯克、SpaceX 与 Google 均未立即回应路透社的置评请求。这是当事人的口头意向表述，不是已经签署的扩租合同，报道也未给出扩租的规模、单价或起始时间。同一篇报道回顾了已公布的背景：在 SpaceX 上市前签署的多年云服务协议中，Google 将于 2026 年 10 月至 2029 年 6 月每月向 SpaceX 支付 9.20 亿美元，算力约包括 11 万块英伟达 GPU 以及 CPU、内存等配套，协议条款于今年 6 月公布。今年 5 月，Anthropic 也达成使用 SpaceX 算力的协议；SpaceX 6 月的监管文件称，与 Anthropic 和 Google 的算力协议合计超过 700 亿美元。CNBC 还写到，SpaceX 本月表示将在得州 Starbase（格兰德河河谷）的新超级计算设施和亚利桑那州 Cochise County 的第二座园区计划投资超过 740 亿美元。后一组数字是产能扩张背景，不是本次与 Google 的新合同。",
+    "d": "2026-11-28",
+    "src": "CNBC",
+    "link": "https://www.cnbc.com/2026/11/28/musk-says-google-wants-to-rent-more-computing-capacity-from-spacex.html",
+    "m": []
+  },
+  {
+    "t": "后续：Apple 就 OpenAI 反诉发表声明，称之为转移对自身诉讼实质的做法；所述为声明口径",
+    "s": "昨日早六日报依据《金融时报》与 AppleInsider 的转述，记录了 OpenAI 就商业秘密和供应商施压向 Apple 提起反诉，并写明「本期未见 Apple 就反诉本身的回应」。9to5Mac 11 月 27 日 10:42 PT 报道该反诉后，Apple 向该站发表声明：「本案关乎 OpenAI 员工蓄意窃取、获取并使用 Apple 有关未发布技术、工艺和产品的秘密与保密信息，而不是无意中留存 Apple 信息。OpenAI 的反诉是企图转移人们对 Apple 诉讼实质的明显做法，在该案中 OpenAI 已被责令停止使用 Apple 的保密信息。」TechCrunch 11 月 28 日 9:46 AM PST（上海时间 29 日 01:46）亦引述 Apple 对《金融时报》的同一口径，并转述彭博社对诉状的归纳：OpenAI 指称 Apple 在其准备进入硬件市场时「非法施压供应商不与 OpenAI 合作，并使用宽泛的雇佣限制来限制 OpenAI 获得优秀工程师」。庭审此前已定于 2027 年 7 月 19 日。上述内容均为诉状主张或一方声明，并非法院已认定的事实；声明中「已被责令停止使用 Apple 的保密信息」出自 Apple，本期未见独立的法院文书核对。",
+    "d": "2026-11-28",
+    "src": "9to5Mac / TechCrunch / Financial Times",
+    "link": "https://9to5mac.com/2026/11/27/openai-countersues-apple-alleging-trade-secret-theft-and-supplier-threats/",
+    "m": []
+  },
+  {
+    "t": "补记：肯尼亚数据保护专员办公室公布 11 月《人工智能指导说明》，智能体付款等行动前应有书面人工核准",
+    "s": "肯尼亚数据保护专员办公室（ODPC）公布《Guidance Note on Artificial Intelligence》。官方 PDF 封面署「November 2026」，数据专员 Immaculate Kassait, SC, MBS 的序言署 2026 年 11 月 11 日。PPC Land 11 月 27 日报道了这份 11 月文本，并与 7 月征求意见稿对照，称篇幅由约 36 页增至编号 56 页，并新增智能体、推荐系统和公共部门专节。序言写明，部署人工智能系统的实体应将本说明视为最低标准，并鼓励再辅以行业措施；指导说明通篇多用 should，它不是新通过的法律，文本也未另行给出新的施行起始日。关于智能体，说明要求：若系统能够采取对数据主体产生法律效果或类似重大影响的行动，包括订立交易、转移资金、暂停账户或向第三方披露个人数据，实体应在执行前要求有记录的人工核准，并实施、测试可暂停、中断和逆转该行动的有效控制。专节还要求界定系统被允许采取的行动范围、保存完整且不可篡改的行动与核准日志，并评估提示注入、检索来源或工具被篡改等风险。对推荐系统，实体应告知数据主体内容或要约已经被个性化，说明用于个性化的主要个人数据类别与标准，提供有效反对画像的途径，并在可行时提供非个性化替代。官方文件：https://www.odpc.go.ke/wp-content/uploads/2026/11/GUIDANCE-NOTE-ON-ARTIFICIAL-INTELLIGENCE-.pdf 。此条落在昨日采集窗内但早六、早八未收，本期补记。",
+    "d": "2026-11-27",
+    "src": "ODPC / PPC Land",
+    "link": "https://www.odpc.go.ke/wp-content/uploads/2026/11/GUIDANCE-NOTE-ON-ARTIFICIAL-INTELLIGENCE-.pdf",
+    "m": []
+  },
+  {
+    "t": "补记：洛杉矶联合学区用第三方工具在学生设备上暂时停用 Google AI Overviews，学区称 Google 未参与",
+    "s": "洛杉矶时报 11 月 27 日 3 AM PT（上海时间 19:00）报道，洛杉矶联合学区（LAUSD）已借助一家非 Google 的第三方过滤工具，在学生设备上屏蔽 Google 搜索结果中附带的 AI Overviews。学区声明称：「Google 的 AI overview 被暂时停用。」「尽管我们与 Google 保持开放对话，但他们并未参与这些近期改进……暂时停用 Google 的 AI Overviews，是学区持续管理学生接触新兴技术、确保其网上体验适龄且安全的一部分。」学区没有公布该过滤工具的厂商，也没有说明技术细节。报道写明，这项措施针对用户在 Google 搜索提示后出现的 AI overview；名为 AI mode、可更深入使用人工智能的独立搜索选项，此前已在向学生提供的学区电脑上关闭。学区本学年对学生在学区设备上使用生成式人工智能实行暂停：学生可以了解人工智能，但不应在课堂或学区作业中使用。报道称，Google 曾表示不会向学校提供单独关闭 AI overview 的办法，认为该功能已与搜索不可分割。Google 未直接回应关于此次屏蔽及其与学区互动的问题，但在声明中表示理解家长和教师对学生用人工智能走捷径的担忧，并称与学区一样，目标是帮助学生学。学区称这次停用是暂时的；报道也提醒，这一结果日后仍可能变化。此条落在昨日采集窗内但早六、早八未收，本期补记。",
+    "d": "2026-11-27",
+    "src": "Los Angeles Times",
+    "link": "https://www.latimes.com/california/story/2026-11-27/lausd-blocks-google-ai-search",
+    "m": []
+  },
+  {
     "t": "《金融时报》：OpenAI 就商业秘密与供应商施压向 Apple 提起反诉；所述为诉状指控",
     "s": "《金融时报》报道，OpenAI 已在与 Apple 的商业秘密诉讼中提起反诉。AppleInsider 11 月 27 日 14:35 ET（上海时间 28 日 03:35）转述称，OpenAI 指称 Apple 通过一名先从 Apple 加入 OpenAI、在 OpenAI 工作约六个月后又回到 Apple 的员工，经其个人账户带走与一款 OpenAI 硬件设备有关的资料，据称包括图像、工程信息、供应商细节、制造数据，以及外观处理与密封材料标准。OpenAI 还指控 Apple「胁迫并威胁」同时为两家供货的供应商，以不公平手段阻碍其自有设备竞争。AppleInsider 写明，OpenAI 在 10 月已向法院提出过类似主张。回顾背景：Apple 于 2026 年 7 月起诉 OpenAI，指前员工 Tang Tan 与 Chang Liu 把商业秘密带到 OpenAI；庭审定于 2027 年 7 月 19 日上午 9 时。上述内容均为诉状中的指控，并非法院已认定的事实。本期未见 Apple 就反诉本身的公开回应。",
     "d": "2026-11-27",
