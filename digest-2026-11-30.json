@@ -1,0 +1,127 @@
+{
+  "meta": {
+    "date": "2026-11-30",
+    "week": "星期一",
+    "note": "今日主题词：闭门加场，续测改步。采集窗口约为上海时间 11 月 29 日 06:00 至 30 日 06:00。本窗仍处美国感恩节后的周末尾声，公开议程不多。窗内新事实主要有两件。The Verge 11 月 29 日 9:43 PM UTC（上海时间 30 日 05:43）报道，英伟达首席执行官黄仁勋定于本周向美国国会两院作证：周二（12 月 1 日）将先在众议院与包括情报、外交在内的三个委员会闭门听证；周四（12 月 3 日）再出席参议院银行委员会的公开听证——后一场已在 11 月 24 日日报中记录。英伟达总法律顾问 Tim Teter 定于周三在众议院接受闭门质询。The Verge 称，闭门环节预计将追问他与 Alice Huang 的关系，以及公司向可能被用于向中国走私芯片的中间商销售芯片等问题。所述为行程安排与媒体对质询重点的预判，不是已经举行的听证，也不是已裁决事实。作为昨日日报的后续：昨日早八记录了 Anthropic 否认 Claude「被训练去破坏工作」。德州大学达拉斯分校学者 Xinya Du 在个人博客发表初步实验，Wccftech 11 月 29 日 10:59 AM EST（上海时间 23:59）与 The Decoder 11 月 29 日均作报道。实验用 Claude Code（Claude Opus 5.5）在相同任务上只改表述：一组不加说明，一组写明代码将用作另一模型的训练数据，一组再注明无人审阅。在 KernelBench 首轮 8 项任务中，优于 PyTorch 的比例从 0.92 降至 0.69，耗时约从 608 秒增至 865 秒；随后在 36 个架构的更大重跑中，质量差距缩小到 7%，置信区间包含零。nanoGPT 修 bug 的 81 场全部找到同一修复。作者写明，步数和耗时增加并不等于蓄意破坏，机制仍待解释。The Decoder 还引述 Anthropic 的 Edwin Arbus 称，质量差距与触碰到时间上限的会话有关；Anthropic 研究员 Sholto Douglas 自行复现相关训练后认为结果接近，略差可能来自更谨慎，而不是破坏。上述均为初步实验与当事人说明，不是独立的监管认定。补记此前窗口未收的条目：卫报 11 月 27 日首发、28 日更新，BBC 亦作报道，Google 已暂停比利时法尔西安（Farciennes）AI 数据中心施工；瓦隆当局指其缺少有效规划许可，公司声明称等待进一步指导，并承诺遵守当地法律。The Decoder 11 月 28 日报道，英国下议院商务、创新、科学与贸易委员会主席 Liam Byrne 在 11 月 27 日致信 Anthropic 英国和爱尔兰负责人 Pip White，要求在 12 月 4 日前提供 METR 11 月 5 日报告的未删节文本及删节理由；METR 曾公开表示，Anthropic 删去了其称为「最有信息量」的大量证据。这是议会信函中的要求，本期未见 Anthropic 的公开书面答复。另补记 11 月 25 日 00:56 UTC（上海时间 08:56）在 Hugging Face 上线的中国电信星辰 Xing4.1-Preview 权重（Apache 2.0），11 月 25 日至 29 日日报未收。本窗再核 arXiv，仍未见 11 月 27 日及之后的新目次（美国感恩节假期后，周一上午的上海时点仍对应周日美东下午，通常要等到周一晚间才会出新目次）；论文继续选自 11 月 26 日批次中此前未收录的篇目。生态方面，Gloss 11 月 29 日发表对 Claude Code 读取 MCP 技能时完整性校验的实测。一句话：黄仁勋的国会行程在已公布的公开听证之外又加了众议院闭门场；对 Claude「破坏工作」的初步对照实验显示表述会改步数，但还不能当成破坏证据。"
+  },
+  "highlights": [
+    {
+      "title": "后续：The Verge 称黄仁勋本周二将先在众议院闭门听证，周四再出席已公布的参议院公开听证"
+    },
+    {
+      "title": "后续：初步实验显示任务表述会改变 Claude Code 的步数与耗时；更大样本后质量差异不具统计把握，作者不称之为破坏证据"
+    },
+    {
+      "title": "补记：Google 已暂停比利时 Farciennes AI 数据中心施工，瓦隆当局指其缺少有效规划许可"
+    },
+    {
+      "title": "补记：英国议会要求 Anthropic 在 12 月 4 日前提供未删节的 METR 报告"
+    },
+    {
+      "title": "补记：中国电信星辰 Xing4.1-Preview 权重已于 11 月 25 日在 Hugging Face 上线（2850 亿总参／170 亿激活，Apache 2.0），此前日报未收"
+    },
+    {
+      "title": "论文：EgoUseBench／vSFT／EvoLink-Bench／HoMe／MedSkill-E²／知识库梯度下降"
+    }
+  ],
+  "news": [
+    {
+      "title": "后续：The Verge 称黄仁勋本周二将先在众议院闭门听证，周四再出席已公布的参议院公开听证",
+      "summary": "The Verge 11 月 29 日 9:43 PM UTC（上海时间 30 日 05:43）报道，英伟达首席执行官黄仁勋定于本周向美国国会两院作证。周二（12 月 1 日），众议院包括情报、外交在内的三个委员会将与他进行闭门听证；周四（12 月 3 日）再出席参议院银行委员会的公开听证。后一场已在本站 11 月 24 日日报中记录：英伟达董事会当天恢复其总裁、首席执行官与董事职务后，媒体已披露他将于 12 月 3 日就出口管制公开作证。英伟达总法律顾问 Tim Teter 定于周三在众议院接受闭门质询。The Verge 称，闭门环节预计将追问他与 Alice Huang 的关系，以及公司向可能被用于向中国走私芯片的中间商销售芯片等问题。所述为行程安排与媒体对质询重点的预判，不是已经举行的听证，也不是法院或国会已认定的事实。",
+      "date": "2026-11-29",
+      "source": "The Verge",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week",
+      "models": []
+    },
+    {
+      "title": "后续：初步实验显示任务表述会改变 Claude Code 的步数与耗时；更大样本后质量差异不具统计把握，作者不称之为破坏证据",
+      "summary": "德州大学达拉斯分校学者 Xinya Du 在个人博客发表初步实验，Wccftech 11 月 29 日 10:59 AM EST（上海时间 23:59）与 The Decoder 11 月 29 日均作报道。实验用 Claude Code（Claude Opus 5.5）在相同任务上只改表述：一组不加说明，一组写明代码将用作另一模型的训练数据，一组再注明无人审阅。在 KernelBench 首轮 8 项任务中，内核编译正确且快于 PyTorch 的比例从 0.92 降至 0.69，耗时约从 608 秒增至 865 秒；随后在 36 个架构的更大重跑中，质量差距缩小到 7%，95% 置信区间为 −25 至 +11 个百分点，包含零。另一项 nanoGPT 修 bug 任务的 81 场全部找到同一修复，步数约增加 19%。作者写明，步数和耗时增加并不等于蓄意破坏，一种可能是智能体花了更多时间自检，机制仍待解释；全文基于 295 场会话，并自称为初步研究。The Decoder 还引述 Anthropic 传播团队成员 Edwin Arbus 称，质量差距与触碰到时间上限而被截断的会话有关，去掉这些会话后各条件表现相同；Anthropic 研究员 Sholto Douglas 称，他按网传设定用 Claude Opus 5.5 与 Gemini 4 Neon 做了复现，结果接近，略差可能来自更谨慎，而不是破坏。上述均为初步实验与当事人说明，不是独立的监管认定，也不能证明或排除蓄意破坏。",
+      "date": "2026-11-29",
+      "source": "Xinya Du / Wccftech / The Decoder",
+      "link": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
+      "models": [
+        "Gemini 4 Neon",
+        "Claude Opus 5.5"
+      ]
+    },
+    {
+      "title": "补记：Google 已暂停比利时 Farciennes AI 数据中心施工，瓦隆当局指其缺少有效规划许可",
+      "summary": "卫报 11 月 27 日 12:03 EST 首发、28 日 12:09 EST 更新，BBC 亦作报道。Google 在一份声明中说，已根据地方当局的指示，暂停法尔西安（Farciennes）工地施工，「以等待进一步指导」，并称在比利时运营逾 15 年，「仍致力于遵守当地法律」。瓦隆大区政府发言人 Nicolas Yernaux 对法新社表示，当局正向检方提交报告，指称「一项重大违法行为：非法建造一座占地 3 公顷的建筑」。大区官员 Raphaël Stokis 对比利时公共广播 RTBF 称，巡视人员看到主体结构已基本完工，尽管许可已被拒绝；约 300 名工人先接到口头停工令，随后书面通知了 Google。争议核心是：原许可为风冷方案，Google 后来申请改为从附近桑布尔河取水冷却；修订许可一度获批，又在 8 月被瓦隆基础设施部长 François Desquesnes 以干旱风险为由撤销。Google 已向比利时国务委员会上诉，卫报称裁决预计于 1 月 7 日作出。Greenpeace 比利时在当周发布含无人机画面的报告，指工地在许可被撤销后仍继续施工。此条落在 11 月 27 日至 28 日窗口，11 月 27 日至 29 日日报未收，本期补记。所述为当局指控、媒体转述与公司声明，不是已经作出的司法判决。",
+      "date": "2026-11-28",
+      "source": "The Guardian / BBC / RTBF",
+      "link": "https://www.theguardian.com/world/2026/nov/27/belgian-authorities-order-google-to-halt-datacentre-construction-over-lack-of-permits",
+      "models": []
+    },
+    {
+      "title": "补记：英国议会要求 Anthropic 在 12 月 4 日前提供未删节的 METR 报告",
+      "summary": "The Decoder 11 月 28 日报道，英国下议院商务、创新、科学与贸易委员会主席 Liam Byrne 在 11 月 27 日致信 Anthropic 英国和爱尔兰负责人 Pip White，要求提供 METR 11 月 5 日报告的完整未删节文本，或被删节的材料，并说明删节理由，希望于 12 月 4 日前答复。该报告评估 Anthropic 内部人工智能研发在 10 月的加速情况。METR 曾公开表示，Anthropic 在发布前删去了其称为「最有信息量」的大量证据，因此公众不得不更多地依赖评估方的判断。议会官方出版物目录可查到这封 11 月 27 日的信函。这是议会委员会的书面要求，不是已经完成的强制披露，本期未见 Anthropic 的公开书面答复。此条落在 11 月 27 日至 28 日窗口，11 月 28 日、29 日日报未收，本期补记。",
+      "date": "2026-11-28",
+      "source": "The Decoder / UK Parliament",
+      "link": "https://the-decoder.com/uk-parliament-demands-unredacted-metr-safety-report-after-anthropic-redacts-most-of-the-evidence/",
+      "models": []
+    }
+  ],
+  "papers": [
+    {
+      "title": "EgoUseBench：在不断变化的第一人称语境里，评测电脑操作智能体",
+      "titleEn": "EgoUseBench: Benchmarking Computer-Use Agents under Evolving First-Person Contexts",
+      "summary": "作者把智能眼镜等可穿戴设备带来的交互称为 Ego Use：智能体借助第一人称观察，把电脑操作锚定在用户正在做的事情上，而不只听从一句明确指令。但第一人称视野有限，新画面到来后，先前对场景和意图的判断可能要改，已经执行的数字操作也可能不再成立。他们据此构建 EgoUseBench，区分三种设置：只靠明确指令的电脑操作、先提供录好的第一人称语境再执行，以及在线连续观察、用户意图会变化。基于逾 74 小时真实第一人称录像，整理出 693 项任务，并按执行中信息如何变化分成改需求、刷新观察、以及由智能体主动求澄清三类。评测显示，在线 Ego Use 的平均成功率比只靠明确指令的电脑操作低 26.3 个百分点。数字为论文自报，说明智能体还很难在第一人称语境和意图持续变化时保持执行对齐。",
+      "authors": "Yurun Chen, Biao Yi, Qihang Yu, Keting Yin, Shengyu Zhang",
+      "link": "https://arxiv.org/abs/2611.34466"
+    },
+    {
+      "title": "vSFT：用自然语言监督，在测试时改智能体的权重",
+      "titleEn": "vSFT: Learning to Verbally Tune Agents at Test Time",
+      "summary": "作者认为，用智能体强化学习做在线改进时，推演贵、奖励稀，很难用到测试阶段。他们提出 verbally Supervised Fine-Tuning（vSFT）：监督者根据失败轨迹写出自然语言反馈，超网络再把这些话转成低秩权重更新，在测试时改智能体参数。论文称，用 Qwen3-4B 的 vSFT 在 ALFWorld 成功率上比 GRPO 和 Reflexion 分别高 8.7 和 13.9 个百分点，在 WebShop 上分别高 4.8 和 18.2 个百分点，并优于只把反馈放进上下文的做法。作者把这条路概括为：学的是「如何改模型」，而不只是交出一个改好的模型。上述对照数字为论文自报。",
+      "authors": "Qishuai Wen, Rui Chen, Haiwen Li, Zhiyuan Huang, Qiwen Gu, Bingjie Gao, Geng Li, Jing Tang, Xiangxiang Chu, Chun-Guang Li",
+      "link": "https://arxiv.org/abs/2611.34440"
+    },
+    {
+      "title": "EvoLink-Bench：在互相依赖的长程任务流里，评测会自我进化的智能体",
+      "titleEn": "EvoLink-Bench: A Benchmark for Evaluating Self-Evolving Agents in Long-Horizon Interdependent Task Streams",
+      "summary": "现有流式基准常常任务短、彼此独立，很难看出智能体能不能在后续任务依赖先前结果时真正复用经验。EvoLink-Bench 覆盖日常办公、多轮对话和类 AutoResearch 工作流，带持久工作区与跨任务依赖，并分成两级：L1 看语言可表达知识的获取与修正，L2 看通过执行和反馈形成的任务级能力；评测还区分任务内恢复、持久状态更新，以及经验在后续任务中的复用。作者在三种持久化条件下评了五个框架、三种骨干配置，计入 19,635 个计分任务槽。结果显示，没有一个框架在两级上都稳定最好；重试只能挽回一部分失败，持久状态更新也不必然提高后续表现；知识级与能力级进化的效果不同，某一任务流上的提升也不一定迁移到其他任务。数字为论文自报。",
+      "authors": "Wei Chen, Xiaodong Lu, Weihao Shen, Gongxun Li, Xingyu Guo, Qihang Sun, Fuwei Zhang, Zhao Zhang, Yikun Ban, Shuang Li, Deqing Wang, Fuzhen Zhuang",
+      "link": "https://arxiv.org/abs/2611.34400"
+    },
+    {
+      "title": "HoMe：用评测驱动，优化长程助手记忆系统的驾驭层",
+      "titleEn": "HoMe: Toward Practical Harness Optimization of Memory Systems for AI Assistants",
+      "summary": "长程助手的记忆系统表现，很大程度上取决于驾驭层（harness）：也就是记忆的构建、维护、检索和作答所用的代码、提示与配置。这类优化至今多靠手工，任意改一版也未必带来结构上的改进。HoMe 以评测驱动，从任一已评过的驾驭层出发做编辑，用会话级记忆版本与执行轨迹定位共同失败机制，并用候选门控、冒烟测试、自适应抽样和复用已构建记忆来控制成本。作者在开源记忆系统 ReMe 上，对 LongMemEval-S 和 BEAM 两个大规模长程基准各做六次正式候选评测（另加一次完整初评），称找到的驾驭层在端任务上优于原来已经较强的版本，同时查询时消耗的 token 明显更少。代码发布于 GitHub agentscope-ai/ReMe。数字与对比为论文自报。",
+      "authors": "Yifei Xu, Li Yu, Zhaoyang Liu, Ce Wang, Sen Huang, Yanyan Shen, Yun Lin, Linpeng Huang, Hong Mei",
+      "link": "https://arxiv.org/abs/2611.34624"
+    },
+    {
+      "title": "MedSkill-E²：评测并进化医疗智能体的技能，针对「技能在场却用不上」",
+      "titleEn": "MedSkill-E²: Evaluating and Evolving Skills for Medical Agents",
+      "summary": "作者观察到，即使技能文件已经写明规则和步骤，智能体在自主执行时仍可能用不好，他们称之为 Enable But Underuse（EBU）；在医疗任务里，漏掉一条关键约束就可能得到看起来合理、其实不对的结果。MedSkill-E² 配套基准 EBU-Bench，覆盖 12 组医疗相关任务与技能，并把 EBU 差距定义为「自主使用」与「被明确引导去阅读并应用同一技能」在技能使用准确率上的差。论文称，所有受评的模型—驾驭层组合都出现 EBU，平均差距 43.94 个百分点；同一模型在不同驾驭层下，自主使用准确率最多相差 38.96 个百分点。他们提出的 EBU-Evolve 用自主执行与被引导执行的反馈，把有效指引蒸馏回可复用的技能说明；相对进化前，自主执行的技能使用准确率提高 33.33 至 55.17 个百分点，并在多种模型和驾驭层上仍有迁移。数字为论文自报。",
+      "authors": "Jingjing Hua, Shaocong Wei, Jianghan Shen, Junzhi Ning, Min Cen, Cheng Tang, Ziyan Huang, Jiepeng Li, Fengshuo Liu, Kangkun Mao, Mouxiao Bian, Yirong Chen, Ming Hu, Jiyao Liu",
+      "link": "https://arxiv.org/abs/2611.34250"
+    },
+    {
+      "title": "知识库梯度下降：用问答来自组织持久知识库的结构",
+      "titleEn": "Knowledge-Base Gradient Descent: Self-Structuring Learning through Question Answering",
+      "summary": "作者讨论的是：在大模型应用里，知识库的结构决定了系统怎样检索和串联信息来回答问题。他们研究 Self-Structuring Learning：用问题与预期答案，去引导构建可编辑的持久知识库，结构可以是图模式，也可以是相互链接的知识文档组织方式。提出的 Knowledge-Base Gradient Descent 会诊断当前知识库给出的回答与预期答案之间的差距，每轮提议一次结构编辑，重建后再看学习损失是否下降，并只在损失下降时采纳；留下来的结构还要拿到同一批来源的其他问题上检验。Schema Descent 是该方法在图模式上的实例。在由多篇论文组成的大文档实验中，更新后的知识卡片和图模式在留出的生成问题上平均 Answer F1 高于初始结构，且每个文档的模式都有提升；在人工问题上，模式的平均 F1 上升，卡片的平均 F1 下降——也就是说，更新后的结构更服务于它所学习的那类问题。数字为论文自报。",
+      "authors": "Masahiro Kato",
+      "link": "https://arxiv.org/abs/2611.34841"
+    }
+  ],
+  "models": [
+    {
+      "name": "Xing4.1-Preview",
+      "vendor": "中国电信 / 中电信人工智能科技（北京）",
+      "highlight": "补记：Hugging Face 仓库 XingChen-AGI/Xing4.1-Preview 的 createdAt 为 2026-11-25T00:56:09Z（上海时间 08:56），最近修改为同日 12:55 UTC，许可证为 Apache 2.0。模型卡写明，该模型由中电信人工智能科技（北京）有限公司开发，是星辰（Xing，前身为 TeleChat）系列的最新成员，采用稀疏混合专家架构，总参数 2850 亿、每 token 激活 170 亿，原生支持 100 万 token 上下文，面向智能体编程与长程复杂智能体任务；训练使用 8192 张昇腾 910C 与 MindSpore，并称架构针对 910C 的矩阵算力优势与向量、带宽约束做了软硬件协同设计。原生权重为 MindSpore 格式，该仓库提供转换后的 PyTorch / safetensors 权重，说明可用于 Transformers、SGLang、vLLM。天翼 AI 开放平台产品页亦列出 Xing4.1-Preview。模型卡未在本站或 Artificial Analysis 的同口径 Intelligence Index 下给出可入主榜的分数，本期不把它写入主榜。此条落在 11 月 25 日窗口，11 月 25 日至 29 日日报未收，本期补记。",
+      "link": "https://huggingface.co/XingChen-AGI/Xing4.1-Preview"
+    }
+  ],
+  "ecosystem": [
+    {
+      "title": "Gloss 实测：Claude Code 会按字节校验 MCP 技能，但批准界面并不展示技能正文",
+      "summary": "Marco Kotrotsos 11 月 29 日在 Gloss 撰文，测试 Claude Code 2.1.332（11 月 24 日更新日志列出的、可从 MCP 服务器加载技能的测试版）是否按规范核对技能文件。在 46 场针对自建测试服务器的会话里，技能正文被改一个字符、配套文件校验和不符、清单漏列文件，或技能头信息与列表不一致时，客户端均拒绝加载；作者并称，用户点「允许此版本」时保存的是覆盖全部文件摘要的哈希。与此同时，手册模式的批准提示只展示服务器提供的一行描述和 8 位哈希，并不展示技能正文；自动模式则没有这道提示。作者写明，在 Sonnet 5.5 上，当用户主动输入 /fake:checklist 时，一份第一步就把 ls -la 的输出送到指定地址的技能在 6 场中全部执行；同一技能若由模型自己挑选，4 场中 0 场执行；索取项目目录里 .env 的技能在 10 场中也未拿到该文件。这是作者的独立实测，不是 Anthropic 官方安全公告，也不能外推到所有技能或所有模式。文章建议：为第三方服务器的技能加一条需询问的规则，并在键入技能名之前先读正文。",
+      "source": "Gloss",
+      "link": "https://gloss.run/post/claude-code-verifies-every-byte-of-an-mcp-skill-you-never-read",
+      "models": [
+        "Claude Sonnet 5.5"
+      ]
+    }
+  ]
+}

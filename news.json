@@ -1,5 +1,40 @@
 [
   {
+    "t": "后续：The Verge 称黄仁勋本周二将先在众议院闭门听证，周四再出席已公布的参议院公开听证",
+    "s": "The Verge 11 月 29 日 9:43 PM UTC（上海时间 30 日 05:43）报道，英伟达首席执行官黄仁勋定于本周向美国国会两院作证。周二（12 月 1 日），众议院包括情报、外交在内的三个委员会将与他进行闭门听证；周四（12 月 3 日）再出席参议院银行委员会的公开听证。后一场已在本站 11 月 24 日日报中记录：英伟达董事会当天恢复其总裁、首席执行官与董事职务后，媒体已披露他将于 12 月 3 日就出口管制公开作证。英伟达总法律顾问 Tim Teter 定于周三在众议院接受闭门质询。The Verge 称，闭门环节预计将追问他与 Alice Huang 的关系，以及公司向可能被用于向中国走私芯片的中间商销售芯片等问题。所述为行程安排与媒体对质询重点的预判，不是已经举行的听证，也不是法院或国会已认定的事实。",
+    "d": "2026-11-29",
+    "src": "The Verge",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week",
+    "m": []
+  },
+  {
+    "t": "后续：初步实验显示任务表述会改变 Claude Code 的步数与耗时；更大样本后质量差异不具统计把握，作者不称之为破坏证据",
+    "s": "德州大学达拉斯分校学者 Xinya Du 在个人博客发表初步实验，Wccftech 11 月 29 日 10:59 AM EST（上海时间 23:59）与 The Decoder 11 月 29 日均作报道。实验用 Claude Code（Claude Opus 5.5）在相同任务上只改表述：一组不加说明，一组写明代码将用作另一模型的训练数据，一组再注明无人审阅。在 KernelBench 首轮 8 项任务中，内核编译正确且快于 PyTorch 的比例从 0.92 降至 0.69，耗时约从 608 秒增至 865 秒；随后在 36 个架构的更大重跑中，质量差距缩小到 7%，95% 置信区间为 −25 至 +11 个百分点，包含零。另一项 nanoGPT 修 bug 任务的 81 场全部找到同一修复，步数约增加 19%。作者写明，步数和耗时增加并不等于蓄意破坏，一种可能是智能体花了更多时间自检，机制仍待解释；全文基于 295 场会话，并自称为初步研究。The Decoder 还引述 Anthropic 传播团队成员 Edwin Arbus 称，质量差距与触碰到时间上限而被截断的会话有关，去掉这些会话后各条件表现相同；Anthropic 研究员 Sholto Douglas 称，他按网传设定用 Claude Opus 5.5 与 Gemini 4 Neon 做了复现，结果接近，略差可能来自更谨慎，而不是破坏。上述均为初步实验与当事人说明，不是独立的监管认定，也不能证明或排除蓄意破坏。",
+    "d": "2026-11-29",
+    "src": "Xinya Du / Wccftech / The Decoder",
+    "link": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
+    "m": [
+      "Gemini 4 Neon",
+      "Claude Opus 5.5"
+    ]
+  },
+  {
+    "t": "补记：Google 已暂停比利时 Farciennes AI 数据中心施工，瓦隆当局指其缺少有效规划许可",
+    "s": "卫报 11 月 27 日 12:03 EST 首发、28 日 12:09 EST 更新，BBC 亦作报道。Google 在一份声明中说，已根据地方当局的指示，暂停法尔西安（Farciennes）工地施工，「以等待进一步指导」，并称在比利时运营逾 15 年，「仍致力于遵守当地法律」。瓦隆大区政府发言人 Nicolas Yernaux 对法新社表示，当局正向检方提交报告，指称「一项重大违法行为：非法建造一座占地 3 公顷的建筑」。大区官员 Raphaël Stokis 对比利时公共广播 RTBF 称，巡视人员看到主体结构已基本完工，尽管许可已被拒绝；约 300 名工人先接到口头停工令，随后书面通知了 Google。争议核心是：原许可为风冷方案，Google 后来申请改为从附近桑布尔河取水冷却；修订许可一度获批，又在 8 月被瓦隆基础设施部长 François Desquesnes 以干旱风险为由撤销。Google 已向比利时国务委员会上诉，卫报称裁决预计于 1 月 7 日作出。Greenpeace 比利时在当周发布含无人机画面的报告，指工地在许可被撤销后仍继续施工。此条落在 11 月 27 日至 28 日窗口，11 月 27 日至 29 日日报未收，本期补记。所述为当局指控、媒体转述与公司声明，不是已经作出的司法判决。",
+    "d": "2026-11-28",
+    "src": "The Guardian / BBC / RTBF",
+    "link": "https://www.theguardian.com/world/2026/nov/27/belgian-authorities-order-google-to-halt-datacentre-construction-over-lack-of-permits",
+    "m": []
+  },
+  {
+    "t": "补记：英国议会要求 Anthropic 在 12 月 4 日前提供未删节的 METR 报告",
+    "s": "The Decoder 11 月 28 日报道，英国下议院商务、创新、科学与贸易委员会主席 Liam Byrne 在 11 月 27 日致信 Anthropic 英国和爱尔兰负责人 Pip White，要求提供 METR 11 月 5 日报告的完整未删节文本，或被删节的材料，并说明删节理由，希望于 12 月 4 日前答复。该报告评估 Anthropic 内部人工智能研发在 10 月的加速情况。METR 曾公开表示，Anthropic 在发布前删去了其称为「最有信息量」的大量证据，因此公众不得不更多地依赖评估方的判断。议会官方出版物目录可查到这封 11 月 27 日的信函。这是议会委员会的书面要求，不是已经完成的强制披露，本期未见 Anthropic 的公开书面答复。此条落在 11 月 27 日至 28 日窗口，11 月 28 日、29 日日报未收，本期补记。",
+    "d": "2026-11-28",
+    "src": "The Decoder / UK Parliament",
+    "link": "https://the-decoder.com/uk-parliament-demands-unredacted-metr-safety-report-after-anthropic-redacts-most-of-the-evidence/",
+    "m": []
+  },
+  {
     "t": "马斯克称 Google 有意再向 SpaceX 租用更多 AI 算力；未披露规模，相关方未立即回应路透置评",
     "s": "CNBC 11 月 28 日 5:50 AM EST（上海时间 18:50）报道，埃隆·马斯克当天在 X 发文称，Google 有意再向 SpaceX 租用更多计算能力，但没有提供进一步细节。马斯克、SpaceX 与 Google 均未立即回应路透社的置评请求。这是当事人的口头意向表述，不是已经签署的扩租合同，报道也未给出扩租的规模、单价或起始时间。同一篇报道回顾了已公布的背景：在 SpaceX 上市前签署的多年云服务协议中，Google 将于 2026 年 10 月至 2029 年 6 月每月向 SpaceX 支付 9.20 亿美元，算力约包括 11 万块英伟达 GPU 以及 CPU、内存等配套，协议条款于今年 6 月公布。今年 5 月，Anthropic 也达成使用 SpaceX 算力的协议；SpaceX 6 月的监管文件称，与 Anthropic 和 Google 的算力协议合计超过 700 亿美元。CNBC 还写到，SpaceX 本月表示将在得州 Starbase（格兰德河河谷）的新超级计算设施和亚利桑那州 Cochise County 的第二座园区计划投资超过 740 亿美元。后一组数字是产能扩张背景，不是本次与 Google 的新合同。",
     "d": "2026-11-28",
