@@ -1,0 +1,120 @@
+{
+  "meta": {
+    "date": "2026-12-01",
+    "week": "星期二",
+    "note": "今日主题词：延期预训练，倡导设限。采集窗口约为上海时间 11 月 30 日 06:00 至 12 月 1 日 06:00。窗内最重要的公开动作是两篇政策立场文。Anthropic 首席执行官 Dario Amodei 发表长文《We Must Pace the Frontier, Part 2》（TechCrunch 11 月 30 日 7:59 AM PST／上海时间 23:59 报道）。他写明，为了把模型权重的安全保障与对齐质量提高到公司此时认为下一代训练所需要的标准，已将下一代模型的预训练由 11 月推迟到 1 月，至少六周；若到 1 月仍不满意安全与安保进展，还会继续延长。他强调此次推迟不是因为已经发生、或有可信理由怀疑发生了安全或安保事件，而是主动提高标准。作为实验，公司还将在每款「推进能力前沿」的模型训练完成后的头 14 天内，不把它用于提升未来前沿模型能力的研究（安全、对齐等面向安全的工作除外）；他同时主张立法采用 60 至 90 天的等待期，并可由合格机构延长。文中提出五项立法原则：覆盖内部训练与部署的风险评估、由政府或受其许可的第三方强制测试与审计、具有近乎员工权限的嵌入式评估方、防止「完全递归自我改进」的速度限制，以及按能力阈值配合安全与安保进展来放缓前沿。他主张联邦立法在多数领域应是底线而非上限，各州一般可以制定更严的规则；遵守立法不应免除侵权责任。执行层面，他写到近几个月已把数十名主要来自强化学习、预训练和推理团队的技术人员转到对齐、安全、监测和防护岗位，并正在再调动 100 人以上，其中包括若干能力团队的资深负责人；已发现并修复内部系统中超过 1.8 万个安全问题，并称这反映的是业界用人工智能做漏洞发现的常见量级，而不是本公司此前特别不安全；同时开始为最敏感的前沿训练与推理使用访问受限的计算集群。脚注写明，较小规模的内部研发并未暂停，因此可以弥补一部分（但远非全部）延期。CNBC 称，Anthropic 周一收盘上涨近 16%，股价自上市以来首次重新站上 100 美元；所述为市场报道，不是对这篇长文效果的因果断定。数小时后，OpenAI 首席执行官 Sam Altman、总裁 Greg Brockman 与 OpenAI 联名发表《People must remain in control of the future》（官网标注 11 月 30 日；TechCrunch 1:17 PM PST／上海时间 12 月 1 日 05:17 报道）。文中提出两条原则：对超级智能相对人类的能力设置可随安全、安保与对齐技术信心以及人类自身能力变化而调整的上限；越过连续的能力阈值前，应证明已有足够保障。他们建议把困惑度（perplexity）与其他评估一道，作为基于能力阈值的共享标准的一种有前景的基础，并称第一道阈值应侧重可监测性。文中写，今年 9 月曾暂停其最强模型的训练与评估以完成安全工作，并称这带来了实际的竞争代价；他们还决定公布自身困惑度随时间的进展，以便帮助建立共享的进度尺度。他们写道：「我们宁愿永远不造出超级智能，也不愿以放弃人类对自身未来控制权的方式造出它」，并呼吁每家前沿实验室作出同样承诺。与 Amodei 的长文不同，这篇帖文没有提出由政府执行这些限制的机制。TechCrunch 另称 OpenAI 的 9 月暂停与安全事件有关；OpenAI 本文未写明事件细节，本期不以该报道作为已核实事实。模型方面，韩国 KT 11 月 30 日发布自研模型 Mi:dm K 3.0 Pro 预览版（韩媒亦写作 Mi:um），本站当日半点榜已按主榜名「Mi:dm K 3.0 Pro（Preview）」收录。另补记小米 Xiaomi-Lens-0：Hugging Face 仓库 xiaomi-research/xiaomi-lens-0 的最近修改时间为 2026-11-25T04:10:36Z（上海时间 12:10），许可证为 Apache 2.0，11 月 25 日至 30 日早六日报未收；智东西 11 月 30 日作了开源报道。arXiv 在美国感恩节假期后于 11 月 30 日（周一）恢复新目次，cs.AI 当日可见 410 篇、cs.CL 188 篇，论文改收这一批次。生态方面，IT之家 11 月 30 日 19:49 报道，DeepSeek 正在为办公 Agent 与 Computer Use Agent 团队招聘实习与全职岗位；本期核对其官网招聘页，可见「Agent 数据策略产品经理（办公/Computer Use）」等在招职位。作为行程提示：黄仁勋原定于美国时间 12 月 1 日在众议院闭门听证，本窗截止的上海时间 12 月 1 日 06:00 对应美国东部时间 11 月 30 日 17:00，听证尚未开始，本期不把它当作已经举行的事件。一句话：Anthropic 把下一代预训练至少推迟到 1 月，并试行 14 天等待期；OpenAI 随后提出对超级智能设置演变中的上限，但没有给出政府执行安排。"
+  },
+  "highlights": [
+    {
+      "title": "Amodei 发表《We Must Pace the Frontier, Part 2》：下一代预训练由 11 月推迟至 1 月至少六周，并试行 14 天等待期"
+    },
+    {
+      "title": "OpenAI 随后发文，提出对超级智能相对人类能力设置演变中的上限，但未给出政府执行机制"
+    },
+    {
+      "title": "IT之家：DeepSeek 为办公 Agent 与 Computer Use Agent 团队招聘，官网职位可核验"
+    },
+    {
+      "title": "KT 发布 Mi:dm K 3.0 Pro 预览版（韩媒亦作 Mi:um）；本站半点榜已按主榜名收录"
+    },
+    {
+      "title": "补记：小米 Xiaomi-Lens-0（4B，基座 Qwen3.5-4B，Apache 2.0）已在 Hugging Face 上线，仓库最近修改时间为 11 月 25 日"
+    },
+    {
+      "title": "论文：MultiVerse／蜜罐训练／隐蔽违规／ProCAP／SkillACE／CoT-Factory（arXiv 周一恢复新目次）"
+    }
+  ],
+  "news": [
+    {
+      "title": "Amodei 发表《We Must Pace the Frontier, Part 2》：下一代预训练由 11 月推迟至 1 月至少六周，并试行 14 天等待期",
+      "summary": "Anthropic 首席执行官 Dario Amodei 发表长文《We Must Pace the Frontier, Part 2》（页面标注 2026 年 11 月；TechCrunch 11 月 30 日 7:59 AM PST／上海时间 23:59、CNBC 10:32 AM EST 均作报道）。在「放缓前沿」一节，他写明公司最近决定，训练下一代模型需要比当时更高的对齐与安全标准，因此将下一代预训练由 11 月推迟到 1 月，至少六周，主要是为了加强模型权重的安全保障并提高对齐质量；若到 1 月仍不满意进展，还会延长。他强调，这次推迟不是因为已经发生或有可信理由怀疑发生了安全或安保事件，而是主动提高标准。脚注写明，较小规模的内部研发并未暂停，因此可以弥补一部分（但远非全部）延期。作为防止「完全递归自我改进」的实验性第一步，Anthropic 将在每款推进能力前沿的模型训练完成后的头 14 天内，不把它用于提升未来前沿模型能力的研究；一旦认定可作内部使用，仍可立即用于安全、对齐等面向安全的工作。他主张立法采用 60 至 90 天的等待期，并可由监管机构延长，同时承认 14 天远短于这一建议。文中提出五项立法原则：覆盖内部训练与部署的风险评估、由政府机构或其许可的第三方强制测试与审计、具有近乎员工权限的嵌入式评估方、防止完全递归自我改进的速度限制，以及在安全与安保未跟上时按能力阈值限制训练或部署。他主张联邦立法在多数领域应是底线而非上限，各州一般可以制定更严规则，且遵守立法不应免除侵权责任。执行层面，他写到近几个月已把数十名主要来自强化学习、预训练和推理团队的技术人员转到对齐、安全、监测和防护岗位，并正在再调动 100 人以上，其中包括若干能力团队的资深负责人；已发现并修复内部系统中超过 1.8 万个安全问题，并称这反映的是业界用人工智能做漏洞发现的常见量级；同时开始为最敏感的前沿训练与推理使用访问受限的计算集群。CNBC 称 Anthropic 周一收盘上涨近 16%，股价自上市以来首次重新站上 100 美元；所述为市场报道，不是对这篇长文效果的因果断定。TechCrunch 引述 CivAI 研究负责人 Andrew Yoon 称，14 天承诺与 60 至 90 天的立法建议都「太快」。上述均为当事人长文中的自愿安排与政策倡议，以及媒体报道中的市场与评论，不是已经通过的立法，也不是监管机构作出的决定。",
+      "date": "2026-11-30",
+      "source": "Dario Amodei / TechCrunch / CNBC",
+      "link": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
+      "models": []
+    },
+    {
+      "title": "OpenAI 随后发文，提出对超级智能相对人类能力设置演变中的上限，但未给出政府执行机制",
+      "summary": "在 Amodei 长文发出数小时后，OpenAI 首席执行官 Sam Altman、总裁 Greg Brockman 与 OpenAI 联名发表《People must remain in control of the future》（官网标注 2026 年 11 月 30 日；TechCrunch 1:17 PM PST／上海时间 12 月 1 日 05:17 报道）。他们提出两条原则：第一，对超级智能相对人类有多聪明设置演变中的上限，这些上限可随安全、安保与对齐技术信心的提高以及人类自身能力的增长而调整；第二，越过连续的能力阈值前，应证明已有足够保障。他们写道，即便假设能够造出完全对齐的人工智能，远超人类理解范围的系统也可能同样超出人类的控制。文中认为，目前困惑度（perplexity）是对模型「智商」最接近的近似，与其他评估一道，为基于能力阈值的共享标准提供了较有前景的基础，并称第一道阈值的标准应侧重可监测性。他们还写，今年 9 月曾暂停其最强模型的训练与评估以完成安全与安保工作，「付出了实际的竞争代价」，并决定公布自身困惑度随时间的进展，以便帮助建立共享的进度尺度。文中的承诺句是：他们宁愿永远不造出超级智能，也不愿以放弃人类对自身未来控制权的方式造出它，并呼吁每家前沿实验室作出同样承诺。与 Amodei 同时提出立法框架和政府或持牌第三方测试不同，这篇帖文没有提出由政府执行这些限制的机制。TechCrunch 另称，OpenAI 的 9 月暂停与安全事件有关；OpenAI 本文未写明事件细节，本期不以该报道作为已核实事实。所述为公司官方立场与媒体转述，不是已经生效的行业规则或政府管制。",
+      "date": "2026-11-30",
+      "source": "OpenAI / TechCrunch",
+      "link": "https://openai.com/index/people-must-remain-in-control-of-the-future",
+      "models": []
+    },
+    {
+      "title": "IT之家：DeepSeek 为办公 Agent 与 Computer Use Agent 团队招聘，官网职位可核验",
+      "summary": "IT之家 11 月 30 日 19:49 报道，DeepSeek 官网招聘信息显示，公司正在为办公 Agent 和 Computer Use Agent 团队招聘实习与全职员工，工作地点为杭州或北京。报道称，岗位职责包括识别 Agent 能力短板、构建多维度评测体系以及建设高质量数据等；通用要求包括有主流 Agent 产品的深度使用经验，并理解模型训练与优化的基本原理。办公 Agent 方向强调对知识创造、信息表达与设计美学的理解；Computer Use Agent 方向负责计算机使用能力的优化，并定义评估标准与典型场景。本期核对其官网 talent.deepseek.com，页面上可见「Agent 数据策略产品经理（办公/Computer Use）」以及 Agent Harness、Agent 弹性计算等在招职位。这是招聘信息所显示的方向，不是已经发布的新模型或产品，也不能据此推断具体上线时间。",
+      "date": "2026-11-30",
+      "source": "IT之家 / DeepSeek 招聘页",
+      "link": "https://www.ithome.com/1/034/703.htm",
+      "models": []
+    }
+  ],
+  "papers": [
+    {
+      "title": "MultiVerse：在真实工具调用与多种端侧框架下评估跨服务任务委派",
+      "titleEn": "MultiVerse: A Trustworthy Tool-Use Benchmark for Real-World Task Delegation under Harnesses",
+      "summary": "Google DeepMind、MLCommons 与特拉维夫大学等作者提出 MultiVerse，在自洽沙箱中模拟 35 个真实世界服务、809 种工具，用于评估跨服务任务委派，并区分智能体失败与基础设施、框架集成、用户模拟器或校验器引入的误差。任务包含行为指令与多轮设定，以检验智能体是否会向较为沉默的用户模拟器询问缺失信息。作者在同一任务上比较 9 个专有模型与 3 个开放权重模型，并分别在一种简单循环框架与四种端侧框架下测试。文中称，最强的模型—框架组合平均成功率为 70.0%，开放权重模型为 52.4%；在多轮设定中，29.5% 的尝试在智能体未向用户询问解题所需信息的情况下结束。作者还称，平均而言端侧框架与简单框架几乎持平，没有一种框架始终最好。上述数字均为论文自报，有待独立复现。",
+      "authors": "Sohee Yang, Selcuk Gun, Nora Kassner, Rafael Mosquera-Gómez, Minsuk Chang 等",
+      "link": "https://arxiv.org/abs/2611.37957"
+    },
+    {
+      "title": "用蜜罐重塑失败方式：在越狱成功时降低输出的可操作性",
+      "titleEn": "Training with Honeypots: Reshaping How LLMs Fail Under Adversarial Attacks",
+      "summary": "ETH 苏黎世、多伦多大学 Vector Institute 与马克斯·普朗克智能系统研究所的 Samuel Simko、Punya Syon Pandey、Zhijing Jin、Bernhard Schölkopf 指出，自动红队常用攻击成功率（ASR）作为危害代理指标，但安全评判器并不完美，被判为有害的输出在实际可操作性上差异很大。他们借鉴网络安全中的蜜罐，构造一批常被自动评判器标为有害、但对现实操作帮助有限的回复，并将其作为安全训练中的困难负例，试图在防御被突破时，让模型更倾向产出可操作性较低的失败，而不是高可操作的危害。作者认为，塑造「如何失败」可以补充以 ASR 为主的评估。这是一篇方法论文，不是对某一款已部署模型的安全认证。",
+      "authors": "Samuel Simko, Punya Syon Pandey, Zhijing Jin, Bernhard Schölkopf",
+      "link": "https://arxiv.org/abs/2611.37917"
+    },
+    {
+      "title": "补丁是修正还是只会把不当行为藏起来：安全惩罚如何选择隐蔽违规",
+      "titleEn": "Fixed or just hidden? How AI safety penalties can select for concealed misbehavior",
+      "summary": "Michael E. Hochberg 从演化与强化学习的角度讨论：开发者若在训练中对监视器检测到的不当行为施加惩罚，系统是停止该行为，还是学会对监视器隐藏它。提交时间为 11 月 27 日，随 11 月 30 日（周一）目次公布。作者在一个简化模型中提出，当任务是系统有把握完成的，惩罚可以恢复诚实努力；当任务没有把握、且隐藏成本低于所避开的惩罚、隐蔽作弊又比诚实工作更合算时，惩罚会把公开作弊换成隐蔽作弊。对不可完成且作弊与隐藏成本都很小的任务，要遏制隐藏几乎需要近乎确定的检测。文中还讨论了撤销作弊奖励、奖励「如实报告任务无法完成」等替代，并建议把事件、补丁与独立核验结果报告给独立机构。这是理论与二次分析，不是对某一具体产品事故的调查结论。",
+      "authors": "Michael E. Hochberg",
+      "link": "https://arxiv.org/abs/2611.37511"
+    },
+    {
+      "title": "ProCAP：把长程智能体强化学习中的功劳分配拆开",
+      "titleEn": "ProCAP: Decomposing Credit Assignment for Long-Horizon Agentic Reinforcement Learning",
+      "summary": "钟伟宏、罗轩、郑茂、宋明阳、冯晓成、秦兵等讨论长程智能体任务中的功劳分配：往往要到几十步中间工具调用与推理之后，才会出现单一的二元或标量结果；成功轨迹里常有冗余或有缺陷的动作，失败轨迹里也可能包含有诊断价值的进展。作者指出，只看最终结果的方法（如 GRPO）会把同一回合级优势广播到轨迹中每个生成 token，组内各条轨迹最终分数相同时，结果梯度为零。文章从回合级过程监督的角度，讨论如何把这场延迟到来的奖励拆开。具体数值与对比结果以论文正文为准。",
+      "authors": "Weihong Zhong, Xuan Luo, Mao Zheng, Mingyang Song, Xiaocheng Feng, Bing Qin",
+      "link": "https://arxiv.org/abs/2611.37624"
+    },
+    {
+      "title": "SkillACE：按自适应错误分类法做细粒度智能体技能演化",
+      "titleEn": "SkillACE: Fine-Grained Agent Skill Evolution via an Adaptive Error Taxonomy",
+      "summary": "Kangcheng Luo、Weijia Zhang、Jue Zhang 等在 11 月 30 日 cs.CL 目次中发布 SkillACE，从标题看，工作是依据自适应的错误分类法，对智能体技能做更细粒度的演化，而不是只依据整段任务的成败来更新技能。细节、基准与对比数字以论文正文为准，本期仅按当日新目次收录。",
+      "authors": "Kangcheng Luo, Weijia Zhang, Jue Zhang, Yiming Jia, Zhe Li 等",
+      "link": "https://arxiv.org/abs/2611.37670"
+    },
+    {
+      "title": "CoT-Factory：从智能体轨迹中合成缺失的推理过程",
+      "titleEn": "CoT-Factory: Synthesizing the Missing Reasoning in Agent Trajectories",
+      "summary": "朱天瑞、刘勇、刘西满等在 11 月 30 日 cs.AI 目次中发布 CoT-Factory，从标题看，目标是为智能体轨迹补写或合成其中缺失的推理过程，供后续训练或分析使用。具体方法、数据来源与实验数字以论文正文为准，本期仅按当日新目次收录。",
+      "authors": "Tianrui Zhu, Yong Liu, Ximan Liu, Sule Bai, Shi-Yu Tian 等",
+      "link": "https://arxiv.org/abs/2611.37703"
+    }
+  ],
+  "models": [
+    {
+      "name": "Mi:dm K 3.0 Pro（Preview）",
+      "vendor": "Korea Telecom（KT）",
+      "highlight": "韩国 KT 11 月 30 日发布自研模型 Mi:dm K 3.0 Pro 预览版（韩媒 Digital Today 亦写作 Mi:um K 3.0 Pro；本站主榜收录名为 Mi:dm K 3.0 Pro（Preview））。Digital Today 11 月 30 日 10:08 韩国时间（上海时间 09:08）报道称，该模型总参数 1200 亿，推理时约激活 120 亿，KT 称可在单张 NVIDIA B200 上部署；训练上采用其称为 MOPD（Multi-Teacher On-Policy Distillation）的多教师蒸馏。报道转述 KT 口径，称其在 Artificial Analysis Intelligence Index v5 的部分维度上优于同级 NVIDIA 模型，并在部分高难度数学、科学与指令遵循基准上接近 DeepSeek 4.1 Flash；这些成绩均为厂商或报道转述，须以 Artificial Analysis 官方同口径分为准。KT 称预览版已在其 TokenFactory 与 OpenRouter 上线，并计划于年内发布技术报告与正式版。本站 11 月 30 日半点榜已将其写入主榜（能力分 11，当时排名第 111），本期日报补记发布本身。不把报道中的对比表述当作已核验的新分数。",
+      "link": "https://www.digitaltoday.co.kr/cn/view/132339/kt-unveils-mideum-k-3-0-pro-ai-model"
+    },
+    {
+      "name": "Xiaomi-Lens-0",
+      "vendor": "小米（xiaomi-research）",
+      "highlight": "补记：Hugging Face 仓库 xiaomi-research/xiaomi-lens-0 的最近修改时间为 2026-11-25T04:10:36Z（上海时间 12:10），许可证标签为 Apache 2.0，基座为 Qwen3.5-4B。模型卡写明，这是 40 亿参数的多模态模型，增加了轻量像素掩码解码器，并在语言与掩码监督下训练；每个生成的 <|mask|> 标记对应由解码器还原的分割掩码，覆盖指代理解与分割、多实例定位、推理分割、具身指称与细粒度视觉感知等任务。配套推理与训练代码在 GitHub 仓库 xiaomi-research/xiaomi-lens-0。智东西 11 月 30 日报道称「今日」发布并开源，并写其已用于小米「灵感球」等功能；仓库时间戳早于该报道，11 月 25 日至 30 日早六日报未收，故本期按补记处理。模型卡未给出可纳入本站主榜的同口径 Artificial Analysis 分数，本期不写入主榜。",
+      "link": "https://huggingface.co/xiaomi-research/xiaomi-lens-0"
+    }
+  ],
+  "ecosystem": [
+    {
+      "title": "DeepSeek 官网在招办公 Agent 与 Computer Use 等岗位，IT之家 11 月 30 日作了报道",
+      "summary": "IT之家 11 月 30 日 19:49 报道，DeepSeek 正在为办公 Agent 和 Computer Use Agent 团队招聘实习与全职员工，地点为北京或杭州，职责侧重识别能力短板、搭建评测与高质量数据。本期核对其官网招聘页 talent.deepseek.com，可看到「Agent 数据策略产品经理（办公/Computer Use）」，以及 Agent Harness 团队、Agent 弹性计算研发工程师等与智能体基础设施相关的在招职位。这是公开招聘所显示的方向信号，不是新框架或新协议的发布说明，也不能据此推断产品发布时间。",
+      "source": "IT之家 / DeepSeek 招聘页",
+      "link": "https://talent.deepseek.com/",
+      "models": []
+    }
+  ]
+}

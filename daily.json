@@ -1,5 +1,22 @@
 [
   {
+    "d": "2026-12-01",
+    "w": "星期二",
+    "pts": [
+      "Amodei 发表《We Must Pace the Frontier, Part 2》：下一代预训练由 11 月推迟至 1 月至少六周，并试行 14 天等待期",
+      "OpenAI 随后发文，提出对超级智能相对人类能力设置演变中的上限，但未给出政府执行机制",
+      "IT之家：DeepSeek 为办公 Agent 与 Computer Use Agent 团队招聘，官网职位可核验",
+      "KT 发布 Mi:dm K 3.0 Pro 预览版（韩媒亦作 Mi:um）；本站半点榜已按主榜名收录",
+      "补记：小米 Xiaomi-Lens-0（4B，基座 Qwen3.5-4B，Apache 2.0）已在 Hugging Face 上线，仓库最近修改时间为 11 月 25 日",
+      "论文：MultiVerse／蜜罐训练／隐蔽违规／ProCAP／SkillACE／CoT-Factory（arXiv 周一恢复新目次）"
+    ],
+    "link": "AI日报-2026-12-01.html",
+    "m": [
+      "Mi:dm K 3.0 Pro（Preview）"
+    ],
+    "bf": false
+  },
+  {
     "d": "2026-11-30",
     "w": "星期一",
     "pts": [
