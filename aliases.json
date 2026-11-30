@@ -380,8 +380,8 @@
     "pattern": "granite[ -]4\\.2"
   },
   {
-    "name": "Step 5 Preview",
-    "pattern": "step[ -]5(?:[ -]preview)?"
+    "name": "Step 5",
+    "pattern": "step[ -]5(?![ -]preview)"
   },
   {
     "name": "Step 3.7 Flash",
