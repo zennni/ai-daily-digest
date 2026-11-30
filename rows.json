@@ -1,5 +1,5 @@
 {
-  "date": "2026-11-28",
+  "date": "2026-11-30",
   "models": [
     {
       "name": "Claude Fable 5.2",
@@ -2532,6 +2532,29 @@
       "rank": 110
     },
     {
+      "name": "Mi:dm K 3.0 Pro（Preview）",
+      "vendor": "Korea Telecom",
+      "country": "韩国",
+      "tier": "默认",
+      "aa": 11,
+      "aa_dec": 10.6,
+      "pin": 0.2,
+      "pcache": 0.04,
+      "pout": 0.8,
+      "open_": "闭源",
+      "open": "闭源",
+      "lic": "专有",
+      "src": "官方",
+      "note": "AA Changelog <b>29 Nov</b> 首评、本窗（11-30 09:00 上海）Leaderboard／模型页已可见：Intelligence Index <b>11</b>（模型库 10.5827920201779，表内 10.6／整数 11；slug <code>midm-k-3-0-pro</code>；v5.0.2 口径；默认档，AA <code>isReasoning=true</code>、suffix 空）。厂商 Korea Telecom（KT），官方名 <u>Mi:dm K 3.0 Pro (Preview)</u>（韩文 믿:음 K 3.0 프로）；AA 与 KT Token Factory 均记 <b>120B 总参／12B 激活</b>的 MoE，混合 Mamba／MoE／Attention；AA 上下文 262k，官方页 261,795；文本入／出。<u>专有闭源、无公开权重</u>（AA <code>isOpenWeights=false</code>、页标 Proprietary model；HF 检索未见官方 3.0 权重仓）。官方 Token Factory（https://tokenfactory.kt.com/models/kt/midm-k-3.0-pro ，API id <code>kt/midm-k-3.0-pro</code>）与 OpenRouter KT 通路已可调用，属当前公开旗舰 Preview，按规则入主榜并标注 Preview。AA 模型页本窗仍写「No publicly available API」、价格栏 N/A，<b>主性价分跟官方标价，不跟 AA 空价</b>。<b>主性价分按 KT Token Factory 官方标价（originalUsd）$0.20／$0.80／缓存命中 $0.04</b>，与 OpenRouter 官方 KT 通路 $0.20／$0.80／$0.04 一致。同页另列 30% 折后 $0.14／$0.56／缓存 $0.028（可见页缓存折后约写 $0.03）；该 30% 同见于 Token Factory 目录中 Gemma 4、Kimi K3、GLM-5.3 Flash 等共 7 个子集（含第三方），官方商品／文档页<u>未见截止日</u>，按「无核验时限不算限时折扣」不纳入主分，只留痕。标准任务成本 $0.400000。",
+      "cost": 0.4,
+      "ability": 16.9,
+      "costscore": 74.67489874027373,
+      "value": 40,
+      "eff": 27.5,
+      "grade": "D",
+      "rank": 111
+    },
+    {
       "name": "K2 Horizon 7B",
       "vendor": "MBZUAI IFM",
       "country": "阿联酋",
@@ -2552,7 +2575,7 @@
       "value": null,
       "eff": null,
       "grade": "N/A",
-      "rank": 111
+      "rank": 112
     },
     {
       "name": "Qwen3.8 27B",
@@ -2575,7 +2598,7 @@
       "value": 30,
       "eff": 8.0,
       "grade": "D",
-      "rank": 112
+      "rank": 113
     },
     {
       "name": "GPT-6 Luna",
@@ -2598,7 +2621,7 @@
       "value": 44,
       "eff": 44.4,
       "grade": "D",
-      "rank": 113
+      "rank": 114
     },
     {
       "name": "Inkling Small",
@@ -2621,7 +2644,7 @@
       "value": 36,
       "eff": 16.7,
       "grade": "D",
-      "rank": 114
+      "rank": 115
     },
     {
       "name": "GPT-6 Luna",
@@ -2644,7 +2667,7 @@
       "value": 43,
       "eff": 40.0,
       "grade": "D",
-      "rank": 115
+      "rank": 116
     },
     {
       "name": "A.X-K2",
@@ -2667,7 +2690,7 @@
       "value": null,
       "eff": null,
       "grade": "N/A",
-      "rank": 116
+      "rank": 117
     },
     {
       "name": "K2 Horizon 3.7B",
@@ -2690,7 +2713,7 @@
       "value": null,
       "eff": null,
       "grade": "N/A",
-      "rank": 117
+      "rank": 118
     },
     {
       "name": "Muse Glimmer",
@@ -2713,7 +2736,7 @@
       "value": null,
       "eff": null,
       "grade": "N/A",
-      "rank": 118
+      "rank": 119
     },
     {
       "name": "Command A+",
@@ -2736,7 +2759,7 @@
       "value": null,
       "eff": null,
       "grade": "N/A",
-      "rank": 119
+      "rank": 120
     },
     {
       "name": "LFM3-1.7B",
@@ -2759,7 +2782,7 @@
       "value": 44,
       "eff": 46.2,
       "grade": "D",
-      "rank": 120
+      "rank": 121
     },
     {
       "name": "Nemotron 3.5 Lightning",
@@ -2782,7 +2805,7 @@
       "value": 46,
       "eff": 54.5,
       "grade": "D",
-      "rank": 121
+      "rank": 122
     },
     {
       "name": "Mistral Small 4",
@@ -2805,7 +2828,7 @@
       "value": 36,
       "eff": 13.3,
       "grade": "D",
-      "rank": 122
+      "rank": 123
     },
     {
       "name": "K2 Horizon 0.9B",
@@ -2828,7 +2851,7 @@
       "value": null,
       "eff": null,
       "grade": "N/A",
-      "rank": 123
+      "rank": 124
     },
     {
       "name": "Nemotron 3 Nano 4B",
@@ -2851,7 +2874,7 @@
       "value": null,
       "eff": null,
       "grade": "N/A",
-      "rank": 124
+      "rank": 125
     },
     {
       "name": "LFM3-VL-2B",
@@ -2874,10 +2897,18 @@
       "value": 36,
       "eff": 8.9,
       "grade": "D",
-      "rank": 125
+      "rank": 126
     }
   ],
   "changes": [
+    {
+      "d": "11-30",
+      "t": "Mi:dm K 3.0 Pro（Preview）首获 AA v5.0.2 同口径分（11），入主榜",
+      "m": [
+        "Mi:dm K 3.0 Pro（Preview）"
+      ],
+      "s": "<b>Artificial Analysis 于 29 Nov Changelog 宣布、本窗（11-30 09:00 上海）模型页与 Leaderboard 已可见：<u>Mi:dm K 3.0 Pro</u>（slug <code>midm-k-3-0-pro</code>）Intelligence Index <b>11</b>（10.583，表内 10.6），默认档，纳入 v5.0.2 主榜</b>。Korea Telecom（KT）专有闭源 Preview，120B／12B 激活 MoE，官方 Token Factory 与 OpenRouter 已可调用，无公开权重。<b>主性价分按官方标价 $0.20／$0.80／缓存 $0.04</b>（Token Factory 另列无截止日的 30% 折后 $0.14／$0.56，不纳入主分）。<b>综合分 40 D，主表 125→126</b>。无 Top 15 进出。汇率仍沿用 11-27 9:15 中间价 6.7075（本窗 9:15 尚未公布）。"
+    },
     {
       "d": "11-28",
       "t": "Quasar 1.2 358B 官方缓存价 $0.006→$0.0099",

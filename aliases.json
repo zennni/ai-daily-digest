@@ -486,5 +486,9 @@
   {
     "name": "Quasar 1.2 358B",
     "pattern": "quasar[ -]?1\\.2([ -]?358b)?|quasar-1-2-358b"
+  },
+  {
+    "name": "Mi:dm K 3.0 Pro（Preview）",
+    "pattern": "mi:?dm[ -]?k[ -]?3\\.0([ -]?pro)?|midm-k-3-0-pro|믿:?음[ -]?k[ -]?3\\.0"
   }
 ]
