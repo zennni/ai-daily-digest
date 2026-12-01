@@ -490,5 +490,9 @@
   {
     "name": "Mi:dm K 3.0 Pro（Preview）",
     "pattern": "mi:?dm[ -]?k[ -]?3\\.0([ -]?pro)?|midm-k-3-0-pro|믿:?음[ -]?k[ -]?3\\.0"
+  },
+  {
+    "name": "Amazon Ergo",
+    "pattern": "amazon[ -]?ergo|ergo-1\\.0|amazon\\.ergo"
   }
 ]
