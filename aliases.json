@@ -494,5 +494,13 @@
   {
     "name": "Amazon Ergo",
     "pattern": "amazon[ -]?ergo|ergo-1\\.0|amazon\\.ergo"
+  },
+  {
+    "name": "CellGemma",
+    "pattern": "cellgemma"
+  },
+  {
+    "name": "Clipstral",
+    "pattern": "clipstral|mistral[ -]?multimodal[ -]?embed"
   }
 ]
