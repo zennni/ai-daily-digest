@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-02",
+  "date": "2026-12-08",
   "models": [
     {
       "name": "Claude Fable 5.2",
@@ -169,19 +169,19 @@
       "tier": "High",
       "aa": 60,
       "aa_dec": 60.1,
-      "pin": 2.0,
-      "pcache": 0.1,
-      "pout": 10.0,
+      "pin": 4.0,
+      "pcache": 0.2,
+      "pout": 20.0,
       "open_": "闭源",
       "open": "闭源",
       "lic": "专有",
       "src": "官方",
-      "note": "<b>10/28 发布,AA v5.0 榜首 59.4</b>;<b>11-10(美东)全球全量开放:Gemini API／AI Studio／Gemini for Business／AI Ultra 订阅(Gemini App、搜索 AI Mode、Antigravity)同步可用;Fairwind 计划继续受理网安防御者申请</b>;介绍期定价 $2/$10(与 Argon 持平,后续调整为 $4/$20),缓存输入再享 95% 折扣=$0.10(<b>12-01 起输入恢复 $4/$20 时同为 95% 折扣=$0.20</b>);1M 上下文,文本+图像+视频+语音输入;SEC-bench Pro 88.2%、ExploitGym 54.8%、CWE-bench 71.0%、WebDev Arena 1769 Elo(第 4,较 Argon +89)、Terminal-Bench 4.0 作弊成功 0.0%;AA 记单任务成本 $7.76;<b>AA 本期已给出 High／Medium／Low 三档独立分(59／58／54),其余思考档仍未评分(列入第六节)</b>",
-      "cost": 4.5,
+      "note": "<b>10/28 发布,AA v5.0 榜首 59.4</b>;<b>11-10(美东)全球全量开放:Gemini API／AI Studio／Gemini for Business／AI Ultra 订阅(Gemini App、搜索 AI Mode、Antigravity)同步可用;Fairwind 计划继续受理网安防御者申请</b>;介绍期定价 $2/$10 已于 2026-11-30 结束；<b>自 2026-12-01 起恢复标价 $4/$20，缓存命中 $0.20</b>（Vertex 全球区与 Google AI 开发者定价页一致；非全球区 $4.40／$22／缓存 $0.22，主分用全球区）;1M 上下文,文本+图像+视频+语音输入;SEC-bench Pro 88.2%、ExploitGym 54.8%、CWE-bench 71.0%、WebDev Arena 1769 Elo(第 4,较 Argon +89)、Terminal-Bench 4.0 作弊成功 0.0%;AA 记单任务成本 $7.76;<b>AA 本期已给出 High／Medium／Low 三档独立分(59／58／54),其余思考档仍未评分(列入第六节)</b>",
+      "cost": 9.0,
       "ability": 92.3,
-      "costscore": 27.19479105884336,
-      "value": 66,
-      "eff": 13.3,
+      "costscore": 13.597395529421675,
+      "value": 61,
+      "eff": 6.7,
       "grade": "B",
       "rank": 8
     },
@@ -238,20 +238,20 @@
       "tier": "Medium",
       "aa": 58,
       "aa_dec": 58.4,
-      "pin": 2.0,
-      "pcache": 0.1,
-      "pout": 10.0,
+      "pin": 4.0,
+      "pcache": 0.2,
+      "pout": 20.0,
       "open_": "闭源",
       "open": "闭源",
       "lic": "专有",
       "src": "官方",
-      "note": "<b>AA v5.0 Medium 档 57.7,主榜第 3 位——同一基础模型的中档首次获得独立分,且分数高于 Claude Opus 5.5 的 Max 档(58.4)之下的所有条目</b>;价格同 High 档(介绍期 $2/$10、标准 $4/$20,缓存命中 $0.10；12-01 起恢复 $0.20);AA 记单任务成本 $6.59(低于 High 档 $7.76)——<b>降一档省 15% 成本只少 1.7 分</b>;可用性同 High 档(11-10 起全球全量开放)",
-      "cost": 4.5,
+      "note": "<b>AA v5.0 Medium 档 57.7,主榜第 3 位——同一基础模型的中档首次获得独立分,且分数高于 Claude Opus 5.5 的 Max 档(58.4)之下的所有条目</b>;价格同 High 档（介绍期 $2/$10 已结束；自 2026-12-01 起标价 $4/$20，缓存命中 $0.20）;AA 记单任务成本 $6.59(低于 High 档 $7.76)——<b>降一档省 15% 成本只少 1.7 分</b>;可用性同 High 档(11-10 起全球全量开放)",
+      "cost": 9.0,
       "ability": 89.2,
-      "costscore": 27.19479105884336,
-      "value": 64,
-      "eff": 12.9,
-      "grade": "B",
+      "costscore": 13.597395529421675,
+      "value": 59,
+      "eff": 6.4,
+      "grade": "C",
       "rank": 11
     },
     {
@@ -445,20 +445,20 @@
       "tier": "Low",
       "aa": 54,
       "aa_dec": 54.2,
-      "pin": 2.0,
-      "pcache": 0.1,
-      "pout": 10.0,
+      "pin": 4.0,
+      "pcache": 0.2,
+      "pout": 20.0,
       "open_": "闭源",
       "open": "闭源",
       "lic": "专有",
       "src": "官方",
       "note": "AA v5.0 Low 档 54——<b>本模型三档跨度 5.4 分(59.4→54),是同代旗舰里档位跨度最小的一组,说明其能力主要来自基础模型而非推理时长</b>;价格同 High 档;AA 未公布该档单任务成本(显示为空)",
-      "cost": 4.5,
+      "cost": 9.0,
       "ability": 83.1,
-      "costscore": 27.19479105884336,
-      "value": 61,
-      "eff": 12.0,
-      "grade": "B",
+      "costscore": 13.597395529421675,
+      "value": 55,
+      "eff": 6.0,
+      "grade": "C",
       "rank": 20
     },
     {
@@ -606,19 +606,19 @@
       "tier": "High",
       "aa": 51,
       "aa_dec": 50.5,
-      "pin": 2.0,
-      "pcache": 0.1,
-      "pout": 10.0,
+      "pin": 4.0,
+      "pcache": 0.2,
+      "pout": 20.0,
       "open_": "闭源",
       "open": "闭源",
       "lic": "专有",
       "src": "官方",
-      "note": "10/13 起对公众开放,当前 Google 公开可用的最高档;<b>v5.0 单项第一:AutomationBench-AA 78%</b>;1M 统一上下文、默认输出 65,536;介绍期 $2/$10 至 11-30,缓存 $0.10;AA 记单任务成本 $7.68;官方 thinking 提供 low/medium(默认)/high 三档,<b>AA 仅发布 High 档独立分(其余档列入第六节)</b>",
-      "cost": 4.5,
+      "note": "10/13 起对公众开放,当前 Google 公开可用的最高档;<b>v5.0 单项第一:AutomationBench-AA 78%</b>;1M 统一上下文、默认输出 65,536;介绍期 $2/$10、缓存 $0.10 已于 2026-11-30 结束；<b>自 2026-12-01 起恢复标价 $4/$20，缓存命中 $0.20</b>;AA 记单任务成本 $7.68;官方 thinking 提供 low/medium(默认)/high 三档,<b>AA 仅发布 High 档独立分(其余档列入第六节)</b>",
+      "cost": 9.0,
       "ability": 78.5,
-      "costscore": 27.19479105884336,
-      "value": 58,
-      "eff": 11.3,
+      "costscore": 13.597395529421675,
+      "value": 53,
+      "eff": 5.7,
       "grade": "C",
       "rank": 27
     },
@@ -698,21 +698,44 @@
       "tier": "Medium",
       "aa": 48,
       "aa_dec": 47.7,
-      "pin": 2.0,
-      "pcache": 0.1,
-      "pout": 10.0,
+      "pin": 4.0,
+      "pcache": 0.2,
+      "pout": 20.0,
       "open_": "闭源",
       "open": "闭源",
       "lic": "专有",
       "src": "官方",
-      "note": "<b>入档:AA 11-13 补出 Medium 档(官方默认档)独立分 48——此前 Argon 仅有 High 档有分</b>;价格与 High 档相同(介绍期 $2/$10、缓存 $0.10;12-01 起 $4/$20、缓存 $0.20);AA 记单任务成本 $4.31(低于 High 档的 $4.97)——<b>降一档省 13% 成本只少 2 分,而 48 分仍高于 Gemini 3.8 Flash 全系(最高 31)、也高于同门 Gemini 4 Hydrogen 的 Medium 档(41)</b>;1M 统一上下文(输入+思考+输出共享)、默认输出 65,536、Long Decode 可扩至 1,048,576;文本+图像+视频+音频+PDF 输入、文本输出;不支持免费 API 层",
-      "cost": 4.5,
+      "note": "<b>入档:AA 11-13 补出 Medium 档(官方默认档)独立分 48——此前 Argon 仅有 High 档有分</b>;价格与 High 档相同（介绍期已结束；自 2026-12-01 起标价 $4/$20，缓存命中 $0.20）;AA 记单任务成本 $4.31(低于 High 档的 $4.97)——<b>降一档省 13% 成本只少 2 分,而 48 分仍高于 Gemini 3.8 Flash 全系(最高 31)、也高于同门 Gemini 4 Hydrogen 的 Medium 档(41)</b>;1M 统一上下文(输入+思考+输出共享)、默认输出 65,536、Long Decode 可扩至 1,048,576;文本+图像+视频+音频+PDF 输入、文本输出;不支持免费 API 层",
+      "cost": 9.0,
       "ability": 73.8,
-      "costscore": 27.19479105884336,
-      "value": 55,
-      "eff": 10.7,
+      "costscore": 13.597395529421675,
+      "value": 50,
+      "eff": 5.3,
       "grade": "C",
       "rank": 31
+    },
+    {
+      "name": "MiniMax M4",
+      "vendor": "MiniMax",
+      "country": "中国",
+      "tier": "Max",
+      "aa": 47,
+      "aa_dec": 46.7,
+      "pin": 0.8,
+      "pcache": 0.05,
+      "pout": 3.1,
+      "open_": "闭源",
+      "open": "闭源",
+      "lic": "专有",
+      "src": "官方",
+      "note": "AA Changelog <b>04 Dec</b> 首评 MiniMax-M4 (Max) Intelligence Index <b>47</b>（模型库 46.6983，表内 46.7／整数 47；v5.0.2）。AA 记闭源（<code>isOpenWeights=false</code>），参数量 2740（约 2.74T），上下文 1,000,000。HF 官方账号 <code>MiniMaxAI/MiniMax-M4</code> 本窗返回 401，未见可下载权重。<b>官方国际定价 platform.minimax.io：输入 $0.80／输出 $3.10／缓存读取 $0.05 每百万 tokens</b>，与 AA 标价一致，入主性价分。同系列旧版 MiniMax M3 已被 AA 标 deprecated 并移出带综合 Index 的模型集，本窗下架；MiniMax M3.1 Flash 仍在库。",
+      "cost": 1.5750000000000002,
+      "ability": 72.3,
+      "costscore": 47.78904154806073,
+      "value": 62,
+      "eff": 29.8,
+      "grade": "B",
+      "rank": 32
     },
     {
       "name": "Kimi K3.1 Pro",
@@ -735,7 +758,7 @@
       "value": 54,
       "eff": 10.4,
       "grade": "C",
-      "rank": 32
+      "rank": 33
     },
     {
       "name": "GPT-6.2 Astra",
@@ -758,7 +781,7 @@
       "value": 42,
       "eff": 2.6,
       "grade": "D",
-      "rank": 33
+      "rank": 34
     },
     {
       "name": "GPT-6.1 Terra",
@@ -781,7 +804,7 @@
       "value": 58,
       "eff": 20.0,
       "grade": "C",
-      "rank": 34
+      "rank": 35
     },
     {
       "name": "Gemini 4 Neon",
@@ -804,7 +827,7 @@
       "value": 48,
       "eff": 6.5,
       "grade": "D",
-      "rank": 35
+      "rank": 36
     },
     {
       "name": "Muse Wonder",
@@ -827,7 +850,7 @@
       "value": 46,
       "eff": 4.9,
       "grade": "D",
-      "rank": 36
+      "rank": 37
     },
     {
       "name": "Qwen4 Max",
@@ -850,7 +873,7 @@
       "value": 55,
       "eff": 16.4,
       "grade": "C",
-      "rank": 37
+      "rank": 38
     },
     {
       "name": "GPT-6.1 Terra",
@@ -873,7 +896,30 @@
       "value": 56,
       "eff": 19.1,
       "grade": "C",
-      "rank": 38
+      "rank": 39
+    },
+    {
+      "name": "GLM-5.4",
+      "vendor": "智谱 Z.ai",
+      "country": "中国",
+      "tier": "Max",
+      "aa": 42,
+      "aa_dec": 41.7,
+      "pin": 1.4,
+      "pcache": 0.26,
+      "pout": 4.4,
+      "open_": "闭源",
+      "open": "闭源",
+      "lic": "专有",
+      "src": "官方",
+      "note": "AA Changelog <b>03 Dec</b> 首评 GLM-5.4 (Max) Intelligence Index <b>42</b>（模型库 41.6819，表内 41.7／整数 42；v5.0.2）。AA 记闭源；HF <code>zai-org/GLM-5.4</code> 本窗 401，未见公开权重。<b>Z.ai 国际定价页：输入 $1.4／缓存命中 $0.26／输出 $4.4 每百万 tokens</b>；智谱国内定价页 ¥8／¥28／缓存命中 ¥2。主分用国际美元官价。旧版 GLM-5.3（Max／Low）已被 AA 发布列表标 deprecated 并移出带综合 Index 的模型集，本窗下架；GLM-5.3-Flash 仍在库。",
+      "cost": 2.5,
+      "ability": 64.6,
+      "costscore": 38.72534040499705,
+      "value": 54,
+      "eff": 16.8,
+      "grade": "C",
+      "rank": 40
     },
     {
       "name": "Claude Sonnet 5.5",
@@ -896,7 +942,7 @@
       "value": 50,
       "eff": 9.3,
       "grade": "C",
-      "rank": 39
+      "rank": 41
     },
     {
       "name": "Gemini 4 Hydrogen",
@@ -919,7 +965,7 @@
       "value": 51,
       "eff": 12.1,
       "grade": "C",
-      "rank": 40
+      "rank": 42
     },
     {
       "name": "GPT-6.2 Sol",
@@ -942,7 +988,7 @@
       "value": 49,
       "eff": 9.1,
       "grade": "D",
-      "rank": 41
+      "rank": 43
     },
     {
       "name": "Muse Wonder",
@@ -965,7 +1011,7 @@
       "value": 43,
       "eff": 4.6,
       "grade": "D",
-      "rank": 42
+      "rank": 44
     },
     {
       "name": "Step 5",
@@ -974,21 +1020,21 @@
       "tier": "默认",
       "aa": 40,
       "aa_dec": 40.4,
-      "pin": 1.043546,
-      "pcache": 0.104355,
-      "pout": 2.981559,
+      "pin": 1.04381,
+      "pcache": 0.104381,
+      "pout": 2.982315,
       "open_": "闭源",
       "open": "闭源",
       "lic": "专有",
       "src": "官方",
-      "note": "<b>Artificial Analysis 于 30 Nov Changelog 宣布、本窗（12-01 06:30 上海全日量）官方文档已上线：<u>Step 5</u>（slug <code>step-5</code>，API ID <code>step-5</code>）Intelligence Index <b>40</b>（40.399，表内 40.4），默认档，纳入 v5.0.2 主榜</b>。此前半点窗因官方模型页／清单仅 Preview、<code>step-5.md</code> 404 而暂缓入表；本窗 platform.stepfun.com 模型总览、定价、llms.txt、sitemap 均已增加正式版（sitemap 相关页 lastmod 2026-11-30 16:02 UTC）。<b>阶跃星辰面向 Agentic Work 的最新旗舰，600B／27B 激活 MoE，专有闭源（AA 与 HF 均未见正式权重，HF 官方账号仍仅 Step-5-Preview 系列）</b>；原生文本＋图片＋视频，1M 上下文、64K 最大输出；官方支持推理档 low／medium／high／xhigh／max，本期仅默认档有同口径分。<b>主性价分按官方定价页人民币 <u>¥7／¥20／缓存命中 ¥0.70</u> 每百万 tokens，按中国货币网 2026-12-02 9:15 中间价 6.7079 折美元 <u>$1.043546／$2.981559／缓存 $0.104355</u></b>；AA 模型页与 OpenRouter（<code>stepfun/step-5</code>）另列 $1.00／$2.70／缓存 $0.10，与按 6.7079 折算的官价不一致，不采用、不以第三方价冒充官价。标准任务成本 $1.7889，综合分 55（C）。AA 记单任务成本 $2.53、8.5 分钟／任务、104 tok/s、首答 token 48s（按其 $1／$2.70 口径）。<b>同系列 Step 5 Preview 已从主榜下架</b>：官方仍提供 <code>step-5-preview</code> 且定价相同，但 AA 库本窗将该 slug 标为 deprecated 并移出带 v5.0.2 综合 Index 的模型集（原 28.5 分），且 Preview 已不再是厂商当前唯一公开旗舰。10-14 起老用户缓存 0.35 元／百万 tokens 的优惠，官方注明调用 Step 5 时同样适用，主分仍按现行标价 ¥0.70。",
-      "cost": 1.78893575,
+      "note": "<b>Artificial Analysis 于 30 Nov Changelog 宣布、本窗（12-01 06:30 上海全日量）官方文档已上线：<u>Step 5</u>（slug <code>step-5</code>，API ID <code>step-5</code>）Intelligence Index <b>40</b>（40.399，表内 40.4），默认档，纳入 v5.0.2 主榜</b>。此前半点窗因官方模型页／清单仅 Preview、<code>step-5.md</code> 404 而暂缓入表；本窗 platform.stepfun.com 模型总览、定价、llms.txt、sitemap 均已增加正式版（sitemap 相关页 lastmod 2026-11-30 16:02 UTC）。<b>阶跃星辰面向 Agentic Work 的最新旗舰，600B／27B 激活 MoE，专有闭源（AA 与 HF 均未见正式权重，HF 官方账号仍仅 Step-5-Preview 系列）</b>；原生文本＋图片＋视频，1M 上下文、64K 最大输出；官方支持推理档 low／medium／high／xhigh／max，本期仅默认档有同口径分。<b>主性价分按官方定价页人民币 <u>¥7／¥20／缓存命中 ¥0.70</u> 每百万 tokens，按中国货币网 2026-12-08 9:15 中间价 6.7062 折美元 <u>$1.043810／$2.982315／缓存 $0.104381</u></b>；AA 模型页与 OpenRouter（<code>stepfun/step-5</code>）另列 $1.00／$2.70／缓存 $0.10，与按 6.7062 折算的官价不一致，不采用、不以第三方价冒充官价。标准任务成本 $1.7894，综合分 55（C）。AA 记单任务成本 $2.53、8.5 分钟／任务、104 tok/s、首答 token 48s（按其 $1／$2.70 口径）。<b>同系列 Step 5 Preview 已从主榜下架</b>：官方仍提供 <code>step-5-preview</code> 且定价相同，但 AA 库本窗将该 slug 标为 deprecated 并移出带 v5.0.2 综合 Index 的模型集（原 28.5 分），且 Preview 已不再是厂商当前唯一公开旗舰。10-14 起老用户缓存 0.35 元／百万 tokens 的优惠，官方注明调用 Step 5 时同样适用，主分仍按现行标价 ¥0.70。",
+      "cost": 1.7893887499999999,
       "ability": 61.5,
-      "costscore": 45.29052358666297,
+      "costscore": 45.28555676292888,
       "value": 55,
       "eff": 22.4,
       "grade": "C",
-      "rank": 43
+      "rank": 45
     },
     {
       "name": "GPT-6.1 Terra",
@@ -1011,7 +1057,7 @@
       "value": 51,
       "eff": 16.9,
       "grade": "C",
-      "rank": 44
+      "rank": 46
     },
     {
       "name": "Amazon Ergo",
@@ -1034,7 +1080,7 @@
       "value": 53,
       "eff": 21.7,
       "grade": "C",
-      "rank": 45
+      "rank": 47
     },
     {
       "name": "Claude Haiku 5.5",
@@ -1057,7 +1103,7 @@
       "value": 69,
       "eff": 164.4,
       "grade": "B",
-      "rank": 46
+      "rank": 48
     },
     {
       "name": "Muse Ember",
@@ -1080,7 +1126,30 @@
       "value": 68,
       "eff": 160.0,
       "grade": "B",
-      "rank": 47
+      "rank": 49
+    },
+    {
+      "name": "GLM-5.4",
+      "vendor": "智谱 Z.ai",
+      "country": "中国",
+      "tier": "High",
+      "aa": 36,
+      "aa_dec": 35.9,
+      "pin": 1.4,
+      "pcache": 0.26,
+      "pout": 4.4,
+      "open_": "闭源",
+      "open": "闭源",
+      "lic": "专有",
+      "src": "官方",
+      "note": "AA Changelog <b>07 Dec</b> 补出 GLM-5.4 (High) 独立分 Intelligence Index <b>36</b>（模型库 35.8565，表内 35.9／整数 36；v5.0.2）。价格同 Max 档：Z.ai 国际官价 $1.4／$4.4／缓存命中 $0.26。闭源。",
+      "cost": 2.5,
+      "ability": 55.4,
+      "costscore": 38.72534040499705,
+      "value": 49,
+      "eff": 14.4,
+      "grade": "D",
+      "rank": 50
     },
     {
       "name": "Grok 4.7",
@@ -1103,7 +1172,7 @@
       "value": 45,
       "eff": 10.0,
       "grade": "D",
-      "rank": 48
+      "rank": 51
     },
     {
       "name": "Grok 4.7",
@@ -1126,7 +1195,7 @@
       "value": 45,
       "eff": 10.0,
       "grade": "D",
-      "rank": 49
+      "rank": 52
     },
     {
       "name": "Claude Opus 5.5",
@@ -1149,7 +1218,7 @@
       "value": 38,
       "eff": 3.9,
       "grade": "D",
-      "rank": 50
+      "rank": 53
     },
     {
       "name": "Claude Haiku 5.5",
@@ -1172,7 +1241,7 @@
       "value": 67,
       "eff": 155.6,
       "grade": "B",
-      "rank": 51
+      "rank": 54
     },
     {
       "name": "Hy4",
@@ -1181,21 +1250,21 @@
       "tier": "默认",
       "aa": 35,
       "aa_dec": 34.6,
-      "pin": 0.447234,
-      "pcache": 0.022362,
-      "pout": 1.341702,
+      "pin": 0.447347,
+      "pcache": 0.022367,
+      "pout": 1.342042,
       "open_": "开放权重",
       "open": "开放权重",
       "lic": "Tencent Hy License v1.0（非 Apache 2.0；预览 Hy4-preview 为 Apache 2.0）",
       "src": "官方",
-      "note": "2026-11-04 GA（TokenHub model=hy4）；AA Intelligence Index <b>35</b>（Changelog 04 Nov / slug hunyuan-dev1030-aa）；原生视觉+电脑操作；<b>TokenHub 目录价 ¥6/¥18、缓存命中 ¥0.3</b>；<b>官方限时 5 折至 2026-12-31 23:59:59 北京时间</b>（折后 ¥3/¥9/缓存 ¥0.15，按 CFETS 6.7079 折美元入主性价分）；到期恢复目录价；OpenRouter tencent/hy4 另挂折后约 $0.417/$1.251（非官价换算源）；<b>正式版权重已于 2026-11-20 10:46（上海）在 HF 公开</b>（<code>tencent/Hy4</code>、<code>tencent/Hy4-FP8</code>、<code>tencent/Hy4-base</code>，许可为 Tencent Hy License v1.0，非 Apache 2.0；官方卡主干 770B 总参／每 token 激活文本 49B＋视觉 1.23B，1M 上下文；同步 ModelScope <code>Tencent-Hunyuan/Hy4</code>、GitHub <code>Tencent-Hunyuan/Hy4</code>；AngelSlim/Hy4-GGUF 于 14:29（上海）上传 Hy4-Q4_K_M.gguF（437.93GiB），512GB 档推荐量化改为 Q4_K_M（合计 ≈440GiB；IQ2 ≈312GiB、STQ1_0 ≈217GiB 仍作同档备选）；官方 FP8 ≈732GiB 仍在数据中心档第②）；<b>Hy4 flash 权重已于 11-18 12:24（上海）公开</b>（HF tencent/Hy4-flash、Hy4-flash-FP8、Hy4-flash-base，许可为 Tencent Hy License，非 Apache 2.0；无 AA 同口径分，仍不入主榜；入本地 192GB（AngelSlim Q4_K_M GGUF）／512GB／数据中心档）",
-      "cost": 0.7826595000000001,
+      "note": "2026-11-04 GA（TokenHub model=hy4）；AA Intelligence Index <b>35</b>（Changelog 04 Nov / slug hunyuan-dev1030-aa）；原生视觉+电脑操作；<b>TokenHub 目录价 ¥6/¥18、缓存命中 ¥0.3</b>；<b>官方限时 5 折至 2026-12-31 23:59:59 北京时间</b>（折后 ¥3/¥9/缓存 ¥0.15，按 CFETS 6.7062 折美元入主性价分）；到期恢复目录价；OpenRouter tencent/hy4 另挂折后约 $0.417/$1.251（非官价换算源）；<b>正式版权重已于 2026-11-20 10:46（上海）在 HF 公开</b>（<code>tencent/Hy4</code>、<code>tencent/Hy4-FP8</code>、<code>tencent/Hy4-base</code>，许可为 Tencent Hy License v1.0，非 Apache 2.0；官方卡主干 770B 总参／每 token 激活文本 49B＋视觉 1.23B，1M 上下文；同步 ModelScope <code>Tencent-Hunyuan/Hy4</code>、GitHub <code>Tencent-Hunyuan/Hy4</code>；AngelSlim/Hy4-GGUF 于 14:29（上海）上传 Hy4-Q4_K_M.gguF（437.93GiB），512GB 档推荐量化改为 Q4_K_M（合计 ≈440GiB；IQ2 ≈312GiB、STQ1_0 ≈217GiB 仍作同档备选）；官方 FP8 ≈732GiB 仍在数据中心档第②）；<b>Hy4 flash 权重已于 11-18 12:24（上海）公开</b>（HF tencent/Hy4-flash、Hy4-flash-FP8、Hy4-flash-base，许可为 Tencent Hy License，非 Apache 2.0；AA Changelog 03 Dec 已给出同口径 Intelligence Index 24（表内 24.3／整数 24），本窗以独立行「Hy4 Flash」入主榜；入本地 192GB（AngelSlim Q4_K_M GGUF）／512GB／数据中心档）",
+      "cost": 0.7828575,
       "ability": 53.8,
-      "costscore": 61.50738769624413,
+      "costscore": 61.50242557159091,
       "value": 57,
       "eff": 44.7,
       "grade": "C",
-      "rank": 52
+      "rank": 55
     },
     {
       "name": "Muse Ember",
@@ -1218,7 +1287,7 @@
       "value": 66,
       "eff": 151.1,
       "grade": "B",
-      "rank": 53
+      "rank": 56
     },
     {
       "name": "Qwen3.8 Max",
@@ -1241,7 +1310,30 @@
       "value": 44,
       "eff": 9.7,
       "grade": "D",
-      "rank": 54
+      "rank": 57
+    },
+    {
+      "name": "Ling 3.2 Flash",
+      "vendor": "蚂蚁百灵 inclusionAI",
+      "country": "中国",
+      "tier": "默认",
+      "aa": 33,
+      "aa_dec": 32.7,
+      "pin": 0.298231,
+      "pcache": 0.059646,
+      "pout": 0.894694,
+      "open_": "开放权重",
+      "open": "开放权重",
+      "lic": "MIT",
+      "src": "官方",
+      "note": "AA Changelog <b>05 Dec</b> 首评 Ling 3.2 Flash Intelligence Index <b>33</b>（模型库 32.6594，表内 32.7／整数 33；v5.0.2）。HF 官方仓 <code>inclusionAI/Ling-3.2-flash</code>（created 2026-12-07T02:55:30Z），许可 <u>MIT</u>。官方卡 <b>560B 总参／25B 激活</b>原生多模态 MoE，1M 上下文。<b>蚂蚁百灵官方定价页（Last updated on December 7, 2026）Ling-3.2-flash ¥2.00／¥6.00／缓存读取 ¥0.40 每百万 tokens</b>，未列入该页限时优惠点名模型，按标价；按中国货币网 2026-12-08 9:15 中间价 6.7062 折美元 <u>$0.298231／$0.894694／缓存 $0.059646</u>。AA 所列 $0.075／$0.22／缓存 $0.015 与 Ling-3.2-air 的第三方美元价相同，不采用、不以第三方价冒充官价。",
+      "cost": 0.5219045,
+      "ability": 50.8,
+      "costscore": 69.45641085733477,
+      "value": 58,
+      "eff": 63.2,
+      "grade": "C",
+      "rank": 58
     },
     {
       "name": "DeepSeek V4.1 Flash（1017 当前正式版）",
@@ -1250,44 +1342,21 @@
       "tier": "默认",
       "aa": 32,
       "aa_dec": 32.4,
-      "pin": 0.298156,
-      "pcache": 0.005963,
-      "pout": 1.192624,
+      "pin": 0.298231,
+      "pcache": 0.005965,
+      "pout": 1.192926,
       "open_": "开放权重",
       "open": "开放权重",
       "lic": "MIT",
       "src": "官方",
       "note": "552B/16B MoE、原生视觉、1M 上下文,10/17 权重开源(纯 MIT);<b>峰值 ¥2/¥8、缓存命中 ¥0.04,闲时减半</b>;AA 记单任务成本 $0.60、175 tok/s;<b>v5 报告点名其为「已发布权重的最高分」并列者(32);FrontierCode 2.0 28% 为开放权重第一、Cyber Index 57% 亦为开放模型第一</b>",
-      "cost": 0.596312,
+      "cost": 0.5964625,
       "ability": 49.2,
-      "costscore": 66.84188286685028,
+      "costscore": 66.83693248816914,
       "value": 56,
-      "eff": 53.7,
+      "eff": 53.6,
       "grade": "C",
-      "rank": 55
-    },
-    {
-      "name": "GLM-5.3",
-      "vendor": "智谱 Z.ai",
-      "country": "中国",
-      "tier": "Max",
-      "aa": 32,
-      "aa_dec": 31.6,
-      "pin": 1.4,
-      "pcache": 0.27,
-      "pout": 4.4,
-      "open_": "开放权重",
-      "open": "开放权重",
-      "lic": "GLM-5.3 License",
-      "src": "官方",
-      "note": "744B/40B,200K 上下文,8/28 开源;$1.40/$4.40、缓存 $0.27;<b>与 DeepSeek V4.1 Flash 并列「已发布权重的中国开源最强」(32);AA v5 指出开放权重与榜首差距由 v4.3 的 3 分扩大到 12 分</b>;AA 记单任务成本 $5.01(输出冗长);Coding Agent Index 48%",
-      "cost": 2.5,
-      "ability": 49.2,
-      "costscore": 38.72534040499705,
-      "value": 45,
-      "eff": 12.8,
-      "grade": "D",
-      "rank": 56
+      "rank": 59
     },
     {
       "name": "文心 5.5 Flash Preview",
@@ -1296,21 +1365,21 @@
       "tier": "High",
       "aa": 31,
       "aa_dec": 31.3,
-      "pin": 0.149078,
-      "pcache": 0.014908,
-      "pout": 0.596312,
+      "pin": 0.149116,
+      "pcache": 0.014912,
+      "pout": 0.596463,
       "open_": "开源",
       "open": "开源",
       "lic": "Apache 2.0",
       "src": "官方",
-      "note": "AA Changelog <b>26 Nov</b> 与模型页／Leaderboard 同窗首评 Intelligence Index <b>31</b>（模型库 31.2872256906399，表内 31.3／整数 31；slug <code>ernie-5-5-flash</code>；默认推理档 <b>High</b>；v5.0.2 口径）。HF 官方仓 <code>baidu/ERNIE-5.5-Flash-Preview</code>（11-23 公开），许可 <u>Apache 2.0</u>，非私有、非 gated；官方卡 <b>280B 总参／14B 激活</b>、1M 上下文，并写明这是 post-training 中间检查点、训练尚未结束；同步可见 FP8／BF16 仓。<b>主性价分按百度千帆官方计费页（更新时间 2026-11-11，本窗复核仍有效）高峰时段（8:00–22:00）<u>活动价</u> ¥1／¥4／缓存命中 ¥0.1 每百万 token，按中国货币网 2026-12-02 9:15 中间价 6.7079 折美元</b>；同页公布高峰<u>原价</u> ¥2／¥8／缓存 ¥0.2，空闲时段（22:00–次日 8:00）活动价 ¥0.5／¥2／缓存 ¥0.05（原价 ¥1／¥4／¥0.1）。<b>官方计费页未写该活动价截止日期</b>，故按现行活动价入分，并在表内并列原价；主评分用高峰活动价（白日档），不用更低的空闲档。AA 模型页另列 $0.28／$1.13／缓存 $0.028（based on Baidu's API）——与按 6.7079 折算的官价不一致，<u>不采用 AA 美元价、不以第三方价冒充官价</u>。标准任务成本约 $0.298156。",
-      "cost": 0.298156,
+      "note": "AA Changelog <b>26 Nov</b> 与模型页／Leaderboard 同窗首评 Intelligence Index <b>31</b>（模型库 31.2872256906399，表内 31.3／整数 31；slug <code>ernie-5-5-flash</code>；默认推理档 <b>High</b>；v5.0.2 口径）。HF 官方仓 <code>baidu/ERNIE-5.5-Flash-Preview</code>（11-23 公开），许可 <u>Apache 2.0</u>，非私有、非 gated；官方卡 <b>280B 总参／14B 激活</b>、1M 上下文，并写明这是 post-training 中间检查点、训练尚未结束；同步可见 FP8／BF16 仓。<b>主性价分按百度千帆官方计费页（更新时间 2026-11-11，本窗复核仍有效）高峰时段（8:00–22:00）<u>活动价</u> ¥1／¥4／缓存命中 ¥0.1 每百万 token，按中国货币网 2026-12-08 9:15 中间价 6.7062 折美元</b>；同页公布高峰<u>原价</u> ¥2／¥8／缓存 ¥0.2，空闲时段（22:00–次日 8:00）活动价 ¥0.5／¥2／缓存 ¥0.05（原价 ¥1／¥4／¥0.1）。<b>官方计费页未写该活动价截止日期</b>，故按现行活动价入分，并在表内并列原价；主评分用高峰活动价（白日档），不用更低的空闲档。AA 模型页另列 $0.28／$1.13／缓存 $0.028（based on Baidu's API）——与按 6.7062 折算的官价不一致，<u>不采用 AA 美元价、不以第三方价冒充官价</u>。标准任务成本约 $0.298232。",
+      "cost": 0.29823175,
       "ability": 47.7,
-      "costscore": 80.43927839627194,
+      "costscore": 80.43429512888673,
       "value": 61,
-      "eff": 104.0,
+      "eff": 103.9,
       "grade": "B",
-      "rank": 57
+      "rank": 60
     },
     {
       "name": "Grok 4.7",
@@ -1333,7 +1402,30 @@
       "value": 41,
       "eff": 8.9,
       "grade": "D",
-      "rank": 58
+      "rank": 61
+    },
+    {
+      "name": "GLM-5.4",
+      "vendor": "智谱 Z.ai",
+      "country": "中国",
+      "tier": "Low",
+      "aa": 31,
+      "aa_dec": 31.0,
+      "pin": 1.4,
+      "pcache": 0.26,
+      "pout": 4.4,
+      "open_": "闭源",
+      "open": "闭源",
+      "lic": "专有",
+      "src": "官方",
+      "note": "AA Changelog <b>07 Dec</b> 补出 GLM-5.4 (Low) 独立分 Intelligence Index <b>31</b>（模型库 31.0190，表内 31.0／整数 31；v5.0.2）。价格同 Max 档：Z.ai 国际官价 $1.4／$4.4／缓存命中 $0.26。闭源。",
+      "cost": 2.5,
+      "ability": 47.7,
+      "costscore": 38.72534040499705,
+      "value": 44,
+      "eff": 12.4,
+      "grade": "D",
+      "rank": 62
     },
     {
       "name": "Claude Sonnet 5.5",
@@ -1356,7 +1448,7 @@
       "value": 39,
       "eff": 6.9,
       "grade": "D",
-      "rank": 59
+      "rank": 63
     },
     {
       "name": "Inkling 2 Small",
@@ -1379,7 +1471,7 @@
       "value": 56,
       "eff": 56.4,
       "grade": "C",
-      "rank": 60
+      "rank": 64
     },
     {
       "name": "Gemini 3.8 Flash",
@@ -1402,7 +1494,7 @@
       "value": 47,
       "eff": 18.4,
       "grade": "D",
-      "rank": 61
+      "rank": 65
     },
     {
       "name": "GPT-6.1 Terra",
@@ -1425,7 +1517,7 @@
       "value": 45,
       "eff": 13.8,
       "grade": "D",
-      "rank": 62
+      "rank": 66
     },
     {
       "name": "Gemini 3.8 Flash",
@@ -1448,7 +1540,7 @@
       "value": 46,
       "eff": 17.8,
       "grade": "D",
-      "rank": 63
+      "rank": 67
     },
     {
       "name": "Claude Haiku 5.5",
@@ -1471,7 +1563,7 @@
       "value": 62,
       "eff": 133.3,
       "grade": "B",
-      "rank": 64
+      "rank": 68
     },
     {
       "name": "MiMo-V2.6-Pro",
@@ -1494,7 +1586,7 @@
       "value": 54,
       "eff": 46.0,
       "grade": "C",
-      "rank": 65
+      "rank": 69
     },
     {
       "name": "Ling 3.1 Flash（1019 版）",
@@ -1517,7 +1609,7 @@
       "value": 55,
       "eff": 57.1,
       "grade": "C",
-      "rank": 66
+      "rank": 70
     },
     {
       "name": "GPT-6.1 Terra",
@@ -1540,7 +1632,7 @@
       "value": 43,
       "eff": 12.9,
       "grade": "D",
-      "rank": 67
+      "rank": 71
     },
     {
       "name": "MiniMax M3.1 Flash",
@@ -1563,7 +1655,7 @@
       "value": 59,
       "eff": 96.7,
       "grade": "C",
-      "rank": 68
+      "rank": 72
     },
     {
       "name": "DeepSeek V4.1 Flash（1017 当前正式版）",
@@ -1572,21 +1664,21 @@
       "tier": "High",
       "aa": 29,
       "aa_dec": 28.7,
-      "pin": 0.298156,
-      "pcache": 0.005963,
-      "pout": 1.192624,
+      "pin": 0.298231,
+      "pcache": 0.005965,
+      "pout": 1.192926,
       "open_": "开放权重",
       "open": "开放权重",
       "lic": "MIT",
       "src": "官方",
       "note": "<b>入档:AA v5.0 首次给出 High 档独立分 29(介于默认档 32 与 Non-reasoning 档 19 之间)</b>;价格同默认档(峰值 ¥2/¥8、缓存 ¥0.04、闲时减半);<b>High 档速度 203 tok/s,介于默认档 175 与 Non-reasoning 档 1,486 之间</b>——<b>三档至此齐全:32／29／19,可按「质量—吞吐」曲线选档</b>",
-      "cost": 0.596312,
+      "cost": 0.5964625,
       "ability": 44.6,
-      "costscore": 66.84188286685028,
+      "costscore": 66.83693248816914,
       "value": 53,
       "eff": 48.6,
       "grade": "C",
-      "rank": 69
+      "rank": 73
     },
     {
       "name": "Qwen3.8-Flash-Next",
@@ -1609,7 +1701,7 @@
       "value": 60,
       "eff": 108.4,
       "grade": "B",
-      "rank": 70
+      "rank": 74
     },
     {
       "name": "GPT-6 Luna",
@@ -1632,7 +1724,7 @@
       "value": 60,
       "eff": 124.4,
       "grade": "B",
-      "rank": 71
+      "rank": 75
     },
     {
       "name": "GLM-5.3-Flash",
@@ -1641,21 +1733,21 @@
       "tier": "默认",
       "aa": 28,
       "aa_dec": 27.7,
-      "pin": 0.119262,
-      "pcache": 0.034288,
-      "pout": 0.417418,
+      "pin": 0.119293,
+      "pcache": 0.034297,
+      "pout": 0.417524,
       "open_": "开放权重",
       "open": "开放权重",
       "lic": "MIT",
       "src": "官方",
       "note": "320B/18B,1M 上下文,8/26 发布即开源(纯 MIT);国内官方价 ¥0.8/¥2.8/缓存 ¥0.23(阿里云百炼原厂直供页 10-10 更新,本期复核未变),z.ai 国际站另挂 $0.15/$0.50;<b>本报告取国内官价口径</b>;AA 记单任务成本 $0.58、69 tok/s",
-      "cost": 0.2236165,
+      "cost": 0.22367399999999998,
       "ability": 43.1,
-      "costscore": 86.08275129626719,
+      "costscore": 86.0777077217919,
       "value": 60,
       "eff": 125.2,
       "grade": "B",
-      "rank": 72
+      "rank": 76
     },
     {
       "name": "Gemini 4 Hydrogen",
@@ -1678,7 +1770,7 @@
       "value": 38,
       "eff": 8.0,
       "grade": "D",
-      "rank": 73
+      "rank": 77
     },
     {
       "name": "MiMo-V2.6-Flash",
@@ -1701,7 +1793,7 @@
       "value": 60,
       "eff": 128.6,
       "grade": "B",
-      "rank": 74
+      "rank": 78
     },
     {
       "name": "Mistral Large 4",
@@ -1724,7 +1816,7 @@
       "value": 45,
       "eff": 21.2,
       "grade": "D",
-      "rank": 75
+      "rank": 79
     },
     {
       "name": "Claude Sonnet 5.5",
@@ -1747,7 +1839,7 @@
       "value": 35,
       "eff": 5.8,
       "grade": "D",
-      "rank": 76
+      "rank": 80
     },
     {
       "name": "Muse Spark Open",
@@ -1770,7 +1862,30 @@
       "value": 39,
       "eff": 10.8,
       "grade": "D",
-      "rank": 77
+      "rank": 81
+    },
+    {
+      "name": "Qwen4 35B A3B",
+      "vendor": "阿里云 Qwen",
+      "country": "中国",
+      "tier": "xHigh",
+      "aa": 25,
+      "aa_dec": 24.7,
+      "pin": 0.059646,
+      "pcache": null,
+      "pout": 0.357878,
+      "open_": "开放权重",
+      "open": "开放权重",
+      "lic": "Apache 2.0",
+      "src": "官方",
+      "note": "AA Changelog <b>03 Dec</b> 首评 Qwen4 35B A3B (Xhigh) Intelligence Index <b>25</b>（模型库 24.7146，表内 24.7／整数 25；v5.0.2）。HF 官方仓 <code>Qwen/Qwen4-35B-A3B</code>，许可 <u>Apache 2.0</u>。<b>阿里云百炼官方定价：华北 2（北京）及全球部署范围输入 0.4 元／输出 2.4 元每百万 tokens</b>；新加坡「国际」部署范围 0.438 元／2.625 元。主分用北京／全球 0.4／2.4 元，按中国货币网 2026-12-08 9:15 中间价 6.7062 折美元 <u>$0.059646／$0.357878</u>。页面写上下文缓存「享有折扣」但未给缓存命中单价，缓存列留空，不把 AA 的 $0.003 写入官价。与闭源旗舰 Qwen4 Max 不是同一规格。",
+      "cost": 0.14911549999999998,
+      "ability": 38.5,
+      "costscore": 94.03173999138521,
+      "value": 61,
+      "eff": 167.7,
+      "grade": "B",
+      "rank": 82
     },
     {
       "name": "Claude Haiku 5.5",
@@ -1793,7 +1908,30 @@
       "value": 57,
       "eff": 111.1,
       "grade": "C",
-      "rank": 78
+      "rank": 83
+    },
+    {
+      "name": "Hy4 Flash",
+      "vendor": "腾讯混元",
+      "country": "中国",
+      "tier": "默认",
+      "aa": 24,
+      "aa_dec": 24.3,
+      "pin": 0.07,
+      "pcache": 0.003,
+      "pout": 0.281,
+      "open_": "开放权重",
+      "open": "开放权重",
+      "lic": "Tencent Hy License",
+      "src": "官方",
+      "note": "AA Changelog <b>03 Dec</b> 首评 Tencent Hy4 Flash Intelligence Index <b>24</b>（模型库 24.3039，表内 24.3／整数 24；v5.0.2）。此前 Hy4 主行注明 flash 权重已于 11-18 公开但「无 AA 同口径分，仍不入主榜」；本窗有同口径分，独立入主榜。HF <code>tencent/Hy4-flash</code> 许可 other／<u>Tencent Hy License</u>，非 Apache 2.0。AA 参数量 220，上下文 1,048,576。<b>腾讯云 TokenHub 国际官价 $0.070／$0.281／缓存 $0.003 每百万 tokens</b>，与 AA 标价一致；Hy4 Flash 的 50% 限时折扣已于 2026-11-30 12:00 北京时间结束，按恢复后的目录价。国内目录价口径为 ¥0.5／¥2／缓存 ¥0.02。",
+      "cost": 0.14025,
+      "ability": 36.9,
+      "costscore": 95.23415029942362,
+      "value": 60,
+      "eff": 171.1,
+      "grade": "B",
+      "rank": 84
     },
     {
       "name": "Agnes 2.5 Pro Theta",
@@ -1816,7 +1954,7 @@
       "value": 58,
       "eff": 137.1,
       "grade": "C",
-      "rank": 79
+      "rank": 85
     },
     {
       "name": "GPT-6 Luna",
@@ -1839,7 +1977,7 @@
       "value": 57,
       "eff": 106.7,
       "grade": "C",
-      "rank": 80
+      "rank": 86
     },
     {
       "name": "Ling-3.2-air",
@@ -1848,21 +1986,21 @@
       "tier": "默认",
       "aa": 23,
       "aa_dec": 23.4,
-      "pin": null,
-      "pcache": null,
-      "pout": null,
+      "pin": 0.074558,
+      "pcache": 0.014912,
+      "pout": 0.223674,
       "open_": "开放权重",
       "open": "开放权重",
       "lic": "MIT",
-      "src": "N/A",
-      "note": "AA Changelog <b>23 Nov</b> 首评 Intelligence Index <b>23</b>（模型库 23.3878，表内 23.4／整数 23；slug ling-3-2-air）；HF 官方仓 <code>inclusionAI/Ling-3.2-air</code>（created 2026-11-23T03:55:12Z，折上海 11:55；<code>lastModified=2026-11-23T15:25:55Z</code>），许可 <u>MIT</u>，非私有、非 gated；官方卡 <b>124B 总参／5.5B 激活</b>的 Hybrid-linear MoE；AA 记上下文 1,048,576，官方推荐 SGLang 256K（4×141GB 或 80GB 卡 tp=8）。<b>官方模型卡未见按 token API 价</b>，OpenRouter 仅见不同型号 <code>inclusionai/ling-3.2-flash:free</code> 的免费试用（不写入本行、不视为长期免费）——主表价格列 N/A、性价比 N/A；开放状态与同族 Ling 3.1 Flash 一致，记「开放权重」。",
-      "cost": null,
+      "src": "官方",
+      "note": "AA Changelog <b>23 Nov</b> 首评 Intelligence Index <b>23</b>（模型库 23.3878，表内 23.4／整数 23；slug ling-3-2-air）；HF 官方仓 <code>inclusionAI/Ling-3.2-air</code>（created 2026-11-23T03:55:12Z，折上海 11:55；<code>lastModified=2026-11-23T15:25:55Z</code>），许可 <u>MIT</u>，非私有、非 gated；官方卡 <b>124B 总参／5.5B 激活</b>的 Hybrid-linear MoE；AA 记上下文 1,048,576，官方推荐 SGLang 256K（4×141GB 或 80GB 卡 tp=8）。<b>蚂蚁百灵官方定价页（Last updated on December 7, 2026）已列出 Ling-3.2-air 人民币价 ¥0.50／¥1.50／缓存读取 ¥0.10 每百万 tokens</b>，不在该页「限时优惠」点名的 Ling-3.1-flash／Ling-3.0 折扣名单内，按标价入主性价分；按中国货币网 2026-12-08 9:15 中间价 6.7062 折美元 <u>$0.074558／$0.223674／缓存 $0.014912</u>。AA 模型库所列 $0.075／$0.22／缓存 $0.015 与官价折算接近，主分用官价人民币折算。开放状态与同族 Ling 3.1 Flash 一致，记「开放权重」，许可 MIT。",
+      "cost": 0.1304765,
       "ability": 35.4,
-      "costscore": null,
-      "value": null,
-      "eff": null,
-      "grade": "N/A",
-      "rank": 81
+      "costscore": 96.65114553555608,
+      "value": 60,
+      "eff": 176.3,
+      "grade": "B",
+      "rank": 87
     },
     {
       "name": "Quasar 1.2 358B",
@@ -1885,7 +2023,7 @@
       "value": 57,
       "eff": 119.5,
       "grade": "C",
-      "rank": 82
+      "rank": 88
     },
     {
       "name": "Mistral Large 4",
@@ -1908,7 +2046,7 @@
       "value": 42,
       "eff": 18.8,
       "grade": "D",
-      "rank": 83
+      "rank": 89
     },
     {
       "name": "DeepSeek V4 Pro 0813",
@@ -1917,44 +2055,21 @@
       "tier": "Max",
       "aa": 23,
       "aa_dec": 23.1,
-      "pin": 1.341702,
-      "pcache": 0.044723,
-      "pout": 4.025105,
+      "pin": 1.342042,
+      "pcache": 0.044735,
+      "pout": 4.026125,
       "open_": "开放权重",
       "open": "开放权重",
       "lic": "MIT",
       "src": "官方",
       "note": "1.6T/49B,1M 上下文;峰值 ¥9/¥27、缓存 ¥0.30;<b>AA 榜单以 0813 标识该系列并给出 v5.0 23 分;0813 属当前生产版官方名称自带日期,按规则保留、不视作历史快照</b>;AA 记单任务成本 $1.77、81 tok/s;<b>其单位成本远高于 V4.1 Flash 却分数更低——老一代旗舰已被自家 Flash 系列超越</b>",
-      "cost": 2.3479782499999997,
+      "cost": 2.3485732500000003,
       "ability": 35.4,
-      "costscore": 39.95602776333786,
+      "costscore": 39.95105728546849,
       "value": 37,
       "eff": 9.8,
       "grade": "D",
-      "rank": 84
-    },
-    {
-      "name": "GLM-5.3",
-      "vendor": "智谱 Z.ai",
-      "country": "中国",
-      "tier": "Low",
-      "aa": 23,
-      "aa_dec": 23.1,
-      "pin": 1.4,
-      "pcache": 0.27,
-      "pout": 4.4,
-      "open_": "开放权重",
-      "open": "开放权重",
-      "lic": "GLM-5.3 License",
-      "src": "官方",
-      "note": "AA v5.0 Low 档 23(较 Max 少 8.7 分);价格同 Max 档;<b>AA 记单任务成本 $1.57——比 Max 档省 69%,本榜「降档省钱」幅度最大的开放权重旗舰档</b>",
-      "cost": 2.5,
-      "ability": 35.4,
-      "costscore": 38.72534040499705,
-      "value": 37,
-      "eff": 9.2,
-      "grade": "D",
-      "rank": 85
+      "rank": 90
     },
     {
       "name": "Gemini 3.8 Flash",
@@ -1977,7 +2092,7 @@
       "value": 40,
       "eff": 13.6,
       "grade": "D",
-      "rank": 86
+      "rank": 91
     },
     {
       "name": "GPT-6 Luna",
@@ -2000,7 +2115,7 @@
       "value": 55,
       "eff": 97.8,
       "grade": "C",
-      "rank": 87
+      "rank": 92
     },
     {
       "name": "DeepSeek V4 Pro 0813",
@@ -2009,21 +2124,21 @@
       "tier": "High",
       "aa": 21,
       "aa_dec": 20.8,
-      "pin": 1.341702,
-      "pcache": 0.044723,
-      "pout": 4.025105,
+      "pin": 1.342042,
+      "pcache": 0.044735,
+      "pout": 4.026125,
       "open_": "开放权重",
       "open": "开放权重",
       "lic": "MIT",
       "src": "官方",
       "note": "<b>入档:AA 11-13 补出 High 档独立分 21</b>;价格同 Max 档(工作日高峰 ¥9/¥27、缓存 ¥0.30、闲时减半);<b>至此 V4 Pro 0813 三档齐全:Max 23／High 21／Non-reasoning 13</b>;AA 榜单未给该档小数位,本表按整数记录;<b>须并列读的事实:三档全部低于自家 V4.1 Flash 1017 的对应档(33／29／19),而单 token 价约为其 4.5 倍——老一代旗舰的性价比劣势被同一模型族内三档逐一对齐后彻底量化</b>;1.6T/49B、1M 上下文;0813 属官方生产版名称自带日期,按规则保留、不视作历史快照",
-      "cost": 2.3479782499999997,
+      "cost": 2.3485732500000003,
       "ability": 32.3,
-      "costscore": 39.95602776333786,
+      "costscore": 39.95105728546849,
       "value": 35,
       "eff": 8.9,
       "grade": "D",
-      "rank": 88
+      "rank": 93
     },
     {
       "name": "Nanbeige4.3-33B",
@@ -2046,7 +2161,7 @@
       "value": null,
       "eff": null,
       "grade": "N/A",
-      "rank": 89
+      "rank": 94
     },
     {
       "name": "Inkling 2 Mini",
@@ -2069,53 +2184,7 @@
       "value": 51,
       "eff": 72.7,
       "grade": "C",
-      "rank": 90
-    },
-    {
-      "name": "Qwen3.8 27B",
-      "vendor": "阿里云 Qwen",
-      "country": "中国",
-      "tier": "xHigh",
-      "aa": 20,
-      "aa_dec": 20.1,
-      "pin": 0.5,
-      "pcache": null,
-      "pout": 3.0,
-      "open_": "开放权重",
-      "open": "开放权重",
-      "lic": "Apache 2.0",
-      "src": "官方",
-      "note": "<b>入档要点</b>:27B 稠密、262K 上下文、<b>纯 Apache 2.0</b>,当前「宽松许可中尺寸」的代表;<b>官方挂牌 $0.50/$3.00(10-31 复核);AA 记 xHigh 档单任务成本 $3.53——单价低但输出长,单位成本并不低</b>;ARC-AGI-1 87.50、ARC-AGI-2 42.36(第三方核验)",
-      "cost": 1.25,
-      "ability": 30.8,
-      "costscore": 52.32273593441874,
-      "value": 39,
-      "eff": 16.0,
-      "grade": "D",
-      "rank": 91
-    },
-    {
-      "name": "MiniMax M3",
-      "vendor": "MiniMax",
-      "country": "中国",
-      "tier": "默认",
-      "aa": 19,
-      "aa_dec": 19.0,
-      "pin": 0.3,
-      "pcache": 0.06,
-      "pout": 1.2,
-      "open_": "开放权重",
-      "open": "开放权重",
-      "lic": "MiniMax Community License",
-      "src": "官方",
-      "note": "上代旗舰,1M 上下文;$0.30/$1.20、缓存 $0.06;AA 记单任务成本 $1.29、106 tok/s;<b>已被 M3.1 Flash 全面超越(19 vs 29)且更贵,存量部署仍有价值</b>",
-      "cost": 0.6,
-      "ability": 29.2,
-      "costscore": 66.72093224808856,
-      "value": 44,
-      "eff": 31.7,
-      "grade": "D",
-      "rank": 92
+      "rank": 95
     },
     {
       "name": "JT-4.1 Flash 236B A21B",
@@ -2138,7 +2207,7 @@
       "value": null,
       "eff": null,
       "grade": "N/A",
-      "rank": 93
+      "rank": 96
     },
     {
       "name": "Claude Haiku 5.5",
@@ -2161,7 +2230,7 @@
       "value": 52,
       "eff": 84.4,
       "grade": "C",
-      "rank": 94
+      "rank": 97
     },
     {
       "name": "GPT-6 Luna",
@@ -2184,7 +2253,7 @@
       "value": 52,
       "eff": 84.4,
       "grade": "C",
-      "rank": 95
+      "rank": 98
     },
     {
       "name": "DeepSeek V4.1 Flash（1017 当前正式版）",
@@ -2193,21 +2262,21 @@
       "tier": "Non-reasoning",
       "aa": 19,
       "aa_dec": 18.5,
-      "pin": 0.298156,
-      "pcache": 0.005963,
-      "pout": 1.192624,
+      "pin": 0.298231,
+      "pcache": 0.005965,
+      "pout": 1.192926,
       "open_": "开放权重",
       "open": "开放权重",
       "lic": "MIT",
       "src": "官方",
       "note": "<b>AA v5.0 Non-reasoning 档 19(较默认档少 13.5 分),但输出速度 1,486 tok/s 为全榜最快</b>;价格同默认档;<b>关推理换来 8.5 倍吞吐,代价是 13.5 分能力</b>;适用批处理抽取、分类、格式转换等「要吞吐不要推理」的任务",
-      "cost": 0.596312,
+      "cost": 0.5964625,
       "ability": 29.2,
-      "costscore": 66.84188286685028,
+      "costscore": 66.83693248816914,
       "value": 44,
       "eff": 31.9,
       "grade": "D",
-      "rank": 96
+      "rank": 99
     },
     {
       "name": "K2 Horizon 375B-A23B",
@@ -2230,7 +2299,7 @@
       "value": null,
       "eff": null,
       "grade": "N/A",
-      "rank": 97
+      "rank": 100
     },
     {
       "name": "Beam 1.0",
@@ -2253,53 +2322,7 @@
       "value": 42,
       "eff": 25.7,
       "grade": "D",
-      "rank": 98
-    },
-    {
-      "name": "Qwen3.8 27B",
-      "vendor": "阿里云 Qwen",
-      "country": "中国",
-      "tier": "Medium",
-      "aa": 18,
-      "aa_dec": 17.5,
-      "pin": 0.5,
-      "pcache": null,
-      "pout": 3.0,
-      "open_": "开放权重",
-      "open": "开放权重",
-      "lic": "Apache 2.0",
-      "src": "官方",
-      "note": "AA v5.0 Medium 档 17;价格同 xHigh 档;AA 记单任务成本 $2.16",
-      "cost": 1.25,
-      "ability": 27.7,
-      "costscore": 52.32273593441874,
-      "value": 38,
-      "eff": 14.4,
-      "grade": "D",
-      "rank": 99
-    },
-    {
-      "name": "Qwen3.8 27B",
-      "vendor": "阿里云 Qwen",
-      "country": "中国",
-      "tier": "Low",
-      "aa": 16,
-      "aa_dec": 15.7,
-      "pin": 0.5,
-      "pcache": null,
-      "pout": 3.0,
-      "open_": "开放权重",
-      "open": "开放权重",
-      "lic": "Apache 2.0",
-      "src": "官方",
-      "note": "AA v5.0 Low 档 16;价格同 xHigh 档;AA 记单任务成本 $1.91",
-      "cost": 1.25,
-      "ability": 24.6,
-      "costscore": 52.32273593441874,
-      "value": 36,
-      "eff": 12.8,
-      "grade": "D",
-      "rank": 100
+      "rank": 101
     },
     {
       "name": "Solar Pro 4",
@@ -2322,7 +2345,7 @@
       "value": 40,
       "eff": 23.3,
       "grade": "D",
-      "rank": 101
+      "rank": 102
     },
     {
       "name": "K2 Horizon 32B",
@@ -2345,7 +2368,7 @@
       "value": null,
       "eff": null,
       "grade": "N/A",
-      "rank": 102
+      "rank": 103
     },
     {
       "name": "K2 Horizon MoVA 36B-A4B",
@@ -2368,7 +2391,7 @@
       "value": null,
       "eff": null,
       "grade": "N/A",
-      "rank": 103
+      "rank": 104
     },
     {
       "name": "Apodex 1.1",
@@ -2391,7 +2414,7 @@
       "value": 32,
       "eff": 9.3,
       "grade": "D",
-      "rank": 104
+      "rank": 105
     },
     {
       "name": "Nemotron 3.5 Super VL",
@@ -2414,7 +2437,7 @@
       "value": 46,
       "eff": 50.9,
       "grade": "D",
-      "rank": 105
+      "rank": 106
     },
     {
       "name": "Inkling Small",
@@ -2437,7 +2460,7 @@
       "value": 39,
       "eff": 21.7,
       "grade": "D",
-      "rank": 106
+      "rank": 107
     },
     {
       "name": "DeepSeek V4 Pro 0813",
@@ -2446,21 +2469,21 @@
       "tier": "Non-reasoning",
       "aa": 13,
       "aa_dec": 12.6,
-      "pin": 1.341702,
-      "pcache": 0.044723,
-      "pout": 4.025105,
+      "pin": 1.342042,
+      "pcache": 0.044735,
+      "pout": 4.026125,
       "open_": "开放权重",
       "open": "开放权重",
       "lic": "MIT",
       "src": "官方",
       "note": "<b>入档:AA v5.0.1 首次给出 V4 Pro 0813 的 Non-reasoning 档独立分 13(较 Max 档 23 少 10 分)</b>;价格同 Max 档(峰值 ¥9/¥27、缓存 ¥0.30);AA 记单任务成本 $0.98、首 token 3.41 秒;<b>至此 V4 Pro 两档齐全:Max 23／Non-reasoning 13;同价位下仍不及自家 V4.1 Flash 任一档(33／29／19),老旗舰的劣势被进一步量化</b>",
-      "cost": 2.3479782499999997,
+      "cost": 2.3485732500000003,
       "ability": 20.0,
-      "costscore": 39.95602776333786,
+      "costscore": 39.95105728546849,
       "value": 28,
       "eff": 5.5,
       "grade": "D",
-      "rank": 107
+      "rank": 108
     },
     {
       "name": "Inkling",
@@ -2483,7 +2506,7 @@
       "value": 29,
       "eff": 6.5,
       "grade": "D",
-      "rank": 108
+      "rank": 109
     },
     {
       "name": "Nemotron 3 Ultra 550B-A55B",
@@ -2506,7 +2529,7 @@
       "value": 32,
       "eff": 9.4,
       "grade": "D",
-      "rank": 109
+      "rank": 110
     },
     {
       "name": "Gemini 3.5 Flash-Lite",
@@ -2529,7 +2552,7 @@
       "value": 34,
       "eff": 13.0,
       "grade": "D",
-      "rank": 110
+      "rank": 111
     },
     {
       "name": "Inkling",
@@ -2552,7 +2575,30 @@
       "value": 27,
       "eff": 5.5,
       "grade": "D",
-      "rank": 111
+      "rank": 112
+    },
+    {
+      "name": "MiniCPM5-15B-A2.5B",
+      "vendor": "OpenBMB",
+      "country": "中国",
+      "tier": "默认",
+      "aa": 11,
+      "aa_dec": 10.9,
+      "pin": null,
+      "pcache": null,
+      "pout": null,
+      "open_": "开放权重",
+      "open": "开放权重",
+      "lic": "Apache 2.0",
+      "src": "N/A",
+      "note": "AA Changelog <b>03 Dec</b> 首评 MiniCPM5-15B-A2.5B Intelligence Index <b>11</b>（模型库 10.8547，表内 10.9／整数 11；v5.0.2）。HF 官方仓 <code>openbmb/MiniCPM5-15B-A2.5B</code>，许可 <u>Apache 2.0</u>，约 15B 总参／2.5B 激活，上下文 524,288。AA 价格字段为 0／0；ModelBest 平台文档页为前端壳，未见可核验按 token 官价。<b>不把 0 当作标准任务成本</b>（对数成本分无定义），主表价格与性价比记 N/A。",
+      "cost": null,
+      "ability": 16.9,
+      "costscore": null,
+      "value": null,
+      "eff": null,
+      "grade": "N/A",
+      "rank": 113
     },
     {
       "name": "Mi:dm K 3.0 Pro（Preview）",
@@ -2575,7 +2621,7 @@
       "value": 40,
       "eff": 27.5,
       "grade": "D",
-      "rank": 112
+      "rank": 114
     },
     {
       "name": "K2 Horizon 7B",
@@ -2598,30 +2644,7 @@
       "value": null,
       "eff": null,
       "grade": "N/A",
-      "rank": 113
-    },
-    {
-      "name": "Qwen3.8 27B",
-      "vendor": "阿里云 Qwen",
-      "country": "中国",
-      "tier": "Non-reasoning",
-      "aa": 10,
-      "aa_dec": 10.0,
-      "pin": 0.5,
-      "pcache": null,
-      "pout": 3.0,
-      "open_": "开放权重",
-      "open": "开放权重",
-      "lic": "Apache 2.0",
-      "src": "官方",
-      "note": "AA v5.0 Non-reasoning 档 10;价格同 xHigh 档;AA 记单任务成本 $3.77——<b>本档输出 token 反而更多,「关推理反而不省钱」的极端案例</b>",
-      "cost": 1.25,
-      "ability": 15.4,
-      "costscore": 52.32273593441874,
-      "value": 30,
-      "eff": 8.0,
-      "grade": "D",
-      "rank": 114
+      "rank": 115
     },
     {
       "name": "GPT-6 Luna",
@@ -2644,7 +2667,7 @@
       "value": 44,
       "eff": 44.4,
       "grade": "D",
-      "rank": 115
+      "rank": 116
     },
     {
       "name": "Inkling Small",
@@ -2667,7 +2690,7 @@
       "value": 36,
       "eff": 16.7,
       "grade": "D",
-      "rank": 116
+      "rank": 117
     },
     {
       "name": "GPT-6 Luna",
@@ -2690,7 +2713,7 @@
       "value": 43,
       "eff": 40.0,
       "grade": "D",
-      "rank": 117
+      "rank": 118
     },
     {
       "name": "A.X-K2",
@@ -2713,7 +2736,7 @@
       "value": null,
       "eff": null,
       "grade": "N/A",
-      "rank": 118
+      "rank": 119
     },
     {
       "name": "K2 Horizon 3.7B",
@@ -2736,7 +2759,7 @@
       "value": null,
       "eff": null,
       "grade": "N/A",
-      "rank": 119
+      "rank": 120
     },
     {
       "name": "Muse Glimmer",
@@ -2759,7 +2782,7 @@
       "value": null,
       "eff": null,
       "grade": "N/A",
-      "rank": 120
+      "rank": 121
     },
     {
       "name": "Command A+",
@@ -2782,7 +2805,7 @@
       "value": null,
       "eff": null,
       "grade": "N/A",
-      "rank": 121
+      "rank": 122
     },
     {
       "name": "LFM3-1.7B",
@@ -2805,7 +2828,7 @@
       "value": 44,
       "eff": 46.2,
       "grade": "D",
-      "rank": 122
+      "rank": 123
     },
     {
       "name": "Nemotron 3.5 Lightning",
@@ -2828,7 +2851,7 @@
       "value": 46,
       "eff": 54.5,
       "grade": "D",
-      "rank": 123
+      "rank": 124
     },
     {
       "name": "Mistral Small 4",
@@ -2851,7 +2874,7 @@
       "value": 36,
       "eff": 13.3,
       "grade": "D",
-      "rank": 124
+      "rank": 125
     },
     {
       "name": "K2 Horizon 0.9B",
@@ -2874,7 +2897,7 @@
       "value": null,
       "eff": null,
       "grade": "N/A",
-      "rank": 125
+      "rank": 126
     },
     {
       "name": "Nemotron 3 Nano 4B",
@@ -2897,7 +2920,7 @@
       "value": null,
       "eff": null,
       "grade": "N/A",
-      "rank": 126
+      "rank": 127
     },
     {
       "name": "LFM3-VL-2B",
@@ -2920,10 +2943,59 @@
       "value": 36,
       "eff": 8.9,
       "grade": "D",
-      "rank": 127
+      "rank": 128
     }
   ],
   "changes": [
+    {
+      "d": "12-08",
+      "t": "新入主榜 8 个配置、下架 7 个配置：GLM-5.4 三档、MiniMax M4 Max、Ling 3.2 Flash、Qwen4 35B A3B xHigh、Hy4 Flash、MiniCPM5-15B-A2.5B",
+      "m": [
+        "GLM-5.4",
+        "MiniMax M4",
+        "Ling 3.2 Flash",
+        "Qwen4 35B A3B",
+        "Hy4 Flash",
+        "MiniCPM5-15B-A2.5B",
+        "GLM-5.3",
+        "MiniMax M3",
+        "Qwen3.8 27B"
+      ],
+      "s": "对照 AA 模型库（相对 2026-12-02 17:30 快照）：新增且 <code>deprecated=false</code> 的同口径 v5.0.2 配置 8 个——<b>MiniMax-M4 (Max) 47</b>（Changelog 04 Dec）、<b>GLM-5.4 (Max) 42</b>（03 Dec）、<b>GLM-5.4 (High) 36</b>／<b>(Low) 31</b>（07 Dec）、<b>Ling 3.2 Flash 33</b>（05 Dec）、<b>Qwen4 35B A3B (Xhigh) 25</b>（03 Dec）、<b>Tencent Hy4 Flash 24</b>（03 Dec）、<b>MiniCPM5-15B-A2.5B 11</b>（03 Dec）。移出带综合 Index 的模型集、且 AA 发布列表标 deprecated 的 7 个配置按 Step 5 Preview 先例下架：<b>GLM-5.3 (Max／Low)</b>、<b>MiniMax-M3</b>、<b>Qwen3.8 27B 四档</b>。GLM-5.3-Flash 仍在库。主表 <u>127→128</u>。AA Index 仍 <b>v5.0.2</b>，留存模型库内分数／AA 标价／开放权重标记无改动。MiniCPM5-15B-A2.5B 无核验官价（AA 价 0），价格与性价比 N/A。"
+    },
+    {
+      "d": "12-08",
+      "t": "Gemini 4 Carbon／Argon 介绍期结束：主分由 $2／$10 恢复标价 $4／$20，缓存 $0.10→$0.20",
+      "m": [
+        "Gemini 4 Carbon",
+        "Gemini 4 Argon"
+      ],
+      "s": "Vertex 定价页仍并列「through November 30, 2026」全球区 $2.00／缓存 $0.10／输出 $10，以及「Starting December 1, 2026」全球区 <b>$4.00／缓存 $0.20／输出 $20</b>。今日 2026-12-08，介绍期已过。表内五档（Carbon High／Medium／Low，Argon High／Medium）此前仍写促销价 pin 2／pout 10／cache 0.1、标准任务成本 4.5，本窗恢复标价，成本 <u>4.5→9.0</u>。Carbon High 综合分 66→61 仍 B；Carbon Medium 64→59（B→C）；Carbon Low 61→55（B→C）；Argon High 58→53 仍 C；Argon Medium 55→50 仍 C。名次按能力分，五档名次不因本项单独移动。Google AI 开发者定价写 Argon 将于 12-15 弃用并路由到 Carbon，今日未到，且 AA 仍给 Argon 同口径分，本窗不下架 Argon。"
+    },
+    {
+      "d": "12-08",
+      "t": "Ling-3.2-air 补官方人民币价 ¥0.50／¥1.50／缓存 ¥0.10，价格与性价比由 N/A 改为入分",
+      "m": [
+        "Ling-3.2-air"
+      ],
+      "s": "蚂蚁百灵官方定价页（Last updated on December 7, 2026）列出 Ling-3.2-air <b>¥0.50／¥1.50／缓存读取 ¥0.10</b>。该页限时优惠点名 Ling-3.1-flash、Ling-3.0-flash-VL、Ling-3.0-flash，未点名 3.2-air，按标价。按中国货币网 2026-12-08 9:15 中间价 6.7062 折美元 $0.074558／$0.223674／缓存 $0.014912，标准任务成本约 $0.1305。综合分 60（B）。"
+    },
+    {
+      "d": "12-08",
+      "t": "汇率 6.7079→6.7062（调升 17 基点）：人民币定价美元价上移约 0.025%",
+      "m": [
+        "Step 5",
+        "Hy4",
+        "DeepSeek V4.1 Flash（1017 当前正式版）",
+        "文心 5.5 Flash Preview",
+        "DeepSeek V4 Pro 0813",
+        "GLM-5.3-Flash",
+        "Ling 3.2 Flash",
+        "Ling-3.2-air",
+        "Qwen4 35B A3B"
+      ],
+      "s": "<b>中国外汇交易中心 2026-12-08 人民币对美元中间价报 <u>1 USD = 6.7062 CNY</u></b>（中国货币网：12-08=6.7062、12-07=6.7073、12-04=6.7050、12-03=6.7052、12-02=6.7079）。较上一交易日 12-07 的 6.7073 调升 11 基点；较表内上一已推汇率 6.7079 <u>调升 17 基点</u>（美元兑人民币中间价下降，人民币升值），同额人民币折成的美元价上移约 0.025%。原六组人民币定价配置的 value、grade 不变；DeepSeek V4.1 Flash 默认档 eff 53.7→53.6、文心 5.5 Flash Preview eff 104.0→103.9。新入的 Ling 3.2 Flash、Qwen4 35B A3B 与补价的 Ling-3.2-air 也按 6.7062 折算。Hy4 旗舰 5 折仍至 2026-12-31。"
+    },
     {
       "d": "12-02",
       "t": "汇率 6.7069→6.7079（下调 10 基点）：六组人民币定价 10 个配置美元价下移约 0.0149%",
