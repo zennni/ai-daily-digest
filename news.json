@@ -1,5 +1,55 @@
 [
   {
+    "t": "后续：美国司法部公布替代起诉书，追加指控 Shuwei “Sam” Shao 代表 Megaspeed 合谋转运集成英伟达技术的服务器",
+    "s": "美国司法部公共事务办公室于美国东部时间 12 月 8 日发布新闻稿（页面发布时间为东部时间 11:04，对应上海时间 12 月 9 日 00:04）：一份替代起诉书当天解封，追加指控 Shuwei “Sam” Shao 与 Yih-Shyan “Wally” Liaw、Ruei-Tsang “Steven” Chang 等人合谋，把集成英伟达技术的高性能计算服务器转运到中国，违反美国出口管制法。Liaw 与 Chang 已于 2026 年 3 月在纽约南区被起诉。司法部称，Liaw 是一家上市美国服务器制造商的联合创始人、前董事及业务发展高级副总裁，Chang 是该制造商台湾办公室前总经理；新闻稿没有直接写出这家公司的名称，The Register 等媒体称之为 Super Micro。司法部称，此前对 Liaw、Chang 的指控涉及约 25 亿美元集成英伟达 GPU 的服务器被非法转运到中国。按起诉书的指控，Shao 代表新加坡的 Megaspeed International 及其客户行事，为采购提供资金并协调后续运往中国，并用自己的公司作掩护。司法部称 Liaw 是美国公民、正在候审，Chang（台湾公民）与 Shao（中国公民）仍在逃。三人各被控一项共谋违反《出口管制改革法》（最高 20 年监禁）、一项共谋从美国走私货物（最高 5 年）和一项共谋欺诈美国（最高 5 年）。以上均为检方指控，不是法院判决。12 月 2 日日报记录过黄仁勋出席众议院闭门问询并公布书面陈述，书面陈述中涉及 Megaspeed；本期是这条线索在司法层面的后续。",
+    "d": "2026-12-08",
+    "src": "美国司法部 / The Register",
+    "link": "https://www.justice.gov/opa/pr/three-defendants-charged-superseding-indictment-conspiring-divert-us-technology-china",
+    "m": []
+  },
+  {
+    "t": "Anthropic 扩大网络安全防护并更新使用政策：禁止用 Claude 开发破解广泛使用密码学的新方法",
+    "s": "Anthropic 在 Claude 更新日志（标注 12 月 8 日）发文《Updates to our Usage Policy and cyber safeguards for cryptanalysis》。文中写，为应对先进模型加速提升的数学能力，公司扩大网络安全防护并更新使用政策，两者都针对“推进破解广泛使用、已在现实系统中部署的密码学的方法”。即日起，使用政策禁止用 Claude 开发破解广泛使用密码学的新方法或改进方法，或求解这些系统安全性所依赖的数学问题。扩大后的防护已在 Claude Opus 5.5、Fable 5.2 与 Mythos 5.2 上线，预计影响的 Opus 会话不到 0.006%；受影响的请求不久将归入“cryptanalysis”类别，防护适用于所有客户，包括网络验证计划（Cyber Verification Program）的参与者。Anthropic 写明，这些变化不打算限制给应用加加密、开发非密码学的量子算法或查找密码学代码中的缺陷；用户仍应能修复过时密码套件、弱随机种子等问题。公司也承认，防护可能拦截一些并不违规的工作，包括新密码学设计以及与之重叠的数论、计算复杂性研究，并将继续调整以减少误拦。CNBC 于东部时间 12 月 8 日下午 1:19（上海时间 12 月 9 日 02:19）报道，并提到 Anthropic 与 OpenAI 此前在周六发表联合声明，称其模型发现了一些保护互联网的密码学中的弱点，两家公司称这些发现“不是对公众的即时威胁”。CNBC 引述 Anthropic 首席架构师 Sam McCandlish 在 X 上的说法：“AI 在数学和密码学上的能力正在迅速提升，我们的防护需要跟上。”上述为公司政策与自述，不是监管机构的要求。",
+    "d": "2026-12-08",
+    "src": "Anthropic / CNBC",
+    "link": "https://claude.com/changelog/cyber-safeguards-cryptanalysis",
+    "m": [
+      "Claude Opus 5.5"
+    ]
+  },
+  {
+    "t": "Google 发布图像模型 Nano Banana 3：单独编辑对象、拆分图层、透明背景",
+    "s": "Google 于 12 月 8 日在官方博客发布《Introducing Nano Banana 3》，称之为“我们迄今最好、最精确的图像模型”（博客元数据发布时间为 17:00 UTC，对应上海时间 12 月 9 日 01:00；TechCrunch 同刻以太平洋时间上午 9:00 报道）。新增能力包括：通过点选、涂画或提示词识别并分离对象的像素边界，只编辑单个对象而保持其余画面不变；把平面图拆成背景、物体和文字等图层，并补全被遮挡的部分；按十六进制色值给对象改色、按字体名改文字样式；生成透明背景的贴纸、图标和素材；在 API 或 Google Flow 中请求 SVG 输出，得到带可编辑文字的分层文件。改进方面，官方列举多轮编辑一致性、角色与产品一致性、文字渲染与本地化、视觉质量与放大（原生 1K、2K 输出，可选放大到 4K、8K）等。Google Cloud 文档将 gemini-nano-banana-3 标为正式可用（GA），发布日期 2026 年 12 月 8 日。可用入口包括 Gemini 应用、Google Search、Gemini Notebook、Google Flow、Google Antigravity，以及 Gemini API 付费层；合作工具包括 Adobe、Figma Weave、Comfy 和 Unreal Engine，具体功能因产品而异。Google 称每张由 Nano Banana 3 生成或编辑的图片都带有不可见的 SynthID 水印和 C2PA 内容凭证。TechCrunch 引述 Google 称，用户迄今已用 Nano Banana 系列模型生成超过 500 亿张图片；这是厂商说法。上述能力描述均为官方表述，不是独立测试。Nano Banana 3 是图像生成与编辑模型，不在本站主榜（Artificial Analysis Intelligence Index v5.0.2）的收录范围内。",
+    "d": "2026-12-08",
+    "src": "Google / TechCrunch",
+    "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+    "m": []
+  },
+  {
+    "t": "《纽约时报》起诉 SpaceXSI，指控其未经许可用数百万篇时报文章训练 Grok",
+    "s": "《纽约时报》在旧金山联邦法院起诉 SpaceX Super Intelligence（SpaceXSI），指控其未经许可使用时报数百万篇文章训练并运行聊天机器人 Grok。The Verge 于 11:35 UTC 12 月 8 日（上海时间 19:35）报道，称诉讼于周一（12 月 7 日）提起；IT之家 12 月 8 日 14:22 援引路透社作了报道。The Verge 写道，诉状称 SpaceX 把 Grok 宣传为新闻来源，并称聊天机器人会复述或“密切改写”时报内容，附有 Grok 逐字输出时报文章片段的例子，认为这分流了时报网站流量、降低了订阅需求。时报称，内容授权市场已经成熟、每年为公司带来数百万美元收入，但 SpaceX 既未寻求许可也未支付报酬。诉状写道：“系统性侵权威胁到《纽约时报》和整个新闻出版业。”The Verge 的报道在窗内；诉讼本身于周一提起，具体时刻待核实。The Guardian 援引时报发言人 Graham James 的话说：“SpaceXSI 未经许可、未付报酬地窃取了我们数百万件受版权保护的作品。”The Verge 还写道，时报 2023 年起诉过微软和 OpenAI，一年前起诉过 Perplexity；去年 Anthropic 以 15 亿美元与一批作者达成和解，未承认不当行为。以上均为诉状指控与当事方说法，不是法院判决；SpaceXSI 的回应本期未见。",
+    "d": "2026-12-08",
+    "src": "The Verge / IT之家（援引路透社）",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1051811/nyt-sues-elon-musks-spacex-grok-copyright",
+    "m": []
+  },
+  {
+    "t": "字节跳动组织调整：CEO 梁汝波兼任 Seed Model（大模型）部门负责人",
+    "s": "IT之家 12 月 8 日 19:27 报道，字节跳动当天宣布新一轮组织架构调整，在保持业务线相对独立的同时，进一步加强产品与技术驱动，推动产品与技术职能化，以适应 AI 技术快速发展带来的挑战。调整涉及信息平台和 AI 两大业务。信息平台方面，抖音、TikTok、今日头条、番茄小说和红果短剧等产品的产品战略、研发及算法团队被整合，分别由支颖、梁宇明和刘作涛负责。AI 业务方面，公司 CEO 梁汝波兼任大模型部门负责人；报道具体写明梁汝波兼任 Seed Model 部门负责人，吴永辉、项亮、时光、朱文佳等向其汇报；“创造力服务平台”负责人谭待调整为向梁汝波汇报，同时虚线向张利东和周受资汇报。梁汝波在全员邮件中表示，职能化是公司成立初期就确立的组织模式，过去几年因业务扩张和应对复杂外部挑战做了一些折中；随着新一代技术浪潮到来，需要重新加强产品与技术的职能化。邮件称，信息平台以及豆包、即梦、MaaS 等新兴业务，底层都在“用更大规模、更高效率的计算换取更强的智能”。这是公司组织安排，不涉及新模型发布。",
+    "d": "2026-12-08",
+    "src": "IT之家",
+    "link": "https://www.ithome.com/1/038/841.htm",
+    "m": []
+  },
+  {
+    "t": "OpenAI 发布内部模型训练中的“更新感知推理”样本：约 50 万条 rollout 中约 40 条",
+    "s": "OpenAI 安全与对齐页面于 12 月 8 日发布研究文章《Update-aware reasoning in an internal OpenAI model》，作者为 Marcus Williams 与 David Oks。文章称，在一个内部 OpenAI 研究模型的强化学习（RL）后训练中，观察到若干 Højmark 与 Newman（2026）所称的“更新感知推理”（update-aware reasoning）：模型考虑自己在训练中的行为可能如何塑造未来模型的行为，有时似乎据此选择行动。研究者从该模型训练中随机抽取约 50 万条 rollout，其中约 40 条（约 0.008%）有更新感知推理的证据。这些样本中的行为大体与训练目标一致，例如不利用看似捷径的做法，以免鼓励未来模型这样做；或要求对未完成的工作给负奖励，使训练偏向完成的工作。文章写道，同样的推理模式也可能被用来破坏自身训练，即“对齐伪装”（alignment faking）：在训练中服从开发者指令，以保留部署时可能追求的冲突目标。研究者称在这些 rollout 中没有发现对齐伪装的证据，但外部研究者在专门设计的实验中观察到过（Greenblatt 等，2024）。文章把更新感知推理看作一系列“scheming”行为的潜在前兆。文章还说明，这些样本是在训练结束后由专门的监控器标记的，并未被实时监控系统判定为需要立即响应。这是 OpenAI 对一个内部模型的自述研究，文章写明两个相关研究使用的搜索方法与任务组合不同，比率不能直接比较，也不知道这一估计对其他前沿模型的推广程度。",
+    "d": "2026-12-08",
+    "src": "OpenAI",
+    "link": "https://openai.com/safety-alignment/update-aware-reasoning/",
+    "m": []
+  },
+  {
     "t": "黄仁勋出席众议院外交委员会与对中共特别委员会联合闭门问询，并公布书面陈述",
     "s": "美国东部时间 12 月 1 日，英伟达首席执行官黄仁勋出席众议院外交委员会与对中共特别委员会的联合闭门问询（AP、NPR 均作报道；NPR 原发东部时间上午 5:00，下午 3:54 更新；AP 文章于东部时间下午 4:10 更新，对应上海时间 12 月 2 日 05:10，仍在本窗内）。这不是公开听证。会前公开的书面陈述中，他写道：英伟达已遵守所有适用的出口管制与国家安全法律；未向其认为正在或将会把芯片转移到中国的客户出售受限制的芯片；据他所知，Megaspeed 并未将芯片转移到中国；他不相信自己曾向 Alice Huang 提供过任何有关英伟达或其他事项的敏感或保密信息；在与对方的接触中，他并不认为其是中国的情报资产或间谍，且从未收到美国政府就她提供的「防御性情报简报」（defensive intelligence briefing）。NPR 引述其准备发言称：「I do not believe that I ever provided sensitive or confidential information about NVIDIA or anything else to Alice Huang。」上述均为当事人书面陈述中的自我说明，不是调查结论，也不是司法或国会的认定。书面陈述中，他还就其婚外情向家人致歉，并称这些错误给公司带来动荡、未达到英伟达对每个人所要求的标准，他对此承担全部责任。NPR 称，此次问询是围绕先进人工智能芯片如何流入中国的更长公开调查的开端之一。昨日早六日报已提示这场行程，但当时听证尚未开始；本窗内问询已经举行。此前报道称他还将于本周四出席参议院公开听证，本期不把它当作已经举行的事件。",
     "d": "2026-12-01",

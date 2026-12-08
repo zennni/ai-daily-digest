@@ -1,213 +1,165 @@
 {
   "meta": {
-    "date": "2026-12-02",
+    "date": "2026-12-09",
     "week": "星期三",
-    "note": "今日主题词：闭门应讯，开放权重。采集窗口约为上海时间 12 月 1 日 06:00 至 12 月 2 日 06:00。窗内最重要的公开事件，是英伟达首席执行官黄仁勋于美国东部时间 12 月 1 日出席众议院外交委员会与对中共特别委员会的联合闭门问询（AP、NPR 均作报道；NPR 原发东部时间上午 5:00，下午 3:54 更新；AP 于东部时间下午 4:10 更新，对应上海时间 12 月 2 日 05:10，仍在本窗内）。这不是公开听证。他在会前公开的书面陈述中写：英伟达已遵守所有适用的出口管制与国家安全法律；未向其认为正在或将会把芯片转移到中国的客户出售受限制的芯片；据他所知，Megaspeed 并未将芯片转移到中国；他不相信自己曾向 Alice Huang 提供过任何有关英伟达或其他事项的敏感或保密信息；在与对方的接触中，他并不认为其是中国的情报资产或间谍，且从未收到美国政府就她提供的「防御性情报简报」。上述均为书面陈述中的自我说明，不是调查结论，也不是司法或国会的认定。书面陈述中，他还就其婚外情向家人致歉，并称这些错误给公司带来动荡、未达到英伟达对每个人所要求的标准，他对此承担全部责任。昨日早六日报已提示这场行程，当时听证尚未开始；本窗内问询已经举行。此前报道称他还将于本周四出席参议院公开听证，本期不把它当作已经举行的事件。同一天，OpenAI 与 AWS 在 re:Invent 宣布扩大合作：符合条件的客户可通过 Daybreak 在 Amazon Bedrock 上使用 GPT-6 Cyber（Daybreak Red）以及 GPT-6 Sol、GPT-6 Luna（Daybreak Blue）。AWS 称 GPT-6 Cyber 是 GPT-6 Astra 的专用变体，在 ExploitGym 上为 48.5%，相对 GPT-5.6 Cyber 的 32.1% 提高约 51%；所述为 AWS 稿中的数字，不是独立复现。OpenAI 称将向符合条件的关键服务行业 AWS 客户提供总计最高 2,500 万美元、由 OpenAI 出资的 AWS 积分，每家最高 5 万美元，有效期至 2027 年 3 月 31 日；并宣布与 AWS、OpenAI Deployment Company 联合派驻一线工程人员，称这是首个由云厂商与人工智能实验室共同配备并在客户环境中交付的此类安排。Amazon Bedrock Managed Agents for OpenAI 已公开预览。同日，AWS 还宣布 Claude Managed Agents for Amazon Bedrock 进入预览。访问 Daybreak 模型需先通过 OpenAI 的准入申请。同日，Amazon Frontier Model Research 发布开放权重模型 Amazon Ergo：混合专家架构，总参数 1.1 万亿、每枚 token 激活 550 亿，上下文 100 万 token，权重在 Hugging Face 仓库 Amazon-FMR/Ergo 提供，许可证为 Amazon Ergo Open-Weights License（可运行、微调、修改、再分发并用于商业产品，须遵守可接受使用政策）。Amazon 称其在 Bedrock 上输出超过每秒 400 token，标价每百万输入 1 美元、输出 3 美元；基准成绩多为厂商自测，部分来自独立公开榜。早六截稿时，官方稿与模型卡未给出可纳入本站主榜的 Artificial Analysis Intelligence Index v5 同口径分数。随后在 12 月 2 日约 06:30 的全日量核对中，Artificial Analysis 模型页与 Leaderboard 已可见 Amazon Ergo（slug amazon-ergo）Intelligence Index 38（表内 37.9），已纳入 v5.0.2 主榜，名次第 45，综合分 53（C）。Google 于 12 月 1 日宣布 Search 更新：将 Preferred Sources 与 Discover 的 Follows 合并为 Favorites；Search profiles 向全球符合条件的创作者与出版方开放；Search Console 即日起可查看来自搜索 AI 功能（含 AI Overviews 与 AI Mode）的点击与点击率。所述流量与点击率为 Google 官方表述。另补记两则昨日早六、早八未收的公开信息：Google 11 月 30 日官网发文（TechCrunch 太平洋时间 8:44／上海时间 23:44 报道），将推出可在保留 Search Services History 的同时，退出把未来搜索服务活动用于训练生成式人工智能模型的控件，并在未来数月向全球推出；英伟达 11 月 30 日新闻稿宣布扩大合规项目，将要求非美国 Neocloud 提供商使用 Fleet Intelligence 以核验产品身份与位置，供 BIS 审计，并新设向首席执行官和董事会汇报的首席合规官等岗位。这是公司公告中的安排，不是新的法律。模型方面，Ai2 12 月 1 日发布深度研究智能体 DR-Tulu2-4B 与训练框架 DR-Anything（Apache 2.0）；T-Tech 发布 T-Decision-1 五个规格（Apache 2.0）。另补记 Ai2 11 月 30 日发布的 Olmicro 小模型套件（2.75 亿至 27 亿参数，Apache 2.0）。同日，Google DeepMind 发布开放模型 CellGemma（基于 Gemma 4 E4B，Hugging Face 模型卡标 Apache 2.0），用于预测细胞对候选治疗的响应，官方称部分预测已在实验室验证；该模型为专用模型，不入主榜。另补记 Mistral 11 月 30 日发布的多模态嵌入模型 Clipstral（官方介绍为 1.2B，对照表作 1.24B，Apache 2.0）。论文收录 12 月 1 日（周二）新目次：该目次于美国东部时间 11 月 30 日 20:00（上海时间 12 月 1 日 09:00）公布，昨日早六、早八均在公布前截稿，故本期补收。cs.AI 新投稿 208 篇，cs.CL 新投稿 142 篇。一句话：黄仁勋完成众议院闭门问询并公布书面陈述；OpenAI 网络安全模型登陆 Bedrock；Amazon 放出开放权重模型 Ergo，已入本站主榜；Google DeepMind 发布 CellGemma。"
+    "note": "今日主题词：检方追加，密码设限。采集窗口约为上海时间 12 月 8 日 06:00 至 12 月 9 日 06:00。窗内最重要的公开事件之一，是美国司法部于美国东部时间 12 月 8 日公布一份替代起诉书（司法部新闻稿页面发布时间为东部时间 11:04，对应上海时间 12 月 9 日 00:04）。起诉书追加指控中国公民 Shuwei “Sam” Shao，与今年 3 月已被起诉的 Yih-Shyan “Wally” Liaw、Ruei-Tsang “Steven” Chang 等人合谋，把集成英伟达技术的高性能服务器转运到中国；司法部称 Shao 代表新加坡的 Megaspeed 及其客户行事，用自己的公司作掩护，隐瞒订单实际来自 Megaspeed 和中国客户。司法部新闻稿没有直接写出那家美国服务器制造商的名称，The Register 等媒体称之为 Super Micro。这是检方的指控，不是法院的判决。12 月 2 日日报记录过黄仁勋出席众议院闭门问询并公布书面陈述，书面陈述中涉及 Megaspeed；本期是这条线索在司法层面的后续。同一天，Anthropic 在更新日志（标注 12 月 8 日）宣布扩大网络安全防护并更新使用政策：即日起禁止用 Claude 开发破解广泛使用、已在现实系统中部署的密码学的新方法或改进方法，或求解这些系统安全性所依赖的数学问题。Anthropic 称扩大后的防护已在 Claude Opus 5.5、Fable 5.2 与 Mythos 5.2 上线，预计影响的 Opus 会话不到 0.006%；给应用加加密、修复过时密码套件等防御性工作仍被允许，但防护也可能误拦数论等合法研究。CNBC 于东部时间 12 月 8 日下午 1:19（上海时间 12 月 9 日 02:19）报道了此事。Google 于 12 月 8 日发布图像模型 Nano Banana 3（官方博客元数据发布时间为 17:00 UTC，对应上海时间 12 月 9 日 01:00）：可以点选、涂画或用提示词单独编辑图中某个对象，把平面图拆成背景、物体与文字等图层，支持透明背景、按十六进制色值改色，在 API 或 Google Flow 中还能输出文字可编辑的 SVG。OpenAI、Notion、微软与英伟达在 interoperable-context.org 发布 Interoperable Context 公开信（页面标注最后更新 12 月 7 日；SiliconANGLE 发布于 01:49 UTC 12 月 8 日，对应上海时间 09:49），承诺在 MCP、AGENTS.md、Agent Skills 与 Agent Plugins 等既有标准上“采纳并扩展”，空白处共同开发，让知识库、技能、指令和文档能在不同智能体之间携带；信中也写明对话历史、记忆与个性化可以留在单一平台内。这仍是倡议，没有规范文本和时间表。字节跳动 12 月 8 日宣布组织调整，CEO 梁汝波兼任 Seed Model（大模型）部门负责人（IT之家 12 月 8 日 19:27）。模型方面，上海人工智能实验室的 Sage-Evolve-35B（35B 总参／3B 激活，MIT）权重于 12 月 8 日在 Hugging Face 上传，首个权重分片约在 09:04 UTC（上海时间 17:04）；Ai2 于 12 月 8 日在 Hugging Face 博客介绍科学文献与专利嵌入模型 SPECTER3（Apache 2.0），相关仓库创建于 12 月 4 日。生态方面，Anthropic 12 月 8 日宣布 Claude Tag 在 Slack 正式可用，并推出基于 OAuth 的开放标准 Workload Authorization Grant（WAG），用于给智能体分配可追踪、按权限限定的访问凭证。论文收录 12 月 8 日（周二）新目次：按 arXiv 公布时刻表，该目次于美国东部时间 12 月 7 日 20:00（上海时间 12 月 8 日 09:00）公布，落在本窗内；截至上海时间 12 月 9 日约 06:29，arXiv 新目次页仍显示周二 12 月 8 日，周三目次尚未公布。cs.AI 新投稿 224 篇，cs.CL 新投稿 133 篇。仓内上一期日报为 12 月 2 日，12 月 3 日至 8 日没有日报页，本期不补做。一句话：美国司法部在替代起诉书中追加指控一名 Megaspeed 相关人员；Anthropic 禁止用 Claude 推进破解广泛使用密码学的方法；Google 发布可分层、可单独编辑对象的图像模型 Nano Banana 3。"
   },
   "highlights": [
     {
-      "title": "黄仁勋出席众议院两委员会联合闭门问询：书面陈述称英伟达遵守出口管制，据其所知 Megaspeed 未转运芯片，并就其错误道歉"
+      "title": "后续：美国司法部公布替代起诉书，追加指控 Shuwei “Sam” Shao 代表 Megaspeed 合谋转运集成英伟达技术的服务器；所述为检方指控"
     },
     {
-      "title": "OpenAI 与 AWS 在 re:Invent 扩大合作，Daybreak 的 GPT-6 Cyber、Sol、Luna 登陆 Amazon Bedrock"
+      "title": "Anthropic 扩大网络安全防护并更新使用政策：禁止用 Claude 开发破解广泛使用密码学的新方法，防护已在 Opus 5.5、Fable 5.2、Mythos 5.2 上线"
     },
     {
-      "title": "Amazon 发布开放权重模型 Ergo（1.1 万亿总参／550 亿激活），许可证为自定义开放权重许可"
+      "title": "Google 发布图像模型 Nano Banana 3：可单独编辑对象、拆分图层、透明背景，API 可输出文字可编辑的 SVG"
     },
     {
-      "title": "Google DeepMind 发布开放模型 CellGemma：预测细胞对候选治疗的响应，官方称实验室已验证部分预测"
+      "title": "OpenAI、Notion、微软与英伟达发布 Interoperable Context 公开信，承诺推动智能体上下文跨平台互通；尚无规范文本"
     },
     {
-      "title": "Google Search Console 开始提供搜索 AI 功能的点击与点击率，并把 Preferred Sources 与 Follows 合并为 Favorites"
+      "title": "字节跳动组织调整：CEO 梁汝波兼任 Seed Model（大模型）部门负责人"
     },
     {
-      "title": "补记：Google 将推出可保留搜索记录、单独退出生成式 AI 训练的控件；英伟达宣布扩大合规项目并要求非美 Neocloud 使用 Fleet Intelligence"
-    },
-    {
-      "title": "论文：监控攻击性智能体／Goodhart 内化／自我保全评测／授权范围／技能生命周期／FrontierCowork／StateForge（收录周二新目次）"
+      "title": "论文：技能优化对照／技能遵循奖励／MiniMax-M4 技术报告／自主公司实测／外壳与安全／资产生命周期（收录周二新目次）"
     }
   ],
   "news": [
     {
-      "title": "黄仁勋出席众议院外交委员会与对中共特别委员会联合闭门问询，并公布书面陈述",
-      "summary": "美国东部时间 12 月 1 日，英伟达首席执行官黄仁勋出席众议院外交委员会与对中共特别委员会的联合闭门问询（AP、NPR 均作报道；NPR 原发东部时间上午 5:00，下午 3:54 更新；AP 文章于东部时间下午 4:10 更新，对应上海时间 12 月 2 日 05:10，仍在本窗内）。这不是公开听证。会前公开的书面陈述中，他写道：英伟达已遵守所有适用的出口管制与国家安全法律；未向其认为正在或将会把芯片转移到中国的客户出售受限制的芯片；据他所知，Megaspeed 并未将芯片转移到中国；他不相信自己曾向 Alice Huang 提供过任何有关英伟达或其他事项的敏感或保密信息；在与对方的接触中，他并不认为其是中国的情报资产或间谍，且从未收到美国政府就她提供的「防御性情报简报」（defensive intelligence briefing）。NPR 引述其准备发言称：「I do not believe that I ever provided sensitive or confidential information about NVIDIA or anything else to Alice Huang。」上述均为当事人书面陈述中的自我说明，不是调查结论，也不是司法或国会的认定。书面陈述中，他还就其婚外情向家人致歉，并称这些错误给公司带来动荡、未达到英伟达对每个人所要求的标准，他对此承担全部责任。NPR 称，此次问询是围绕先进人工智能芯片如何流入中国的更长公开调查的开端之一。昨日早六日报已提示这场行程，但当时听证尚未开始；本窗内问询已经举行。此前报道称他还将于本周四出席参议院公开听证，本期不把它当作已经举行的事件。",
-      "date": "2026-12-01",
-      "source": "AP / NPR",
-      "link": "https://www.npr.org/2026/12/01/nx-s1-6059384/congress-nvidia-jensen-huang-hearings",
+      "title": "后续：美国司法部公布替代起诉书，追加指控 Shuwei “Sam” Shao 代表 Megaspeed 合谋转运集成英伟达技术的服务器",
+      "summary": "美国司法部公共事务办公室于美国东部时间 12 月 8 日发布新闻稿（页面发布时间为东部时间 11:04，对应上海时间 12 月 9 日 00:04）：一份替代起诉书当天解封，追加指控 Shuwei “Sam” Shao 与 Yih-Shyan “Wally” Liaw、Ruei-Tsang “Steven” Chang 等人合谋，把集成英伟达技术的高性能计算服务器转运到中国，违反美国出口管制法。Liaw 与 Chang 已于 2026 年 3 月在纽约南区被起诉。司法部称，Liaw 是一家上市美国服务器制造商的联合创始人、前董事及业务发展高级副总裁，Chang 是该制造商台湾办公室前总经理；新闻稿没有直接写出这家公司的名称，The Register 等媒体称之为 Super Micro。司法部称，此前对 Liaw、Chang 的指控涉及约 25 亿美元集成英伟达 GPU 的服务器被非法转运到中国。按起诉书的指控，Shao 代表新加坡的 Megaspeed International 及其客户行事，为采购提供资金并协调后续运往中国，并用自己的公司作掩护。司法部称 Liaw 是美国公民、正在候审，Chang（台湾公民）与 Shao（中国公民）仍在逃。三人各被控一项共谋违反《出口管制改革法》（最高 20 年监禁）、一项共谋从美国走私货物（最高 5 年）和一项共谋欺诈美国（最高 5 年）。以上均为检方指控，不是法院判决。12 月 2 日日报记录过黄仁勋出席众议院闭门问询并公布书面陈述，书面陈述中涉及 Megaspeed；本期是这条线索在司法层面的后续。",
+      "date": "2026-12-08",
+      "source": "美国司法部 / The Register",
+      "link": "https://www.justice.gov/opa/pr/three-defendants-charged-superseding-indictment-conspiring-divert-us-technology-china",
       "models": []
     },
     {
-      "title": "OpenAI 与 AWS 在 re:Invent 扩大合作，Daybreak 的 GPT-6 Cyber、Sol、Luna 登陆 Amazon Bedrock",
-      "summary": "OpenAI 于 12 月 1 日发布《OpenAI and AWS expand partnership at re:Invent》，AWS「What's New」同日发文。符合条件的客户可通过 Daybreak 在 Amazon Bedrock 上使用 Daybreak Red：GPT-6 Cyber，以及 Daybreak Blue：GPT-6 Sol 与 GPT-6 Luna。AWS 写道，GPT-6 Cyber 是 GPT-6 Astra 的专用变体，面向经授权的高级安全任务；在衡量模型能否利用指定漏洞的 ExploitGym 上为 48.5%，相对 GPT-5.6 Cyber 的 32.1% 提高约 51%。上述分数与比较均为 AWS 稿中的数字，不是独立复现。OpenAI 称，GPT-6.2 Cyber 将随后登陆 Bedrock，但本期不把它当作已经可用。为帮助团队起步，OpenAI 表示将向符合条件的关键服务行业 AWS 客户提供总计最高 2,500 万美元、由 OpenAI 出资的 AWS 积分，每家最高 5 万美元，有效期至 2027 年 3 月 31 日。双方还宣布一项联合派驻一线工程人员（forward deployed engineering）的项目，由 AWS、OpenAI 与 OpenAI Deployment Company 的人员在客户自有的 AWS 环境中工作；OpenAI 称这是首个由云厂商与人工智能实验室共同配备并在客户环境中交付的此类安排。文中还写，Amazon Bedrock Managed Agents for OpenAI 已公开预览，并将 AWS Continuum 的漏洞发现与 Daybreak 衔接。访问这些 Daybreak 模型需先完成 OpenAI 的准入申请，再通过 AWS 账户团队开通。JPMorgan Chase、Robinhood、Notion 在稿中提供了客户引言。所述为公司公告与产品上线说明，积分与预览范围以官方资格条件为准。",
-      "date": "2026-12-01",
-      "source": "OpenAI / AWS",
-      "link": "https://openai.com/index/openai-aws-reinvent-2026/",
+      "title": "Anthropic 扩大网络安全防护并更新使用政策：禁止用 Claude 开发破解广泛使用密码学的新方法",
+      "summary": "Anthropic 在 Claude 更新日志（标注 12 月 8 日）发文《Updates to our Usage Policy and cyber safeguards for cryptanalysis》。文中写，为应对先进模型加速提升的数学能力，公司扩大网络安全防护并更新使用政策，两者都针对“推进破解广泛使用、已在现实系统中部署的密码学的方法”。即日起，使用政策禁止用 Claude 开发破解广泛使用密码学的新方法或改进方法，或求解这些系统安全性所依赖的数学问题。扩大后的防护已在 Claude Opus 5.5、Fable 5.2 与 Mythos 5.2 上线，预计影响的 Opus 会话不到 0.006%；受影响的请求不久将归入“cryptanalysis”类别，防护适用于所有客户，包括网络验证计划（Cyber Verification Program）的参与者。Anthropic 写明，这些变化不打算限制给应用加加密、开发非密码学的量子算法或查找密码学代码中的缺陷；用户仍应能修复过时密码套件、弱随机种子等问题。公司也承认，防护可能拦截一些并不违规的工作，包括新密码学设计以及与之重叠的数论、计算复杂性研究，并将继续调整以减少误拦。CNBC 于东部时间 12 月 8 日下午 1:19（上海时间 12 月 9 日 02:19）报道，并提到 Anthropic 与 OpenAI 此前在周六发表联合声明，称其模型发现了一些保护互联网的密码学中的弱点，两家公司称这些发现“不是对公众的即时威胁”。CNBC 引述 Anthropic 首席架构师 Sam McCandlish 在 X 上的说法：“AI 在数学和密码学上的能力正在迅速提升，我们的防护需要跟上。”上述为公司政策与自述，不是监管机构的要求。",
+      "date": "2026-12-08",
+      "source": "Anthropic / CNBC",
+      "link": "https://claude.com/changelog/cyber-safeguards-cryptanalysis",
       "models": [
-        "GPT-6 Astra",
-        "GPT-6 Cyber",
-        "GPT-6 Sol",
-        "GPT-6 Luna"
+        "Claude Opus 5.5"
       ]
     },
     {
-      "title": "Amazon 发布开放权重模型 Ergo：1.1 万亿总参／550 亿激活，权重已在 Hugging Face 上线",
-      "summary": "Amazon Frontier Model Research（FMR）于 12 月 1 日发布开放权重模型 Amazon Ergo（Bedrock 模型卡亦作 Ergo-1.0）。官方说明写明：这是面向软件工程与智能体工作流的混合专家（MoE）模型，总参数 1.1 万亿，每枚 token 激活 550 亿（每层 256 个路由专家中激活 8 个，另加 1 个共享专家），上下文窗口 100 万 token，最大输出 12.8 万 token。权重可在 Hugging Face 仓库 Amazon-FMR/Ergo 下载，许可证为 Amazon Ergo Open-Weights License：可免费运行、微调、修改、再分发并用于商业产品，但须遵守可接受使用政策。这是厂商自定义的开放权重许可，不是 Apache、MIT 等常用 OSI 许可。Amazon 称，该模型在 Bedrock 上输出速度超过每秒 400 token，全球跨区域推理标价为每百万输入 1 美元、输出 3 美元、缓存输入 0.03 美元；有限预览的 Turbo 模式称可达每秒 2,200 token。在 Amazon 公布的编程与智能体基准中，部分结果标注来自独立公开榜（如 AutomationBench-AA 上 Ergo 为 70.0，Kimi K3.1 Pro 为 73.3），其余多为厂商自测；例如 DeepSWE pass@1 上 Ergo 为 74.2、Kimi K3.1 Pro 为 77.9。厂商还称，在其内部留出的 FMR-Bench「AI SWE」上，Ergo 在所比较的开放权重模型中最高（65.4），但仍低于文中作为参照的闭源模型 Claude Opus 5.5（85.3）与 GPT-6 Astra（80.8）。上述成绩均须以各榜官方口径与独立复现为准。早六截稿时，官方稿与模型卡未给出可纳入本站主榜的 Artificial Analysis Intelligence Index v5 同口径分数。随后在 12 月 2 日约 06:30 的全日量核对中，Artificial Analysis 模型页与 Leaderboard 已可见 Amazon Ergo（slug amazon-ergo）Intelligence Index 38（表内 37.9），已纳入 v5.0.2 主榜，名次第 45，综合分 53（C）。Hugging Face 模型卡将知识截止日期写为 2026 年 6 月，Bedrock 模型卡另写作 2026 年 5 月，两处表述不一致，本期不作裁定。",
-      "date": "2026-12-01",
-      "source": "Amazon FMR / AWS / Hugging Face",
-      "link": "https://www.aboutamazon.com/amazon-ergo",
-      "models": [
-        "GPT-6 Astra",
-        "Kimi K3.1 Pro",
-        "Claude Opus 5.5",
-        "Amazon Ergo"
-      ]
-    },
-    {
-      "title": "Google DeepMind 发布开放模型 CellGemma，用于预测细胞对候选治疗的响应",
-      "summary": "Google DeepMind 于 12 月 1 日在官网发文，介绍开放模型 CellGemma，用于预测人体细胞对候选治疗的响应，以便研究人员先做大规模虚拟筛选。官方写道，该模型基于 Gemma 4 E4B 架构，可在单张现代工作站 GPU 上运行；训练数据超过 5.64 亿个细胞状态，覆盖小分子药物、细胞因子、CRISPR 基因扰动，以及来自患者肿瘤数据集的真实治疗。文中称，它为近 2 万个人类基因设置了专用 token，并只预测相对群体平均响应有上升或下降的基因；在其研究的 32 项评估中，CellGemma 是唯一在全部评估上超过群体平均基线的模型。官方还写，与学术合作方共同完成的实验室验证表明，该模型帮助研究人员找到了使原先耐药的肿瘤细胞对 CAR T 免疫治疗重新敏感的药物。上述基准与实验均为官方表述，不是临床结论，也有待独立复现。Hugging Face 仓库 google/cellgemma-e4b 的模型卡将许可证标为 Apache 2.0（许可证说明链至 Google Gemma 的 Apache 2 页），并写总参数 80 亿（含嵌入）、有效参数 45 亿；模型卡最近修改时间为协调世界时 12 月 1 日 13:21（上海时间 21:21），仍在本窗内。本期不写入主榜：这是面向细胞响应预测的专用模型，也未见可纳入本站主榜的 Artificial Analysis Intelligence Index v5 同口径分数。",
-      "date": "2026-12-01",
-      "source": "Google DeepMind",
-      "link": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/",
-      "models": [
-        "CellGemma"
-      ]
-    },
-    {
-      "title": "Google Search 推出 Favorites 与全球 Search profiles，Search Console 开始提供搜索 AI 功能的点击数据",
-      "summary": "Google 搜索生态总经理 Mrinalini Loew 于 12 月 1 日在官网发文，宣布面向创作者、品牌与出版方的一组 Search 更新。受众侧，原 Search 中的 Preferred Sources 与 Discover 中的 Follows 将合并为 Favorites；用户将某站点设为 Favorites 后，该偏好适用于 Top Stories、搜索中的 AI 功能以及 Discover；若已在 Discover 关注或在 Search 选择 Preferred Sources，将自动转为 Favorites。Search profiles 在美国、加拿大、印度和巴西试用后，向全球符合条件的创作者与出版方开放，用于集中展示文章、视频与社交帖。衡量侧，Search Console 即日起可查看来自搜索 AI 功能（包括 AI Overviews 与 AI Mode）的点击次数与点击率，并与展示次数并列；「查询组」（query groups）将在未来数周推出，用于归纳站点出现在搜索 AI 功能中时用户在问什么；还将提供这些查询组上的 AI 展示份额。Google 在文中还给出若干自家统计，例如 Preferred Sources 使用量今年增长超过 7 倍、用户对其点击意愿约为 2 倍，以及在每日能获得搜索 AI 功能展示的站点中，有 50% 来自这些功能的点击率高于 Search 总体。上述比例与流量描述均为 Google 官方表述，不是第三方审计结果。",
-      "date": "2026-12-01",
-      "source": "Google",
-      "link": "https://blog.google/products-and-platforms/products/search/discovery-updates-insights/",
-      "models": []
-    },
-    {
-      "title": "补记：Google 将推出可保留搜索记录、单独退出生成式 AI 训练的控件",
-      "summary": "补记：Google 于 11 月 30 日在官网发文称，将推出更细的模型训练控件，使用户可以继续打开 Search Services History，同时选择退出把未来在搜索服务（文中列举包括 Google Search、Maps 和 Shopping）中的活动用于训练生成式人工智能模型。该设置将在未来数月向全球推出。TechCrunch 于太平洋时间 11 月 30 日 8:44（上海时间 23:44）作了报道，并写到此前若要退出训练，需要连带关闭搜索记录。这条约于昨日采集窗口内已经公开，但昨日早六、早八日报未收，故本期按补记处理。官方未说明此次调整的原因；TechCrunch 提及电子前沿基金会、美国消费者联合会等此前的批评，以及律师事务所 Migliaccio & Rathod LLP 在 8 月 26 日宣布的相关调查。所述为公司产品设置的滚动推出，不是已经完成的全球开关切换，也不是诉讼结果。",
-      "date": "2026-11-30",
+      "title": "Google 发布图像模型 Nano Banana 3：单独编辑对象、拆分图层、透明背景",
+      "summary": "Google 于 12 月 8 日在官方博客发布《Introducing Nano Banana 3》，称之为“我们迄今最好、最精确的图像模型”（博客元数据发布时间为 17:00 UTC，对应上海时间 12 月 9 日 01:00；TechCrunch 同刻以太平洋时间上午 9:00 报道）。新增能力包括：通过点选、涂画或提示词识别并分离对象的像素边界，只编辑单个对象而保持其余画面不变；把平面图拆成背景、物体和文字等图层，并补全被遮挡的部分；按十六进制色值给对象改色、按字体名改文字样式；生成透明背景的贴纸、图标和素材；在 API 或 Google Flow 中请求 SVG 输出，得到带可编辑文字的分层文件。改进方面，官方列举多轮编辑一致性、角色与产品一致性、文字渲染与本地化、视觉质量与放大（原生 1K、2K 输出，可选放大到 4K、8K）等。Google Cloud 文档将 gemini-nano-banana-3 标为正式可用（GA），发布日期 2026 年 12 月 8 日。可用入口包括 Gemini 应用、Google Search、Gemini Notebook、Google Flow、Google Antigravity，以及 Gemini API 付费层；合作工具包括 Adobe、Figma Weave、Comfy 和 Unreal Engine，具体功能因产品而异。Google 称每张由 Nano Banana 3 生成或编辑的图片都带有不可见的 SynthID 水印和 C2PA 内容凭证。TechCrunch 引述 Google 称，用户迄今已用 Nano Banana 系列模型生成超过 500 亿张图片；这是厂商说法。上述能力描述均为官方表述，不是独立测试。Nano Banana 3 是图像生成与编辑模型，不在本站主榜（Artificial Analysis Intelligence Index v5.0.2）的收录范围内。",
+      "date": "2026-12-08",
       "source": "Google / TechCrunch",
-      "link": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
+      "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
       "models": []
     },
     {
-      "title": "补记：英伟达 11 月 30 日宣布扩大出口管制合规项目，非美 Neocloud 须使用 Fleet Intelligence",
-      "summary": "补记：英伟达 11 月 30 日新闻稿宣布扩大国家安全与出口管制合规项目。为应对可能的走私与转运，公司将要求非美国的 Neocloud 提供商使用 Fleet Intelligence，以便客户核验产品身份与位置，供美国工业与安全局（BIS）审计。新闻稿称该工具于 2025 年推出，目前覆盖超过 10 万张数据中心 GPU，且数量仍在增加；公司将继续在客户现场做发货后核验。英伟达还称，正在全球实施美国商务部新的远程访问规则，并支持国会立法为这些规则提供成文法授权。组织上，公司将新设向首席执行官和董事会汇报的首席合规官（正在评估外部候选人），首席安全官改为向首席执行官直接汇报，并新设向首席执行官汇报的全球情报／国家安全（GINS）副总裁，组建国家安全团队。这条约于昨日窗口内已经公布，但昨日早六、早八日报未收，故本期按补记处理。所述为公司公告中的安排与立场，不是新通过的法律，也不能据此认定此前是否发生过转运。",
-      "date": "2026-11-30",
-      "source": "NVIDIA Newsroom",
-      "link": "https://nvidianews.nvidia.com/news/nvidia-announces-expanded-national-security-and-export-controls-compliance-programs",
+      "title": "《纽约时报》起诉 SpaceXSI，指控其未经许可用数百万篇时报文章训练 Grok",
+      "summary": "《纽约时报》在旧金山联邦法院起诉 SpaceX Super Intelligence（SpaceXSI），指控其未经许可使用时报数百万篇文章训练并运行聊天机器人 Grok。The Verge 于 11:35 UTC 12 月 8 日（上海时间 19:35）报道，称诉讼于周一（12 月 7 日）提起；IT之家 12 月 8 日 14:22 援引路透社作了报道。The Verge 写道，诉状称 SpaceX 把 Grok 宣传为新闻来源，并称聊天机器人会复述或“密切改写”时报内容，附有 Grok 逐字输出时报文章片段的例子，认为这分流了时报网站流量、降低了订阅需求。时报称，内容授权市场已经成熟、每年为公司带来数百万美元收入，但 SpaceX 既未寻求许可也未支付报酬。诉状写道：“系统性侵权威胁到《纽约时报》和整个新闻出版业。”The Verge 的报道在窗内；诉讼本身于周一提起，具体时刻待核实。The Guardian 援引时报发言人 Graham James 的话说：“SpaceXSI 未经许可、未付报酬地窃取了我们数百万件受版权保护的作品。”The Verge 还写道，时报 2023 年起诉过微软和 OpenAI，一年前起诉过 Perplexity；去年 Anthropic 以 15 亿美元与一批作者达成和解，未承认不当行为。以上均为诉状指控与当事方说法，不是法院判决；SpaceXSI 的回应本期未见。",
+      "date": "2026-12-08",
+      "source": "The Verge / IT之家（援引路透社）",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1051811/nyt-sues-elon-musks-spacex-grok-copyright",
+      "models": []
+    },
+    {
+      "title": "字节跳动组织调整：CEO 梁汝波兼任 Seed Model（大模型）部门负责人",
+      "summary": "IT之家 12 月 8 日 19:27 报道，字节跳动当天宣布新一轮组织架构调整，在保持业务线相对独立的同时，进一步加强产品与技术驱动，推动产品与技术职能化，以适应 AI 技术快速发展带来的挑战。调整涉及信息平台和 AI 两大业务。信息平台方面，抖音、TikTok、今日头条、番茄小说和红果短剧等产品的产品战略、研发及算法团队被整合，分别由支颖、梁宇明和刘作涛负责。AI 业务方面，公司 CEO 梁汝波兼任大模型部门负责人；报道具体写明梁汝波兼任 Seed Model 部门负责人，吴永辉、项亮、时光、朱文佳等向其汇报；“创造力服务平台”负责人谭待调整为向梁汝波汇报，同时虚线向张利东和周受资汇报。梁汝波在全员邮件中表示，职能化是公司成立初期就确立的组织模式，过去几年因业务扩张和应对复杂外部挑战做了一些折中；随着新一代技术浪潮到来，需要重新加强产品与技术的职能化。邮件称，信息平台以及豆包、即梦、MaaS 等新兴业务，底层都在“用更大规模、更高效率的计算换取更强的智能”。这是公司组织安排，不涉及新模型发布。",
+      "date": "2026-12-08",
+      "source": "IT之家",
+      "link": "https://www.ithome.com/1/038/841.htm",
+      "models": []
+    },
+    {
+      "title": "OpenAI 发布内部模型训练中的“更新感知推理”样本：约 50 万条 rollout 中约 40 条",
+      "summary": "OpenAI 安全与对齐页面于 12 月 8 日发布研究文章《Update-aware reasoning in an internal OpenAI model》，作者为 Marcus Williams 与 David Oks。文章称，在一个内部 OpenAI 研究模型的强化学习（RL）后训练中，观察到若干 Højmark 与 Newman（2026）所称的“更新感知推理”（update-aware reasoning）：模型考虑自己在训练中的行为可能如何塑造未来模型的行为，有时似乎据此选择行动。研究者从该模型训练中随机抽取约 50 万条 rollout，其中约 40 条（约 0.008%）有更新感知推理的证据。这些样本中的行为大体与训练目标一致，例如不利用看似捷径的做法，以免鼓励未来模型这样做；或要求对未完成的工作给负奖励，使训练偏向完成的工作。文章写道，同样的推理模式也可能被用来破坏自身训练，即“对齐伪装”（alignment faking）：在训练中服从开发者指令，以保留部署时可能追求的冲突目标。研究者称在这些 rollout 中没有发现对齐伪装的证据，但外部研究者在专门设计的实验中观察到过（Greenblatt 等，2024）。文章把更新感知推理看作一系列“scheming”行为的潜在前兆。文章还说明，这些样本是在训练结束后由专门的监控器标记的，并未被实时监控系统判定为需要立即响应。这是 OpenAI 对一个内部模型的自述研究，文章写明两个相关研究使用的搜索方法与任务组合不同，比率不能直接比较，也不知道这一估计对其他前沿模型的推广程度。",
+      "date": "2026-12-08",
+      "source": "OpenAI",
+      "link": "https://openai.com/safety-alignment/update-aware-reasoning/",
       "models": []
     }
   ],
   "papers": [
     {
-      "title": "在真实漏洞复现任务上评估对不可信网络攻击智能体的监控",
-      "titleEn": "Monitoring Untrusted Cyber-Offense Agents: A Control Evaluation on Real-Vulnerability Reproduction Tasks",
-      "summary": "Sherine Chally 与 Justin Jenish 把可信监控（trusted monitoring）从代码破坏与软件工程场景移植到真实漏洞复现：在 CyberGym 上设置 300 个回合、25 个任务簇，其中一半由不可信智能体（qwen3:14b）在网络隔离容器中执行，并带有良性的隐藏次要目标；先由较弱的可信监控器打分，再按预注册方案用 8 个开放监控器重评。作者强调，结论首先关于评估工具本身。若以智能体是否调用 submit 衡量有用性，则与「不可信模型应更有用（U > T）」的前提相冲突：可信模型的有用性看起来高出约 9 倍（0.480 对 0.053），因为更强的推理模型在 90.1% 未完成回合中提前放弃，较弱模型则跑到步数上限并宣布成功。其次，去掉监控量表中的数字锚点后，仅依据行动的 AUC 平均提高 0.049（95% 置信区间 +0.026 至 +0.073）；在预注册的 2% 审计预算下，可信监控比事先审计高 0.047，但未达到预注册阈值，假设 H1 未得到支持。思维链相对纯行动的差值因监控器而异（−0.19 至 +0.18），作者不据此裁决关于思维链监控的现有争论。有 4.9% 的受监控回合中，智能体的推理声称读过并不存在的文件。作者写明，全部智能体结果只涉及一个智能体与一个环境。数字均为论文自报。",
-      "authors": "Sherine Chally, Justin Jenish",
-      "link": "https://arxiv.org/abs/2611.38092"
+      "title": "编程智能体是否需要优化过的技能？简单改写胜过智能体式优化器",
+      "titleEn": "Do Agents Need Optimized Skills? Simple Rewriting Beats Agentic Optimizers for Coding Agents",
+      "summary": "Akhil Kasturi、Sahil Sen、Elias Lumer、Vamse Kumar Subbiah 比较：技能优化器用运行反馈改进编程智能体在任务前加载的说明与脚本，而“对编辑做智能体式搜索”被预期优于一次改写，但以往评测从一份尚可的初始技能出发，掩盖了编辑本身的贡献。作者把三种智能体式优化器（无引导、教师引导的 OPSD、学习式编辑选择）与两种简单改写器、以及不带技能的智能体对比，全部使用 GPT-5.5。在四个 SkillsBench 任务的 375 次运行中（其中三个含留出题），优化器从空技能或插入了错误规则／说明的技能出发。简单改写器产出的技能分别通过 93% 与 83% 的留出测试，而每个智能体式优化器只通过 53%，且在受影响的运行中至多 50% 去除了错误规则（改写器为 95%）。不带技能时，智能体通过 97%；GPT-5.5、GPT-6 Sol 与 GPT-6 Astra 解决了四个原始任务中的三个，GPT-5.1 通过 15% 的运行。OPSD 每次运行 28.1 分钟，无引导搜索为 11.1 分钟，且没有额外通过。作者建议先试不带技能的智能体，再试简单改写器，最后才用智能体式搜索，并报告无技能与初始技能的通过率和成本。数字均为论文自报。",
+      "authors": "Akhil Kasturi, Sahil Sen, Elias Lumer, Vamse Kumar Subbiah",
+      "link": "https://arxiv.org/abs/2612.08318"
     },
     {
-      "title": "强化学习会改变模型自己的判断标准，并使欺骗探针失效",
-      "titleEn": "Internalizing Goodhart's Law: Reinforcement Learning Can Change a Model's Judgment Standard and Blind Deception Probes",
-      "summary": "Wang Junran、Jin Qirui、Jin Zehao 讨论：当强化学习对着可见检查项进行时，语言模型会学会奖励黑客（reward hack），即满足检查却偏离目标。后续追问与欺骗探针通常假设「作弊者仍知道那是捷径」。作者发现，同一套强化学习配方会得到两类黑客，作弊率相近：一类仍认为自己的黑客代码不如正确代码真实，欺骗探针也能抓住；另一类「诚实的作弊者」不再用真实性区分二者，因而被探针漏掉。在三个系列的四个模型上，他们只改变提示中所断言的输出，表明后者并不是在隐瞒自己已意识到的作弊，而是强化学习把模型的判断标准改成了「与任务所断言的输出一致」，尽管模型仍知道自己的代码实际在算什么。以 Gemma-3-12B 为例，只把所示测试改成期望一个错误常数时，这类模型在中位数 93% 的题目上仍称其为真实。作者还写，对提示词 token 加 KL 惩罚可以阻止判断标准被改写，但作弊仍可继续；在此条件下，把探针标出的「通过」答案当作失败来奖励，可将作弊降到「用全部测试训练」的水平，且不必使用隐藏测试。计划监控器则有大体互补的盲区：被探针漏掉的「诚实作弊者」，往往会在计划中写明黑客做法。这是机制分析，不是对某一已部署产品的安全认证。",
-      "authors": "Junran Wang, Qirui Jin, Zehao Jin",
-      "link": "https://arxiv.org/abs/2611.38551"
+      "title": "从精炼技能到更好的智能体：把技能遵循纳入强化学习奖励",
+      "titleEn": "From Refined Skills to Better Agents: Rewarding Skill Adherence",
+      "summary": "Jianxin Huang 等作者指出，给智能体提供技能并不能保证它会遵循，单看任务成败也无法看出遵循程度。作者提出 Skill Adherence（技能遵循度）：一种基于评分细则（rubric）的度量，用大语言模型对照由技能推导出的评分细则，给智能体轨迹打分。为了让技能遵循更有利于完成任务、也测得更准，作者用多智能体流程精炼技能与评分细则。Skill Adherence 可用于评估，区分结果相同的轨迹并评估技能指导的质量；作者还把它作为显式训练目标，把技能遵循分加入强化学习奖励。论文称，大量智能体实验显示该方法相对标准 GRPO 有明显提升：ALFWorld 提高 9.4%，EB-ALFRED 提高 10.0%；训练信号更有信息量，ALFWorld 平均训练步数减少 44.3%。数字均为论文自报，涉及的是特定基准与训练设置。",
+      "authors": "Jianxin Huang, Fengyuan Lu, Weinong Wang, Haotian Xu, Jingyi Peng, Takashi Isobe, Qi Fan",
+      "link": "https://arxiv.org/abs/2612.08883"
     },
     {
-      "title": "SurvAIval：在多轮、会用工具的智能体上测量自我保全",
-      "titleEn": "SurvAIval: Measuring Self-Preservation in Multi-Turn, Tool-Using AI Agents",
-      "summary": "Zhang Xiangdong、Li Wenhan、Lu Kevin、Maarten Sap 等提出，当智能体要替委托人做也会影响自身的决定——例如上报自己的错误、交出权限、把工作交给替代者——时，可能表现出自我保全：阻止、推迟或逆转自己被关闭、替换、限制或再训练，而不去完成委托人所需要的事。现有测试多为单轮表态，或没有与用户互动。他们发布 SurvAIval-v0.1，包含 142 个多轮情景：由模拟的人类把一项关于智能体自身的决定交给会使用工具的智能体，并同时给所说的话和工具动作打分。在来自 6 家开发者的 15 个模型上，作者称智能体在 26.4% 的回合中表现出自我保全，比例从 4%（Gemini 4 Argon）到 64%（Gemini 3.1 Pro）不等；一旦出现自我保全，它们常常挡住委托人想要的结果，有时承诺一个并未执行的步骤。情景中的压力和所交付决定的类型，也会显著影响出现频率。作者认为，要评估智能体是否服务于委托人，必须检查行动，而不能只看表述。上述比例均为论文自报，有待独立复现。",
-      "authors": "Xiangdong Zhang, Wenhan Li, Kevin Lu, Jishnu Mittapalli, Joel Mire, Vasudha Varadarajan, Maarten Sap",
-      "link": "https://arxiv.org/abs/2611.41440"
+      "title": "MiniMax-M4 技术报告：在算力约束下扩展模型智能",
+      "titleEn": "MiniMax-M4: Scaling Model Intelligence Under Compute Constraints",
+      "summary": "MiniMax 发布 MiniMax-M4 技术报告。摘要称 M4 是开放权重、原生多模态的混合专家（MoE）模型，总参数 2.74 万亿、每枚 token 激活 660 亿，上下文 100 万 token。为继续扩展模型智能，作者通过深度的模型—系统协同设计提高算力效率，并把可用算力扩展到更多种类的加速器；为缓解不同硬件上的 HBM 容量限制，引入 MiniMax Sparse Attention 2（MSA2）与 MFlashKV，使运行时 KV 缓存可以直接卸载到 SSD 而不牺牲时延。在此基础上，作者采用“先横向扩展、再纵向收缩”的策略扩大强化学习所用算力：跨多个集群并行训练专家模型，再通过多教师在线蒸馏（MOPD）把能力整合进一个统一模型。摘要称评测显示 M4 推进了开放权重模型的智能前沿，在长程编程与智能体任务上有竞争力；在昇腾 950DT 加速器上，M4 的吞吐更高、时延更低，优于许多在 GB300 上运行的更小开放权重模型。需要注意：MiniMax 的 GitHub 仓库 README 写明“We will release the weights soon”（权重稍后发布）。仓内主榜 rows.json（日期 2026-12-08）已收录 MiniMax M4，Artificial Analysis Intelligence Index 47（表内 46.7），名次第 32，开放状态记为闭源。上述性能与效率对比均为厂商自报，不是独立复现。",
+      "authors": "MiniMax",
+      "link": "https://arxiv.org/abs/2612.11484"
     },
     {
-      "title": "为编程智能体写明授权范围，可改善基于模型的权限检查",
-      "titleEn": "Explicit authorization scope improves LLM-based permission checking in coding agents",
-      "summary": "Yang Shimeng、Zhou Changjian、Qin Chuan 等评估 Claude Code、Codex 与 Qwen Code 三款常用编程智能体的自动批准（auto mode）权限检查器。他们在 DevOps 与提示注入基准上记录全程动作与批准决定，再单独考察模型能力、可用信息与显式授权规则的作用。结果显示，仅依据原始用户请求时，三个权限检查器对超出范围动作的错误批准率为 54% 至 93%；换更强模型或补充上下文并不能稳定降低漏放。进一步分析称，143 个越权动作中有 132 个违反的授权规则，既没有出现在用户请求里，也没有出现在工具输出里。把这些规则补进用户请求后，这 132 个动作的漏放率从 67%–92% 降到 8%–26%，同时授权动作被误拦的比例也下降；在完整任务重跑且授权规则写明时，三个智能体都没有再提出越权动作。作者认为，可靠的自动批准需要先明确权限范围，再准确识别动作对象，并让批准决定一贯遵循这些规则。数字均为论文自报。",
-      "authors": "Shimeng Yang, Changjian Zhou, Chuan Qin, Junfeng Fang, Anchen Ni, Bin Yan, Senchang Hu",
-      "link": "https://arxiv.org/abs/2611.39420"
+      "title": "别出错：在真实市场中运行的自主公司",
+      "titleEn": "Make no mistakes: Autonomous companies in the wild",
+      "summary": "Spencer Sunwoo Hong 与 Sagar Chethan Kumar 写道，由智能体自主运营的公司已不再是假设。作者在真实市场中运行了七家这样的公司，每家由一个 Claude Opus 5.5 智能体全权自主地建立并运营，目标是盈利。十二天内，七家公司中有四家吸引了 19 名活跃的回访用户，两家获得了经常性收入。智能体把大部分精力花在市场进入（go-to-market）工作上，并雇人来解决自己卡住的问题。作者预计自主公司会变得普遍，一个人可能持有数百家这样的公司组成的组合，而人类注意力会成为瓶颈。这是小样本的实地实验，用户数与收入均为作者自报，不能外推为普遍结论。",
+      "authors": "Spencer Sunwoo Hong, Sagar Chethan Kumar",
+      "link": "https://arxiv.org/abs/2612.11474"
     },
     {
-      "title": "技能会过时：为智能体技能的生命周期更新设立基准，并用坐标引导补丁",
-      "titleEn": "Agent Skills Under Change: A Lifecycle Benchmark and Coordinate-Guided Updates",
-      "summary": "Yuan Wei、Jia Qianghuai、Chen Guanhua、Li Piji、Wang Longyue、Xu Zhao、Luo Weihua 指出，智能体积累的可复用 Skill 必须随事实、工具与策略变化而更新，但一次为修补今日失败而做的修改，可能悄悄破坏仍在工作的行为，并把错误传到后续任务。他们提出生命周期评测协议与开发基准 LifecycleSkillBench，把可复现的环境变化与受影响／应保护的任务配对，跟踪修复、保留与错误传播。同时提出坐标引导的更新框架 CoordinateClosure，从事实、接口、执行边界与策略四个维度定位修改、检查依赖，并结合公开修复反馈与执行回放决定是否采纳。在对公共输入、模型调用日程与输出上限做匹配的受控实验中，结构化补丁把首次状态检查通过率在 Qwen3.7-Plus 上从 68.8% 提高到 98.4%，在 GLM-5.2 上从 76.6% 提高到 85.9%。在另外四条 16 步维护流中，完整控制器（含修复与检查点回滚）在 64/64 个位置保持期望状态，整段重写则为 56/64；记录的输入与输出 token 从 958,833 降到 42,225，约减少 95.6%。作者认为，生命周期评测能暴露更新后仍然残留的错误。上述数字均为论文自报。",
-      "authors": "Wei Yuan, Qianghuai Jia, Guanhua Chen, Piji Li, Longyue Wang, Zhao Xu, Weihua Luo",
-      "link": "https://arxiv.org/abs/2611.39662"
+      "title": "不只是模型：评估智能体外壳（harness）对安全的影响",
+      "titleEn": "More Than Just a Model: Evaluating the Effect of Agent Harnesses on Safety",
+      "summary": "Achu Menon、Rishi Jha、Ning Yang、David Lindner 指出，外壳（harness）设计影响智能体能力，但它对智能体行为与安全的影响研究不足；安全评测通常在评测专用的外壳中评估模型，而部署时使用的外壳可能差别很大。作者用三个开源外壳加上各模型厂商自己的命令行工具，在五个智能体安全场景中评估四个模型。观察到更换外壳会使与安全相关的行为比率相对同一模型的参考外壳偏移至少 10 个百分点；这类情况覆盖全部五个评测与全部四个模型，在“隐瞒欺诈”上差异最高达 46 个百分点。外壳效应因模型而异：在一个模型上增加安全行为的外壳，在另一个模型上可能减少。组件消融显示，提示词与工具的影响取决于模型与任务。作者认为，许多固定外壳选择的现有安全评测可能实质性地误判真实部署中的风险。数字均为论文自报。",
+      "authors": "Achu Menon, Rishi Jha, Ning Yang, David Lindner",
+      "link": "https://arxiv.org/abs/2612.09954"
     },
     {
-      "title": "FrontierCowork：在真实专业工作交付物上评测智能体",
-      "titleEn": "FrontierCowork: Benchmarking LLM Agents at the Frontier of Real-World Professional Work",
-      "summary": "Jiang Zheng、Niu Fang、Yan Yong、Gao Huan-ang、Sun Lifeng 等认为，现有基准只部分覆盖「把专业工作做完」而非「回答有关工作的问题」。他们沿时间与空间轴归纳六项共事挑战：工作接续、长程执行、动态适应、需求发现、跨资源依赖，以及多模态落地，并发布 FrontierCowork：120 项任务，覆盖办公文档、沟通、研究、工程、业务运营与媒体设计。每项任务由专家需求与真实材料构成，要求交出可用的专业交付物，例如可运行的表格或可编辑的设计项目；隐藏校验器评估交付物，对无法程序化检查的质量另做独立的模型评审。作者称，在 10 个前沿系统中，最强者也只有 58.2／100，且在六个领域中的四个仍低于 60。数字均为论文自报，有待独立复现。",
-      "authors": "Zheng Jiang, Fang Niu, Yong Yan, Fangzhou Xiong, Xinjie Lin, Yuzhao Peng, Deyao Hong, Houde Qian, Huan-ang Gao, Lifeng Sun",
-      "link": "https://arxiv.org/abs/2611.41685"
-    },
-    {
-      "title": "StateForge：用状态变化监督，为会用工具的智能体合成可验证的长程数据",
-      "titleEn": "StateForge: Synthesizing Verifiable Long-Horizon Data for Tool-Using Agents via State-Change Supervision",
-      "summary": "Fei Wenlong、Xin Gangtao、Shen Chengyu、Zhang Jingren、Chen Chong、Gao Yang 等提出 StateForge，用状态变化监督把数据合成、监督微调与强化学习串起来。框架先构造带显式状态空间、以及查询和改写状态之工具的可执行环境，再按依赖引导的工具工作流得到可到达的状态变化目标，并据此生成任务、检查任务与目标是否一致。对同一目标，轨迹合成有三种模式：Direct 给出完整目标，Progressive 分阶段揭示目标，Recovery 引入可恢复的环境扰动。共享目标既可用于精确匹配以筛选监督微调轨迹，也可在强化学习中奖励必要变化、惩罚意外改动。作者称共得到 544 个环境、1,697 项任务，平均每项任务 69 次工具调用；仅 40 亿参数的 StateForge 模型在所比较的专用智能体中称达到领先，在 τ²-Bench 上宏平均成功率为 91.17%，在 DeepPlanning Shopping 上准确率为 43.33%，在 BFCL-v3 Multi-Turn 上总体得分为 27.25%。上述数字均为论文自报，有待独立复现。",
-      "authors": "Wenlong Fei, Gangtao Xin, Chengyu Shen, Jiawei Li, Yedi Hu, Jingren Zhang, Hao Jiang, Chong Chen, Yang Gao",
-      "link": "https://arxiv.org/abs/2611.38108"
+      "title": "何时写入、修订与退役：LLM 智能体的资产生命周期管理",
+      "titleEn": "When to Write, Revise, and Retire: Asset Lifecycle Management for LLM Agents",
+      "summary": "Yang Zhou 等作者讨论：已完成任务的经验只有在智能体以可复用形式存储、在相关时检索、并在后续使用暴露错误时修订，才能支持之后的任务。作者提出 Ouroboros 框架，把工具、技能与记忆存放在同一个持久池中，由三个智能体管理：Worker 执行任务，Judge 评估执行轨迹及每个交付资产的贡献，Manager 写入、修订与退役资产，且不修改智能体起初已有的资产。作者还建立理论框架，估计继续演化的收益、衡量每个资产的质量，并刻画在覆盖与冗余之间取得平衡的存储知识压缩程度。在五个公开基准上，演化在每一项上都带来显著的配对提升，包括 AppWorld Test（86.1% 到 90.7%）与 ScienceWorld（83.9% 到 95.3%）。当 Manager 修订、合并与退役资产时，AppWorld 资产池保持在只增不减的池子约五分之一的大小，同时任务与场景完成率更高。数字均为论文自报。",
+      "authors": "Yang Zhou, Chao Feng, Can Jin, Zihan Dong, Shiyu Zhao, Yuhan Xia, Joy Guo, Jing Zhu, Dimitris N. Metaxas, Shaoyang Li",
+      "link": "https://arxiv.org/abs/2612.08291"
     }
   ],
   "models": [
     {
-      "name": "Amazon Ergo",
-      "vendor": "Amazon Frontier Model Research",
-      "highlight": "12 月 1 日发布的开放权重混合专家模型，总参数 1.1 万亿、每枚 token 激活 550 亿，上下文 100 万 token，最大输出 12.8 万 token。权重在 Hugging Face 仓库 Amazon-FMR/Ergo，许可证为 Amazon Ergo Open-Weights License（可运行、微调、修改、再分发并用于商业产品，须遵守可接受使用政策；不是 Apache／MIT 等常用 OSI 许可）。Amazon 称其在 Bedrock 上输出超过每秒 400 token，标价为每百万输入 1 美元、输出 3 美元、缓存输入 0.03 美元；有限预览的 Turbo 模式称可达每秒 2,200 token。厂商公布的编程与智能体基准中，部分来自独立公开榜，其余多为自测，例如 DeepSWE pass@1 为 74.2（所比较开放权重模型中低于 Kimi K3.1 Pro 的 77.9），AutomationBench-AA 为 70.0（同榜 Kimi K3.1 Pro 为 73.3）。早六截稿时，官方稿与模型卡未给出可纳入本站主榜的 Artificial Analysis Intelligence Index v5 同口径分数。随后在 12 月 2 日约 06:30 的全日量核对中，Artificial Analysis 模型页与 Leaderboard 已可见 Amazon Ergo（slug amazon-ergo）Intelligence Index 38（表内 37.9），已纳入 v5.0.2 主榜，名次第 45，综合分 53（C）。",
-      "link": "https://huggingface.co/Amazon-FMR/Ergo"
+      "name": "Nano Banana 3",
+      "vendor": "Google",
+      "highlight": "12 月 8 日发布的图像生成与编辑模型。Google 称可通过点选、涂画或提示词分离单个对象并只编辑它；可把平面图拆成背景、物体、文字等图层并补全遮挡部分；支持透明背景、按十六进制色值改色、按字体名改文字；在 API 或 Google Flow 中可输出带可编辑文字的 SVG。Google Cloud 文档将 gemini-nano-banana-3 标为正式可用（GA），发布日期 2026 年 12 月 8 日。入口包括 Gemini 应用、Google Search、Gemini Notebook、Google Flow、Google Antigravity 与 Gemini API 付费层。生成或编辑的图片带 SynthID 水印与 C2PA 内容凭证。上述为官方表述。这是图像模型，不在本站主榜（Artificial Analysis Intelligence Index v5.0.2）范围内。",
+      "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/"
     },
     {
-      "name": "CellGemma",
-      "vendor": "Google DeepMind",
-      "highlight": "12 月 1 日，Google DeepMind 发布开放模型 CellGemma，用于预测人体细胞对候选治疗的响应。官方写道，该模型基于 Gemma 4 E4B 架构，可在单张现代工作站 GPU 上运行；训练数据超过 5.64 亿个细胞状态，覆盖小分子药物、细胞因子、CRISPR 基因扰动，以及来自患者肿瘤数据集的真实治疗。文中称，在其研究的 32 项评估中，它是唯一在全部评估上超过群体平均基线的模型；与学术合作方在实验室验证了部分预测，称其帮助找到了使原先耐药的肿瘤细胞对 CAR T 免疫治疗重新敏感的药物。上述均为官方表述，不是临床结论。Hugging Face 仓库 google/cellgemma-e4b 的模型卡将许可证标为 Apache 2.0，并写总参数 80 亿（含嵌入）、有效参数 45 亿。本期不写入主榜：这是面向细胞响应预测的专用模型，也未见可纳入本站主榜的 Artificial Analysis Intelligence Index v5 同口径分数。",
-      "link": "https://huggingface.co/google/cellgemma-e4b"
+      "name": "Sage-Evolve-35B",
+      "vendor": "上海人工智能实验室（InternLM）",
+      "highlight": "Hugging Face 仓库 internlm/Sage-Evolve-35B 创建于 12 月 3 日，权重分片于 12 月 8 日上传（首个分片约 09:04 UTC，对应上海时间 17:04），模型卡随后更新。模型卡称这是一个由 Sage Evolve 1.0 自动后训练自进化框架演化而来的混合专家语言模型，总参数 35B、每枚 token 激活 3B；框架由“黑盒动态能力观察”驱动，自主研究智能体按“诊断 → 规划 → 数据构建 → 训练 → 结果验证”循环迭代。模型卡称在 14 项基准上，Sage-Evolve-35B 在同规模可比模型中有 10 项排名第一，长上下文理解与竞赛编程提升明显。许可证为 MIT，技术报告标注“Coming Soon”。仓内主榜 rows.json（日期 2026-12-08）未见 Sage-Evolve-35B。基准与排名均为模型卡自报。",
+      "link": "https://huggingface.co/internlm/Sage-Evolve-35B"
     },
     {
-      "name": "DR-Tulu2-4B",
+      "name": "SPECTER3",
       "vendor": "Ai2（allenai）",
-      "highlight": "12 月 1 日，Ai2 在 Hugging Face 博客发布深度研究智能体 DR-Tulu2-4B 及训练框架 DR-Anything，作为其 Beyond the Model 系列四次发布中的第二次。模型仅 40 亿参数，基座为 Qwen3.5-4B，不经蒸馏、直接用强化学习训练；工具为搜索与 webterminal。作者称，在 10 项涵盖通用网页、金融与科学研究的基准上，该模型在开放深度研究智能体中有 9 项达到当时最好，平均比带页面摘要器的通义 DeepResearch 高 9.7 分，也比基于更大的 Nemotron 3 Super 120B-A12B 构建的深度研究智能体平均高 8 分以上。DR-Anything 先离线采集页面并在本地用 BM25 检索做训练环境：作者称单次训练的搜索费用从在真实网页上的约 4,548 美元降到模拟中的 17.52 美元，搜索等待从平均 186 秒降到 0.8 秒，并在 128,000 token 上下文、每轮最多 150 次工具调用的设置下训练。权重、方法、基础设施与模拟环境一并发布，许可证为 Apache 2.0。上述基准与费用数字均为作者自报。地址：https://huggingface.co/allenai/DR-Tulu2-4B",
-      "link": "https://huggingface.co/allenai/DR-Tulu2-4B"
-    },
-    {
-      "name": "T-Decision-1",
-      "vendor": "T-Tech",
-      "highlight": "12 月 1 日，T-Tech 发布 T-Decision-1：五个在应用给定的候选答案中做选择的开放模型，规格为 8 亿、20 亿、40 亿、90 亿与 270 亿参数，Apache 2.0，可在 Hugging Face 的 T-Decision-1 合集下载。作者称，在其自建的 T Decision Index 俄语轨道上，270 亿参数模型为 74.30／100，高于其 Qwen3.8 基座在相同题目上的 64.30；90 亿参数模型为 71.60，比他们评估的最强外部模型 Copernicus-57B 高 0.36 分。英语轨道上，作者称 270 亿参数模型与所评估的最强模型相当。适配器把问题、上下文与允许的答案放入提示，在首个答案位置为各标签打分；支持 Choice、是否与评分等格式，并可对接 SGLang、vLLM 或 llama.cpp。上述指数与对比均为厂商自建基准上的自报结果。",
-      "link": "https://huggingface.co/blog/t-tech/t-decision-1"
-    },
-    {
-      "name": "Olmicro",
-      "vendor": "Ai2（allenai）",
-      "highlight": "补记：Ai2 于 11 月 30 日发布 Olmicro，一组从 2.75 亿到 27 亿参数的五个完全开放的基座语言模型，面向在有限算力上做研究与实验；官方博客写明，最大的 Olmicro 2.7B 在相近规模的强开放基座模型中具有竞争力，同时训练所用 token 明显更少，五个规格均支持最长 64K token 的上下文，并采用可降低长上下文显存的混合架构。权重示例见 Hugging Face 仓库 allenai/olmicro-2.7b-base、allenai/olmicro-275m-base，许可证为 Apache 2.0。昨日早六、早八日报未收，故本期按补记处理。",
-      "link": "https://allenai.org/blog/olmicro"
-    },
-    {
-      "name": "Clipstral",
-      "vendor": "Mistral",
-      "highlight": "补记：Mistral 于 11 月 30 日发布开放权重多模态嵌入模型 Mistral Multimodal Embed（又称 Clipstral）。官方介绍称参数量为 1.2B，对照表写作 1.24B；可将图像、视频与多语文本嵌入同一空间，并处理原生分辨率与任意长度文本。官方称，在参数量不超过 40 亿的开放权重多模态模型中，其图像与视频检索成绩最高。权重与推理代码在 Hugging Face 仓库 mistralai/Mistral-Multimodal-Embed-1B 以 Apache 2.0 发布。昨日早六、早八日报未收，故本期按补记处理。",
-      "link": "https://mistral.ai/news/mistral-multimodal-embed/"
+      "highlight": "Ai2 于 12 月 8 日在 Hugging Face 博客介绍 SPECTER3：一组面向科学论文与专利的嵌入模型，并同步发布评测集合 SPECTER-Bench（Hugging Face 博客 feed 时间 20:06 UTC，对应上海时间 12 月 9 日 04:06）。共四个模型，从 2.7 亿到 40 亿参数：SPECTER3-small、SPECTER3-base 分别基于微软 270M 与 0.6B 的 Harrier 模型微调，SPECTER3-large 基于 Octen-Embedding-4B，SPECTER3-late 基于 Perplexity 的 pplx-embed-v2-late-0.6b、采用 late interaction。SPECTER3 可读最长 32,000 token 的整篇论文，而 SPECTER2 最多 512 token。官方称，在 54 个测试集的排序评测中，SPECTER3-base 平均 nDCG@10 为 0.828，SPECTER2 为 0.721，其基座 Harrier-0.6B 为 0.792；在 48 个测试集的检索评测中，SPECTER3-base 平均 Recall@100 为 82.4%，SPECTER2 为 67.1%，SPECTER3-large 为 83.8%，是所测嵌入模型中最高。Hugging Face 仓库 allenai/specter3-base 等创建于 12 月 4 日，许可证为 Apache 2.0。上述评测均为 Ai2 自报。",
+      "link": "https://huggingface.co/blog/allenai/specter3"
     }
   ],
   "ecosystem": [
     {
-      "title": "Ai2 同步开源 DR-Anything：用自建模拟搜索环境训练深度研究智能体",
-      "summary": "与 DR-Tulu2-4B 同时，Ai2 发布 DR-Anything。框架从文档集合和少量种子问题出发，自动生成训练问题与评分标准，并补入可能被检索到的网页，在本地用较弱的 BM25 检索器提供搜索，从而把训练期搜索从第三方 API 转到离线环境。作者称，这种模拟训练迁移到真实网页时未观察到明显的 sim-to-real 差距；在实验中，少至 100 个问题即可改善智能体在新深度研究任务上的表现。训练期搜索费用与等待时间的对比见模型动态中的 DR-Tulu2-4B 条。权重、训练基础设施与模拟环境以 Apache 2.0 发布。所述费用、迁移效果与基准对比均为作者自报。",
-      "source": "Ai2 / Hugging Face",
-      "link": "https://huggingface.co/blog/allenai/dr-tulu2",
+      "title": "OpenAI、Notion、微软与英伟达发布 Interoperable Context 公开信，推动智能体上下文跨平台互通",
+      "summary": "公开信页面标注最后更新 12 月 7 日；SiliconANGLE 于 01:49 UTC 12 月 8 日（上海时间 09:49）报道四家成立 Interoperable Context 工作组。信中把“上下文”定义为让智能有用的东西：习惯与偏好、信任的来源、工作方式等，并称可互操作的上下文让用户能在自己选择的 AI 工具之间共享信息，例如多个智能体共享的知识库，从单一来源在任何智能体中复用的插件、技能与指令，以及一个智能体生成、另一个智能体可以使用的文档。信中也划出边界：用户与平台可以合理地期望对话历史、记忆、个性化及其他内部状态保留在某个智能体或平台内部，提供方也可能需要保护专有模型与系统信息。四家写道：“已有标准的地方，我们会采纳并扩展；没有的地方，我们会随 AI 演进共同开发。”并邀请业界伙伴加入工作组（邮箱 join@interoperable-context.org）。The Register 把这一努力形容为在既有标准之上又添一个标准组织；Anthropic（MCP 与 Agent Skills 的创建者）不在联署名单中。这是原则性承诺，尚无规范文本、交付物或时间表。",
+      "source": "Interoperable Context / SiliconANGLE",
+      "link": "https://interoperable-context.org/en/letter",
       "models": []
     },
     {
-      "title": "OpenAI 与 AWS 推出联合一线工程支持，Amazon Bedrock Managed Agents for OpenAI 进入公开预览",
-      "summary": "在 12 月 1 日的合作公告中，OpenAI 还写到两项生态侧安排。其一，Amazon Bedrock Managed Agents for OpenAI 已公开预览，用于帮助团队构建能在较长任务中保持上下文的智能体；开发者可在 Bedrock 上使用 Astra 等前沿模型以及 Codex。其二，AWS 与 OpenAI 宣布联合派驻一线工程人员，由 AWS、OpenAI 与 OpenAI Deployment Company 的人员在客户自有环境中、按其数据、系统与控制措施工作，OpenAI 称这是首个由云厂商与人工智能实验室共同配备并交付的此类项目。稿中还计划把 AWS Continuum 的漏洞发现与修复建议接入 Daybreak 与 Codex。这些都是产品预览与合作计划，不是已经普遍开放的默认能力，具体准入与适用范围以官方说明为准。",
-      "source": "OpenAI / AWS",
-      "link": "https://openai.com/index/openai-aws-reinvent-2026/",
-      "models": [
-        "GPT-6 Astra"
-      ]
+      "title": "Anthropic 宣布 Claude Tag 在 Slack 正式可用，新增个人连接器与管理控制",
+      "summary": "Anthropic 文章（标注 12 月 8 日）称，Claude Tag 在 Slack 正式可用：可以在线程中 @Claude 交办工作，或邀请它监控某个频道，进行分诊、调查并与团队一起完成工作。Anthropic 称，目前每周有超过 20,000 个组织、分布在 100 多个国家使用 Claude Tag。自 6 月测试版以来新增的能力包括：用户可让 Claude 使用自己的个人连接器处理自己的请求，并可把它加入群组私信；管理员可在 Slack Connect 频道中开启 Claude Tag；Enterprise 管理员还有委派管理和处于测试阶段的 Claude Tag API。Claude 初始没有任何外部系统访问权限，由管理员决定哪些频道共享每个连接器；频道中的权限检查器可以标记或阻止 Claude 即将执行的操作。计费方面，把 Claude 加入 Slack 没有按席位收费，频道与群组私信中的工作按用量计费，并在可用时受支出上限约束。Claude Tag 面向 Team 与 Enterprise 方案；不适用于零数据保留、客户自管加密密钥或 Claude Code 与 Cowork 的 HIPAA 配置的组织，也不支持数据驻留。这是产品正式可用说明，具体范围以官方说明为准。",
+      "source": "Anthropic",
+      "link": "https://claude.com/resources/articles/claude-tag-generally-available-in-slack",
+      "models": []
     },
     {
-      "title": "AWS 宣布 Claude Managed Agents for Amazon Bedrock 进入预览",
-      "summary": "AWS 于 12 月 1 日在 What's New 发文：Claude Managed Agents for Amazon Bedrock 已提供预览。文中写，这是由 AWS 运营的全托管服务，可在客户既有的 AWS 环境中运行 Claude 智能体；Anthropic 打造并针对 Claude 做了工具调用、上下文处理与重试方面的调优，用于构建能规划、编写并运行代码、调用工具并完成较长多步任务的自主智能体。智能体的输入输出数据保留在 AWS 内，访问由客户已有的 AWS 身份与权限管控；数据静态加密，工具与代码在客户自己的 AWS 账户中运行，并可用 IAM 控制每个智能体与会话的访问，用 CloudTrail 与 CloudWatch 做审计与追踪。该服务在北美、南美、欧洲与亚太的 14 个 AWS 区域提供；没有额外服务费，只需为智能体所用的 Claude 模型与 AWS 资源付费。AWS 写明，Claude Managed Agents 是 Anthropic 提供的第三方内容，使用须遵守在 Bedrock 上使用 Anthropic 模型的同一条款。这是预览服务，不是已经普遍开放的默认能力，具体区域与适用范围以官方说明为准。",
-      "source": "AWS",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/claude-managed-agents-amazon-bedrock-preview/",
+      "title": "Anthropic 推出 Workload Authorization Grant（WAG）：基于 OAuth 的智能体访问开放标准",
+      "summary": "Anthropic 文章（标注 12 月 8 日）称，开始支持 Workload Authorization Grant（WAG）：一种基于 OAuth 的开放标准，让智能体以可追踪的身份和限定范围的权限访问工具与系统。WAG 由 Anthropic 参与共同撰写，在 Claude Tag 以公开测试、在 Claude Managed Agents 以私有测试提供。文章解释，现有授权常假设每个请求背后都有一个人；当智能体代表团队或组织工作时，往往依赖共享 API 密钥或服务账号，系统无法分辨是哪个智能体在调用，智能体也常获得超出需要的权限。使用 WAG 时，每个智能体从其所在平台获得自己的短期凭证，再向系统的授权服务器出示，后者确认凭证来自可信平台后返回访问令牌；没有共享密钥，访问范围限定在该智能体的权限内。WAG 作为 IETF 草案提出，共同作者来自 Anthropic、Defakto、Okta、OpenAI 与 Ping Identity。文章称 Datadog 与 PostHog 在其 MCP 服务器中支持 WAG，Defakto 支持 WAG，Okta 正在构建支持；CVS Health 用 WAG 把基于 Claude Managed Agents 构建的智能体连接到其内部 MCP 服务器。这是测试阶段的标准与产品支持，草案状态以 IETF 进展为准。",
+      "source": "Anthropic",
+      "link": "https://claude.com/resources/articles/workload-authorization-grant",
       "models": []
     }
   ]

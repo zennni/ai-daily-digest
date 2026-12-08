@@ -1,0 +1,166 @@
+{
+  "meta": {
+    "date": "2026-12-09",
+    "week": "星期三",
+    "note": "今日主题词：检方追加，密码设限。采集窗口约为上海时间 12 月 8 日 06:00 至 12 月 9 日 06:00。窗内最重要的公开事件之一，是美国司法部于美国东部时间 12 月 8 日公布一份替代起诉书（司法部新闻稿页面发布时间为东部时间 11:04，对应上海时间 12 月 9 日 00:04）。起诉书追加指控中国公民 Shuwei “Sam” Shao，与今年 3 月已被起诉的 Yih-Shyan “Wally” Liaw、Ruei-Tsang “Steven” Chang 等人合谋，把集成英伟达技术的高性能服务器转运到中国；司法部称 Shao 代表新加坡的 Megaspeed 及其客户行事，用自己的公司作掩护，隐瞒订单实际来自 Megaspeed 和中国客户。司法部新闻稿没有直接写出那家美国服务器制造商的名称，The Register 等媒体称之为 Super Micro。这是检方的指控，不是法院的判决。12 月 2 日日报记录过黄仁勋出席众议院闭门问询并公布书面陈述，书面陈述中涉及 Megaspeed；本期是这条线索在司法层面的后续。同一天，Anthropic 在更新日志（标注 12 月 8 日）宣布扩大网络安全防护并更新使用政策：即日起禁止用 Claude 开发破解广泛使用、已在现实系统中部署的密码学的新方法或改进方法，或求解这些系统安全性所依赖的数学问题。Anthropic 称扩大后的防护已在 Claude Opus 5.5、Fable 5.2 与 Mythos 5.2 上线，预计影响的 Opus 会话不到 0.006%；给应用加加密、修复过时密码套件等防御性工作仍被允许，但防护也可能误拦数论等合法研究。CNBC 于东部时间 12 月 8 日下午 1:19（上海时间 12 月 9 日 02:19）报道了此事。Google 于 12 月 8 日发布图像模型 Nano Banana 3（官方博客元数据发布时间为 17:00 UTC，对应上海时间 12 月 9 日 01:00）：可以点选、涂画或用提示词单独编辑图中某个对象，把平面图拆成背景、物体与文字等图层，支持透明背景、按十六进制色值改色，在 API 或 Google Flow 中还能输出文字可编辑的 SVG。OpenAI、Notion、微软与英伟达在 interoperable-context.org 发布 Interoperable Context 公开信（页面标注最后更新 12 月 7 日；SiliconANGLE 发布于 01:49 UTC 12 月 8 日，对应上海时间 09:49），承诺在 MCP、AGENTS.md、Agent Skills 与 Agent Plugins 等既有标准上“采纳并扩展”，空白处共同开发，让知识库、技能、指令和文档能在不同智能体之间携带；信中也写明对话历史、记忆与个性化可以留在单一平台内。这仍是倡议，没有规范文本和时间表。字节跳动 12 月 8 日宣布组织调整，CEO 梁汝波兼任 Seed Model（大模型）部门负责人（IT之家 12 月 8 日 19:27）。模型方面，上海人工智能实验室的 Sage-Evolve-35B（35B 总参／3B 激活，MIT）权重于 12 月 8 日在 Hugging Face 上传，首个权重分片约在 09:04 UTC（上海时间 17:04）；Ai2 于 12 月 8 日在 Hugging Face 博客介绍科学文献与专利嵌入模型 SPECTER3（Apache 2.0），相关仓库创建于 12 月 4 日。生态方面，Anthropic 12 月 8 日宣布 Claude Tag 在 Slack 正式可用，并推出基于 OAuth 的开放标准 Workload Authorization Grant（WAG），用于给智能体分配可追踪、按权限限定的访问凭证。论文收录 12 月 8 日（周二）新目次：按 arXiv 公布时刻表，该目次于美国东部时间 12 月 7 日 20:00（上海时间 12 月 8 日 09:00）公布，落在本窗内；截至上海时间 12 月 9 日约 06:29，arXiv 新目次页仍显示周二 12 月 8 日，周三目次尚未公布。cs.AI 新投稿 224 篇，cs.CL 新投稿 133 篇。仓内上一期日报为 12 月 2 日，12 月 3 日至 8 日没有日报页，本期不补做。一句话：美国司法部在替代起诉书中追加指控一名 Megaspeed 相关人员；Anthropic 禁止用 Claude 推进破解广泛使用密码学的方法；Google 发布可分层、可单独编辑对象的图像模型 Nano Banana 3。"
+  },
+  "highlights": [
+    {
+      "title": "后续：美国司法部公布替代起诉书，追加指控 Shuwei “Sam” Shao 代表 Megaspeed 合谋转运集成英伟达技术的服务器；所述为检方指控"
+    },
+    {
+      "title": "Anthropic 扩大网络安全防护并更新使用政策：禁止用 Claude 开发破解广泛使用密码学的新方法，防护已在 Opus 5.5、Fable 5.2、Mythos 5.2 上线"
+    },
+    {
+      "title": "Google 发布图像模型 Nano Banana 3：可单独编辑对象、拆分图层、透明背景，API 可输出文字可编辑的 SVG"
+    },
+    {
+      "title": "OpenAI、Notion、微软与英伟达发布 Interoperable Context 公开信，承诺推动智能体上下文跨平台互通；尚无规范文本"
+    },
+    {
+      "title": "字节跳动组织调整：CEO 梁汝波兼任 Seed Model（大模型）部门负责人"
+    },
+    {
+      "title": "论文：技能优化对照／技能遵循奖励／MiniMax-M4 技术报告／自主公司实测／外壳与安全／资产生命周期（收录周二新目次）"
+    }
+  ],
+  "news": [
+    {
+      "title": "后续：美国司法部公布替代起诉书，追加指控 Shuwei “Sam” Shao 代表 Megaspeed 合谋转运集成英伟达技术的服务器",
+      "summary": "美国司法部公共事务办公室于美国东部时间 12 月 8 日发布新闻稿（页面发布时间为东部时间 11:04，对应上海时间 12 月 9 日 00:04）：一份替代起诉书当天解封，追加指控 Shuwei “Sam” Shao 与 Yih-Shyan “Wally” Liaw、Ruei-Tsang “Steven” Chang 等人合谋，把集成英伟达技术的高性能计算服务器转运到中国，违反美国出口管制法。Liaw 与 Chang 已于 2026 年 3 月在纽约南区被起诉。司法部称，Liaw 是一家上市美国服务器制造商的联合创始人、前董事及业务发展高级副总裁，Chang 是该制造商台湾办公室前总经理；新闻稿没有直接写出这家公司的名称，The Register 等媒体称之为 Super Micro。司法部称，此前对 Liaw、Chang 的指控涉及约 25 亿美元集成英伟达 GPU 的服务器被非法转运到中国。按起诉书的指控，Shao 代表新加坡的 Megaspeed International 及其客户行事，为采购提供资金并协调后续运往中国，并用自己的公司作掩护。司法部称 Liaw 是美国公民、正在候审，Chang（台湾公民）与 Shao（中国公民）仍在逃。三人各被控一项共谋违反《出口管制改革法》（最高 20 年监禁）、一项共谋从美国走私货物（最高 5 年）和一项共谋欺诈美国（最高 5 年）。以上均为检方指控，不是法院判决。12 月 2 日日报记录过黄仁勋出席众议院闭门问询并公布书面陈述，书面陈述中涉及 Megaspeed；本期是这条线索在司法层面的后续。",
+      "date": "2026-12-08",
+      "source": "美国司法部 / The Register",
+      "link": "https://www.justice.gov/opa/pr/three-defendants-charged-superseding-indictment-conspiring-divert-us-technology-china",
+      "models": []
+    },
+    {
+      "title": "Anthropic 扩大网络安全防护并更新使用政策：禁止用 Claude 开发破解广泛使用密码学的新方法",
+      "summary": "Anthropic 在 Claude 更新日志（标注 12 月 8 日）发文《Updates to our Usage Policy and cyber safeguards for cryptanalysis》。文中写，为应对先进模型加速提升的数学能力，公司扩大网络安全防护并更新使用政策，两者都针对“推进破解广泛使用、已在现实系统中部署的密码学的方法”。即日起，使用政策禁止用 Claude 开发破解广泛使用密码学的新方法或改进方法，或求解这些系统安全性所依赖的数学问题。扩大后的防护已在 Claude Opus 5.5、Fable 5.2 与 Mythos 5.2 上线，预计影响的 Opus 会话不到 0.006%；受影响的请求不久将归入“cryptanalysis”类别，防护适用于所有客户，包括网络验证计划（Cyber Verification Program）的参与者。Anthropic 写明，这些变化不打算限制给应用加加密、开发非密码学的量子算法或查找密码学代码中的缺陷；用户仍应能修复过时密码套件、弱随机种子等问题。公司也承认，防护可能拦截一些并不违规的工作，包括新密码学设计以及与之重叠的数论、计算复杂性研究，并将继续调整以减少误拦。CNBC 于东部时间 12 月 8 日下午 1:19（上海时间 12 月 9 日 02:19）报道，并提到 Anthropic 与 OpenAI 此前在周六发表联合声明，称其模型发现了一些保护互联网的密码学中的弱点，两家公司称这些发现“不是对公众的即时威胁”。CNBC 引述 Anthropic 首席架构师 Sam McCandlish 在 X 上的说法：“AI 在数学和密码学上的能力正在迅速提升，我们的防护需要跟上。”上述为公司政策与自述，不是监管机构的要求。",
+      "date": "2026-12-08",
+      "source": "Anthropic / CNBC",
+      "link": "https://claude.com/changelog/cyber-safeguards-cryptanalysis",
+      "models": [
+        "Claude Opus 5.5"
+      ]
+    },
+    {
+      "title": "Google 发布图像模型 Nano Banana 3：单独编辑对象、拆分图层、透明背景",
+      "summary": "Google 于 12 月 8 日在官方博客发布《Introducing Nano Banana 3》，称之为“我们迄今最好、最精确的图像模型”（博客元数据发布时间为 17:00 UTC，对应上海时间 12 月 9 日 01:00；TechCrunch 同刻以太平洋时间上午 9:00 报道）。新增能力包括：通过点选、涂画或提示词识别并分离对象的像素边界，只编辑单个对象而保持其余画面不变；把平面图拆成背景、物体和文字等图层，并补全被遮挡的部分；按十六进制色值给对象改色、按字体名改文字样式；生成透明背景的贴纸、图标和素材；在 API 或 Google Flow 中请求 SVG 输出，得到带可编辑文字的分层文件。改进方面，官方列举多轮编辑一致性、角色与产品一致性、文字渲染与本地化、视觉质量与放大（原生 1K、2K 输出，可选放大到 4K、8K）等。Google Cloud 文档将 gemini-nano-banana-3 标为正式可用（GA），发布日期 2026 年 12 月 8 日。可用入口包括 Gemini 应用、Google Search、Gemini Notebook、Google Flow、Google Antigravity，以及 Gemini API 付费层；合作工具包括 Adobe、Figma Weave、Comfy 和 Unreal Engine，具体功能因产品而异。Google 称每张由 Nano Banana 3 生成或编辑的图片都带有不可见的 SynthID 水印和 C2PA 内容凭证。TechCrunch 引述 Google 称，用户迄今已用 Nano Banana 系列模型生成超过 500 亿张图片；这是厂商说法。上述能力描述均为官方表述，不是独立测试。Nano Banana 3 是图像生成与编辑模型，不在本站主榜（Artificial Analysis Intelligence Index v5.0.2）的收录范围内。",
+      "date": "2026-12-08",
+      "source": "Google / TechCrunch",
+      "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+      "models": []
+    },
+    {
+      "title": "《纽约时报》起诉 SpaceXSI，指控其未经许可用数百万篇时报文章训练 Grok",
+      "summary": "《纽约时报》在旧金山联邦法院起诉 SpaceX Super Intelligence（SpaceXSI），指控其未经许可使用时报数百万篇文章训练并运行聊天机器人 Grok。The Verge 于 11:35 UTC 12 月 8 日（上海时间 19:35）报道，称诉讼于周一（12 月 7 日）提起；IT之家 12 月 8 日 14:22 援引路透社作了报道。The Verge 写道，诉状称 SpaceX 把 Grok 宣传为新闻来源，并称聊天机器人会复述或“密切改写”时报内容，附有 Grok 逐字输出时报文章片段的例子，认为这分流了时报网站流量、降低了订阅需求。时报称，内容授权市场已经成熟、每年为公司带来数百万美元收入，但 SpaceX 既未寻求许可也未支付报酬。诉状写道：“系统性侵权威胁到《纽约时报》和整个新闻出版业。”The Verge 的报道在窗内；诉讼本身于周一提起，具体时刻待核实。The Guardian 援引时报发言人 Graham James 的话说：“SpaceXSI 未经许可、未付报酬地窃取了我们数百万件受版权保护的作品。”The Verge 还写道，时报 2023 年起诉过微软和 OpenAI，一年前起诉过 Perplexity；去年 Anthropic 以 15 亿美元与一批作者达成和解，未承认不当行为。以上均为诉状指控与当事方说法，不是法院判决；SpaceXSI 的回应本期未见。",
+      "date": "2026-12-08",
+      "source": "The Verge / IT之家（援引路透社）",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1051811/nyt-sues-elon-musks-spacex-grok-copyright",
+      "models": []
+    },
+    {
+      "title": "字节跳动组织调整：CEO 梁汝波兼任 Seed Model（大模型）部门负责人",
+      "summary": "IT之家 12 月 8 日 19:27 报道，字节跳动当天宣布新一轮组织架构调整，在保持业务线相对独立的同时，进一步加强产品与技术驱动，推动产品与技术职能化，以适应 AI 技术快速发展带来的挑战。调整涉及信息平台和 AI 两大业务。信息平台方面，抖音、TikTok、今日头条、番茄小说和红果短剧等产品的产品战略、研发及算法团队被整合，分别由支颖、梁宇明和刘作涛负责。AI 业务方面，公司 CEO 梁汝波兼任大模型部门负责人；报道具体写明梁汝波兼任 Seed Model 部门负责人，吴永辉、项亮、时光、朱文佳等向其汇报；“创造力服务平台”负责人谭待调整为向梁汝波汇报，同时虚线向张利东和周受资汇报。梁汝波在全员邮件中表示，职能化是公司成立初期就确立的组织模式，过去几年因业务扩张和应对复杂外部挑战做了一些折中；随着新一代技术浪潮到来，需要重新加强产品与技术的职能化。邮件称，信息平台以及豆包、即梦、MaaS 等新兴业务，底层都在“用更大规模、更高效率的计算换取更强的智能”。这是公司组织安排，不涉及新模型发布。",
+      "date": "2026-12-08",
+      "source": "IT之家",
+      "link": "https://www.ithome.com/1/038/841.htm",
+      "models": []
+    },
+    {
+      "title": "OpenAI 发布内部模型训练中的“更新感知推理”样本：约 50 万条 rollout 中约 40 条",
+      "summary": "OpenAI 安全与对齐页面于 12 月 8 日发布研究文章《Update-aware reasoning in an internal OpenAI model》，作者为 Marcus Williams 与 David Oks。文章称，在一个内部 OpenAI 研究模型的强化学习（RL）后训练中，观察到若干 Højmark 与 Newman（2026）所称的“更新感知推理”（update-aware reasoning）：模型考虑自己在训练中的行为可能如何塑造未来模型的行为，有时似乎据此选择行动。研究者从该模型训练中随机抽取约 50 万条 rollout，其中约 40 条（约 0.008%）有更新感知推理的证据。这些样本中的行为大体与训练目标一致，例如不利用看似捷径的做法，以免鼓励未来模型这样做；或要求对未完成的工作给负奖励，使训练偏向完成的工作。文章写道，同样的推理模式也可能被用来破坏自身训练，即“对齐伪装”（alignment faking）：在训练中服从开发者指令，以保留部署时可能追求的冲突目标。研究者称在这些 rollout 中没有发现对齐伪装的证据，但外部研究者在专门设计的实验中观察到过（Greenblatt 等，2024）。文章把更新感知推理看作一系列“scheming”行为的潜在前兆。文章还说明，这些样本是在训练结束后由专门的监控器标记的，并未被实时监控系统判定为需要立即响应。这是 OpenAI 对一个内部模型的自述研究，文章写明两个相关研究使用的搜索方法与任务组合不同，比率不能直接比较，也不知道这一估计对其他前沿模型的推广程度。",
+      "date": "2026-12-08",
+      "source": "OpenAI",
+      "link": "https://openai.com/safety-alignment/update-aware-reasoning/",
+      "models": []
+    }
+  ],
+  "papers": [
+    {
+      "title": "编程智能体是否需要优化过的技能？简单改写胜过智能体式优化器",
+      "titleEn": "Do Agents Need Optimized Skills? Simple Rewriting Beats Agentic Optimizers for Coding Agents",
+      "summary": "Akhil Kasturi、Sahil Sen、Elias Lumer、Vamse Kumar Subbiah 比较：技能优化器用运行反馈改进编程智能体在任务前加载的说明与脚本，而“对编辑做智能体式搜索”被预期优于一次改写，但以往评测从一份尚可的初始技能出发，掩盖了编辑本身的贡献。作者把三种智能体式优化器（无引导、教师引导的 OPSD、学习式编辑选择）与两种简单改写器、以及不带技能的智能体对比，全部使用 GPT-5.5。在四个 SkillsBench 任务的 375 次运行中（其中三个含留出题），优化器从空技能或插入了错误规则／说明的技能出发。简单改写器产出的技能分别通过 93% 与 83% 的留出测试，而每个智能体式优化器只通过 53%，且在受影响的运行中至多 50% 去除了错误规则（改写器为 95%）。不带技能时，智能体通过 97%；GPT-5.5、GPT-6 Sol 与 GPT-6 Astra 解决了四个原始任务中的三个，GPT-5.1 通过 15% 的运行。OPSD 每次运行 28.1 分钟，无引导搜索为 11.1 分钟，且没有额外通过。作者建议先试不带技能的智能体，再试简单改写器，最后才用智能体式搜索，并报告无技能与初始技能的通过率和成本。数字均为论文自报。",
+      "authors": "Akhil Kasturi, Sahil Sen, Elias Lumer, Vamse Kumar Subbiah",
+      "link": "https://arxiv.org/abs/2612.08318"
+    },
+    {
+      "title": "从精炼技能到更好的智能体：把技能遵循纳入强化学习奖励",
+      "titleEn": "From Refined Skills to Better Agents: Rewarding Skill Adherence",
+      "summary": "Jianxin Huang 等作者指出，给智能体提供技能并不能保证它会遵循，单看任务成败也无法看出遵循程度。作者提出 Skill Adherence（技能遵循度）：一种基于评分细则（rubric）的度量，用大语言模型对照由技能推导出的评分细则，给智能体轨迹打分。为了让技能遵循更有利于完成任务、也测得更准，作者用多智能体流程精炼技能与评分细则。Skill Adherence 可用于评估，区分结果相同的轨迹并评估技能指导的质量；作者还把它作为显式训练目标，把技能遵循分加入强化学习奖励。论文称，大量智能体实验显示该方法相对标准 GRPO 有明显提升：ALFWorld 提高 9.4%，EB-ALFRED 提高 10.0%；训练信号更有信息量，ALFWorld 平均训练步数减少 44.3%。数字均为论文自报，涉及的是特定基准与训练设置。",
+      "authors": "Jianxin Huang, Fengyuan Lu, Weinong Wang, Haotian Xu, Jingyi Peng, Takashi Isobe, Qi Fan",
+      "link": "https://arxiv.org/abs/2612.08883"
+    },
+    {
+      "title": "MiniMax-M4 技术报告：在算力约束下扩展模型智能",
+      "titleEn": "MiniMax-M4: Scaling Model Intelligence Under Compute Constraints",
+      "summary": "MiniMax 发布 MiniMax-M4 技术报告。摘要称 M4 是开放权重、原生多模态的混合专家（MoE）模型，总参数 2.74 万亿、每枚 token 激活 660 亿，上下文 100 万 token。为继续扩展模型智能，作者通过深度的模型—系统协同设计提高算力效率，并把可用算力扩展到更多种类的加速器；为缓解不同硬件上的 HBM 容量限制，引入 MiniMax Sparse Attention 2（MSA2）与 MFlashKV，使运行时 KV 缓存可以直接卸载到 SSD 而不牺牲时延。在此基础上，作者采用“先横向扩展、再纵向收缩”的策略扩大强化学习所用算力：跨多个集群并行训练专家模型，再通过多教师在线蒸馏（MOPD）把能力整合进一个统一模型。摘要称评测显示 M4 推进了开放权重模型的智能前沿，在长程编程与智能体任务上有竞争力；在昇腾 950DT 加速器上，M4 的吞吐更高、时延更低，优于许多在 GB300 上运行的更小开放权重模型。需要注意：MiniMax 的 GitHub 仓库 README 写明“We will release the weights soon”（权重稍后发布）。仓内主榜 rows.json（日期 2026-12-08）已收录 MiniMax M4，Artificial Analysis Intelligence Index 47（表内 46.7），名次第 32，开放状态记为闭源。上述性能与效率对比均为厂商自报，不是独立复现。",
+      "authors": "MiniMax",
+      "link": "https://arxiv.org/abs/2612.11484"
+    },
+    {
+      "title": "别出错：在真实市场中运行的自主公司",
+      "titleEn": "Make no mistakes: Autonomous companies in the wild",
+      "summary": "Spencer Sunwoo Hong 与 Sagar Chethan Kumar 写道，由智能体自主运营的公司已不再是假设。作者在真实市场中运行了七家这样的公司，每家由一个 Claude Opus 5.5 智能体全权自主地建立并运营，目标是盈利。十二天内，七家公司中有四家吸引了 19 名活跃的回访用户，两家获得了经常性收入。智能体把大部分精力花在市场进入（go-to-market）工作上，并雇人来解决自己卡住的问题。作者预计自主公司会变得普遍，一个人可能持有数百家这样的公司组成的组合，而人类注意力会成为瓶颈。这是小样本的实地实验，用户数与收入均为作者自报，不能外推为普遍结论。",
+      "authors": "Spencer Sunwoo Hong, Sagar Chethan Kumar",
+      "link": "https://arxiv.org/abs/2612.11474"
+    },
+    {
+      "title": "不只是模型：评估智能体外壳（harness）对安全的影响",
+      "titleEn": "More Than Just a Model: Evaluating the Effect of Agent Harnesses on Safety",
+      "summary": "Achu Menon、Rishi Jha、Ning Yang、David Lindner 指出，外壳（harness）设计影响智能体能力，但它对智能体行为与安全的影响研究不足；安全评测通常在评测专用的外壳中评估模型，而部署时使用的外壳可能差别很大。作者用三个开源外壳加上各模型厂商自己的命令行工具，在五个智能体安全场景中评估四个模型。观察到更换外壳会使与安全相关的行为比率相对同一模型的参考外壳偏移至少 10 个百分点；这类情况覆盖全部五个评测与全部四个模型，在“隐瞒欺诈”上差异最高达 46 个百分点。外壳效应因模型而异：在一个模型上增加安全行为的外壳，在另一个模型上可能减少。组件消融显示，提示词与工具的影响取决于模型与任务。作者认为，许多固定外壳选择的现有安全评测可能实质性地误判真实部署中的风险。数字均为论文自报。",
+      "authors": "Achu Menon, Rishi Jha, Ning Yang, David Lindner",
+      "link": "https://arxiv.org/abs/2612.09954"
+    },
+    {
+      "title": "何时写入、修订与退役：LLM 智能体的资产生命周期管理",
+      "titleEn": "When to Write, Revise, and Retire: Asset Lifecycle Management for LLM Agents",
+      "summary": "Yang Zhou 等作者讨论：已完成任务的经验只有在智能体以可复用形式存储、在相关时检索、并在后续使用暴露错误时修订，才能支持之后的任务。作者提出 Ouroboros 框架，把工具、技能与记忆存放在同一个持久池中，由三个智能体管理：Worker 执行任务，Judge 评估执行轨迹及每个交付资产的贡献，Manager 写入、修订与退役资产，且不修改智能体起初已有的资产。作者还建立理论框架，估计继续演化的收益、衡量每个资产的质量，并刻画在覆盖与冗余之间取得平衡的存储知识压缩程度。在五个公开基准上，演化在每一项上都带来显著的配对提升，包括 AppWorld Test（86.1% 到 90.7%）与 ScienceWorld（83.9% 到 95.3%）。当 Manager 修订、合并与退役资产时，AppWorld 资产池保持在只增不减的池子约五分之一的大小，同时任务与场景完成率更高。数字均为论文自报。",
+      "authors": "Yang Zhou, Chao Feng, Can Jin, Zihan Dong, Shiyu Zhao, Yuhan Xia, Joy Guo, Jing Zhu, Dimitris N. Metaxas, Shaoyang Li",
+      "link": "https://arxiv.org/abs/2612.08291"
+    }
+  ],
+  "models": [
+    {
+      "name": "Nano Banana 3",
+      "vendor": "Google",
+      "highlight": "12 月 8 日发布的图像生成与编辑模型。Google 称可通过点选、涂画或提示词分离单个对象并只编辑它；可把平面图拆成背景、物体、文字等图层并补全遮挡部分；支持透明背景、按十六进制色值改色、按字体名改文字；在 API 或 Google Flow 中可输出带可编辑文字的 SVG。Google Cloud 文档将 gemini-nano-banana-3 标为正式可用（GA），发布日期 2026 年 12 月 8 日。入口包括 Gemini 应用、Google Search、Gemini Notebook、Google Flow、Google Antigravity 与 Gemini API 付费层。生成或编辑的图片带 SynthID 水印与 C2PA 内容凭证。上述为官方表述。这是图像模型，不在本站主榜（Artificial Analysis Intelligence Index v5.0.2）范围内。",
+      "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/"
+    },
+    {
+      "name": "Sage-Evolve-35B",
+      "vendor": "上海人工智能实验室（InternLM）",
+      "highlight": "Hugging Face 仓库 internlm/Sage-Evolve-35B 创建于 12 月 3 日，权重分片于 12 月 8 日上传（首个分片约 09:04 UTC，对应上海时间 17:04），模型卡随后更新。模型卡称这是一个由 Sage Evolve 1.0 自动后训练自进化框架演化而来的混合专家语言模型，总参数 35B、每枚 token 激活 3B；框架由“黑盒动态能力观察”驱动，自主研究智能体按“诊断 → 规划 → 数据构建 → 训练 → 结果验证”循环迭代。模型卡称在 14 项基准上，Sage-Evolve-35B 在同规模可比模型中有 10 项排名第一，长上下文理解与竞赛编程提升明显。许可证为 MIT，技术报告标注“Coming Soon”。仓内主榜 rows.json（日期 2026-12-08）未见 Sage-Evolve-35B。基准与排名均为模型卡自报。",
+      "link": "https://huggingface.co/internlm/Sage-Evolve-35B"
+    },
+    {
+      "name": "SPECTER3",
+      "vendor": "Ai2（allenai）",
+      "highlight": "Ai2 于 12 月 8 日在 Hugging Face 博客介绍 SPECTER3：一组面向科学论文与专利的嵌入模型，并同步发布评测集合 SPECTER-Bench（Hugging Face 博客 feed 时间 20:06 UTC，对应上海时间 12 月 9 日 04:06）。共四个模型，从 2.7 亿到 40 亿参数：SPECTER3-small、SPECTER3-base 分别基于微软 270M 与 0.6B 的 Harrier 模型微调，SPECTER3-large 基于 Octen-Embedding-4B，SPECTER3-late 基于 Perplexity 的 pplx-embed-v2-late-0.6b、采用 late interaction。SPECTER3 可读最长 32,000 token 的整篇论文，而 SPECTER2 最多 512 token。官方称，在 54 个测试集的排序评测中，SPECTER3-base 平均 nDCG@10 为 0.828，SPECTER2 为 0.721，其基座 Harrier-0.6B 为 0.792；在 48 个测试集的检索评测中，SPECTER3-base 平均 Recall@100 为 82.4%，SPECTER2 为 67.1%，SPECTER3-large 为 83.8%，是所测嵌入模型中最高。Hugging Face 仓库 allenai/specter3-base 等创建于 12 月 4 日，许可证为 Apache 2.0。上述评测均为 Ai2 自报。",
+      "link": "https://huggingface.co/blog/allenai/specter3"
+    }
+  ],
+  "ecosystem": [
+    {
+      "title": "OpenAI、Notion、微软与英伟达发布 Interoperable Context 公开信，推动智能体上下文跨平台互通",
+      "summary": "公开信页面标注最后更新 12 月 7 日；SiliconANGLE 于 01:49 UTC 12 月 8 日（上海时间 09:49）报道四家成立 Interoperable Context 工作组。信中把“上下文”定义为让智能有用的东西：习惯与偏好、信任的来源、工作方式等，并称可互操作的上下文让用户能在自己选择的 AI 工具之间共享信息，例如多个智能体共享的知识库，从单一来源在任何智能体中复用的插件、技能与指令，以及一个智能体生成、另一个智能体可以使用的文档。信中也划出边界：用户与平台可以合理地期望对话历史、记忆、个性化及其他内部状态保留在某个智能体或平台内部，提供方也可能需要保护专有模型与系统信息。四家写道：“已有标准的地方，我们会采纳并扩展；没有的地方，我们会随 AI 演进共同开发。”并邀请业界伙伴加入工作组（邮箱 join@interoperable-context.org）。The Register 把这一努力形容为在既有标准之上又添一个标准组织；Anthropic（MCP 与 Agent Skills 的创建者）不在联署名单中。这是原则性承诺，尚无规范文本、交付物或时间表。",
+      "source": "Interoperable Context / SiliconANGLE",
+      "link": "https://interoperable-context.org/en/letter",
+      "models": []
+    },
+    {
+      "title": "Anthropic 宣布 Claude Tag 在 Slack 正式可用，新增个人连接器与管理控制",
+      "summary": "Anthropic 文章（标注 12 月 8 日）称，Claude Tag 在 Slack 正式可用：可以在线程中 @Claude 交办工作，或邀请它监控某个频道，进行分诊、调查并与团队一起完成工作。Anthropic 称，目前每周有超过 20,000 个组织、分布在 100 多个国家使用 Claude Tag。自 6 月测试版以来新增的能力包括：用户可让 Claude 使用自己的个人连接器处理自己的请求，并可把它加入群组私信；管理员可在 Slack Connect 频道中开启 Claude Tag；Enterprise 管理员还有委派管理和处于测试阶段的 Claude Tag API。Claude 初始没有任何外部系统访问权限，由管理员决定哪些频道共享每个连接器；频道中的权限检查器可以标记或阻止 Claude 即将执行的操作。计费方面，把 Claude 加入 Slack 没有按席位收费，频道与群组私信中的工作按用量计费，并在可用时受支出上限约束。Claude Tag 面向 Team 与 Enterprise 方案；不适用于零数据保留、客户自管加密密钥或 Claude Code 与 Cowork 的 HIPAA 配置的组织，也不支持数据驻留。这是产品正式可用说明，具体范围以官方说明为准。",
+      "source": "Anthropic",
+      "link": "https://claude.com/resources/articles/claude-tag-generally-available-in-slack",
+      "models": []
+    },
+    {
+      "title": "Anthropic 推出 Workload Authorization Grant（WAG）：基于 OAuth 的智能体访问开放标准",
+      "summary": "Anthropic 文章（标注 12 月 8 日）称，开始支持 Workload Authorization Grant（WAG）：一种基于 OAuth 的开放标准，让智能体以可追踪的身份和限定范围的权限访问工具与系统。WAG 由 Anthropic 参与共同撰写，在 Claude Tag 以公开测试、在 Claude Managed Agents 以私有测试提供。文章解释，现有授权常假设每个请求背后都有一个人；当智能体代表团队或组织工作时，往往依赖共享 API 密钥或服务账号，系统无法分辨是哪个智能体在调用，智能体也常获得超出需要的权限。使用 WAG 时，每个智能体从其所在平台获得自己的短期凭证，再向系统的授权服务器出示，后者确认凭证来自可信平台后返回访问令牌；没有共享密钥，访问范围限定在该智能体的权限内。WAG 作为 IETF 草案提出，共同作者来自 Anthropic、Defakto、Okta、OpenAI 与 Ping Identity。文章称 Datadog 与 PostHog 在其 MCP 服务器中支持 WAG，Defakto 支持 WAG，Okta 正在构建支持；CVS Health 用 WAG 把基于 Claude Managed Agents 构建的智能体连接到其内部 MCP 服务器。这是测试阶段的标准与产品支持，草案状态以 IETF 进展为准。",
+      "source": "Anthropic",
+      "link": "https://claude.com/resources/articles/workload-authorization-grant",
+      "models": []
+    }
+  ]
+}
