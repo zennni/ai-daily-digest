@@ -1,5 +1,48 @@
 [
   {
+    "t": "Google 宣布企业版 Gemini agent 全球开放：推出个人与团队 minis，管理员可选用 Claude 模型",
+    "s": "Google 与 Alphabet 首席执行官 Sundar Pichai 于 12 月 9 日在官方博客发布《Bringing the Gemini agent to businesses everywhere》（页面元数据 datePublished 为 14:30 UTC，对应上海时间 22:30）。文中宣布，面向企业的 Gemini agent 即日起在网页和移动端全球扩大访问，并增加面向团队日常工作的新能力。该智能体于 10 月面向部分企业客户推出，用于回答问题、处理知识工作、生成图像与媒体，以及编写和运行代码。今天起，它被直接放进 Google Workspace，包括 Gmail 的 AI Inbox，一次点击即可启动起草回复、把数据写入 Sheets 或在用户许可下协调日程等多步工作；它也连接 Jira、Microsoft 365、Salesforce、ServiceNow、Slack 等。Google 称智能体可直接连接 BigQuery、业务应用和其他云上的公司数据，而不必搬移文件或支付额外传输费；Databricks 与 Snowflake 的自然语言查询处于预览。被称为“minis”的专用协作智能体今天以预览形式推出：个人 minis 是个人工作流的私有延伸，团队 minis 处理跨同事与系统的持续协调；两者都有自己的身份，团队 minis 有自己的 Workspace 账户。模型选择方面，除 Gemini 4 系列外，管理员今天可以选择同时纳入 Anthropic Claude Opus 5.5 与 Claude Sonnet 5.5，OpenAI 模型将于下周在 Gemini agent 内以预览形式陆续推出。Google 写道，一旦上线，Google Cloud 将是唯一在单一、统一的企业 AI 平台内提供这三家领先闭源前沿模型的超大规模云厂商。Google 还给出自身覆盖数字：近 90% 的财富 100 强使用 Gemini，其各项 AI 服务合计售出超过 1 亿个知识工作席位，Gemini 应用有 10 亿用户。这些是公司自述。TechCrunch 于太平洋时间上午 6:30（对应上海时间 22:30）报道了 minis 与这次企业版改版。",
+    "d": "2026-12-09",
+    "src": "Google / TechCrunch",
+    "link": "https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion/",
+    "m": [
+      "Claude Opus 5.5",
+      "Claude Sonnet 5.5"
+    ]
+  },
+  {
+    "t": "OpenAI 与 Moonshot 合作，在 ChatGPT 逐步推出针对持续关注暴力的更早干预",
+    "s": "OpenAI 于 12 月 9 日发布《OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm》。文章称，公司与专注在线安全与暴力预防的 Moonshot 合作，分享 ChatGPT 中帮助更早打断潜在有害互动的新干预，包括聊天内警告、结束令人担忧的对话，以及在某些情况下暂时暂停账户访问。这些干预逐步推出，并与既有防护并行，包括模型拒绝、停用账户，以及在适当情况下向执法部门报告。当一个人似乎持续关注暴力时，会出现自动的聊天内警告。当对话引起对他人安全的担忧时，ChatGPT 可能结束交流并显示说明原因的消息，此后用户无法再打开该对话；消息也会鼓励对方联系危机支持服务、专业人士或信任的人，对青少年则建议联系父母、监护人、辅导员、老师或其他可信成年人。OpenAI 写明，讨论暴力本身并不是结束聊天的理由，例如人们可能询问新闻中的暴力或如何避免它；这些干预针对的是表现出持续且令人担忧的暴力兴趣的对话。当令人担忧的使用跨多次对话持续时，OpenAI 可能将账户访问暂停 24 小时；期限结束后可以重新登录，除非另有处置。该对话仍对用户不可用。对最严重的使用政策违规，仍可能永久停用账户。随着新干预逐步推出，已关联的父母或监护人若其青少年的对话被关闭或账户因严重暴力担忧被暂停，可能收到安全通知。OpenAI 的初步发现：回顾后来符合安全专家复核条件的账户，估计约 60% 会在该复核之前收到警告、被结束对话或被暂时暂停访问；推出期间对比启用与未启用新保护的两组账户，启用组平均少 43% 的、显示可能伤害他人风险的消息。这些是公司内部估计，不是外部审计。",
+    "d": "2026-12-09",
+    "src": "OpenAI",
+    "link": "https://openai.com/index/violence-interventions-in-chatgpt/",
+    "m": []
+  },
+  {
+    "t": "OpenAI 发布 ChatGPT 与 Codex 单次查询水电研究报告：典型查询用电 0.33 瓦时",
+    "s": "OpenAI 于 12 月 9 日发布《How much water and electricity does AI use?》，基于 2026 年 7 月 ChatGPT 与 Codex 的真实请求，以及处理这些请求的数据中心记录，估算回答一次查询所用的水电与排放。一次查询计为一次请求及其回答所需的全部步骤，包括多步、网页搜索、图像、音频，加上服务它所需的冷却与备用设备。用电：中位数 0.33 瓦时，平均 2.9 瓦时，第 90 百分位 2.7 瓦时。平均高于第 90 百分位，是因为少数很长、很费资源的任务把平均值拉高。数据中心现场耗水：中位数 0.002 毫升，平均 0.97 毫升，第 90 百分位 1.0 毫升。为发电而消耗的水（仅美国站点）：中位数 0.91 毫升，平均 11 毫升。排放（仅美国站点）：中位数 0.15 克二氧化碳当量，平均 1.5 克。OpenAI 称这是业界第一份同时报告数据中心耗水与发电耗水的研究，此为公司表述。局限：样本覆盖其推理容量略超四分之一；电网用水与排放仅限美国；排放反映当地电网，不含清洁能源采购；是单月快照；标题数字不含训练、API 流量、建设数据中心或制造芯片。OpenAI 称，从 3 月到 7 月，平均每查询用电下降 27%，数据中心现场平均用水下降 49%，尽管平均查询使用了更多 token；大部分来自软件改进。总用量仍可能随使用增长。",
+    "d": "2026-12-09",
+    "src": "OpenAI",
+    "link": "https://openai.com/index/how-much-water-and-electricity-does-ai-use/",
+    "m": []
+  },
+  {
+    "t": "Google Quantum AI 与 MIT 签署首个商业本地部署量子计算机协议，安装明年开始",
+    "s": "Google Quantum AI 创始人兼工程副总裁 Hartmut Neven 于 12 月 9 日在 Google 博客发布《Bringing a Google quantum computer to MIT’s campus》（元数据发布时间 11:30 UTC，对应上海时间 19:30）。文章宣布 Google Quantum AI 的首个商业本地部署量子计算协议，合作方是麻省理工学院。根据这项多年协议，MIT 首次购买专用、本地部署的先进商业量子计算系统；系统将由 Google Quantum AI 在 MIT 位于马萨诸塞州剑桥的新建 Quantum Systems Laboratory 建设、部署、运营并持续支持。安装明年开始。文章称，这是 Google Quantum AI 的系统从研究实验室里的实验原型走向现场可靠科学仪器的重要节点。MIT 研究副校长 Ian Waitz 表示，在 MIT 校园部署该量子计算机将支持前沿工作。这是双方宣布的合作，安装尚未开始。",
+    "d": "2026-12-09",
+    "src": "Google",
+    "link": "https://blog.google/innovation-and-ai/models-and-research/quantum-computing/google-quantum-computer-mit/",
+    "m": []
+  },
+  {
+    "t": "补记：Anthropic 称 Claude Fable 5.2 协助在公开望远镜档案中标出矮行星候选体 TESS TNO-2",
+    "s": "补记：Anthropic 于 12 月 8 日发布研究文章《A new dwarf planet, hidden in public data》（页面元数据 datePublished 为 00:00 UTC 12 月 8 日，对应上海时间 08:00，落在上一采集窗；12 月 9 日日报未收）。文章称，多伦多大学天体物理博士生 Nolan Koblischke 请 Claude 在公开望远镜档案中寻找假想的第九行星。起始指令很短，要求它寻找 Planet 9，只在自己的目录里工作，并且一次不要使用超过 100 GB 存储。模型选择沿北银道面的搜索区域，自行编写用于探测移动天体的 shift-and-stack 软件，并对每块天空评估最多 25,000 条轨道。Anthropic 写道，不到五小时，Claude 发现一个异常明亮的新矮行星候选体。该候选体标记为 TESS TNO-2，估计直径 700 至 900 公里，距离太阳约为冥王星的两倍。Claude 将其与 2019、2022、2023 年的 TESS 数据、兹威基瞬变设施、可追溯到 2010 年的 Pan-STARRS、日本昴星团望远镜与艾萨克·牛顿望远镜交叉核对。约一周后，MIT 的 Te Han 团队发表对八年 TESS 影像的并行检索，列出 11 个海王星外天体，其中就有同一对象。Koblischke 加入该 MIT 论文成为共同作者；合并两组数据后，轨道拟合精度约提高四倍。文章使用“candidate”：在海王星外天体被编目为确认的矮行星之前，通常还需要后续观测。上述发现过程与尺寸为 Anthropic 及当事人叙述；它不是已正式认定的矮行星，Claude 也没有找到第九行星。",
+    "d": "2026-12-08",
+    "src": "Anthropic",
+    "link": "https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data",
+    "m": []
+  },
+  {
     "t": "后续：美国司法部公布替代起诉书，追加指控 Shuwei “Sam” Shao 代表 Megaspeed 合谋转运集成英伟达技术的服务器",
     "s": "美国司法部公共事务办公室于美国东部时间 12 月 8 日发布新闻稿（页面发布时间为东部时间 11:04，对应上海时间 12 月 9 日 00:04）：一份替代起诉书当天解封，追加指控 Shuwei “Sam” Shao 与 Yih-Shyan “Wally” Liaw、Ruei-Tsang “Steven” Chang 等人合谋，把集成英伟达技术的高性能计算服务器转运到中国，违反美国出口管制法。Liaw 与 Chang 已于 2026 年 3 月在纽约南区被起诉。司法部称，Liaw 是一家上市美国服务器制造商的联合创始人、前董事及业务发展高级副总裁，Chang 是该制造商台湾办公室前总经理；新闻稿没有直接写出这家公司的名称，The Register 等媒体称之为 Super Micro。司法部称，此前对 Liaw、Chang 的指控涉及约 25 亿美元集成英伟达 GPU 的服务器被非法转运到中国。按起诉书的指控，Shao 代表新加坡的 Megaspeed International 及其客户行事，为采购提供资金并协调后续运往中国，并用自己的公司作掩护。司法部称 Liaw 是美国公民、正在候审，Chang（台湾公民）与 Shao（中国公民）仍在逃。三人各被控一项共谋违反《出口管制改革法》（最高 20 年监禁）、一项共谋从美国走私货物（最高 5 年）和一项共谋欺诈美国（最高 5 年）。以上均为检方指控，不是法院判决。12 月 2 日日报记录过黄仁勋出席众议院闭门问询并公布书面陈述，书面陈述中涉及 Megaspeed；本期是这条线索在司法层面的后续。",
     "d": "2026-12-08",

@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>每日AI前沿日报 · 2026-12-10</title>
+<style>
+
+
+
+
+
+
+:root{--primary:#1d4ed8;--primary2:#3b82f6;--plight:#dbeafe;--bg:#f4f7ff;--card:#fff;--line:#e2e8f0;--text:#0f172a;--muted:#64748b}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:"PingFang SC","Microsoft YaHei","Segoe UI",sans-serif;background:var(--bg);color:var(--text);font-size:14px;line-height:1.75}
+.container{max-width:800px;margin:0 auto;padding:24px 16px 60px}
+.home-link{display:inline-block;margin-bottom:14px;color:var(--primary);text-decoration:none;font-size:13.5px}
+.home-link:hover{text-decoration:underline}
+header{background:linear-gradient(135deg,#1e3a8a,#2563eb);border-radius:16px;padding:36px 30px;color:#fff;margin-bottom:24px;box-shadow:0 2px 10px rgba(37,99,235,.25)}
+header .date{font-size:13px;opacity:.85;letter-spacing:1px}
+header h1{font-size:28px;margin:6px 0 12px}
+header .note{font-size:14.5px;opacity:.95;background:rgba(255,255,255,.14);border-radius:10px;padding:12px 16px}
+.highlights{background:#eff6ff;border:1px solid #bfdbfe;border-left:5px solid var(--primary);border-radius:12px;padding:18px 22px;margin-bottom:26px}
+.highlights h2{font-size:16px;margin-bottom:10px;color:#1e3a8a}
+.highlights li{margin-left:20px;font-size:14px;margin-bottom:10px;color:#1e3a8a}.highlights li p{margin:6px 0 0;font-weight:400;line-height:1.55}
+section{margin-bottom:30px}
+section>h2{font-size:19px;margin-bottom:14px;padding-left:12px;border-left:5px solid var(--primary);line-height:1.3;color:var(--primary);display:flex;align-items:center}
+section>h2 .count{font-size:12.5px;color:var(--muted);font-weight:400;margin-left:8px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px 20px;margin-bottom:12px;transition:box-shadow .15s ease}
+.card:hover{box-shadow:0 4px 16px rgba(29,78,216,.08)}
+.card h3{font-size:15.5px;margin-bottom:6px;color:var(--text)}
+.card h3 .tag{display:inline-block;font-size:11px;font-weight:500;padding:1px 9px;border-radius:999px;margin-left:6px;vertical-align:middle;color:#fff}
+.tag-hot{background:#ef4444}
+.tag-new{background:#f59e0b}
+.tag-oss{background:#059669}
+.tag-fund{background:#7c3aed}
+.card p{font-size:13.5px;color:#475569}
+.card .meta{font-size:12.5px;color:var(--muted);margin-top:8px}
+.card .meta a{color:var(--primary);text-decoration:none}
+.card .meta a:hover{text-decoration:underline}
+.paper-authors{font-size:12.5px;color:#64748b;margin-top:2px}
+footer{text-align:center;color:#94a3b8;font-size:12px;margin-top:44px}
+.page-toc{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:0 0 20px;padding:10px 12px;background:#fff;border:1px solid var(--line);border-radius:12px;position:sticky;top:0;z-index:20;box-shadow:0 1px 4px rgba(15,23,42,.04)}
+.page-toc .pt-label{font-size:11.5px;color:var(--muted);font-weight:600;margin-right:2px;white-space:nowrap}
+.page-toc a{display:inline-block;font-size:12px;padding:4px 10px;border-radius:999px;border:1px solid var(--line);background:#fff;color:#334155;text-decoration:none;white-space:nowrap}
+@media (hover:hover){.page-toc a:hover{border-color:var(--primary2);color:var(--primary);background:var(--plight)}}
+.highlights,section[id^="sec-"],.section-anchor{scroll-margin-top:56px}
+section>h2{scroll-margin-top:56px}
+
+
+/* digest-ui2:start */
+/* flat header (mobile) + note clamp + toc top + card scale + dark */
+@media (max-width:760px){
+  header{padding:20px 16px;border-radius:12px;margin-bottom:18px}
+  header h1{font-size:20px;margin:4px 0 10px}
+  header .date{font-size:12px}
+  header .note{font-size:13.5px;padding:10px 12px}
+  .container{padding:16px 14px 48px}
+}
+header .note{
+  display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:3;
+  overflow:hidden;line-height:1.65;max-height:calc(1.65em * 3);
+}
+header .note.is-open{-webkit-line-clamp:unset;overflow:visible;display:block;max-height:none}
+.note-toggle{
+  display:inline-block;margin-top:8px;padding:4px 12px;border-radius:999px;
+  border:1px solid rgba(255,255,255,.45);background:rgba(255,255,255,.16);
+  color:#fff;font-size:12px;font-weight:600;font-family:inherit;cursor:pointer;line-height:1.3;
+}
+.note-toggle[hidden]{display:none}
+.card h3{font-size:15px}
+.card p{font-size:13.5px;color:#475569}
+.page-toc{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:0 0 20px;padding:10px 12px;background:#fff;border:1px solid var(--line);border-radius:12px;position:sticky;top:0;z-index:20;box-shadow:0 1px 4px rgba(15,23,42,.04)}
+.page-toc .pt-label{font-size:11.5px;color:var(--muted);font-weight:600;margin-right:2px;white-space:nowrap}
+.page-toc a{display:inline-block;font-size:12px;padding:4px 10px;border-radius:999px;border:1px solid var(--line);background:#fff;color:#334155;text-decoration:none;white-space:nowrap}
+.page-toc a.pt-top{font-weight:700;color:var(--primary);border-color:var(--plight);background:var(--plight)}
+@media (hover:hover){.page-toc a:hover{border-color:var(--primary2);color:var(--primary);background:var(--plight)}}
+.highlights,section[id^="sec-"],.section-anchor{scroll-margin-top:56px}
+section>h2{scroll-margin-top:56px}
+@media (prefers-color-scheme: dark){
+  :root{
+    color-scheme:dark;
+    --primary:#60a5fa;--primary2:#93c5fd;--plight:#1e3a5f;
+    --bg:#0b1220;--card:#111827;--line:#1f2937;--text:#e5e7eb;--muted:#94a3b8;
+  }
+  header{background:linear-gradient(135deg,#0f172a,#1e3a8a);box-shadow:0 2px 10px rgba(0,0,0,.4)}
+  .highlights{background:#0f172a;border-color:#1e3a5f}
+  .highlights h2,.highlights li{color:#93c5fd}
+  .highlights li p{color:#cbd5e1}
+  .page-toc{background:var(--card);border-color:var(--line);box-shadow:0 1px 4px rgba(0,0,0,.35)}
+  .page-toc a{background:var(--card);color:#cbd5e1;border-color:var(--line)}
+  .page-toc a.pt-top{background:var(--plight);color:var(--primary);border-color:#1e40af}
+  .card p{color:#cbd5e1}
+  .paper-authors{color:var(--muted)}
+  footer{color:#64748b}
+  .card:hover{box-shadow:0 4px 16px rgba(0,0,0,.35)}
+  .note-toggle{border-color:rgba(255,255,255,.35);background:rgba(255,255,255,.12)}
+}
+/* digest-ui2:end */
+
+
+
+
+  .card p.en{font-size:12.5px;color:#64748b;margin:.15em 0 .4em;}
+
+
+
+</style>
+</head>
+<body>
+<div class="container">
+<a class="home-link" href="./">← 返回 AI 前沿情报台（综合 Hub）</a>
+<header>
+<div class="date">2026-12-10 · 星期四 · Asia/Shanghai</div>
+<h1>每日AI前沿日报</h1>
+<div class="note">今日主题词：代理全球，暴力早拦。采集窗口约为上海时间 12 月 9 日 06:00 至 12 月 10 日 06:00。窗内最重要的公开事件之一，是 Google 与 Alphabet 首席执行官 Sundar Pichai 于 12 月 9 日在官方博客宣布，面向企业的 Gemini agent 即日起在网页和移动端全球开放（博客元数据发布时间为 14:30 UTC，对应上海时间 22:30）。新增能力包括把该智能体直接放进 Google Workspace，并推出可定制的协作智能体“minis”，分为个人与团队两种；两者都有自己的身份，团队 minis 还有自己的 Workspace 账户。Google 写道，管理员今天可以选择同时启用 Anthropic 的 Claude Opus 5.5 与 Claude Sonnet 5.5，OpenAI 模型将于下周在 Gemini agent 内以预览形式陆续推出；一旦上线，Google Cloud 将是唯一在单一企业 AI 平台内提供这三家领先闭源前沿模型的超大规模云厂商。这是 Google 的表述。同一天，OpenAI 发布《OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm》（页面标注 12 月 9 日），与在线安全与暴力预防组织 Moonshot 合作，在 ChatGPT 逐步推出更早的干预：对似乎持续关注暴力的对话给出聊天内警告，在涉及他人安全时可能结束对话并说明原因，若跨多次对话仍持续，可能将账户暂停 24 小时。OpenAI 写明，谈论暴力本身并不是结束对话的理由；这些步骤针对的是持续且令人担忧的关注。OpenAI 估计，在后来进入安全专家复核的账户中，约 60% 会更早收到警告、被结束对话或被暂时暂停；在推出期间，启用这些保护的账户发出的、显示可能伤害他人风险的消息平均少 43%。上述为公司自报估计。OpenAI 同日还发布研究报告《How much water and electricity does AI use?》（页面标注 12 月 9 日），基于 2026 年 7 月 ChatGPT 与 Codex 的真实请求估算单次查询的水电与排放。典型查询（中位数）用电 0.33 瓦时；数据中心现场耗水中位数 0.002 毫升。样本覆盖其推理容量略超四分之一，不含训练、API 流量、建设数据中心或制造芯片。Google Quantum AI 于 12 月 9 日宣布首个商业本地部署量子计算协议，合作方为 MIT（博客元数据发布时间 11:30 UTC，对应上海时间 19:30）：MIT 购买专用、本地部署的量子计算系统，由 Google Quantum AI 在 MIT 新建的 Quantum Systems Laboratory 建设、部署、运营和支持，安装明年开始。Midjourney 官方账号于 20:19 UTC 12 月 9 日（上海时间 12 月 10 日 04:19）在 X 宣布发布 V9 图像模型，称带有输入时的实时图像预览、4K 放大器、新的编辑模型、排版文字，以及面向更长、更复杂提示词的“thinking mode”。模型方面，腾讯混元 3D 于 12 月 9 日发布智能拓扑模型 Hy3D PolyGen 3.0 及快速版（IT之家 15:17）；大晓机器人发布并开源开悟世界模型 3.2（Kairos 3.2），上海证券报 12 月 9 日 22:50 报道。生态方面，Anthropic 更新日志标注 12 月 9 日，异步工具在 Messages API 正式可用；Hugging Face 12 月 9 日发布智能体记忆检索基准 recall-eval；Cloudflare 12 月 9 日开源新版 security-audit-skill。论文收录 12 月 9 日（周三）新目次：按 arXiv 公布时刻表，该目次于美国东部时间 12 月 8 日 20:00（上海时间 12 月 9 日 09:00）公布，落在本窗内；截至本轮采集，arXiv 新目次页仍显示周三 12 月 9 日。cs.AI 新投稿 126 篇，cs.CL 新投稿 80 篇。补记：Anthropic 12 月 8 日研究文章《A new dwarf planet, hidden in public data》称，多伦多大学天体物理博士生 Nolan Koblischke 让 Claude Fable 5.2 检索公开望远镜数据，模型自行编写 shift-and-stack 流程，在不到五小时内标出一个矮行星候选体 TESS TNO-2，估计直径 700 至 900 公里；MIT 的 Te Han 团队在并行检索中也找到同一对象。该对象仍是候选体，不是已正式认定的矮行星。昨日日报未收，本期补记。一句话：Google 把企业版 Gemini agent 推向全球，并允许管理员接入 Claude，OpenAI 模型下周预览；OpenAI 与 Moonshot 为 ChatGPT 加入针对持续关注暴力的更早干预。</div>
+</header>
+<nav class="page-toc" aria-label="本页目录">
+<span class="pt-label">目录</span>
+<a class="pt-top" href="#">回顶</a>
+<a href="#sec-highlights">今日看点</a>
+<a href="#sec-news">行业新闻</a>
+<a href="#sec-papers">前沿论文</a>
+<a href="#sec-models">模型动态</a>
+<a href="#sec-ecosystem">生态动态</a>
+</nav>
+<section class="highlights" id="sec-highlights">
+<h2>今日看点</h2>
+<ul>
+<li>Google 宣布企业版 Gemini agent 全球开放：推出个人与团队 minis；管理员今天可选用 Claude Opus 5.5 与 Claude Sonnet 5.5，OpenAI 模型下周预览</li>
+<li>OpenAI 与 Moonshot 合作，在 ChatGPT 逐步推出更早干预：聊天内警告、结束对话，跨对话持续时可暂停账户 24 小时；谈论暴力本身不是结束理由</li>
+<li>OpenAI 发布单次查询水电研究报告：典型 ChatGPT／Codex 查询用电 0.33 瓦时；样本覆盖推理容量略超四分之一，不含训练</li>
+<li>Google Quantum AI 与 MIT 签署首个商业本地部署量子计算机协议，安装明年开始</li>
+<li>Midjourney 发布 V9 图像模型：输入时实时预览、4K 放大、新编辑模型与 thinking mode</li>
+<li>补记：Anthropic 称 Claude Fable 5.2 协助在公开望远镜档案中标出矮行星候选体 TESS TNO-2；仍是候选体</li>
+<li>论文：技能成分消融／多智能体系统自改进／FlashMEM／可恢复上下文压缩／观察边界／无参照技能自进化（收录周三新目次）</li>
+</ul>
+</section>
+
+<section id="sec-news">
+<h2>行业新闻 <span class="count">5</span></h2>
+<div class="card">
+<h3>Google 宣布企业版 Gemini agent 全球开放：推出个人与团队 minis，管理员可选用 Claude 模型 <span class="tag tag-hot">热</span></h3>
+<p>Google 与 Alphabet 首席执行官 Sundar Pichai 于 12 月 9 日在官方博客发布《Bringing the Gemini agent to businesses everywhere》（页面元数据 datePublished 为 14:30 UTC，对应上海时间 22:30）。文中宣布，面向企业的 Gemini agent 即日起在网页和移动端全球扩大访问，并增加面向团队日常工作的新能力。该智能体于 10 月面向部分企业客户推出，用于回答问题、处理知识工作、生成图像与媒体，以及编写和运行代码。今天起，它被直接放进 Google Workspace，包括 Gmail 的 AI Inbox，一次点击即可启动起草回复、把数据写入 Sheets 或在用户许可下协调日程等多步工作；它也连接 Jira、Microsoft 365、Salesforce、ServiceNow、Slack 等。Google 称智能体可直接连接 BigQuery、业务应用和其他云上的公司数据，而不必搬移文件或支付额外传输费；Databricks 与 Snowflake 的自然语言查询处于预览。被称为“minis”的专用协作智能体今天以预览形式推出：个人 minis 是个人工作流的私有延伸，团队 minis 处理跨同事与系统的持续协调；两者都有自己的身份，团队 minis 有自己的 Workspace 账户。模型选择方面，除 Gemini 4 系列外，管理员今天可以选择同时纳入 Anthropic Claude Opus 5.5 与 Claude Sonnet 5.5，OpenAI 模型将于下周在 Gemini agent 内以预览形式陆续推出。Google 写道，一旦上线，Google Cloud 将是唯一在单一、统一的企业 AI 平台内提供这三家领先闭源前沿模型的超大规模云厂商。Google 还给出自身覆盖数字：近 90% 的财富 100 强使用 Gemini，其各项 AI 服务合计售出超过 1 亿个知识工作席位，Gemini 应用有 10 亿用户。这些是公司自述。TechCrunch 于太平洋时间上午 6:30（对应上海时间 22:30）报道了 minis 与这次企业版改版。</p>
+<div class="meta">2026-12-09 · Google / TechCrunch · <a href="https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion/" target="_blank" rel="noopener">原文 ↗</a></div>
+</div>
+<div class="card">
+<h3>OpenAI 与 Moonshot 合作，在 ChatGPT 逐步推出针对持续关注暴力的更早干预 <span class="tag tag-hot">热</span></h3>
+<p>OpenAI 于 12 月 9 日发布《OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm》。文章称，公司与专注在线安全与暴力预防的 Moonshot 合作，分享 ChatGPT 中帮助更早打断潜在有害互动的新干预，包括聊天内警告、结束令人担忧的对话，以及在某些情况下暂时暂停账户访问。这些干预逐步推出，并与既有防护并行，包括模型拒绝、停用账户，以及在适当情况下向执法部门报告。当一个人似乎持续关注暴力时，会出现自动的聊天内警告。当对话引起对他人安全的担忧时，ChatGPT 可能结束交流并显示说明原因的消息，此后用户无法再打开该对话；消息也会鼓励对方联系危机支持服务、专业人士或信任的人，对青少年则建议联系父母、监护人、辅导员、老师或其他可信成年人。OpenAI 写明，讨论暴力本身并不是结束聊天的理由，例如人们可能询问新闻中的暴力或如何避免它；这些干预针对的是表现出持续且令人担忧的暴力兴趣的对话。当令人担忧的使用跨多次对话持续时，OpenAI 可能将账户访问暂停 24 小时；期限结束后可以重新登录，除非另有处置。该对话仍对用户不可用。对最严重的使用政策违规，仍可能永久停用账户。随着新干预逐步推出，已关联的父母或监护人若其青少年的对话被关闭或账户因严重暴力担忧被暂停，可能收到安全通知。OpenAI 的初步发现：回顾后来符合安全专家复核条件的账户，估计约 60% 会在该复核之前收到警告、被结束对话或被暂时暂停访问；推出期间对比启用与未启用新保护的两组账户，启用组平均少 43% 的、显示可能伤害他人风险的消息。这些是公司内部估计，不是外部审计。</p>
+<div class="meta">2026-12-09 · OpenAI · <a href="https://openai.com/index/violence-interventions-in-chatgpt/" target="_blank" rel="noopener">原文 ↗</a></div>
+</div>
+<div class="card">
+<h3>OpenAI 发布 ChatGPT 与 Codex 单次查询水电研究报告：典型查询用电 0.33 瓦时</h3>
+<p>OpenAI 于 12 月 9 日发布《How much water and electricity does AI use?》，基于 2026 年 7 月 ChatGPT 与 Codex 的真实请求，以及处理这些请求的数据中心记录，估算回答一次查询所用的水电与排放。一次查询计为一次请求及其回答所需的全部步骤，包括多步、网页搜索、图像、音频，加上服务它所需的冷却与备用设备。用电：中位数 0.33 瓦时，平均 2.9 瓦时，第 90 百分位 2.7 瓦时。平均高于第 90 百分位，是因为少数很长、很费资源的任务把平均值拉高。数据中心现场耗水：中位数 0.002 毫升，平均 0.97 毫升，第 90 百分位 1.0 毫升。为发电而消耗的水（仅美国站点）：中位数 0.91 毫升，平均 11 毫升。排放（仅美国站点）：中位数 0.15 克二氧化碳当量，平均 1.5 克。OpenAI 称这是业界第一份同时报告数据中心耗水与发电耗水的研究，此为公司表述。局限：样本覆盖其推理容量略超四分之一；电网用水与排放仅限美国；排放反映当地电网，不含清洁能源采购；是单月快照；标题数字不含训练、API 流量、建设数据中心或制造芯片。OpenAI 称，从 3 月到 7 月，平均每查询用电下降 27%，数据中心现场平均用水下降 49%，尽管平均查询使用了更多 token；大部分来自软件改进。总用量仍可能随使用增长。</p>
+<div class="meta">2026-12-09 · OpenAI · <a href="https://openai.com/index/how-much-water-and-electricity-does-ai-use/" target="_blank" rel="noopener">原文 ↗</a></div>
+</div>
+<div class="card">
+<h3>Google Quantum AI 与 MIT 签署首个商业本地部署量子计算机协议，安装明年开始</h3>
+<p>Google Quantum AI 创始人兼工程副总裁 Hartmut Neven 于 12 月 9 日在 Google 博客发布《Bringing a Google quantum computer to MIT’s campus》（元数据发布时间 11:30 UTC，对应上海时间 19:30）。文章宣布 Google Quantum AI 的首个商业本地部署量子计算协议，合作方是麻省理工学院。根据这项多年协议，MIT 首次购买专用、本地部署的先进商业量子计算系统；系统将由 Google Quantum AI 在 MIT 位于马萨诸塞州剑桥的新建 Quantum Systems Laboratory 建设、部署、运营并持续支持。安装明年开始。文章称，这是 Google Quantum AI 的系统从研究实验室里的实验原型走向现场可靠科学仪器的重要节点。MIT 研究副校长 Ian Waitz 表示，在 MIT 校园部署该量子计算机将支持前沿工作。这是双方宣布的合作，安装尚未开始。</p>
+<div class="meta">2026-12-09 · Google · <a href="https://blog.google/innovation-and-ai/models-and-research/quantum-computing/google-quantum-computer-mit/" target="_blank" rel="noopener">原文 ↗</a></div>
+</div>
+<div class="card">
+<h3>补记：Anthropic 称 Claude Fable 5.2 协助在公开望远镜档案中标出矮行星候选体 TESS TNO-2</h3>
+<p>补记：Anthropic 于 12 月 8 日发布研究文章《A new dwarf planet, hidden in public data》（页面元数据 datePublished 为 00:00 UTC 12 月 8 日，对应上海时间 08:00，落在上一采集窗；12 月 9 日日报未收）。文章称，多伦多大学天体物理博士生 Nolan Koblischke 请 Claude 在公开望远镜档案中寻找假想的第九行星。起始指令很短，要求它寻找 Planet 9，只在自己的目录里工作，并且一次不要使用超过 100 GB 存储。模型选择沿北银道面的搜索区域，自行编写用于探测移动天体的 shift-and-stack 软件，并对每块天空评估最多 25,000 条轨道。Anthropic 写道，不到五小时，Claude 发现一个异常明亮的新矮行星候选体。该候选体标记为 TESS TNO-2，估计直径 700 至 900 公里，距离太阳约为冥王星的两倍。Claude 将其与 2019、2022、2023 年的 TESS 数据、兹威基瞬变设施、可追溯到 2010 年的 Pan-STARRS、日本昴星团望远镜与艾萨克·牛顿望远镜交叉核对。约一周后，MIT 的 Te Han 团队发表对八年 TESS 影像的并行检索，列出 11 个海王星外天体，其中就有同一对象。Koblischke 加入该 MIT 论文成为共同作者；合并两组数据后，轨道拟合精度约提高四倍。文章使用“candidate”：在海王星外天体被编目为确认的矮行星之前，通常还需要后续观测。上述发现过程与尺寸为 Anthropic 及当事人叙述；它不是已正式认定的矮行星，Claude 也没有找到第九行星。</p>
+<div class="meta">2026-12-08 · Anthropic · <a href="https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data" target="_blank" rel="noopener">原文 ↗</a></div>
+</div>
+</section>
+
+<section id="sec-papers">
+<h2>前沿论文 <span class="count">6</span></h2>
+<div class="card">
+<h3>智能体技能的哪些部分有效？逐段消融显示，技能主要靠指出该改的文件</h3>
+<div class="paper-authors">What Makes an Agent Skill Effective? · Md Juhaer Adittya Pasha, Yash Ram Nimbalkar, Aishwarya Pramod Sawant, Parthosarothi Mahottam, Xiao Cheng</div>
+<p>Md Juhaer Adittya Pasha、Yash Ram Nimbalkar、Aishwarya Pramod Sawant、Parthosarothi Mahottam、Xiao Cheng 指出，编程智能体在开工前阅读的短自然语言技能文档已经大量公开分发，但多凭直觉写成，缺少证据说明其中哪些部分真正提高表现。作者做了受控的留一消融：每个任务写一份含四个部分的技能（流程、示例、验证、恢复建议），再机械地导出六种条件：完整技能、分别去掉恰好一部分的四个变体，以及无技能基线。评测在 Claude Code 中使用 Claude Haiku 4.5 与 Claude Sonnet 5，任务为 SWE-bench Lite 的 12 个真实 GitHub issue，以及 12 个植入 QuixBugs 缺陷的自建仓库，每种配置六次试验，共 1,728 次完整记录的运行。在 SWE-bench Lite 上，加入技能使 Haiku 4.5 的解决率从 30.6% 升至 88.9%，Sonnet 5 从 80.6% 升至 100%，主要是因为技能把智能体引到需要修改的文件；带技能的较弱模型超过了不带技能的较强模型。在自建仓库中，issue 已经点名受影响的包，技能对成功率没有可测影响。去掉单独一部分时，通过率变化至多 6.9 个百分点，12 个任务不足以分辨；但轨迹指标能区分各部分：去掉流程部分，比去掉任何其他部分都更推迟对目标文件的第一次编辑（p &lt; 0.001），因为流程部分把已定位的缺陷转成修复。数字均为论文自报。</p>
+<div class="meta"><a href="https://arxiv.org/abs/2612.12725" target="_blank" rel="noopener">arXiv ↗</a></div>
+</div>
+<div class="card">
+<h3>ASGM：把完整的多智能体系统作为开放式自我改进的单位</h3>
+<div class="paper-authors">ASGM: Agent System Gödel Machine · Minxi Yan, Changzhi Liu, Yilun Liu, Mengyue Wang, Zefeng Wang, Sikuan Yan, Xiaowen Ma, Zixuan Cao, Yunpu Ma</div>
+<p>Minxi Yan、Changzhi Liu、Yilun Liu、Mengyue Wang、Zefeng Wang、Sikuan Yan、Xiaowen Ma、Zixuan Cao、Yunpu Ma 提出 Agent System Gödel Machine（ASGM）。作者指出，递归自我改进让智能体提升自身能力，但现有多智能体系统里智能体如何组织与协作，仍多由外部人工或针对具体查询的设计决定。ASGM 把一个完整的多智能体系统作为开放式自我改进的单位。在执行反馈和跨演化谱系共享的经验引导下，系统可以动态修改角色构成、协调策略和单个智能体的能力。在三个基准、三个模型骨干上的实验中，ASGM 持续优于其初始系统，性能提升最高 65.4%。演化后的系统自主发现新的专门角色并重组协作模式，减少协调失败与任务核验失败。消融显示，允许组织结构演化贡献了最大份额的提升，部分获得的改进还能跨模型和跨基准泛化。作者据此认为，组织结构是递归自我改进中一个有前景的维度。数字均为论文自报。</p>
+<div class="meta"><a href="https://arxiv.org/abs/2612.12732" target="_blank" rel="noopener">arXiv ↗</a></div>
+</div>
+<div class="card">
+<h3>FlashMEM：把智能体记忆与大模型推理服务协同设计</h3>
+<div class="paper-authors">FlashMEM: Bridging Agent Memory and Efficient LLM Inference · Huanming Shen, Mengyao Xu, Jiahao Wang, Yifan Zhang, Hongtao Chen, Chen Lin, Peilin LI, Ziwei Yuan, Yongwei Wu, Mingxing Zhang</div>
+<p>Huanming Shen、Mengyao Xu、Jiahao Wang、Yifan Zhang、Hongtao Chen、Chen Lin、Peilin LI、Ziwei Yuan、Yongwei Wu、Mingxing Zhang 提出 FlashMEM。作者指出，长程智能体任务需要在很长的交互历史上持续推理；智能体需要记住什么，取决于以后会被问什么，但记忆必须提前构建。为照顾多样的未来查询，现有系统往往保存越来越丰富的记忆，推高构建与推理成本。作者认为，保留对历史信息的访问，并不要求把全部内容都留在已构建的记忆里。FlashMEM 把智能体记忆与大模型服务协同设计：记忆组织提供可直接使用的上下文，同时引导按需访问原始证据。在服务层，记忆负载会在不同提示组合下反复处理相同文本片段，从而在共享前缀之外仍有大量计算复用机会；服务引擎通过高效的 KV 复用加速所提方法与已有记忆流程。在 LoCoMo、LME-S 与 HaluMem 上，FlashMEM 分别提升 10.9%、33.1% 与 62.3%，推理成本分别下降 93.4%、91.1% 与 83.2%。与当时最好的 PIC 方法相比，首 token 时间降低 30.2%，持久 KV 存储比带 PIC 的 RAG 少 84.6%。作者称完整代码与结果将发布在 GitHub kvcache-ai/FlashMEM。数字均为论文自报。</p>
+<div class="meta"><a href="https://arxiv.org/abs/2612.11982" target="_blank" rel="noopener">arXiv ↗</a></div>
+</div>
+<div class="card">
+<h3>可恢复的上下文压缩：用书签保留长程智能体被移出的观察</h3>
+<div class="paper-authors">Recoverable Context Compression for Long-Horizon LLM Agents · Sungyeon Kim, Kevin Cheang, Murali Krishna Ramanathan, Anoop Deoras</div>
+<p>Sungyeon Kim、Kevin Cheang、Murali Krishna Ramanathan、Anoop Deoras 提出 Context Bookmarking（CB）。长程大模型智能体会积累反复超出上下文窗口的消息历史。基于压缩的方法通过缩小工作上下文来管理这种增长，速度快、开销低，但原始消息永久丢失。记忆增强方法把过去消息留在外部存储，再通过近似搜索取回，因此恢复的内容可能与原文不同。CB 是一个无需训练的可恢复压缩框架，把压缩方法的有界活动上下文与记忆增强方法的可恢复性结合起来。它按语义代价从低到高的渐进级联移除内容；每个被移除的观察仍可通过确定性指针访问，一次 load 调用即可解析。作者在四个长程智能体基准上评估，CB 在全部四个上领先最强的不可恢复基线，在那些一旦被压缩就无法重新获得的短暂观察上尤其如此。结论针对论文所设基准与基线。</p>
+<div class="meta"><a href="https://arxiv.org/abs/2612.12493" target="_blank" rel="noopener">arXiv ↗</a></div>
+</div>
+<div class="card">
+<h3>何时再看一眼：为电脑使用智能体学习观察边界</h3>
+<div class="paper-authors">When to Look Again: Learning Observation Boundaries for Efficient Computer-Use Agents · Kejing Xia, Zhenbang Du, Shenglong Yao, Lucheng Fu, Hui Shen, Xutao Ma, Lixuan Wei, Mingzhe Li, Xiangchi Yuan, Dachuan Shi, Qirui Jin, B. Aditya Prakash, Wenke Lee, Renqian Luo</div>
+<p>Kejing Xia、Zhenbang Du、Shenglong Yao、Lucheng Fu、Hui Shen、Xutao Ma、Lixuan Wei、Mingzhe Li、Xiangchi Yuan、Dachuan Shi、Qirui Jin、B. Aditya Prakash、Wenke Lee、Renqian Luo 研究电脑使用智能体何时需要重新观察屏幕。这类智能体常常每次模型调用只执行一个图形界面操作，反复处理新截图和不断增长的交互历史。但一次观察有时足以规划连续几个操作，例如点击可见的搜索框、输入已知查询并按回车，而不必再看一眼。作者把这个问题表述为学习观察边界。现有训练用的图形界面轨迹并不标明哪些操作可以合并，简单合并相邻步骤又可能迫使智能体在获得所需反馈前行动。作者提出 BoundaryTrace，把单操作示范转成多操作监督，用逐步追踪的证据判断哪些操作可以在不重新观察的情况下归为一组，并记录每一段为何结束。目标模型用自己的风格改写这些片段，再在改写上微调，学习何时再观察。随后在交互式 rollout 中用考虑成本的强化学习细化该策略，奖励鼓励更少的模型调用，同时对每一次工具派发计费。在 OSWorld 上，所得 LookAgain-CUA 相对基座模型把严格任务成功率从 48.2% 提升到 55.0%，同时模型调用减少 31%，推理成本降低 46%。数字均为论文自报。</p>
+<div class="meta"><a href="https://arxiv.org/abs/2612.12163" target="_blank" rel="noopener">arXiv ↗</a></div>
+</div>
+<div class="card">
+<h3>面向专业工作的无参照技能自进化：批评质量决定更新是否有用</h3>
+<div class="paper-authors">Reference-Free Skill-Based Self-Evolution for Professional Work · Ziru Chen, Ramya Sree Boppana, Linfeng Song, Mehran Khodabandeh, Nanyun Peng, Huan Sun, Florian Luisier, Honglong Cai</div>
+<p>Ziru Chen、Ramya Sree Boppana、Linfeng Song、Mehran Khodabandeh、Nanyun Peng、Huan Sun、Florian Luisier、Honglong Cai 研究在没有外部验证器时，基于技能的自我进化能否成功。现有方法大多依赖外部验证器区分成功与失败轨迹；许多真实专业任务的成功是定性的、隐含的，难以验证。作者把 SkillOpt 改成 SkillOpt-GDP：完全无参照的流程，用大模型批评轨迹、生成技能并验证所提更新，不使用真实标签验证器或评分细则。在 GDPval 上，SkillOpt-GDP 把加权评分细则分数提高最多 5.0 个绝对分；学到的技能迁移到未见过的 JobBench 任务，提升最多 4.3 分。为理解技能进化何时成功，作者引入诊断基准 GDPJudgeBench，用于轨迹批评与验证。分析显示，批评质量决定候选技能更新是否有用，验证决定更新是否被正确保留。作者认为，结果确立了无参照技能进化的可行性，同时指出大模型自我验证是可扩展智能体自我进化的关键瓶颈。数字均为论文自报。</p>
+<div class="meta"><a href="https://arxiv.org/abs/2612.13587" target="_blank" rel="noopener">arXiv ↗</a></div>
+</div>
+</section>
+
+<section id="sec-models">
+<h2>模型动态 <span class="count">3</span></h2>
+<div class="card">
+<h3>Midjourney V9 <span class="tag tag-new">新</span></h3>
+<p>Midjourney 官方账号于 20:19 UTC 12 月 9 日（上海时间 12 月 10 日 04:19）在 X 宣布发布 V9 图像模型，称其更细致、更有细节、更审慎。所列新能力包括：输入时的实时图像预览、4K 放大器、新的编辑模型、排版文字，以及面向更长、更复杂提示词的“thinking mode”。随后一条官方帖称，过去订阅过 Midjourney、但当前没有付费订阅的用户登录后可获得 25 张免费图像以试用 V9。上述为官方账号表述。这是图像模型，不在本站主榜（Artificial Analysis Intelligence Index v5.0.2）范围内。</p>
+<div class="meta">Midjourney · <a href="https://x.com/midjourney/status/2130759354194518145" target="_blank" rel="noopener">原文 ↗</a></div>
+</div>
+<div class="card">
+<h3>Hy3D PolyGen 3.0 <span class="tag tag-new">新</span></h3>
+<p>IT之家 2026 年 12 月 9 日 15:17 报道，腾讯混元 3D 当日发布智能拓扑模型 Hy3D PolyGen 3.0，旗舰版与快速版 Hy3D PolyGen 3.0 flash 同步上线。官方推荐先用 flash 快速跑出多套方案，再用旗舰版生成终版资产；flash 最快 15 秒完成低模拓扑，旗舰版约 30 秒交付终版资产。新版支持从一张图片或一个高模出发做重拓扑。官方称几何空间精度提升至 4K（每轴 4096 级，上一代每轴 1024 级），面数上限从 2 万面提升至 6 万面；生成的低模自动完成组件拆分。五组案例中，PolyGen 3.0 的四边面占比全部超过 80%，平均 88.6%，旧版平均 58.7%。已上线腾讯游戏 LAP、Miora、WorkRally、腾讯云 TokenHub 与 ADP 等。上述为官方介绍转述。这是三维拓扑模型，不在本站主榜范围内；仓内主榜 rows.json（日期 2026-12-09）未见该名称。</p>
+<div class="meta">腾讯混元 · <a href="https://www.ithome.com/1/039/165.htm" target="_blank" rel="noopener">原文 ↗</a></div>
+</div>
+<div class="card">
+<h3>开悟世界模型 3.2（Kairos 3.2） <span class="tag tag-oss">开源</span></h3>
+<p>上海证券报 2026 年 12 月 9 日 22:50 报道，大晓机器人发布并开源开悟世界模型 3.2（Kairos 3.2），称之为具身行业首个为物理智能体原生设计的世界动作基础模型，作为双脑协同中的 System 1 在端侧实时闭环运行。报道称其基于“理解—生成—预测”一体化架构与联合多模态去噪预训练；团队构建了包含 22.9 亿条动作指令的分层指令树，并在 20 万小时第一视角视频上预训练。真机少样本执行平均成功率由 46.4% 提升至 75.0%；面对陌生技能，仅凭一条人类演示视频，One-Shot 成功率从 0% 升至 70%。与 GPT-6 Astra 全托管方案相比，任务完成时间加速 7.2 倍，Token 调用量降低 13.8 倍。端侧单次动作块推理平均耗时 100 毫秒。报道称其在 LIBERO-Plus、RoboTwin 2.0、RoboCasa50 刷新 SOTA，并在 WorldFailBench 和 PAI-Bench-G 领先。上述均为报道转述的厂商口径。仓内主榜 rows.json（日期 2026-12-09）未见 Kairos 3.2。</p>
+<div class="meta">大晓机器人 · <a href="https://finance.sina.com.cn/roll/2026-12-09/doc-inkcqeic0008824.shtml" target="_blank" rel="noopener">原文 ↗</a></div>
+</div>
+</section>
+
+<section id="sec-ecosystem">
+<h2>Agent / Skill 生态 <span class="count">3</span></h2>
+<div class="card">
+<h3>Anthropic 异步工具在 Messages API 正式可用：等待工具时 Claude 可继续工作</h3>
+<p>Anthropic 更新日志标注 12 月 9 日：异步工具让应用可以告诉 Claude 某个工具仍在运行，并在稍后发送结果，因此 Claude 在等待时可以继续工作，而不必为每个工具停下来。在 Messages API 上，当 Claude 调用开发者定义的工具时，应用可以回复一个标记为“running”的工具结果，再在后续消息中发送最终结果。开发者还需把 wait_20261101 工具加入 tools，以便 Claude 在没有其他事情可做时等待。异步工具在 Messages API 正式可用，在 Claude Managed Agents 中为公开测试，适用于 Claude Opus 4.8 及更新的模型。不适用于批量请求，也不向部分组织和平台开放。</p>
+<div class="meta">Anthropic · <a href="https://claude.com/changelog/async-tools-keep-claude-working" target="_blank" rel="noopener">原文 ↗</a></div>
+</div>
+<div class="card">
+<h3>Hugging Face 发布 recall-eval：用 676 道题衡量智能体记忆能否找回答案</h3>
+<p>Hugging Face 博客于 12 月 9 日发布《Can Your Agent's Memory Find the Answer? Introducing recall-eval》，作者 David Corvoysier。文章把编程智能体比作金鱼，记忆工具用来让它们在会话之间保持一致；为改进自家工具 funes，团队需要一个更接近真实编程工作的基准。LongMemEval 并不合适，因为它建立在聊天历史上，而编程智能体的会话大多是工具调用与工具结果。recall-eval 从真实的编程智能体与聊天记录出题，包含 Parquet 会话记录、消息级标准答案、零依赖评分器和一个基线记忆工具。数据集共 676 道题，分为六个集合，覆盖英语、中文和葡萄牙语。其中四个集合来自 Hub 上公开的编程智能体转录，两个 ShareGPT 编程聊天集合作为不含工具调用的对照。题目被设计成不泄露答案。官方给出的基线：在 100 道 thomasmustier 题上，funes 1.14.0 的 hit@1 为 38、hit@5 为 79、found@8 为 87，MRR 为 0.543。这些是官方博客自报。</p>
+<div class="meta">Hugging Face · <a href="https://huggingface.co/blog/recall-eval" target="_blank" rel="noopener">原文 ↗</a></div>
+</div>
+<div class="card">
+<h3>Cloudflare 开源新版 security-audit-skill：把审计编排做成代码 harness</h3>
+<p>Cloudflare 博客于 12 月 9 日发布《Open-sourcing the new security-audit skill》，作者 Dan Jones。文章称，6 月开源的 security-audit-skill 已成为 GitHub 上星标最多的安全技能之一，超过 8 万星；这次发布的是改进版，并说它“其实不太像技能，更像披着技能外衣的 harness”。它不需要专用网络安全模型，可跑在已有的现代前沿模型上。典型服务的一次全量审计，模型花费大约 15 到 100 美元。Cloudflare 取了自家 10 个仓库里由漏洞赏金猎人、渗透测试和内部安全团队发现、且已经修复的 10 个真实缺陷，检出修复前的代码做盲测：一次运行找到其中 7 个，找到第 8 个的关键部分，漏掉 2 个；两个漏检都在它没有阅读的第三方库代码里。该次运行在 10 个仓库上共花费 190 美元，约每个仓库 19 美元，费用随仓库大小变化。同一代码跑两次，两次对已找到的已知缺陷的一致率接近 90%；所测开源工具中一致性次高的大约 50%。上述为 Cloudflare 自报。本文只记录这次开源发布与其自报评测，不展开审计方法细节。</p>
+<div class="meta">Cloudflare · <a href="https://blog.cloudflare.com/new-security-audit-skill/" target="_blank" rel="noopener">原文 ↗</a></div>
+</div>
+</section>
+<footer>由运营 · daily-ai-digest 生成 · 早六日报，早八补刀（采集窗口 12-09 06:00 至 12-10 06:00，Asia/Shanghai）</footer>
+</div>
+<!-- digest-ui2:js -->
+
+<script>
+(function(){
+  var note=document.querySelector('header .note');
+  if(note){
+    var btn=document.querySelector('.note-toggle');
+    if(!btn){
+      btn=document.createElement('button');
+      btn.type='button';
+      btn.className='note-toggle';
+      btn.setAttribute('aria-expanded','false');
+      btn.textContent='展开';
+      note.insertAdjacentElement('afterend', btn);
+    }
+    function measureNeeds(){
+      var open=note.classList.contains('is-open');
+      if(open) note.classList.remove('is-open');
+      var needs=note.scrollHeight>note.clientHeight+2;
+      if(open) note.classList.add('is-open');
+      return needs;
+    }
+    function syncBtn(){
+      var open=note.classList.contains('is-open');
+      btn.setAttribute('aria-expanded', open?'true':'false');
+      btn.textContent=open?'收起':'展开';
+      if(!open && !measureNeeds()) btn.hidden=true;
+      else btn.hidden=false;
+    }
+    btn.addEventListener('click', function(){
+      note.classList.toggle('is-open');
+      syncBtn();
+    });
+    requestAnimationFrame(syncBtn);
+    window.addEventListener('resize', function(){ if(!note.classList.contains('is-open')) syncBtn(); });
+  }
+  var topLink=document.querySelector('.page-toc a.pt-top');
+  if(topLink){
+    topLink.addEventListener('click', function(e){
+      e.preventDefault();
+      window.scrollTo({top:0,behavior:'smooth'});
+      try{ history.replaceState(null,'',location.pathname+location.search); }catch(_){}
+    });
+  }
+})();
+<\/script>
+</body>
+</html>
