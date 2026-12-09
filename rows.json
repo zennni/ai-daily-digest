@@ -2302,6 +2302,29 @@
       "rank": 100
     },
     {
+      "name": "Nanbeige4.3-3B",
+      "vendor": "南北阁 Nanbeige（BOSS直聘）",
+      "country": "中国",
+      "tier": "默认",
+      "aa": 15,
+      "aa_dec": 14.9,
+      "pin": null,
+      "pcache": null,
+      "pout": null,
+      "open_": "开放权重",
+      "open": "开放权重",
+      "lic": "Apache 2.0",
+      "src": "N/A",
+      "note": "AA Changelog <b>09 Dec</b> 首评 Nanbeige4.3-3B Intelligence Index <b>15</b>（模型库 14.8909325648274，表内 14.9／整数 15；v5.0.2），<code>deprecated=false</code>、开放权重；基于 Nanbeige4.2-3B 的 <u>Looped Transformer</u>，<u>3B 非嵌入参数（总参 4.17B）</u>，由 33B 教师 Nanbeige4.3-33B 经 On-Policy Distillation 蒸馏，定位紧凑 Agent 模型（编码／工具调用／办公／深度研究）；<b>524,288（512K）上下文</b>。HF 官方仓 <code>Nanbeige/Nanbeige4.3-3B</code>（12-08 上传）许可 <u>Apache 2.0</u> 可商用，另有 FP8／INT8／INT4／GGUF（Q4_K_M 2.79GB）等量化仓。AA 页标注「No publicly available API」，无统一按 token 价，主表价格与性价比记 N/A（自部署，成本取决于硬件与利用率）。",
+      "cost": null,
+      "ability": 23.1,
+      "costscore": null,
+      "value": null,
+      "eff": null,
+      "grade": "N/A",
+      "rank": 101
+    },
+    {
       "name": "Solar Pro 4",
       "vendor": "Upstage",
       "country": "韩国",
@@ -2322,7 +2345,7 @@
       "value": 33,
       "eff": 23.3,
       "grade": "D",
-      "rank": 101
+      "rank": 102
     },
     {
       "name": "K2 Horizon 32B",
@@ -2345,7 +2368,7 @@
       "value": null,
       "eff": null,
       "grade": "N/A",
-      "rank": 102
+      "rank": 103
     },
     {
       "name": "K2 Horizon MoVA 36B-A4B",
@@ -2368,7 +2391,7 @@
       "value": null,
       "eff": null,
       "grade": "N/A",
-      "rank": 103
+      "rank": 104
     },
     {
       "name": "Apodex 1.1",
@@ -2391,7 +2414,7 @@
       "value": 28,
       "eff": 9.3,
       "grade": "D",
-      "rank": 104
+      "rank": 105
     },
     {
       "name": "Nemotron 3.5 Super VL",
@@ -2414,7 +2437,7 @@
       "value": 37,
       "eff": 50.9,
       "grade": "D",
-      "rank": 105
+      "rank": 106
     },
     {
       "name": "Inkling Small",
@@ -2437,7 +2460,7 @@
       "value": 32,
       "eff": 21.7,
       "grade": "D",
-      "rank": 106
+      "rank": 107
     },
     {
       "name": "DeepSeek V4 Pro 0813",
@@ -2460,7 +2483,7 @@
       "value": 24,
       "eff": 5.5,
       "grade": "D",
-      "rank": 107
+      "rank": 108
     },
     {
       "name": "Inkling",
@@ -2483,7 +2506,7 @@
       "value": 25,
       "eff": 6.5,
       "grade": "D",
-      "rank": 108
+      "rank": 109
     },
     {
       "name": "Nemotron 3 Ultra 550B-A55B",
@@ -2506,7 +2529,7 @@
       "value": 27,
       "eff": 9.4,
       "grade": "D",
-      "rank": 109
+      "rank": 110
     },
     {
       "name": "Gemini 3.5 Flash-Lite",
@@ -2529,7 +2552,7 @@
       "value": 29,
       "eff": 13.0,
       "grade": "D",
-      "rank": 110
+      "rank": 111
     },
     {
       "name": "Inkling",
@@ -2552,7 +2575,7 @@
       "value": 23,
       "eff": 5.5,
       "grade": "D",
-      "rank": 111
+      "rank": 112
     },
     {
       "name": "MiniCPM5-15B-A2.5B",
@@ -2575,7 +2598,7 @@
       "value": null,
       "eff": null,
       "grade": "N/A",
-      "rank": 112
+      "rank": 113
     },
     {
       "name": "Mi:dm K 3.0 Pro（Preview）",
@@ -2598,7 +2621,7 @@
       "value": 33,
       "eff": 27.5,
       "grade": "D",
-      "rank": 113
+      "rank": 114
     },
     {
       "name": "K2 Horizon 7B",
@@ -2621,7 +2644,7 @@
       "value": null,
       "eff": null,
       "grade": "N/A",
-      "rank": 114
+      "rank": 115
     },
     {
       "name": "GPT-6 Luna",
@@ -2644,7 +2667,7 @@
       "value": 35,
       "eff": 44.4,
       "grade": "D",
-      "rank": 115
+      "rank": 116
     },
     {
       "name": "Inkling Small",
@@ -2667,7 +2690,7 @@
       "value": 29,
       "eff": 16.7,
       "grade": "D",
-      "rank": 116
+      "rank": 117
     },
     {
       "name": "GPT-6 Luna",
@@ -2690,7 +2713,7 @@
       "value": 34,
       "eff": 40.0,
       "grade": "D",
-      "rank": 117
+      "rank": 118
     },
     {
       "name": "A.X-K2",
@@ -2713,7 +2736,7 @@
       "value": null,
       "eff": null,
       "grade": "N/A",
-      "rank": 118
+      "rank": 119
     },
     {
       "name": "K2 Horizon 3.7B",
@@ -2736,7 +2759,7 @@
       "value": null,
       "eff": null,
       "grade": "N/A",
-      "rank": 119
+      "rank": 120
     },
     {
       "name": "Muse Glimmer",
@@ -2759,7 +2782,7 @@
       "value": null,
       "eff": null,
       "grade": "N/A",
-      "rank": 120
+      "rank": 121
     },
     {
       "name": "Command A+",
@@ -2782,7 +2805,7 @@
       "value": null,
       "eff": null,
       "grade": "N/A",
-      "rank": 121
+      "rank": 122
     },
     {
       "name": "LFM3-1.7B",
@@ -2805,7 +2828,7 @@
       "value": 35,
       "eff": 46.2,
       "grade": "D",
-      "rank": 122
+      "rank": 123
     },
     {
       "name": "Nemotron 3.5 Lightning",
@@ -2828,7 +2851,7 @@
       "value": 35,
       "eff": 54.5,
       "grade": "D",
-      "rank": 123
+      "rank": 124
     },
     {
       "name": "Mistral Small 4",
@@ -2851,7 +2874,7 @@
       "value": 28,
       "eff": 13.3,
       "grade": "D",
-      "rank": 124
+      "rank": 125
     },
     {
       "name": "K2 Horizon 0.9B",
@@ -2874,7 +2897,7 @@
       "value": null,
       "eff": null,
       "grade": "N/A",
-      "rank": 125
+      "rank": 126
     },
     {
       "name": "Nemotron 3 Nano 4B",
@@ -2897,7 +2920,7 @@
       "value": null,
       "eff": null,
       "grade": "N/A",
-      "rank": 126
+      "rank": 127
     },
     {
       "name": "LFM3-VL-2B",
@@ -2920,10 +2943,19 @@
       "value": 28,
       "eff": 8.9,
       "grade": "D",
-      "rank": 127
+      "rank": 128
     }
   ],
   "changes": [
+    {
+      "d": "12-09",
+      "t": "Nanbeige4.3-3B（AA 14.9／15）新入主榜第 101 位：主表 127→128；本地部署 8GB 档新增并列为首选",
+      "m": [
+        "Nanbeige4.3-3B",
+        "Nanbeige4.3-33B"
+      ],
+      "s": "对照 AA 模型库（相对 2026-12-09 17:00 快照）：主库 <u>290→291</u> 条，有综合 Intelligence Index 的配置 <u>129→130</u>。<b>新增 1 个：<u>Nanbeige4.3-3B 14.8909325648274（表内 14.9／整数 15）</u></b>，AA Changelog 09 Dec 2026 首评，<code>deprecated=false</code>、开放权重。HF 官方仓 <code>Nanbeige/Nanbeige4.3-3B</code> 许可 <u>Apache 2.0</u>，3B 非嵌入参数（总参 4.17B），512K 上下文；AA 页标注无公开 API、无统一按 token 价，主表价格与性价比记 N/A。按 aa_dec 插入 Beam 1.0（17.7）与 Solar Pro 4（14.2）之间，<u>第 101 位</u>；其后 27 行名次顺延 1 位，能力分／成本分／综合分／等级均不变（无价格，不影响成本锚点 $18.00／$0.02）。主表 <u>127→128</u>。本地部署价值榜 8GB 档按「有 AA 分者按分优先」新增 Nanbeige4.3-3B（15）并列为档内首选，原首选 K2 Horizon 7B（11）顺延为 ②。AA Index 仍 <b>v5.0.2</b>。"
+    },
     {
       "d": "12-09",
       "t": "Solar Mini 4.5 按促销价 $0.01／$0.04 入主榜第 82 位；成本下锚 $0.11→$0.02，全榜重算",
