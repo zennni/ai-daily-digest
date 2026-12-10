@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-09",
+  "date": "2026-12-10",
   "models": [
     {
       "name": "Claude Fable 5.2",
@@ -922,6 +922,29 @@
       "rank": 40
     },
     {
+      "name": "MiniMax M4",
+      "vendor": "MiniMax",
+      "country": "中国",
+      "tier": "xHigh",
+      "aa": 42,
+      "aa_dec": 41.6,
+      "pin": 0.8,
+      "pcache": 0.05,
+      "pout": 3.1,
+      "open_": "闭源",
+      "open": "闭源",
+      "lic": "专有",
+      "src": "官方",
+      "note": "AA Changelog <b>09 Dec</b> 新评 MiniMax-M4 推理档 <b>Xhigh</b> Intelligence Index <b>42</b>（模型库 41.6475681310416，表内 41.6／整数 42；v5.0.2）。与已在榜的 MiniMax M4 Max（46.7／47）同系列，<code>deprecated=false</code>、闭源。<b>官方国际定价 platform.minimax.io：输入 $0.80／输出 $3.10／缓存读取 $0.05 每百万 tokens</b>，与 Max 档及 AA 标价一致，入主性价分。更高推理档位可能生成更多隐藏推理 token，单次任务实际费用通常高于表面单价。",
+      "cost": 1.5750000000000002,
+      "ability": 64.6,
+      "costscore": 35.812630262993515,
+      "value": 53,
+      "eff": 26.7,
+      "grade": "C",
+      "rank": 41
+    },
+    {
       "name": "Claude Sonnet 5.5",
       "vendor": "Anthropic",
       "country": "美国",
@@ -942,7 +965,30 @@
       "value": 47,
       "eff": 9.3,
       "grade": "D",
-      "rank": 41
+      "rank": 42
+    },
+    {
+      "name": "MiniMax M4",
+      "vendor": "MiniMax",
+      "country": "中国",
+      "tier": "Medium",
+      "aa": 41,
+      "aa_dec": 41.3,
+      "pin": 0.8,
+      "pcache": 0.05,
+      "pout": 3.1,
+      "open_": "闭源",
+      "open": "闭源",
+      "lic": "专有",
+      "src": "官方",
+      "note": "AA Changelog <b>09 Dec</b> 新评 MiniMax-M4 推理档 <b>Medium</b> Intelligence Index <b>41</b>（模型库 41.2743806255318，表内 41.3／整数 41；v5.0.2）。与已在榜的 MiniMax M4 Max（46.7／47）同系列，<code>deprecated=false</code>、闭源。<b>官方国际定价 platform.minimax.io：输入 $0.80／输出 $3.10／缓存读取 $0.05 每百万 tokens</b>，与 Max 档及 AA 标价一致，入主性价分。更高推理档位可能生成更多隐藏推理 token，单次任务实际费用通常高于表面单价。",
+      "cost": 1.5750000000000002,
+      "ability": 63.1,
+      "costscore": 35.812630262993515,
+      "value": 52,
+      "eff": 26.0,
+      "grade": "C",
+      "rank": 43
     },
     {
       "name": "Gemini 4 Hydrogen",
@@ -965,7 +1011,7 @@
       "value": 48,
       "eff": 12.1,
       "grade": "D",
-      "rank": 42
+      "rank": 44
     },
     {
       "name": "Muse Ember 1.1",
@@ -988,7 +1034,7 @@
       "value": 66,
       "eff": 260.3,
       "grade": "B",
-      "rank": 43
+      "rank": 45
     },
     {
       "name": "GPT-6.2 Sol",
@@ -1011,7 +1057,7 @@
       "value": 46,
       "eff": 9.1,
       "grade": "D",
-      "rank": 44
+      "rank": 46
     },
     {
       "name": "Muse Wonder",
@@ -1034,7 +1080,7 @@
       "value": 42,
       "eff": 4.6,
       "grade": "D",
-      "rank": 45
+      "rank": 47
     },
     {
       "name": "Step 5",
@@ -1057,7 +1103,53 @@
       "value": 50,
       "eff": 22.4,
       "grade": "C",
-      "rank": 46
+      "rank": 48
+    },
+    {
+      "name": "MiniMax M4",
+      "vendor": "MiniMax",
+      "country": "中国",
+      "tier": "High",
+      "aa": 40,
+      "aa_dec": 40.2,
+      "pin": 0.8,
+      "pcache": 0.05,
+      "pout": 3.1,
+      "open_": "闭源",
+      "open": "闭源",
+      "lic": "专有",
+      "src": "官方",
+      "note": "AA Changelog <b>09 Dec</b> 新评 MiniMax-M4 推理档 <b>High</b> Intelligence Index <b>40</b>（模型库 40.2338552765444，表内 40.2／整数 40；v5.0.2）。与已在榜的 MiniMax M4 Max（46.7／47）同系列，<code>deprecated=false</code>、闭源。<b>官方国际定价 platform.minimax.io：输入 $0.80／输出 $3.10／缓存读取 $0.05 每百万 tokens</b>，与 Max 档及 AA 标价一致，入主性价分。更高推理档位可能生成更多隐藏推理 token，单次任务实际费用通常高于表面单价。",
+      "cost": 1.5750000000000002,
+      "ability": 61.5,
+      "costscore": 35.812630262993515,
+      "value": 51,
+      "eff": 25.4,
+      "grade": "C",
+      "rank": 49
+    },
+    {
+      "name": "MiniMax M4",
+      "vendor": "MiniMax",
+      "country": "中国",
+      "tier": "Low",
+      "aa": 40,
+      "aa_dec": 40.2,
+      "pin": 0.8,
+      "pcache": 0.05,
+      "pout": 3.1,
+      "open_": "闭源",
+      "open": "闭源",
+      "lic": "专有",
+      "src": "官方",
+      "note": "AA Changelog <b>09 Dec</b> 新评 MiniMax-M4 推理档 <b>Low</b> Intelligence Index <b>40</b>（模型库 40.1593847055452，表内 40.2／整数 40；v5.0.2）。与已在榜的 MiniMax M4 Max（46.7／47）同系列，<code>deprecated=false</code>、闭源。<b>官方国际定价 platform.minimax.io：输入 $0.80／输出 $3.10／缓存读取 $0.05 每百万 tokens</b>，与 Max 档及 AA 标价一致，入主性价分。更高推理档位可能生成更多隐藏推理 token，单次任务实际费用通常高于表面单价。",
+      "cost": 1.5750000000000002,
+      "ability": 61.5,
+      "costscore": 35.812630262993515,
+      "value": 51,
+      "eff": 25.4,
+      "grade": "C",
+      "rank": 50
     },
     {
       "name": "GPT-6.1 Terra",
@@ -1080,7 +1172,7 @@
       "value": 47,
       "eff": 16.9,
       "grade": "D",
-      "rank": 47
+      "rank": 51
     },
     {
       "name": "Amazon Ergo",
@@ -1103,7 +1195,7 @@
       "value": 49,
       "eff": 21.7,
       "grade": "D",
-      "rank": 48
+      "rank": 52
     },
     {
       "name": "Claude Haiku 5.5",
@@ -1126,7 +1218,7 @@
       "value": 60,
       "eff": 164.4,
       "grade": "B",
-      "rank": 49
+      "rank": 53
     },
     {
       "name": "GLM-5.4",
@@ -1149,7 +1241,7 @@
       "value": 45,
       "eff": 14.4,
       "grade": "D",
-      "rank": 50
+      "rank": 54
     },
     {
       "name": "Grok 4.7",
@@ -1172,7 +1264,7 @@
       "value": 42,
       "eff": 10.0,
       "grade": "D",
-      "rank": 51
+      "rank": 55
     },
     {
       "name": "Grok 4.7",
@@ -1195,7 +1287,7 @@
       "value": 42,
       "eff": 10.0,
       "grade": "D",
-      "rank": 52
+      "rank": 56
     },
     {
       "name": "Claude Opus 5.5",
@@ -1218,7 +1310,7 @@
       "value": 36,
       "eff": 3.9,
       "grade": "D",
-      "rank": 53
+      "rank": 57
     },
     {
       "name": "Claude Haiku 5.5",
@@ -1241,7 +1333,7 @@
       "value": 58,
       "eff": 155.6,
       "grade": "C",
-      "rank": 54
+      "rank": 58
     },
     {
       "name": "Hy4",
@@ -1264,7 +1356,7 @@
       "value": 51,
       "eff": 44.7,
       "grade": "C",
-      "rank": 55
+      "rank": 59
     },
     {
       "name": "Qwen3.8 Max",
@@ -1287,7 +1379,7 @@
       "value": 41,
       "eff": 9.7,
       "grade": "D",
-      "rank": 56
+      "rank": 60
     },
     {
       "name": "Ling 3.2 Flash",
@@ -1310,7 +1402,7 @@
       "value": 51,
       "eff": 63.2,
       "grade": "C",
-      "rank": 57
+      "rank": 61
     },
     {
       "name": "DeepSeek V4.1 Flash（1017 当前正式版）",
@@ -1333,7 +1425,7 @@
       "value": 50,
       "eff": 53.7,
       "grade": "C",
-      "rank": 58
+      "rank": 62
     },
     {
       "name": "文心 5.5 Flash Preview",
@@ -1356,7 +1448,7 @@
       "value": 53,
       "eff": 104.0,
       "grade": "C",
-      "rank": 59
+      "rank": 63
     },
     {
       "name": "Grok 4.7",
@@ -1379,7 +1471,7 @@
       "value": 38,
       "eff": 8.9,
       "grade": "D",
-      "rank": 60
+      "rank": 64
     },
     {
       "name": "GLM-5.4",
@@ -1402,7 +1494,7 @@
       "value": 40,
       "eff": 12.4,
       "grade": "D",
-      "rank": 61
+      "rank": 65
     },
     {
       "name": "Claude Sonnet 5.5",
@@ -1425,7 +1517,7 @@
       "value": 37,
       "eff": 6.9,
       "grade": "D",
-      "rank": 62
+      "rank": 66
     },
     {
       "name": "Inkling 2 Small",
@@ -1448,7 +1540,7 @@
       "value": 49,
       "eff": 56.4,
       "grade": "D",
-      "rank": 63
+      "rank": 67
     },
     {
       "name": "Gemini 3.8 Flash",
@@ -1471,7 +1563,7 @@
       "value": 43,
       "eff": 18.4,
       "grade": "D",
-      "rank": 64
+      "rank": 68
     },
     {
       "name": "GPT-6.1 Terra",
@@ -1494,7 +1586,7 @@
       "value": 41,
       "eff": 13.8,
       "grade": "D",
-      "rank": 65
+      "rank": 69
     },
     {
       "name": "Gemini 3.8 Flash",
@@ -1517,7 +1609,7 @@
       "value": 42,
       "eff": 17.8,
       "grade": "D",
-      "rank": 66
+      "rank": 70
     },
     {
       "name": "Claude Haiku 5.5",
@@ -1540,7 +1632,7 @@
       "value": 53,
       "eff": 133.3,
       "grade": "C",
-      "rank": 67
+      "rank": 71
     },
     {
       "name": "MiMo-V2.6-Pro",
@@ -1563,7 +1655,7 @@
       "value": 47,
       "eff": 46.0,
       "grade": "D",
-      "rank": 68
+      "rank": 72
     },
     {
       "name": "GPT-6.1 Terra",
@@ -1586,7 +1678,7 @@
       "value": 39,
       "eff": 12.9,
       "grade": "D",
-      "rank": 69
+      "rank": 73
     },
     {
       "name": "MiniMax M3.1 Flash",
@@ -1609,7 +1701,7 @@
       "value": 51,
       "eff": 96.7,
       "grade": "C",
-      "rank": 70
+      "rank": 74
     },
     {
       "name": "DeepSeek V4.1 Flash（1017 当前正式版）",
@@ -1632,7 +1724,7 @@
       "value": 47,
       "eff": 48.6,
       "grade": "D",
-      "rank": 71
+      "rank": 75
     },
     {
       "name": "Qwen3.8-Flash-Next",
@@ -1655,7 +1747,7 @@
       "value": 52,
       "eff": 108.4,
       "grade": "C",
-      "rank": 72
+      "rank": 76
     },
     {
       "name": "GPT-6 Luna",
@@ -1678,7 +1770,7 @@
       "value": 52,
       "eff": 124.4,
       "grade": "C",
-      "rank": 73
+      "rank": 77
     },
     {
       "name": "GLM-5.3-Flash",
@@ -1701,7 +1793,7 @@
       "value": 52,
       "eff": 125.2,
       "grade": "C",
-      "rank": 74
+      "rank": 78
     },
     {
       "name": "Gemini 4 Hydrogen",
@@ -1724,7 +1816,7 @@
       "value": 35,
       "eff": 8.0,
       "grade": "D",
-      "rank": 75
+      "rank": 79
     },
     {
       "name": "MiMo-V2.6-Flash",
@@ -1747,7 +1839,7 @@
       "value": 51,
       "eff": 128.6,
       "grade": "C",
-      "rank": 76
+      "rank": 80
     },
     {
       "name": "Mistral Large 4",
@@ -1770,7 +1862,7 @@
       "value": 40,
       "eff": 21.2,
       "grade": "D",
-      "rank": 77
+      "rank": 81
     },
     {
       "name": "Claude Sonnet 5.5",
@@ -1793,7 +1885,7 @@
       "value": 32,
       "eff": 5.8,
       "grade": "D",
-      "rank": 78
+      "rank": 82
     },
     {
       "name": "Muse Spark Open",
@@ -1816,7 +1908,7 @@
       "value": 35,
       "eff": 10.8,
       "grade": "D",
-      "rank": 79
+      "rank": 83
     },
     {
       "name": "Qwen4 35B A3B",
@@ -1839,7 +1931,7 @@
       "value": 51,
       "eff": 167.7,
       "grade": "C",
-      "rank": 80
+      "rank": 84
     },
     {
       "name": "Claude Haiku 5.5",
@@ -1862,7 +1954,7 @@
       "value": 49,
       "eff": 111.1,
       "grade": "D",
-      "rank": 81
+      "rank": 85
     },
     {
       "name": "Solar Mini 4.5",
@@ -1885,7 +1977,7 @@
       "value": 62,
       "eff": 1200.0,
       "grade": "B",
-      "rank": 82
+      "rank": 86
     },
     {
       "name": "Hy4 Flash",
@@ -1908,7 +2000,7 @@
       "value": 51,
       "eff": 171.1,
       "grade": "C",
-      "rank": 83
+      "rank": 87
     },
     {
       "name": "Agnes 2.5 Pro Theta",
@@ -1931,7 +2023,7 @@
       "value": 49,
       "eff": 137.1,
       "grade": "D",
-      "rank": 84
+      "rank": 88
     },
     {
       "name": "GPT-6 Luna",
@@ -1954,7 +2046,7 @@
       "value": 48,
       "eff": 106.7,
       "grade": "D",
-      "rank": 85
+      "rank": 89
     },
     {
       "name": "Ling-3.2-air",
@@ -1977,7 +2069,7 @@
       "value": 50,
       "eff": 176.3,
       "grade": "C",
-      "rank": 86
+      "rank": 90
     },
     {
       "name": "Quasar 1.2 358B",
@@ -2000,7 +2092,7 @@
       "value": 48,
       "eff": 119.5,
       "grade": "D",
-      "rank": 87
+      "rank": 91
     },
     {
       "name": "Mistral Large 4",
@@ -2023,7 +2115,7 @@
       "value": 37,
       "eff": 18.8,
       "grade": "D",
-      "rank": 88
+      "rank": 92
     },
     {
       "name": "DeepSeek V4 Pro 0813",
@@ -2046,7 +2138,7 @@
       "value": 33,
       "eff": 9.8,
       "grade": "D",
-      "rank": 89
+      "rank": 93
     },
     {
       "name": "Gemini 3.8 Flash",
@@ -2069,7 +2161,7 @@
       "value": 35,
       "eff": 13.6,
       "grade": "D",
-      "rank": 90
+      "rank": 94
     },
     {
       "name": "GPT-6 Luna",
@@ -2092,7 +2184,7 @@
       "value": 46,
       "eff": 97.8,
       "grade": "D",
-      "rank": 91
+      "rank": 95
     },
     {
       "name": "DeepSeek V4 Pro 0813",
@@ -2115,7 +2207,7 @@
       "value": 31,
       "eff": 8.9,
       "grade": "D",
-      "rank": 92
+      "rank": 96
     },
     {
       "name": "Nanbeige4.3-33B",
@@ -2138,7 +2230,7 @@
       "value": null,
       "eff": null,
       "grade": "N/A",
-      "rank": 93
+      "rank": 97
     },
     {
       "name": "Inkling 2 Mini",
@@ -2161,7 +2253,7 @@
       "value": 43,
       "eff": 72.7,
       "grade": "D",
-      "rank": 94
+      "rank": 98
     },
     {
       "name": "JT-4.1 Flash 236B A21B",
@@ -2184,7 +2276,7 @@
       "value": null,
       "eff": null,
       "grade": "N/A",
-      "rank": 95
+      "rank": 99
     },
     {
       "name": "Claude Haiku 5.5",
@@ -2207,7 +2299,7 @@
       "value": 43,
       "eff": 84.4,
       "grade": "D",
-      "rank": 96
+      "rank": 100
     },
     {
       "name": "GPT-6 Luna",
@@ -2230,7 +2322,7 @@
       "value": 43,
       "eff": 84.4,
       "grade": "D",
-      "rank": 97
+      "rank": 101
     },
     {
       "name": "DeepSeek V4.1 Flash（1017 当前正式版）",
@@ -2253,7 +2345,7 @@
       "value": 38,
       "eff": 31.9,
       "grade": "D",
-      "rank": 98
+      "rank": 102
     },
     {
       "name": "K2 Horizon 375B-A23B",
@@ -2276,7 +2368,7 @@
       "value": null,
       "eff": null,
       "grade": "N/A",
-      "rank": 99
+      "rank": 103
     },
     {
       "name": "Beam 1.0",
@@ -2299,7 +2391,7 @@
       "value": 36,
       "eff": 25.7,
       "grade": "D",
-      "rank": 100
+      "rank": 104
     },
     {
       "name": "Nanbeige4.3-3B",
@@ -2322,7 +2414,7 @@
       "value": null,
       "eff": null,
       "grade": "N/A",
-      "rank": 101
+      "rank": 105
     },
     {
       "name": "Solar Pro 4",
@@ -2345,7 +2437,7 @@
       "value": 33,
       "eff": 23.3,
       "grade": "D",
-      "rank": 102
+      "rank": 106
     },
     {
       "name": "K2 Horizon 32B",
@@ -2368,7 +2460,7 @@
       "value": null,
       "eff": null,
       "grade": "N/A",
-      "rank": 103
+      "rank": 107
     },
     {
       "name": "K2 Horizon MoVA 36B-A4B",
@@ -2391,7 +2483,7 @@
       "value": null,
       "eff": null,
       "grade": "N/A",
-      "rank": 104
+      "rank": 108
     },
     {
       "name": "Apodex 1.1",
@@ -2414,7 +2506,7 @@
       "value": 28,
       "eff": 9.3,
       "grade": "D",
-      "rank": 105
+      "rank": 109
     },
     {
       "name": "Nemotron 3.5 Super VL",
@@ -2437,7 +2529,7 @@
       "value": 37,
       "eff": 50.9,
       "grade": "D",
-      "rank": 106
+      "rank": 110
     },
     {
       "name": "Inkling Small",
@@ -2460,7 +2552,7 @@
       "value": 32,
       "eff": 21.7,
       "grade": "D",
-      "rank": 107
+      "rank": 111
     },
     {
       "name": "DeepSeek V4 Pro 0813",
@@ -2483,7 +2575,7 @@
       "value": 24,
       "eff": 5.5,
       "grade": "D",
-      "rank": 108
+      "rank": 112
     },
     {
       "name": "Inkling",
@@ -2506,7 +2598,7 @@
       "value": 25,
       "eff": 6.5,
       "grade": "D",
-      "rank": 109
+      "rank": 113
     },
     {
       "name": "Nemotron 3 Ultra 550B-A55B",
@@ -2529,7 +2621,7 @@
       "value": 27,
       "eff": 9.4,
       "grade": "D",
-      "rank": 110
+      "rank": 114
     },
     {
       "name": "Gemini 3.5 Flash-Lite",
@@ -2552,7 +2644,7 @@
       "value": 29,
       "eff": 13.0,
       "grade": "D",
-      "rank": 111
+      "rank": 115
     },
     {
       "name": "Inkling",
@@ -2575,7 +2667,7 @@
       "value": 23,
       "eff": 5.5,
       "grade": "D",
-      "rank": 112
+      "rank": 116
     },
     {
       "name": "MiniCPM5-15B-A2.5B",
@@ -2598,7 +2690,7 @@
       "value": null,
       "eff": null,
       "grade": "N/A",
-      "rank": 113
+      "rank": 117
     },
     {
       "name": "Mi:dm K 3.0 Pro（Preview）",
@@ -2621,7 +2713,7 @@
       "value": 33,
       "eff": 27.5,
       "grade": "D",
-      "rank": 114
+      "rank": 118
     },
     {
       "name": "K2 Horizon 7B",
@@ -2644,7 +2736,7 @@
       "value": null,
       "eff": null,
       "grade": "N/A",
-      "rank": 115
+      "rank": 119
     },
     {
       "name": "GPT-6 Luna",
@@ -2667,7 +2759,7 @@
       "value": 35,
       "eff": 44.4,
       "grade": "D",
-      "rank": 116
+      "rank": 120
     },
     {
       "name": "Inkling Small",
@@ -2690,7 +2782,7 @@
       "value": 29,
       "eff": 16.7,
       "grade": "D",
-      "rank": 117
+      "rank": 121
     },
     {
       "name": "GPT-6 Luna",
@@ -2713,7 +2805,7 @@
       "value": 34,
       "eff": 40.0,
       "grade": "D",
-      "rank": 118
+      "rank": 122
     },
     {
       "name": "A.X-K2",
@@ -2736,7 +2828,7 @@
       "value": null,
       "eff": null,
       "grade": "N/A",
-      "rank": 119
+      "rank": 123
     },
     {
       "name": "K2 Horizon 3.7B",
@@ -2759,7 +2851,7 @@
       "value": null,
       "eff": null,
       "grade": "N/A",
-      "rank": 120
+      "rank": 124
     },
     {
       "name": "Muse Glimmer",
@@ -2782,7 +2874,7 @@
       "value": null,
       "eff": null,
       "grade": "N/A",
-      "rank": 121
+      "rank": 125
     },
     {
       "name": "Command A+",
@@ -2805,7 +2897,7 @@
       "value": null,
       "eff": null,
       "grade": "N/A",
-      "rank": 122
+      "rank": 126
     },
     {
       "name": "LFM3-1.7B",
@@ -2828,7 +2920,7 @@
       "value": 35,
       "eff": 46.2,
       "grade": "D",
-      "rank": 123
+      "rank": 127
     },
     {
       "name": "Nemotron 3.5 Lightning",
@@ -2851,7 +2943,7 @@
       "value": 35,
       "eff": 54.5,
       "grade": "D",
-      "rank": 124
+      "rank": 128
     },
     {
       "name": "Mistral Small 4",
@@ -2874,7 +2966,7 @@
       "value": 28,
       "eff": 13.3,
       "grade": "D",
-      "rank": 125
+      "rank": 129
     },
     {
       "name": "K2 Horizon 0.9B",
@@ -2897,7 +2989,7 @@
       "value": null,
       "eff": null,
       "grade": "N/A",
-      "rank": 126
+      "rank": 130
     },
     {
       "name": "Nemotron 3 Nano 4B",
@@ -2920,7 +3012,7 @@
       "value": null,
       "eff": null,
       "grade": "N/A",
-      "rank": 127
+      "rank": 131
     },
     {
       "name": "LFM3-VL-2B",
@@ -2943,10 +3035,18 @@
       "value": 28,
       "eff": 8.9,
       "grade": "D",
-      "rank": 128
+      "rank": 132
     }
   ],
   "changes": [
+    {
+      "d": "12-10",
+      "t": "MiniMax-M4 四个推理档（xHigh 41.6／42、Medium 41.3／41、High 40.2／40、Low 40.2／40）新入主榜，主表 128→132",
+      "m": [
+        "MiniMax M4"
+      ],
+      "s": "对照 AA 模型库（相对 2026-12-10 06:30 快照）：主库 <u>290→294</u> 条，有综合 Intelligence Index 的配置 <u>130→134</u>。<b>新增 4 个同口径档位：<u>MiniMax-M4 (Xhigh) 41.6475681310416（表内 41.6／整数 42）、(Medium) 41.2743806255318（41.3／41）、(High) 40.2338552765444（40.2／40）、(Low) 40.1593847055452（40.2／40）</u></b>。AA Changelog 将这四档列在 <b>09 Dec 2026</b>「New language model evaluation results available」，并记 performance results。四档均 <code>deprecated=false</code>、闭源；官方国际定价仍为输入 <b>$0.80</b>／输出 <b>$3.10</b>／缓存 <b>$0.05</b>，与已在榜 Max 档一致，标准任务成本 <u>$1.575</u>。按推理档位拆开规则入主榜：xHigh 第 <u>41</u> 位（GLM-5.4 Max 41.7 之后、Claude Sonnet 5.5 High 41.5 之前），Medium 第 <u>43</u> 位，High 第 <u>49</u> 位、Low 第 <u>50</u> 位（Step 5 40.4 之后）。综合分依次 <u>53／52／51／51</u>，等级均为 C。成本锚点不变（$18.00／$0.02），既有行综合分、等级不变；其后名次顺延。无 Top 15 进出。AA Index 仍 <b>v5.0.2</b>。汇率仍为 2026-12-09 9:15 中间价 <b>6.7081</b>（12-10 中间价本窗未出）。"
+    },
     {
       "d": "12-09",
       "t": "Nanbeige4.3-3B（AA 14.9／15）新入主榜第 101 位：主表 127→128；本地部署 8GB 档新增并列为首选",
