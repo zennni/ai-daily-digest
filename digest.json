@@ -2,7 +2,7 @@
   "meta": {
     "date": "2026-12-10",
     "week": "星期四",
-    "note": "今日主题词：代理全球，暴力早拦。采集窗口约为上海时间 12 月 9 日 06:00 至 12 月 10 日 06:00。窗内最重要的公开事件之一，是 Google 与 Alphabet 首席执行官 Sundar Pichai 于 12 月 9 日在官方博客宣布，面向企业的 Gemini agent 即日起在网页和移动端全球开放（博客元数据发布时间为 14:30 UTC，对应上海时间 22:30）。新增能力包括把该智能体直接放进 Google Workspace，并推出可定制的协作智能体“minis”，分为个人与团队两种；两者都有自己的身份，团队 minis 还有自己的 Workspace 账户。Google 写道，管理员今天可以选择同时启用 Anthropic 的 Claude Opus 5.5 与 Claude Sonnet 5.5，OpenAI 模型将于下周在 Gemini agent 内以预览形式陆续推出；一旦上线，Google Cloud 将是唯一在单一企业 AI 平台内提供这三家领先闭源前沿模型的超大规模云厂商。这是 Google 的表述。同一天，OpenAI 发布《OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm》（页面标注 12 月 9 日），与在线安全与暴力预防组织 Moonshot 合作，在 ChatGPT 逐步推出更早的干预：对似乎持续关注暴力的对话给出聊天内警告，在涉及他人安全时可能结束对话并说明原因，若跨多次对话仍持续，可能将账户暂停 24 小时。OpenAI 写明，谈论暴力本身并不是结束对话的理由；这些步骤针对的是持续且令人担忧的关注。OpenAI 估计，在后来进入安全专家复核的账户中，约 60% 会更早收到警告、被结束对话或被暂时暂停；在推出期间，启用这些保护的账户发出的、显示可能伤害他人风险的消息平均少 43%。上述为公司自报估计。OpenAI 同日还发布研究报告《How much water and electricity does AI use?》（页面标注 12 月 9 日），基于 2026 年 7 月 ChatGPT 与 Codex 的真实请求估算单次查询的水电与排放。典型查询（中位数）用电 0.33 瓦时；数据中心现场耗水中位数 0.002 毫升。样本覆盖其推理容量略超四分之一，不含训练、API 流量、建设数据中心或制造芯片。Google Quantum AI 于 12 月 9 日宣布首个商业本地部署量子计算协议，合作方为 MIT（博客元数据发布时间 11:30 UTC，对应上海时间 19:30）：MIT 购买专用、本地部署的量子计算系统，由 Google Quantum AI 在 MIT 新建的 Quantum Systems Laboratory 建设、部署、运营和支持，安装明年开始。Midjourney 官方账号于 20:19 UTC 12 月 9 日（上海时间 12 月 10 日 04:19）在 X 宣布发布 V9 图像模型，称带有输入时的实时图像预览、4K 放大器、新的编辑模型、排版文字，以及面向更长、更复杂提示词的“thinking mode”。模型方面，腾讯混元 3D 于 12 月 9 日发布智能拓扑模型 Hy3D PolyGen 3.0 及快速版（IT之家 15:17）；大晓机器人发布并开源开悟世界模型 3.2（Kairos 3.2），上海证券报 12 月 9 日 22:50 报道。生态方面，Anthropic 更新日志标注 12 月 9 日，异步工具在 Messages API 正式可用；Hugging Face 12 月 9 日发布智能体记忆检索基准 recall-eval；Cloudflare 12 月 9 日开源新版 security-audit-skill。论文收录 12 月 9 日（周三）新目次：按 arXiv 公布时刻表，该目次于美国东部时间 12 月 8 日 20:00（上海时间 12 月 9 日 09:00）公布，落在本窗内；截至本轮采集，arXiv 新目次页仍显示周三 12 月 9 日。cs.AI 新投稿 126 篇，cs.CL 新投稿 80 篇。补记：Anthropic 12 月 8 日研究文章《A new dwarf planet, hidden in public data》称，多伦多大学天体物理博士生 Nolan Koblischke 让 Claude Fable 5.2 检索公开望远镜数据，模型自行编写 shift-and-stack 流程，在不到五小时内标出一个矮行星候选体 TESS TNO-2，估计直径 700 至 900 公里；MIT 的 Te Han 团队在并行检索中也找到同一对象。该对象仍是候选体，不是已正式认定的矮行星。昨日日报未收，本期补记。一句话：Google 把企业版 Gemini agent 推向全球，并允许管理员接入 Claude，OpenAI 模型下周预览；OpenAI 与 Moonshot 为 ChatGPT 加入针对持续关注暴力的更早干预。"
+    "note": "今日主题词：代理全球，暴力早拦。采集窗口约为上海时间 12 月 9 日 06:00 至 12 月 10 日 06:00。窗内最重要的公开事件之一，是 Google 与 Alphabet 首席执行官 Sundar Pichai 于 12 月 9 日在官方博客宣布，面向企业的 Gemini agent 即日起在网页和移动端全球开放（博客元数据发布时间为 14:30 UTC，对应上海时间 22:30）。新增能力包括把该智能体直接放进 Google Workspace，并推出可定制的协作智能体“minis”，分为个人与团队两种；两者都有自己的身份，团队 minis 还有自己的 Workspace 账户。Google 写道，管理员今天可以选择同时启用 Anthropic 的 Claude Opus 5.5 与 Claude Sonnet 5.5，OpenAI 模型将于下周在 Gemini agent 内以预览形式陆续推出；一旦上线，Google Cloud 将是唯一在单一企业 AI 平台内提供这三家领先闭源前沿模型的超大规模云厂商。这是 Google 的表述。同一天，OpenAI 发布《OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm》（页面标注 12 月 9 日），与在线安全与暴力预防组织 Moonshot 合作，在 ChatGPT 逐步推出更早的干预：对似乎持续关注暴力的对话给出聊天内警告，在涉及他人安全时可能结束对话并说明原因，若跨多次对话仍持续，可能将账户暂停 24 小时。OpenAI 写明，谈论暴力本身并不是结束对话的理由；这些步骤针对的是持续且令人担忧的关注。OpenAI 估计，在后来进入安全专家复核的账户中，约 60% 会更早收到警告、被结束对话或被暂时暂停；在推出期间，启用这些保护的账户发出的、显示可能伤害他人风险的消息平均少 43%。上述为公司自报估计。OpenAI 同日还发布研究报告《How much water and electricity does AI use?》（页面标注 12 月 9 日），基于 2026 年 7 月 ChatGPT 与 Codex 的真实请求估算单次查询的水电与排放。典型查询（中位数）用电 0.33 瓦时；数据中心现场耗水中位数 0.002 毫升。样本覆盖其推理容量略超四分之一，不含训练、API 流量、建设数据中心或制造芯片。Google Quantum AI 于 12 月 9 日宣布首个商业本地部署量子计算协议，合作方为 MIT（博客元数据发布时间 11:30 UTC，对应上海时间 19:30）：MIT 购买专用、本地部署的量子计算系统，由 Google Quantum AI 在 MIT 新建的 Quantum Systems Laboratory 建设、部署、运营和支持，安装明年开始。Midjourney 官方账号于 20:19 UTC 12 月 9 日（上海时间 12 月 10 日 04:19）在 X 宣布发布 V9 图像模型，称带有输入时的实时图像预览、4K 放大器、新的编辑模型、排版文字，以及面向更长、更复杂提示词的“thinking mode”。模型方面，腾讯混元 3D 于 12 月 9 日发布智能拓扑模型 Hy3D PolyGen 3.0 及快速版（IT之家 15:17）；大晓机器人发布并开源开悟世界模型 3.2（Kairos 3.2），上海证券报 12 月 9 日 22:50 报道。生态方面，Anthropic 更新日志标注 12 月 9 日，异步工具在 Messages API 正式可用；Hugging Face 12 月 9 日发布智能体记忆检索基准 recall-eval；Cloudflare 12 月 9 日开源新版 security-audit-skill。论文收录 12 月 9 日（周三）新目次：按 arXiv 公布时刻表，该目次于美国东部时间 12 月 8 日 20:00（上海时间 12 月 9 日 09:00）公布，落在本窗内；截至本轮采集，arXiv 新目次页仍显示周三 12 月 9 日。cs.AI 新投稿 126 篇，cs.CL 新投稿 80 篇。补记：Anthropic 12 月 8 日研究文章《A new dwarf planet, hidden in public data》称，多伦多大学天体物理博士生 Nolan Koblischke 让 Claude Fable 5.2 检索公开望远镜数据，模型自行编写 shift-and-stack 流程，在不到五小时内标出一个矮行星候选体 TESS TNO-2，估计直径 700 至 900 公里；MIT 的 Te Han 团队在并行检索中也找到同一对象。该对象仍是候选体，不是已正式认定的矮行星。昨日日报未收，本期补记。补漏：据《华盛顿邮报》2026 年 12 月 8 日东部时间下午 6:58（上海时间 12 月 9 日 07:58）报道，援引一名现任美国官员和两名前官员，中央情报局开始向美国主要人工智能公司分享有关中国人工智能项目的绝密情报与分析。TechSpot 12 月 9 日转述称，一名前官员说中情局为此设立了新的内部单位；现任和一名前官员称简报面向主要大语言模型开发商，包括 OpenAI、Anthropic、Google、Meta 和马斯克的 xAI。邮报无法确认哪些公司实际参与，以及材料详细程度。相关公司与中情局拒绝置评或未回应。上述为官员说法经媒体转述，不是中情局公开确认。美国参议员 Josh Hawley 于 12 月 9 日提出《Moratorium on AI Data Centers Act》。TechCrunch 太平洋时间 12 月 9 日下午 12:53（上海时间 12 月 10 日 04:53）报道，称他是首位呼吁对 AI 数据中心实施暂停令的共和党参议员。法案拟对新建 AI 数据中心或现有设施升级实施一年暂停，除非满足五项条件，包括由数据中心承担全部公用事业费用、披露财务激励、提供社区意见渠道、不得要求保密协议，以及征收土地按公平市值的 150% 补偿。这是提案，不是已通过的法律。博通于美国东部时间 12 月 9 日下午 4:15（上海时间 12 月 10 日 05:15）发布截至 11 月 1 日的 2026 财年第四季度业绩。总裁兼首席执行官 Hock Tan 称，该季度 AI 半导体收入 223 亿美元，同比增长 245%，并预计 2027 财年第一季度 AI 半导体收入为 260 亿美元；合并收入 354 亿美元，同比增长 97%。上述为公司业绩表述。一句话：Google 把企业版 Gemini agent 推向全球，并允许管理员接入 Claude，OpenAI 模型下周预览；OpenAI 与 Moonshot 为 ChatGPT 加入针对持续关注暴力的更早干预。"
   },
   "highlights": [
     {
@@ -22,6 +22,15 @@
     },
     {
       "title": "补记：Anthropic 称 Claude Fable 5.2 协助在公开望远镜档案中标出矮行星候选体 TESS TNO-2；仍是候选体"
+    },
+    {
+      "title": "据《华盛顿邮报》，中情局开始向美国主要 AI 公司分享有关中国 AI 项目的绝密情报；官员说法，中情局未公开确认"
+    },
+    {
+      "title": "共和党参议员 Hawley 提出一年期 AI 数据中心暂停令法案；称其为首位提出此类暂停的共和党参议员，尚非已通过法律"
+    },
+    {
+      "title": "博通第四季度 AI 半导体收入 223 亿美元，同比增长 245%；预计下季度 260 亿美元"
     },
     {
       "title": "论文：技能成分消融／多智能体系统自改进／FlashMEM／可恢复上下文压缩／观察边界／无参照技能自进化（收录周三新目次）"
@@ -61,6 +70,30 @@
       "date": "2026-12-09",
       "source": "Google",
       "link": "https://blog.google/innovation-and-ai/models-and-research/quantum-computing/google-quantum-computer-mit/",
+      "models": []
+    },
+    {
+      "title": "据《华盛顿邮报》，中情局开始向美国主要 AI 公司分享有关中国 AI 项目的绝密情报",
+      "summary": "《华盛顿邮报》记者 Warren P. Strobel 于美国东部时间 2026 年 12 月 8 日下午 6:58（上海时间 12 月 9 日 07:58）报道，援引一名现任美国官员和两名前官员称，中央情报局开始向美国主要人工智能公司分享有关中国人工智能项目的绝密情报与分析。报道称，这是做法上的显著转变，目的是帮助美国在被视为国家安全关键的技术上保持领先。TechSpot 于 12 月 9 日转述：一名前官员称中情局为此设立了新的内部单位；一名现任官员和一名前官员称，简报面向主要大语言模型开发商，包括 OpenAI、Anthropic、Google、Meta 和埃隆·马斯克的 xAI。邮报无法确认哪些公司实际参与，以及材料有多详细。相关公司发言人拒绝置评或未回应，中情局拒绝置评，国家情报总监办公室未回应。现任官员称国会已获通报。上述为官员说法经媒体转述，不是中情局的公开确认。",
+      "date": "2026-12-09",
+      "source": "《华盛顿邮报》 / TechSpot",
+      "link": "https://www.washingtonpost.com/national-security/2026/12/08/cia-is-sharing-secret-economic-intelligence-with-top-ai-companies-officials-say/",
+      "models": []
+    },
+    {
+      "title": "共和党参议员 Hawley 提出一年期 AI 数据中心暂停令法案",
+      "summary": "美国参议员 Josh Hawley（密苏里州，共和党）于 2026 年 12 月 9 日在官方新闻稿宣布提出《Moratorium on AI Data Centers Act》。TechCrunch 于太平洋时间 12 月 9 日下午 12:53（上海时间 12 月 10 日 04:53）报道，并称他是首位呼吁对 AI 数据中心实施暂停令的共和党参议员。法案拟对新建 AI 数据中心或现有 AI 数据中心的升级实施一年暂停，除非项目满足五项条件：数据中心承担其公用事业服务协议存续期内的电、水及其他公用事业费用；披露财务激励；由地方提供听证会和社区意见渠道；不得索取保密协议；为建设数据中心或为其供电的输电线路而征收的土地，按被征收财产公平市值的 150% 补偿。Hawley 称，在国会通过一项保障纳税人电费不因数据中心上涨的权利法案之前，需要联邦层面的暂停。这是参议员提出的法案，不是已经通过的法律。",
+      "date": "2026-12-09",
+      "source": "Hawley 办公室 / TechCrunch",
+      "link": "https://www.hawley.senate.gov/hawley-introduces-ai-data-center-moratorium-bill-to-protect-american-families/",
+      "models": []
+    },
+    {
+      "title": "博通第四季度 AI 半导体收入 223 亿美元，同比增长 245%；预计下季度 260 亿美元",
+      "summary": "博通于美国东部时间 2026 年 12 月 9 日下午 4:15（上海时间 12 月 10 日 05:15）通过 PR Newswire 发布截至 2026 年 11 月 1 日的 2026 财年第四季度及全年业绩。总裁兼首席执行官 Hock Tan 称，第四季度 AI 半导体收入 223 亿美元，同比增长 245%，并预计 2027 财年第一季度 AI 半导体收入为 260 亿美元。首席财务官 Amie Thuener 称，合并收入同比增长 97% 至 354 亿美元，非 GAAP 每股收益同比增长 100% 至 3.91 美元；公司预计 2027 财年第一季度合并收入约 387 亿美元。季度普通股股息较上一季度提高 11%，至每股 0.72 美元。上述为公司业绩表述。",
+      "date": "2026-12-09",
+      "source": "博通 / PR Newswire",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/broadcom-inc-announces-fourth-quarter-211500261.html",
       "models": []
     },
     {
