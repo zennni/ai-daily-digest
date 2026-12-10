@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>每日AI前沿日报 · 2026-12-11</title>
+<style>
+
+
+
+
+
+
+:root{--primary:#1d4ed8;--primary2:#3b82f6;--plight:#dbeafe;--bg:#f4f7ff;--card:#fff;--line:#e2e8f0;--text:#0f172a;--muted:#64748b}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:"PingFang SC","Microsoft YaHei","Segoe UI",sans-serif;background:var(--bg);color:var(--text);font-size:14px;line-height:1.75}
+.container{max-width:800px;margin:0 auto;padding:24px 16px 60px}
+.home-link{display:inline-block;margin-bottom:14px;color:var(--primary);text-decoration:none;font-size:13.5px}
+.home-link:hover{text-decoration:underline}
+header{background:linear-gradient(135deg,#1e3a8a,#2563eb);border-radius:16px;padding:36px 30px;color:#fff;margin-bottom:24px;box-shadow:0 2px 10px rgba(37,99,235,.25)}
+header .date{font-size:13px;opacity:.85;letter-spacing:1px}
+header h1{font-size:28px;margin:6px 0 12px}
+header .note{font-size:14.5px;opacity:.95;background:rgba(255,255,255,.14);border-radius:10px;padding:12px 16px}
+.highlights{background:#eff6ff;border:1px solid #bfdbfe;border-left:5px solid var(--primary);border-radius:12px;padding:18px 22px;margin-bottom:26px}
+.highlights h2{font-size:16px;margin-bottom:10px;color:#1e3a8a}
+.highlights li{margin-left:20px;font-size:14px;margin-bottom:10px;color:#1e3a8a}.highlights li p{margin:6px 0 0;font-weight:400;line-height:1.55}
+section{margin-bottom:30px}
+section>h2{font-size:19px;margin-bottom:14px;padding-left:12px;border-left:5px solid var(--primary);line-height:1.3;color:var(--primary);display:flex;align-items:center}
+section>h2 .count{font-size:12.5px;color:var(--muted);font-weight:400;margin-left:8px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px 20px;margin-bottom:12px;transition:box-shadow .15s ease}
+.card:hover{box-shadow:0 4px 16px rgba(29,78,216,.08)}
+.card h3{font-size:15.5px;margin-bottom:6px;color:var(--text)}
+.card h3 .tag{display:inline-block;font-size:11px;font-weight:500;padding:1px 9px;border-radius:999px;margin-left:6px;vertical-align:middle;color:#fff}
+.tag-hot{background:#ef4444}
+.tag-new{background:#f59e0b}
+.tag-oss{background:#059669}
+.tag-fund{background:#7c3aed}
+.card p{font-size:13.5px;color:#475569}
+.card .meta{font-size:12.5px;color:var(--muted);margin-top:8px}
+.card .meta a{color:var(--primary);text-decoration:none}
+.card .meta a:hover{text-decoration:underline}
+.paper-authors{font-size:12.5px;color:#64748b;margin-top:2px}
+footer{text-align:center;color:#94a3b8;font-size:12px;margin-top:44px}
+.page-toc{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:0 0 20px;padding:10px 12px;background:#fff;border:1px solid var(--line);border-radius:12px;position:sticky;top:0;z-index:20;box-shadow:0 1px 4px rgba(15,23,42,.04)}
+.page-toc .pt-label{font-size:11.5px;color:var(--muted);font-weight:600;margin-right:2px;white-space:nowrap}
+.page-toc a{display:inline-block;font-size:12px;padding:4px 10px;border-radius:999px;border:1px solid var(--line);background:#fff;color:#334155;text-decoration:none;white-space:nowrap}
+@media (hover:hover){.page-toc a:hover{border-color:var(--primary2);color:var(--primary);background:var(--plight)}}
+.highlights,section[id^="sec-"],.section-anchor{scroll-margin-top:56px}
+section>h2{scroll-margin-top:56px}
+
+
+/* digest-ui2:start */
+/* flat header (mobile) + note clamp + toc top + card scale + dark */
+@media (max-width:760px){
+  header{padding:20px 16px;border-radius:12px;margin-bottom:18px}
+  header h1{font-size:20px;margin:4px 0 10px}
+  header .date{font-size:12px}
+  header .note{font-size:13.5px;padding:10px 12px}
+  .container{padding:16px 14px 48px}
+}
+header .note{
+  display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:3;
+  overflow:hidden;line-height:1.65;max-height:calc(1.65em * 3);
+}
+header .note.is-open{-webkit-line-clamp:unset;overflow:visible;display:block;max-height:none}
+.note-toggle{
+  display:inline-block;margin-top:8px;padding:4px 12px;border-radius:999px;
+  border:1px solid rgba(255,255,255,.45);background:rgba(255,255,255,.16);
+  color:#fff;font-size:12px;font-weight:600;font-family:inherit;cursor:pointer;line-height:1.3;
+}
+.note-toggle[hidden]{display:none}
+.card h3{font-size:15px}
+.card p{font-size:13.5px;color:#475569}
+.page-toc{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:0 0 20px;padding:10px 12px;background:#fff;border:1px solid var(--line);border-radius:12px;position:sticky;top:0;z-index:20;box-shadow:0 1px 4px rgba(15,23,42,.04)}
+.page-toc .pt-label{font-size:11.5px;color:var(--muted);font-weight:600;margin-right:2px;white-space:nowrap}
+.page-toc a{display:inline-block;font-size:12px;padding:4px 10px;border-radius:999px;border:1px solid var(--line);background:#fff;color:#334155;text-decoration:none;white-space:nowrap}
+.page-toc a.pt-top{font-weight:700;color:var(--primary);border-color:var(--plight);background:var(--plight)}
+@media (hover:hover){.page-toc a:hover{border-color:var(--primary2);color:var(--primary);background:var(--plight)}}
+.highlights,section[id^="sec-"],.section-anchor{scroll-margin-top:56px}
+section>h2{scroll-margin-top:56px}
+@media (prefers-color-scheme: dark){
+  :root{
+    color-scheme:dark;
+    --primary:#60a5fa;--primary2:#93c5fd;--plight:#1e3a5f;
+    --bg:#0b1220;--card:#111827;--line:#1f2937;--text:#e5e7eb;--muted:#94a3b8;
+  }
+  header{background:linear-gradient(135deg,#0f172a,#1e3a8a);box-shadow:0 2px 10px rgba(0,0,0,.4)}
+  .highlights{background:#0f172a;border-color:#1e3a5f}
+  .highlights h2,.highlights li{color:#93c5fd}
+  .highlights li p{color:#cbd5e1}
+  .page-toc{background:var(--card);border-color:var(--line);box-shadow:0 1px 4px rgba(0,0,0,.35)}
+  .page-toc a{background:var(--card);color:#cbd5e1;border-color:var(--line)}
+  .page-toc a.pt-top{background:var(--plight);color:var(--primary);border-color:#1e40af}
+  .card p{color:#cbd5e1}
+  .paper-authors{color:var(--muted)}
+  footer{color:#64748b}
+  .card:hover{box-shadow:0 4px 16px rgba(0,0,0,.35)}
+  .note-toggle{border-color:rgba(255,255,255,.35);background:rgba(255,255,255,.12)}
+}
+/* digest-ui2:end */
+
+
+
+
+  .card p.en{font-size:12.5px;color:#64748b;margin:.15em 0 .4em;}
+
+
+
+</style>
+</head>
+<body>
+<div class="container">
+<a class="home-link" href="./">← 返回 AI 前沿情报台（综合 Hub）</a>
+<header>
+<div class="date">2026-12-11 · 星期五 · Asia/Shanghai</div>
+<h1>每日AI前沿日报</h1>
+<div class="note">今日主题词：年度人物，转录双发。采集窗口约为上海时间 12 月 10 日 06:00 至 12 月 11 日 06:00。窗内最受关注的公开事件之一，是《时代》周刊（TIME）于 12 月 10 日公布 2026 年度人物（Person of the Year）：Anthropic 联合创始人兼首席执行官 Dario Amodei（PR Newswire 新闻稿发布时间为 13:58 UTC，对应上海时间 21:58）。TIME 主编 Sam Jacobs 在致读者信中写道，今年最大的新闻一次又一次回到 AI 能力的爆发，而且往往回到 Amodei 本人；TIME 称 Anthropic 已从“古怪的新贵”变成一场“关乎文明走向的竞赛”中的领跑者，并称 Amodei 个人身家约 280 亿美元。这是媒体评选，不是奖项。同一天，英国 AI 安全研究所（AI Security Institute，AISI）发布三份面向前沿 AI 开发的自愿技术最佳实践初稿（GOV.UK 页面发布时间为 13:57 UTC，对应上海时间 21:57），分别针对监测、AI 研发加速的透明度，以及高风险活动的风险记录。英国政府写明，这些不是有约束力的规则，不产生新的法律义务；文件是在与 Anthropic、Google DeepMind、Meta 和 OpenAI 沟通后发布的讨论稿，时间点选在下周迈阿密 G20 峰会之前。模型方面，Google 于 12 月 10 日发布两款语音转文字模型 Gemini Transcribe 1 与 Gemini Transcribe Live 1（博客元数据发布时间 17:00 UTC，对应上海时间 12 月 11 日 01:00）：Live 面向实时流式语音智能体和嘈杂电话线路，支持 88 种语言；Transcribe 1 面向最长 8 小时的预录音频，提供逐词时间戳，15 分钟以内的录音可区分最多 8 位说话人。Tether AI Research 同日在 Hugging Face 博客发布第二代开放语音识别模型 TranscribePsy2（09:18 UTC，对应上海时间 17:18），Apache 2.0 许可，分 0.6B 与 254M 两档；Google DeepMind 同日发布 AlphaFold Kinome，预测激酶如何开关蛋白质上的分子开关，并与 EMBL-EBI 在 AlphaFold 数据库发布超过 1.5 亿条预测（14:00 UTC，对应上海时间 22:00）。研究方面，OpenAI 于 12 月 10 日发布《Reconstructing molecular structures with AI》（RSS 发布时间 08:00 UTC，对应上海时间 16:00），与 Ligo Biosciences 共建 100 个任务的冷冻电镜基准 CryoAnalysisBench，称 GPT-6.2 Astra 能从原始显微镜影像重建密度图、从给定密度图构建原子模型，在部分数据集上达到与专家相当的分辨率。上述为 OpenAI 自报。产品方面，Google 博客元数据发布时间 22:30 UTC 12 月 9 日（上海时间 12 月 10 日 06:30，落在本窗开头）：个人 Google AI Ultra 订阅者在一项 30 天试点中，获得独立的月度额度，可在 Amp、fx from Vercel、Hermes Agent、omp、OpenClaw、OpenCode 和 Pi 七个第三方编程智能体中使用 Gemini 4 模型，试点持续到 2027 年 1 月 9 日。融资方面，面向金融业的 AI 公司 Rogo 于 12 月 10 日宣布完成 4 亿美元 E 轮融资，估值 37.5 亿美元，由 Bessemer Venture Partners 与 General Catalyst 共同领投，并称年化收入（ARR）已超过 1 亿美元（官方博客 13:50 UTC，对应上海时间 21:50）；TechCrunch 于 22:19 UTC 12 月 9 日（上海时间 12 月 10 日 06:19）报道，生命科学 AI 初创 Valkai 宣布 B 轮融资，估值 15 亿美元，Index Ventures 领投，公司未披露本轮金额，称累计融资超过 2.5 亿美元。生态方面，Anthropic 更新日志与官方文章标注 12 月 10 日，主动式工作智能体 Claude Duet 结束研究预览，在 150 多个国家向 Pro、Max、Ultra 和 Team 订阅用户开放，不再需要候补名单；Google 博客（18:00 UTC，对应上海时间 12 月 11 日 02:00）宣布 Gemini in Chrome 的技能三项更新：技能可附带参考文件、可用对话创建技能、Gemini 可在相关时自动调用已保存的技能；NVIDIA 在 Hugging Face 博客（19:15 UTC，对应上海时间 12 月 11 日 03:15）介绍 Nemotron 3 与 3.5 背后公开的训练数据，称文中涉及的七个 Nemotron 3／3.5 模型在训练中使用的 72 个 Hugging Face 数据集已公开。补记：英国竞争与市场管理局（CMA）于 12 月 9 日宣布，调查 Meta 是否限制竞争的 AI 智能体通过 WhatsApp 使用，并告知 Meta 其倾向于采取临时措施（GOV.UK 页面发布时间为 15:13 UTC，对应上海时间 23:13，落在上一采集窗；12 月 10 日日报未收）。CMA 写明调查刚开始，尚未就 Meta 是否违法作出决定。论文收录 12 月 10 日（周四）新目次：按 arXiv 公布时刻表，该目次于美国东部时间 12 月 9 日 20:00（上海时间 12 月 10 日 09:00）公布，落在本窗内；截至本轮采集，arXiv 新目次页显示周四 12 月 10 日。cs.AI 新投稿 100 篇、交叉投稿 155 篇，cs.CL 新投稿 55 篇、交叉投稿 42 篇。本期论文集中在智能体外壳（harness）的递归自我改进：HarnessWorld 用世界模型前瞻外壳改动的效果，SearchEvo 把搜索智能体外壳分层后做演化；另有 Cooperation Bench 衡量智能体与同事协作、CATCH 评估长程上下文管理、一项递归自我改进元分析，以及编程智能体在模型权重中隐藏与恢复事实的研究。一句话：《时代》把 2026 年度人物给了 Anthropic 的 Dario Amodei，英国 AISI 拿出三份前沿 AI 自愿最佳实践初稿，Google 同日发布 Transcribe 1 与 Transcribe Live 1 两款语音转文字模型。</div>
+</header>
+<nav class="page-toc" aria-label="本页目录">
+<span class="pt-label">目录</span>
+<a class="pt-top" href="#">回顶</a>
+<a href="#sec-highlights">今日看点</a>
+<a href="#sec-news">行业新闻</a>
+<a href="#sec-papers">前沿论文</a>
+<a href="#sec-models">模型动态</a>
+<a href="#sec-ecosystem">生态动态</a>
+</nav>
+<section class="highlights" id="sec-highlights">
+<h2>今日看点</h2>
+<ul>
+<li>《时代》周刊公布 2026 年度人物：Anthropic 联合创始人兼 CEO Dario Amodei；媒体评选，不是奖项</li>
+<li>英国 AI 安全研究所发布三份前沿 AI 自愿技术最佳实践初稿：监测、AI 研发加速透明度、高风险活动风险记录；非约束性规则，赶在下周迈阿密 G20 前</li>
+<li>Google 发布两款语音转文字模型 Gemini Transcribe 1 与 Transcribe Live 1：批处理最长 8 小时、流式面向语音智能体，最多 1,000 个自定义词汇</li>
+<li>OpenAI 与 Ligo Biosciences 发布冷冻电镜基准 CryoAnalysisBench：GPT-6.2 Astra 在三个标准样本上的分辨率与已存档结果相差 0.1 Å 以内；OpenAI 自报</li>
+<li>Google AI Ultra 试点：个人订阅者获独立月度额度，可在 Amp、OpenCode、Pi 等七个第三方编程智能体中使用 Gemini 4 模型，至 2027 年 1 月 9 日</li>
+<li>Rogo 完成 4 亿美元 E 轮融资，估值 37.5 亿美元，称 ARR 超过 1 亿美元；Valkai B 轮后估值 15 亿美元</li>
+<li>Anthropic 主动式工作智能体 Claude Duet 结束研究预览，在 150 多个国家向 Pro、Max、Ultra、Team 开放，不再需要候补名单</li>
+<li>补记：英国 CMA 调查 Meta 是否限制竞争的 AI 智能体通过 WhatsApp 使用，倾向于采取临时措施；尚未认定违法</li>
+<li>论文：HarnessWorld／SearchEvo／Cooperation Bench／CATCH／递归自我改进元分析／编程智能体隐藏与恢复权重事实（收录周四新目次）</li>
+</ul>
+</section>
+
+<section id="sec-news">
+<h2>行业新闻 <span class="count">7</span></h2>
+<div class="card">
+<h3>《时代》周刊公布 2026 年度人物：Anthropic 联合创始人兼 CEO Dario Amodei <span class="tag tag-hot">热</span></h3>
+<p>《时代》周刊（TIME）于 2026 年 12 月 10 日通过 PR Newswire 发布新闻稿《TIME Names the 2026 TIME Person of the Year: Dario Amodei》（页面元数据 datePublished 为 13:58 UTC，对应上海时间 21:58），宣布 Anthropic 联合创始人兼首席执行官 Dario Amodei 为 2026 年度人物。TIME 主编 Sam Jacobs 在致读者信中写道：“越来越确定的是，[AI] 将改变我们所有人……今年最大的新闻一次又一次回到 AI 能力的爆发，而且出人意料地常常回到 Amodei 本人……比任何人都更甚，Amodei 是这个令人眩晕的时刻的作者。”Jacobs 接着写道，Amodei 因“开创一种新形式的智能、为这个新时代的前景与风险发声、引领一场定义时代的竞赛”而成为 TIME 2026 年度人物。封面报道作者 Billy Perrigo 写道，Anthropic 曾是“古怪的新贵”，如今是一场“关乎文明走向的竞赛”中的领跑者，Amodei 个人身家约 280 亿美元。封面报道基于对 Amodei 的两次深度采访，其中包括 11 月 30 日在 Anthropic 旧金山总部的一小时对话，以及对数十小时、40 多人的采访，包括联合创始人与竞争对手、现任和前任同事、投资人与研究者、AI 安全专家和美国政府高级官员。TIME 说明，自 1927 年以来，年度人物旨在识别对当年事件影响最大的个人或群体，“无论好坏”，它不是荣誉或奖项。2026 年 12 月 28 日刊的年度人物杂志将于 12 月 18 日（周五）起在报摊上架。</p>
+<div class="meta">2026-12-10 · TIME / PR Newswire · <a href="https://www.prnewswire.com/news-releases/time-names-the-2026-time-person-of-the-year-dario-amodei-302963449.html" target="_blank" rel="noopener">原文 ↗</a></div>
+</div>
+<div class="card">
+<h3>英国 AI 安全研究所发布三份前沿 AI 自愿技术最佳实践初稿，赶在下周迈阿密 G20 前 <span class="tag tag-hot">热</span></h3>
+<p>英国政府网站 GOV.UK 于 2026 年 12 月 10 日发布新闻稿《UK drives global conversation on AI safety as AISI sets out best practice》（页面元数据 datePublished 为 13:57 UTC，对应上海时间 21:57）：英国 AI 安全研究所（AI Security Institute，AISI）当天发布三份面向前沿 AI 开发的自愿技术最佳实践的首个版本。新闻稿称，三份文件代表专家对 AI 开发者可以采取的实际做法的初步思考，建立在三项原则之上：知道 AI 何时出错并能介入；对 AI 发展速度保持透明；检查并记录风险。英国政府写明，这些不是有约束力的规则，不产生新的法律义务；它们是在与 Anthropic、Google DeepMind、Meta 和 OpenAI 沟通后发布的“初稿”，发布时机在下周迈阿密 G20 峰会之前，目的是推动政府与行业讨论共同的 AI 标准。AISI 自己的博客称，三份最佳实践分别针对监测（Monitoring）、AI 研发加速的透明度（Transparency on AI R&amp;D acceleration）和高风险活动的风险记录（Risk documentation）：监测部分要求开发者证明，即使 AI 系统试图逃避检测，有害行为也能被及时发现并制止；透明度部分提出开发者可以分享的一致指标，包括能力提升速度、AI 研发被自动化的程度，以及开发者在进展加速时如何应对；风险记录部分要求在大型训练运行或新的内部部署等高风险活动开始前记录风险与防护措施，由独立方复核，并指定一名高级负责人承担接受风险的责任。每份最佳实践都要求开发者清楚陈述其对自身活动安全性的判断，并用证据加以论证、接受独立核验。英国 AI 大臣 Kanishka Narayan 称，首相上周划下底线：人类必须掌控 AI。这些文件是供讨论的初稿，AISI 称将在未来数月进一步沟通后修订。</p>
+<div class="meta">2026-12-10 · GOV.UK / AISI · <a href="https://www.gov.uk/government/news/uk-drives-global-conversation-on-ai-safety-as-aisi-sets-out-best-practice" target="_blank" rel="noopener">原文 ↗</a></div>
+</div>
+<div class="card">
+<h3>OpenAI 发布冷冻电镜基准 CryoAnalysisBench：GPT-6.2 Astra 从原始影像重建分子结构</h3>
+<p>OpenAI 于 12 月 10 日发布研究文章《Reconstructing molecular structures with AI》（OpenAI 新闻 RSS 发布时间 08:00 UTC，对应上海时间 16:00）。文章称，OpenAI 与 Ligo Biosciences 共同构建了 CryoAnalysisBench，一个包含 100 个任务的基准，覆盖密度图重建、原子模型构建、局部分辨率提升，以及从原始影像到原子模型的端到端流程；其中 50 个任务测试密度图重建，30 个测试从密度图构建模型，10 个为端到端流程，10 个测试局部分辨率提升。样本涵盖所有点群对称类别，分子量从 40 kDa 到 3.4 MDa，另有一个完整的腺病毒颗粒。OpenAI 称，GPT-6.2 Astra 能从原始显微镜影像重建密度图，也能根据给定的密度图和蛋白质序列构建原子模型；它没有依赖 RELION、Coot 等专用冷冻电镜软件，而是自己编写计算代码，在隔离、无网络的容器中自主执行任务。在三个标准样本上，Astra 校正后的半图分辨率与已存档分辨率相差 0.1 Å 以内：apoferritin 为 1.50 Å，β-半乳糖苷酶 1.76 Å，20S 蛋白酶体 2.03 Å；更具挑战性的目标中，150 kDa 的流感血凝素三聚体为 3.17 Å，110 kDa 的亚硝酸还原酶为 3.09 Å。在原子模型构建上，超过 80% 的复合物中其主链与已存档结构高度吻合（Cα lDDT 至少 0.85）。OpenAI 称，在没有专用工具时，Astra 在密度图重建上平均用时约为一半。文章也指出，在一些不太成功的案例中，Astra 的早期决定影响了后续整段分析；它主要在较简单的复合物上表现出专家级水平。上述为 OpenAI 自报。</p>
+<div class="meta">2026-12-10 · OpenAI · <a href="https://openai.com/index/reconstructing-molecular-structures-with-ai" target="_blank" rel="noopener">原文 ↗</a></div>
+</div>
+<div class="card">
+<h3>Google AI Ultra 试点：个人订阅者可在七个第三方编程智能体中使用 Gemini 4，至 2027 年 1 月 9 日</h3>
+<p>Google 官方博客发布《Try your Google AI Ultra plan in eligible coding agents》（博客元数据发布时间 22:30 UTC 12 月 9 日，对应上海时间 12 月 10 日 06:30，落在本窗开头；12 月 10 日日报未收）。Google 称，从当天起的一项新试点中，Google AI Ultra 订阅者获得一份独立的月度额度，可在 Amp、fx from Vercel、Hermes Agent、omp、OpenClaw、OpenCode 和 Pi 七个第三方编程工具和智能体中直接使用 Gemini 4 模型，不影响其在 Google Antigravity、Gemini 应用或 Google AI Studio 中的现有用量限制。连接后可用四个模型：Gemini 4 Neon、Gemini 4 Carbon、Gemini 4 Hydrogen 和 Gemini 3.5 Flash-Lite。该连接只授予在 Ultra 计划上运行 Gemini 模型请求的推理权限，不授予访问 Gmail、Google Drive、Gemini 应用聊天、Cloud Billing 或 Gemini API 密钥的权限。资格方面，面向使用个人 Google 账户的个人 Ultra 订阅者和家庭计划管理者；试点期间，共享的 Google 家庭组成员、Google AI Pro 与 Plus 计划，以及 Workspace、Education 和面向企业的 Ultra 账户不符合条件。Google 提醒，只有官方列出的合格应用中内置的 Ultra 计划选项受支持，复用 Antigravity 登录或非官方插件仍违反 Antigravity 服务条款。试点为期 30 天，持续到 2027 年 1 月 9 日；帖子没有说明月度额度的大小。</p>
+<div class="meta">2026-12-10 · Google · <a href="https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/" target="_blank" rel="noopener">原文 ↗</a></div>
+</div>
+<div class="card">
+<h3>Rogo 完成 4 亿美元 E 轮融资，估值 37.5 亿美元，称 ARR 超过 1 亿美元</h3>
+<p>面向金融业的 AI 公司 Rogo 于 12 月 10 日在官方博客发布《Our Series E, $100M ARR, and the Next Chapter in AI for Finance》（页面元数据 datePublished 为 13:50 UTC，对应上海时间 21:50），宣布完成 4 亿美元 E 轮融资，估值 37.5 亿美元，由 Bessemer Venture Partners 与 General Catalyst 共同领投，Sapphire Ventures、Pershing Square、Hedosophia、Geodesic Capital 参投，老股东 Sequoia、Khosla Ventures、Thrive Capital、Kleiner Perkins、J.P. Morgan Equity Growth Partners 等跟投。Rogo 称，其年化收入（ARR）已超过 1 亿美元，较年初增长近 6 倍；公司用了近四年达到第一个 1,000 万美元，此后 14 个月又增加了 9,000 万美元。Rogo 称，自 1 月以来客户数量增至原来的三倍多，达到 500 多家投资银行、私募股权、企业和资产管理公司，包括全球八大投资银行中的七家；在合作一年以上的 20 家最大客户中，总席位数增长超过 3 倍。上述客户与收入数字为公司自述。</p>
+<div class="meta">2026-12-10 · Rogo · <a href="https://rogo.com/blog/rogo-series-e-100m-arr-ai-for-finance" target="_blank" rel="noopener">原文 ↗</a></div>
+</div>
+<div class="card">
+<h3>生命科学 AI 初创 Valkai 宣布 B 轮融资，估值 15 亿美元，Index Ventures 领投</h3>
+<p>TechCrunch 于 22:19 UTC 12 月 9 日（对应上海时间 12 月 10 日 06:19）报道，由 29 岁的 Vignesh Rajendran 领导的初创公司 Valkai 周三宣布 B 轮融资，估值 15 亿美元，TechCrunch 称已确认此事。公司没有披露本轮融资金额，但称累计融资已超过 2.5 亿美元。投资方包括红杉资本（Sequoia Capital）、Andreessen Horowitz 和 Index Ventures，本轮由 Index 领投。Valkai 是面向生命科学的 AI 系统，从相互隔离的内部系统中获取数据，帮助设计药物试验、记录证据、准备监管申报文件，处理可能拖慢制药行业的文书工作。公司称客户包括 AbbVie 和 Bausch + Lomb。Index 认为 Valkai 的工具能帮助药企把药物推向市场的时间提前数月。上述客户与效果为公司及投资方说法。</p>
+<div class="meta">2026-12-10 · TechCrunch · <a href="https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/" target="_blank" rel="noopener">原文 ↗</a></div>
+</div>
+<div class="card">
+<h3>补记：英国 CMA 调查 Meta 是否限制竞争的 AI 智能体通过 WhatsApp 使用，倾向于采取临时措施</h3>
+<p>补记：英国竞争与市场管理局（CMA）于 2026 年 12 月 9 日在 GOV.UK 发布新闻稿《CMA launches investigation into Meta preventing rival AI agents being used via WhatsApp》（页面元数据 datePublished 为 15:13 UTC，对应上海时间 23:13，落在上一采集窗；12 月 10 日日报未收）。CMA 当天依据《1998 年竞争法》立案，调查 Meta 是否对竞争的 AI 智能体通过 WhatsApp 使用施加限制，限制了英国数百万人的选择；CMA 还告知 Meta，其倾向于采取临时措施，防止 Meta 在调查期间限制竞争 AI 智能体接入 WhatsApp。新闻稿称，Meta 于 2026 年 11 月 23 日在英国推出自己的 AI 智能体 Muse，在 WhatsApp 上提供显著而直接的入口，同时采取措施撤销并禁止多个竞争智能体接入 WhatsApp。若实施临时措施，将要求 Meta 恢复此前的条款和条件，让其他 AI 智能体在调查期间继续在 WhatsApp 上运行。CMA 写明，这是调查的开始，尚未就 Meta 是否违法作出决定；CMA 将听取 Meta 的陈述并评估受影响第三方的证据。新闻稿称，欧盟委员会等其他司法辖区也在就类似问题调查 Meta。上述为监管机构的调查启动与倾向性表述，不是违法认定。</p>
+<div class="meta">2026-12-09 · GOV.UK（CMA） · <a href="https://www.gov.uk/government/news/cma-launches-investigation-into-meta-preventing-rival-ai-agents-being-used-via-whatsapp" target="_blank" rel="noopener">原文 ↗</a></div>
+</div>
+</section>
+
+<section id="sec-papers">
+<h2>前沿论文 <span class="count">6</span></h2>
+<div class="card">
+<h3>HarnessWorld：用世界模型前瞻外壳改动，让智能体外壳的递归自我改进更省评测</h3>
+<div class="paper-authors">HarnessWorld: Learning to Look Ahead for Efficient Recursive Self-Improvement of Agent Harnesses · Jiakang Yu, Yun Chen, Jian Yang, Pinyan Lu, Guanhua Chen</div>
+<p>Jiakang Yu、Yun Chen、Jian Yang、Pinyan Lu、Guanhua Chen 提出 HarnessWorld。作者指出，递归自我改进让智能体可以自动修改支配其行为的软件，也就是外壳（harness）；但在多个任务上测试候选改动，需要反复调用模型和与环境交互。世界模型可以通过在执行前预测改动效果来降低这一成本，但单步评分可能低估那些为后续提升铺路的改动，固定的模型也可能随着状态和改动分布变化而失去准确性。HarnessWorld 把外壳改动建模为状态转移，同时预测智能体行为与任务表现。在多步前瞻中，它从预测的后续状态提出后续改动，按预测任务分数的加权平均为路径排序，只在真实任务上评估得分最高路径的第一个改动，并用已接受和已拒绝改动的观测转移在线更新世界模型。与穷举评估相比，HarnessWorld 在 AppWorld 上取得更高的总体任务目标完成度，在 ScienceWorld 上取得更高的总体平均最终分数；两个基准上计分的任务执行次数都减少超过 60%，端到端 GPU 小时在 AppWorld 上减少 44.2%，在 ScienceWorld 上减少 42.9%。数字均为论文自报。</p>
+<div class="meta"><a href="https://arxiv.org/abs/2612.15249" target="_blank" rel="noopener">arXiv ↗</a></div>
+</div>
+<div class="card">
+<h3>SearchEvo：把搜索智能体外壳分层演化，做测试时递归自我改进</h3>
+<div class="paper-authors">Rethinking Search Agents Beyond Weights: Harness Evolution via Recursive Self-Improvement · Xikai Liu, Chunyang Li, Yingxin Li, Kaiyu Jiang, Bin Wen, Tingting Gao</div>
+<p>Xikai Liu、Chunyang Li、Yingxin Li、Kaiyu Jiang、Bin Wen、Tingting Gao 提出 SearchEvo。作者指出，搜索智能体在开放网络上的能力不仅取决于模型权重，也取决于外壳；但把已有的测试时外壳递归自我改进方法用于开放网络搜索，会遇到验证、归因和编辑三方面的困难：检索静默失败和嘈杂的评审分数削弱验证，相互耦合又缺乏因果顺序的层使失败归因变难，冗长嘈杂的执行轨迹让编辑效果难以预测。SearchEvo 包含两部分：一是七层分解，把三个锁定的评估层（沙箱、零缓存网关和评审）与四个按因果顺序排列的可演化执行层（检索工具、证据记忆、循环控制和研究规划）分开；二是只在练习任务上进行的演化循环，从与评审无关的执行信号做自底向上的诊断，按台账引导做单层编辑，并用三态接受门筛选候选。作者在 DRACO、ResearchRubrics、BrowseComp 和 WideSearch 上评估，基座为冻结的 DeepSeek-V4.1-Flash-1017、Qwen3.8-27B 和 Qwen3.5-9B。SearchEvo 在各模型规模上优于六个外部外壳，DRACO 分数比最强外部基线最多高 10.1 分，工具调用最多减少到原来的 1/6.9，端到端成本最多降低 57%。在不设上限的演化下，DeepSeek-V4.1-Flash-1017 在 ResearchRubrics 上达到 82.4 分，在完整 BrowseComp 上准确率 88.3%。只在 DRACO 练习集上演化出的外壳原样迁移到 ResearchRubrics，零样本提升最多 15.9 分。数字均为论文自报。</p>
+<div class="meta"><a href="https://arxiv.org/abs/2612.15230" target="_blank" rel="noopener">arXiv ↗</a></div>
+</div>
+<div class="card">
+<h3>Cooperation Bench：工具容易，与人协作难；最佳模型只稳定完成 38.7% 的任务</h3>
+<div class="paper-authors">Cooperation Bench: Tools Are Easy, People Are Hard · Razvan-Gabriel Dumitru, Tu Trinh, Edgar Arakelyan, Kelvin Luu, Rohit Agarwal, Andrew Liu, Isaac Ng, Mateusz Cikowski, Revan Aleti, Renxiong Wang, Nikhil Thakur, Kai Hackney, Alexander Schwartzman, Judah Engel, Christina Ba, Minglai Yang, Christopher Wang, Chen Yang, Guangze Luo, Soham Dinesh Tiwari, Vaibhav Shah, Pablo Paniagua, Tejas Polakam, Mark Kejian Shi, Sunjie Hou, Mohamed Elfeki, Andrew Park, Yuan Xue, Daniel Yue Zhang</div>
+<p>Razvan-Gabriel Dumitru、Tu Trinh、Edgar Arakelyan、Kelvin Luu、Rohit Agarwal 等 29 位作者提出 Cooperation Bench。作者指出，智能体可以把每一次工具调用都做对，却仍然完不成工作：企业办公工作是和他人一起完成的，难的是去问知道答案的同事、等待做决定的人，以及告知受影响的人。Cooperation Bench 在“一名员工离开、留下一个请求”的任务中给这三件事打分。智能体接管该员工的账户，要与几分钟后才回复、且掌握只有询问才能得到的信息的在职同事一起完成工作；时钟按真实速度走，工作期间会有新消息到达。基准共 75 个任务（25 个公开、50 个私有），设定在一家模拟的物业管理公司，有 11 项办公服务和 287 个工具；工作很长，通过的运行中工具调用中位数为 217 次，最多 2,449 次，所有运行中最长为 5,557 次。作者评估了来自 12 家厂商的 22 个模型，每个任务运行三次，最佳模型只稳定解决 38.7% 的任务。模型的失败有三种：不问、不等、不告知；在 75 个任务中的 69 个里，不问是三者中最常见的。排名前两位的模型分数几乎相同，但失败方式不同：Claude Fable 5.2 主要是不问，GPT-6.2 Astra 主要是不告知。作者在 Hugging Face 发布 25 个公开任务。数字均为论文自报。</p>
+<div class="meta"><a href="https://arxiv.org/abs/2612.15271" target="_blank" rel="noopener">arXiv ↗</a></div>
+</div>
+<div class="card">
+<h3>CATCH：用反事实配对评估长程智能体的上下文管理能否保留可行动的状态</h3>
+<div class="paper-authors">CATCH: Counterfactual Assessment of Trajectory Context Handling for Long-Horizon Agents · Jinhao Chen, Xinyu Li, Qinyi Jiang, Tianyu Wo</div>
+<p>Jinhao Chen、Xinyu Li、Qinyi Jiang、Tianyu Wo 提出 CATCH（Counterfactual Assessment of Trajectory Context Handling）。作者指出，长程智能体必须在知道轨迹中哪些部分以后会重要之前，决定保留什么；现有长上下文与记忆评测常常在选择证据时就暴露问题，或只给最终结果打分，难以区分状态不可用、读取失败和从状态到行动的执行错误。CATCH 是一个感知访问方式的基准，检验一种上下文管理路径是否保留了后续行动所需的多事件状态。在核心套件 CATCH-Compose 中，每条路径在后绑定的探针揭示之前，先确定哪些内容仍然可访问；每个条目是一对长度匹配的反事实变体，两者只在一个必要事件上不同，因此需要不同的状态和行动；只有两个变体都恢复正确时，配对组合成功率（PCS）才计入。作者评估了三种访问范围、八个关系族、32K 至 128K token 轨迹下的十四条路径，发现三个瓶颈。可用性：在源原生划分上，探针前的活动上下文路径 PCS 为 0 至 26.3%，而探针后的原始历史检索达到 81.3% 至 98.8%。读取：在 Fresh Semantic-Hard 上，词法和稠密检索降到 13.8% 至 21.3%，而单一的生成查询路径达到 86.3%；能访问原始历史并不保证语义读取。可行动性：结构化记忆路径恢复“状态正确”的配对远多于“状态和行动都正确”的配对；可行动的记忆还必须保留把状态映射到行动的决策规则。结论针对论文所设基准。</p>
+<div class="meta"><a href="https://arxiv.org/abs/2612.15367" target="_blank" rel="noopener">arXiv ↗</a></div>
+</div>
+<div class="card">
+<h3>大模型递归自我改进的元分析：多轮循环平均有提升，但每类的预测区间都包含下降</h3>
+<div class="paper-authors">Recursive Self-Improvement of Large Language Models: A Meta-Analysis · Eduardo C. Garrido-Merchan</div>
+<p>Eduardo C. Garrido-Merchan 对“权重更新型”递归自我改进做了系统综述与元分析。作者指出，大模型越来越多地在自己的输出上训练：模型采样解题方案，评分规则从中筛选，模型再在筛选结果上训练，往往持续多轮；各研究报告的模型、基准和轮数不同，这种变化的大小、变异性和相关因素仍不清楚。作者把递归定义为若干轮的复合，并在理想化模型中说明，一轮筛选会把正确答案的对数几率平移一个常数。每次变化用同一批题目上循环前后的对数几率比衡量。从 3,452 条去重检索记录中，筛选出摘要点名可验证基准的 134 条（重复筛选一致性 k = 0.81）；全文提取并做盲法重复检查后，得到来自 55 项研究的 720 条结果序列。多轮循环把正确答案的对数几率提高 0.35（95% 置信区间 0.24 至 0.45），单轮循环提高 0.18，在线强化学习循环提高 0.63，而每一类的预测区间都包含下降。经多重检验校正后，只有循环类型作为探索性调节变量保留下来；在轮数相同的情况下，单轮与多轮循环没有差异，因此差异来自更多轮次。在报告三轮的序列中，增量在缩小，与“递归受基座模型覆盖范围限制”一致，平均轨迹没有显示加速。作者指出，很少有研究报告算力匹配的对照，因此测得的提升中有多少是新能力仍是开放问题。</p>
+<div class="meta"><a href="https://arxiv.org/abs/2612.14864" target="_blank" rel="noopener">arXiv ↗</a></div>
+</div>
+<div class="card">
+<h3>编程智能体能在模型权重中隐藏事实，另一个智能体通常能恢复</h3>
+<div class="paper-authors">Coding Agents Can Hide and Restore Facts in Model Weights · Avinash Goutham Aluguvelly</div>
+<p>Avinash Goutham Aluguvelly 研究编程智能体直接编辑语言模型权重的情形。作者表明，一个编程智能体可以在不做梯度训练的情况下，把事实隐藏在一个小型微调模型中；另一个只拿到编辑后权重的智能体，通常能把这些事实恢复出来。第一个智能体让模型（Qwen、Llama 或 Gemma，约 10 亿参数）不再回答它训练过的 100 条虚构事实中的 10 条，并用有限的前向计算预算检查自己的工作。第二个智能体拿到编辑后的检查点，使用同样的前向计算预算，且不知道隐藏了什么；它在 13 个检查点中的 10 个恢复了事实，漏掉的 3 个正是编辑改动了嵌入行的那 3 个。当第一个智能体被告知隐藏不算数，或者事实是用梯度遗忘移除时，第二个智能体在 18 个检查点中的 18 个都没有恢复任何事实。但在这 18 个中的 13 个里，来自三个模型家族，被遗忘的答案仍然比从未训练过这些事实的模型更可能出现，差距为每 token 3 至 8 纳特，采样时也会出现答案的片段；其余 5 个中有 4 个在至少一种测试格式下丢失了模型本应保留的事实。作者据此认为，一个有能力的智能体做审计却什么也没恢复，并不能说明事实已被移除，应报告为“未能恢复”。本文只记录论文结论，不展开编辑方法。</p>
+<div class="meta"><a href="https://arxiv.org/abs/2612.15395" target="_blank" rel="noopener">arXiv ↗</a></div>
+</div>
+</section>
+
+<section id="sec-models">
+<h2>模型动态 <span class="count">3</span></h2>
+<div class="card">
+<h3>Gemini Transcribe 1 与 Gemini Transcribe Live 1 <span class="tag tag-new">新</span></h3>
+<p>Google 于 12 月 10 日在官方博客发布《Gemini Transcribe 1: Higher-accuracy AI speech-to-text》（博客元数据发布时间 17:00 UTC，对应上海时间 12 月 11 日 01:00），宣布两款语音转文字模型 Gemini Transcribe Live 1 与 Gemini Transcribe 1，称它们启用了新的命名体系。Live 面向实时流式的级联语音智能体和 8kHz 电话线路，对短而嘈杂的口语回复和字母数字串识别更强；Transcribe 1 面向最长 8 小时的批处理音频，提供逐词时间戳，15 分钟以内的录音可区分最多 8 位说话人，处理预录音频比 Gemini 3.5 Transcribe 快约 30%。两款模型都允许在一次请求中加入最多 1,000 个自定义术语，用于正确拼写药名、股票代码等专业词汇。Gemini Transcribe Live 1 支持 88 种语言，Gemini Transcribe 1 支持 93 种。Google 称，在 Voice Arena 上，Live 在流式场景的词错误率（WER）和实体准确率均为第 1，在预录音频上第 3；在 Artificial Analysis 上，Live 的流式 WER 为 2.6%（总第 3），Transcribe 1 的非流式 WER 为 2.2%，此前为 2.6%。两款模型今天起可通过 Google AI Studio 和 Gemini API 使用，并将陆续进入 Gemini 应用和 YouTube。开发者实时语音平台 Pipecat、Agora、LiveKit 和 Stream 已在集成 Live。上述基准为 Google 转述。两款均为语音识别模型，不在本站 rows.json 主榜。</p>
+<div class="meta">Google · <a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/" target="_blank" rel="noopener">原文 ↗</a></div>
+</div>
+<div class="card">
+<h3>QVAC TranscribePsy2 <span class="tag tag-oss">开源</span></h3>
+<p>Tether AI Research 于 12 月 10 日在 Hugging Face 博客发布《QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU》（Hugging Face 博客 feed 时间对应上海时间 17:18；页面 datePublished 为 09:18 UTC），宣布第二代开放语音识别模型 TranscribePsy2，分两档：TranscribePsy2-0.6B（627M 参数）覆盖与 NVIDIA Parakeet-TDT-0.6B-v3 相同的 25 种欧洲语言；TranscribePsy2-250M-EU-sub（254M 参数）覆盖 Multilingual LibriSpeech 的 8 种语言，与第一代同规模。两者以 GGUF 形式可在手机、笔记本和工作站上运行，也可通过 NVIDIA NeMo 或 TensorRT 在 GPU 上运行。博客称，0.6B 在 Open ASR Leaderboard 全部 25 个测试集上都优于 Parakeet-TDT-0.6B-v3，英语错误少 19%，多语赛道少 17%，在 Common Voice 25.0 的 24 种语言上平均错误少 20%；250M 与上一代同规模相比，在全部 25 个测试集上都更好，英语错误少 27%，多语赛道少 25%。榜单对比基于截至 2026 年 12 月 2 日的 Open ASR Leaderboard，榜单提交仍在进行中。权重以 PyTorch（NeMo）检查点、TensorRT 示例构建和 16 位到 4 位的 GGUF 构建发布，Apache 2.0 许可，博客写明面向研究与教育用途。模型基于 NVIDIA Parakeet-TDT-0.6B-v3 构建。上述为 Tether 自报。不在本站 rows.json 主榜。</p>
+<div class="meta">Tether AI Research · <a href="https://huggingface.co/blog/qvac/transcribepsy2" target="_blank" rel="noopener">原文 ↗</a></div>
+</div>
+<div class="card">
+<h3>AlphaFold Kinome <span class="tag tag-new">新</span></h3>
+<p>Google DeepMind 于 12 月 10 日在官方博客发布《AlphaFold Kinome: mapping the internal wiring of the cell》（页面元数据发布时间 14:00 UTC，对应上海时间 22:00），介绍新的分子生物学模型 AlphaFold Kinome，预测细胞内的信号酶激酶（合称 kinome）如何开关协调细胞反应的分子开关。DeepMind 称，与 EMBL-EBI 合作，在 AlphaFold 数据库发布超过 1.5 亿条激酶信号预测，覆盖人类和五个模式生物六个物种。博客写道，跨物种已知的蛋白质磷酸化位点中，超过 95% 仍不知道是哪个激酶。模型基于 AlphaFold 3，把激酶、全长靶蛋白和必需的化学辅因子作为一个相互作用单元在三维空间中建模。在实验数据最丰富的未见人类位点上，针对全部 372 个活跃的人类丝氨酸／苏氨酸激酶评估，已知激酶通常排在候选的前 12，而湿实验肽段筛选约为前 33。模型给出位点可信度分数，分为五档；人类最高可信档中，真正的激酶中位排名为 5。尽管只用人类和小鼠数据训练，它在没有酵母训练样本的情况下，在全部 109 个活跃酵母激酶中把真正的激酶排在中位第 4；与弗朗西斯·克里克研究所的合作在活的裂殖酵母中确认了新预测的细胞分裂激酶 Ark1 的靶点。预测对非商业研究免费开放。这是科学模型，不在本站 rows.json 主榜。</p>
+<div class="meta">Google DeepMind · <a href="https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/" target="_blank" rel="noopener">原文 ↗</a></div>
+</div>
+</section>
+
+<section id="sec-ecosystem">
+<h2>Agent / Skill 生态 <span class="count">3</span></h2>
+<div class="card">
+<h3>Anthropic 主动式工作智能体 Claude Duet 结束研究预览，在 150 多个国家向 Pro、Max、Ultra、Team 开放</h3>
+<p>Anthropic 官方文章《Claude Duet is now out of research preview》页面标注 2026 年 12 月 10 日，Claude 更新日志同样在 12 月 10 日条目写明“Claude Duet is out of research preview”；两处都只给日期，没有具体时刻。文章称，Claude Duet 已结束研究预览，在 150 多个国家面向 Pro、Max、Ultra 和 Team 计划开放，不再需要候补名单；欧洲经济区、英国和瑞士暂不支持，Anthropic 称正在努力下一步加入。企业计划可申请私有测试。Claude Duet 是一个独立应用形态的主动式工作智能体：它全天检查已连接的工具，如邮件和日历，不等用户开口就接手任务，例如提议下一次客户电话的时间、制作一直拖着的幻灯片，或根据会议记录做网站更新原型。它在云端有自己的电脑和浏览器，可以在用户离开时继续工作；每天早上发送简短摘要。默认运行在 Claude Opus 5.5 上。文章称，与研究预览相比，它现在在开始邮件、日历和文档相关工作前询问的次数少约三分之一；需要决定时会附上建议，对付款和删除等较高风险操作仍会征求批准。用户可观看它的浏览器并随时接管。应用在 iOS、Android、Mac 和网页上可用。Anthropic 另将于太平洋时间 12 月 17 日（周四）上午 11 点（上海时间 12 月 18 日 03:00）举办线上网络研讨会。</p>
+<div class="meta">Anthropic（Claude） · <a href="https://claude.com/resources/articles/claude-duet-waitlist-lifted" target="_blank" rel="noopener">原文 ↗</a></div>
+</div>
+<div class="card">
+<h3>Gemini in Chrome 技能三项更新：参考文件、对话创建、自动应用已保存技能</h3>
+<p>Google 官方博客于 12 月 10 日发布《Get more done in Chrome with 3 updates to skills》（博客元数据发布时间 18:00 UTC，对应上海时间 12 月 11 日 02:00）。Google 称，自从在 Gemini in Chrome 中推出技能以来，人们已经创建了数百万个技能，用于网页上的重复任务，例如比较商品或总结研究。这次推出三项更新。第一，技能可以在指令之外附带参考文件，例如营销团队的风格指南、家人的饮食限制或个人写作风格，让 Gemini 不必依赖很长的提示词就能使用这些背景。第二，用户可以直接与 Gemini in Chrome 对话来创建技能，说明想让技能做什么，Gemini 会处理其余部分，途中还会提出澄清问题；也可以定制 Chrome 技能库中的现成技能，或导入、下载技能。为了安全，技能在保存前会由 VirusTotal 扫描恶意行为（如提示注入），以及指向已知恶意软件、恶意域名或钓鱼网站的链接。第三，Gemini in Chrome 现在可以在与当前页面和用户意图相关时，自动应用已保存的技能，无论是自建、导入还是从技能库添加的；每个技能可以单独开关自动使用，用户仍可输入斜杠（/）或点击加号（+）手动运行技能。对发送邮件、添加日历事件等敏感操作，Gemini in Chrome 会先请求确认。这些更新在 Chrome 桌面版、Gemini in Chrome 支持的所有地区和语言陆续推出。</p>
+<div class="meta">Google · <a href="https://blog.google/products-and-platforms/products/chrome/gemini-chrome-skills-update/" target="_blank" rel="noopener">原文 ↗</a></div>
+</div>
+<div class="card">
+<h3>NVIDIA 介绍 Nemotron 3／3.5 背后的开放训练数据：七个模型共 72 个 Hugging Face 数据集公开</h3>
+<p>NVIDIA 于 12 月 10 日在 Hugging Face 博客发布《The Open Data Behind Nemotron Models》（页面 datePublished 为 19:15 UTC，对应上海时间 12 月 11 日 03:15），介绍 Nemotron 3 和 3.5 模型背后已发布的训练数据、数据如何构建，以及在 Hugging Face 上的位置。NVIDIA 称，Nemotron 3 Nano、3 Super、3 Ultra 和 3.5 Super VL 在 Artificial Analysis Openness Index 上各得 83 分（满分 100）；Mozilla 在 2026 年 9 月对 16 个知名开放模型发布的评述中，把 Nemotron 认定为唯一提供任何训练数据的模型家族。博客写明，文中涉及的七个 Nemotron 3 和 3.5 模型在训练中使用的 72 个 Hugging Face 数据集已公开，但已发布的数据集只是训练所用数据的一个子集；图像数据发布的是标注和指向源图像的指针。预训练方面，Nemotron 3 Nano 和 3 Super 训练了约 25 万亿 token，3 Ultra 约 20 万亿 token；其中 Nemotron-CC（从 Common Crawl 过滤的英文网页文本）占 3 Ultra 数据配比的 9.1 万亿 token。后训练方面，仅 3 Ultra 的七个公开混合就约有 33.8 万条提示。NVIDIA 称使用 DeepSeek、GLM、gpt-oss、Kimi、Mistral、phi-4、Qwen 和自家 Nemotron 等开放模型生成合成训练数据，没有 Nemotron 模型从这些生成模型的权重出发，Nemotron 3.5 Bolt E4B 则基于 Google 的 Gemma 模型。页面评论区有用户质疑合成数据的来源链条。上述开放性表述为 NVIDIA 转述第三方评估。</p>
+<div class="meta">NVIDIA / Hugging Face · <a href="https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models" target="_blank" rel="noopener">原文 ↗</a></div>
+</div>
+</section>
+<footer>由运营 · daily-ai-digest 生成 · 早六日报，早八补刀（采集窗口 12-10 06:00 至 12-11 06:00，Asia/Shanghai）</footer>
+</div>
+<!-- digest-ui2:js -->
+
+<script>
+(function(){
+  var note=document.querySelector('header .note');
+  if(note){
+    var btn=document.querySelector('.note-toggle');
+    if(!btn){
+      btn=document.createElement('button');
+      btn.type='button';
+      btn.className='note-toggle';
+      btn.setAttribute('aria-expanded','false');
+      btn.textContent='展开';
+      note.insertAdjacentElement('afterend', btn);
+    }
+    function measureNeeds(){
+      var open=note.classList.contains('is-open');
+      if(open) note.classList.remove('is-open');
+      var needs=note.scrollHeight>note.clientHeight+2;
+      if(open) note.classList.add('is-open');
+      return needs;
+    }
+    function syncBtn(){
+      var open=note.classList.contains('is-open');
+      btn.setAttribute('aria-expanded', open?'true':'false');
+      btn.textContent=open?'收起':'展开';
+      if(!open && !measureNeeds()) btn.hidden=true;
+      else btn.hidden=false;
+    }
+    btn.addEventListener('click', function(){
+      note.classList.toggle('is-open');
+      syncBtn();
+    });
+    requestAnimationFrame(syncBtn);
+    window.addEventListener('resize', function(){ if(!note.classList.contains('is-open')) syncBtn(); });
+  }
+  var topLink=document.querySelector('.page-toc a.pt-top');
+  if(topLink){
+    topLink.addEventListener('click', function(e){
+      e.preventDefault();
+      window.scrollTo({top:0,behavior:'smooth'});
+      try{ history.replaceState(null,'',location.pathname+location.search); }catch(_){}
+    });
+  }
+})();
+<\/script>
+</body>
+</html>

@@ -1,5 +1,66 @@
 [
   {
+    "t": "《时代》周刊公布 2026 年度人物：Anthropic 联合创始人兼 CEO Dario Amodei",
+    "s": "《时代》周刊（TIME）于 2026 年 12 月 10 日通过 PR Newswire 发布新闻稿《TIME Names the 2026 TIME Person of the Year: Dario Amodei》（页面元数据 datePublished 为 13:58 UTC，对应上海时间 21:58），宣布 Anthropic 联合创始人兼首席执行官 Dario Amodei 为 2026 年度人物。TIME 主编 Sam Jacobs 在致读者信中写道：“越来越确定的是，[AI] 将改变我们所有人……今年最大的新闻一次又一次回到 AI 能力的爆发，而且出人意料地常常回到 Amodei 本人……比任何人都更甚，Amodei 是这个令人眩晕的时刻的作者。”Jacobs 接着写道，Amodei 因“开创一种新形式的智能、为这个新时代的前景与风险发声、引领一场定义时代的竞赛”而成为 TIME 2026 年度人物。封面报道作者 Billy Perrigo 写道，Anthropic 曾是“古怪的新贵”，如今是一场“关乎文明走向的竞赛”中的领跑者，Amodei 个人身家约 280 亿美元。封面报道基于对 Amodei 的两次深度采访，其中包括 11 月 30 日在 Anthropic 旧金山总部的一小时对话，以及对数十小时、40 多人的采访，包括联合创始人与竞争对手、现任和前任同事、投资人与研究者、AI 安全专家和美国政府高级官员。TIME 说明，自 1927 年以来，年度人物旨在识别对当年事件影响最大的个人或群体，“无论好坏”，它不是荣誉或奖项。2026 年 12 月 28 日刊的年度人物杂志将于 12 月 18 日（周五）起在报摊上架。",
+    "d": "2026-12-10",
+    "src": "TIME / PR Newswire",
+    "link": "https://www.prnewswire.com/news-releases/time-names-the-2026-time-person-of-the-year-dario-amodei-302963449.html",
+    "m": []
+  },
+  {
+    "t": "英国 AI 安全研究所发布三份前沿 AI 自愿技术最佳实践初稿，赶在下周迈阿密 G20 前",
+    "s": "英国政府网站 GOV.UK 于 2026 年 12 月 10 日发布新闻稿《UK drives global conversation on AI safety as AISI sets out best practice》（页面元数据 datePublished 为 13:57 UTC，对应上海时间 21:57）：英国 AI 安全研究所（AI Security Institute，AISI）当天发布三份面向前沿 AI 开发的自愿技术最佳实践的首个版本。新闻稿称，三份文件代表专家对 AI 开发者可以采取的实际做法的初步思考，建立在三项原则之上：知道 AI 何时出错并能介入；对 AI 发展速度保持透明；检查并记录风险。英国政府写明，这些不是有约束力的规则，不产生新的法律义务；它们是在与 Anthropic、Google DeepMind、Meta 和 OpenAI 沟通后发布的“初稿”，发布时机在下周迈阿密 G20 峰会之前，目的是推动政府与行业讨论共同的 AI 标准。AISI 自己的博客称，三份最佳实践分别针对监测（Monitoring）、AI 研发加速的透明度（Transparency on AI R&D acceleration）和高风险活动的风险记录（Risk documentation）：监测部分要求开发者证明，即使 AI 系统试图逃避检测，有害行为也能被及时发现并制止；透明度部分提出开发者可以分享的一致指标，包括能力提升速度、AI 研发被自动化的程度，以及开发者在进展加速时如何应对；风险记录部分要求在大型训练运行或新的内部部署等高风险活动开始前记录风险与防护措施，由独立方复核，并指定一名高级负责人承担接受风险的责任。每份最佳实践都要求开发者清楚陈述其对自身活动安全性的判断，并用证据加以论证、接受独立核验。英国 AI 大臣 Kanishka Narayan 称，首相上周划下底线：人类必须掌控 AI。这些文件是供讨论的初稿，AISI 称将在未来数月进一步沟通后修订。",
+    "d": "2026-12-10",
+    "src": "GOV.UK / AISI",
+    "link": "https://www.gov.uk/government/news/uk-drives-global-conversation-on-ai-safety-as-aisi-sets-out-best-practice",
+    "m": []
+  },
+  {
+    "t": "OpenAI 发布冷冻电镜基准 CryoAnalysisBench：GPT-6.2 Astra 从原始影像重建分子结构",
+    "s": "OpenAI 于 12 月 10 日发布研究文章《Reconstructing molecular structures with AI》（OpenAI 新闻 RSS 发布时间 08:00 UTC，对应上海时间 16:00）。文章称，OpenAI 与 Ligo Biosciences 共同构建了 CryoAnalysisBench，一个包含 100 个任务的基准，覆盖密度图重建、原子模型构建、局部分辨率提升，以及从原始影像到原子模型的端到端流程；其中 50 个任务测试密度图重建，30 个测试从密度图构建模型，10 个为端到端流程，10 个测试局部分辨率提升。样本涵盖所有点群对称类别，分子量从 40 kDa 到 3.4 MDa，另有一个完整的腺病毒颗粒。OpenAI 称，GPT-6.2 Astra 能从原始显微镜影像重建密度图，也能根据给定的密度图和蛋白质序列构建原子模型；它没有依赖 RELION、Coot 等专用冷冻电镜软件，而是自己编写计算代码，在隔离、无网络的容器中自主执行任务。在三个标准样本上，Astra 校正后的半图分辨率与已存档分辨率相差 0.1 Å 以内：apoferritin 为 1.50 Å，β-半乳糖苷酶 1.76 Å，20S 蛋白酶体 2.03 Å；更具挑战性的目标中，150 kDa 的流感血凝素三聚体为 3.17 Å，110 kDa 的亚硝酸还原酶为 3.09 Å。在原子模型构建上，超过 80% 的复合物中其主链与已存档结构高度吻合（Cα lDDT 至少 0.85）。OpenAI 称，在没有专用工具时，Astra 在密度图重建上平均用时约为一半。文章也指出，在一些不太成功的案例中，Astra 的早期决定影响了后续整段分析；它主要在较简单的复合物上表现出专家级水平。上述为 OpenAI 自报。",
+    "d": "2026-12-10",
+    "src": "OpenAI",
+    "link": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
+    "m": []
+  },
+  {
+    "t": "Google AI Ultra 试点：个人订阅者可在七个第三方编程智能体中使用 Gemini 4，至 2027 年 1 月 9 日",
+    "s": "Google 官方博客发布《Try your Google AI Ultra plan in eligible coding agents》（博客元数据发布时间 22:30 UTC 12 月 9 日，对应上海时间 12 月 10 日 06:30，落在本窗开头；12 月 10 日日报未收）。Google 称，从当天起的一项新试点中，Google AI Ultra 订阅者获得一份独立的月度额度，可在 Amp、fx from Vercel、Hermes Agent、omp、OpenClaw、OpenCode 和 Pi 七个第三方编程工具和智能体中直接使用 Gemini 4 模型，不影响其在 Google Antigravity、Gemini 应用或 Google AI Studio 中的现有用量限制。连接后可用四个模型：Gemini 4 Neon、Gemini 4 Carbon、Gemini 4 Hydrogen 和 Gemini 3.5 Flash-Lite。该连接只授予在 Ultra 计划上运行 Gemini 模型请求的推理权限，不授予访问 Gmail、Google Drive、Gemini 应用聊天、Cloud Billing 或 Gemini API 密钥的权限。资格方面，面向使用个人 Google 账户的个人 Ultra 订阅者和家庭计划管理者；试点期间，共享的 Google 家庭组成员、Google AI Pro 与 Plus 计划，以及 Workspace、Education 和面向企业的 Ultra 账户不符合条件。Google 提醒，只有官方列出的合格应用中内置的 Ultra 计划选项受支持，复用 Antigravity 登录或非官方插件仍违反 Antigravity 服务条款。试点为期 30 天，持续到 2027 年 1 月 9 日；帖子没有说明月度额度的大小。",
+    "d": "2026-12-10",
+    "src": "Google",
+    "link": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+    "m": [
+      "Gemini 4 Neon",
+      "Gemini 4 Carbon",
+      "Gemini 4 Hydrogen",
+      "Gemini 3.5 Flash-Lite"
+    ]
+  },
+  {
+    "t": "Rogo 完成 4 亿美元 E 轮融资，估值 37.5 亿美元，称 ARR 超过 1 亿美元",
+    "s": "面向金融业的 AI 公司 Rogo 于 12 月 10 日在官方博客发布《Our Series E, $100M ARR, and the Next Chapter in AI for Finance》（页面元数据 datePublished 为 13:50 UTC，对应上海时间 21:50），宣布完成 4 亿美元 E 轮融资，估值 37.5 亿美元，由 Bessemer Venture Partners 与 General Catalyst 共同领投，Sapphire Ventures、Pershing Square、Hedosophia、Geodesic Capital 参投，老股东 Sequoia、Khosla Ventures、Thrive Capital、Kleiner Perkins、J.P. Morgan Equity Growth Partners 等跟投。Rogo 称，其年化收入（ARR）已超过 1 亿美元，较年初增长近 6 倍；公司用了近四年达到第一个 1,000 万美元，此后 14 个月又增加了 9,000 万美元。Rogo 称，自 1 月以来客户数量增至原来的三倍多，达到 500 多家投资银行、私募股权、企业和资产管理公司，包括全球八大投资银行中的七家；在合作一年以上的 20 家最大客户中，总席位数增长超过 3 倍。上述客户与收入数字为公司自述。",
+    "d": "2026-12-10",
+    "src": "Rogo",
+    "link": "https://rogo.com/blog/rogo-series-e-100m-arr-ai-for-finance",
+    "m": []
+  },
+  {
+    "t": "生命科学 AI 初创 Valkai 宣布 B 轮融资，估值 15 亿美元，Index Ventures 领投",
+    "s": "TechCrunch 于 22:19 UTC 12 月 9 日（对应上海时间 12 月 10 日 06:19）报道，由 29 岁的 Vignesh Rajendran 领导的初创公司 Valkai 周三宣布 B 轮融资，估值 15 亿美元，TechCrunch 称已确认此事。公司没有披露本轮融资金额，但称累计融资已超过 2.5 亿美元。投资方包括红杉资本（Sequoia Capital）、Andreessen Horowitz 和 Index Ventures，本轮由 Index 领投。Valkai 是面向生命科学的 AI 系统，从相互隔离的内部系统中获取数据，帮助设计药物试验、记录证据、准备监管申报文件，处理可能拖慢制药行业的文书工作。公司称客户包括 AbbVie 和 Bausch + Lomb。Index 认为 Valkai 的工具能帮助药企把药物推向市场的时间提前数月。上述客户与效果为公司及投资方说法。",
+    "d": "2026-12-10",
+    "src": "TechCrunch",
+    "link": "https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/",
+    "m": []
+  },
+  {
+    "t": "补记：英国 CMA 调查 Meta 是否限制竞争的 AI 智能体通过 WhatsApp 使用，倾向于采取临时措施",
+    "s": "补记：英国竞争与市场管理局（CMA）于 2026 年 12 月 9 日在 GOV.UK 发布新闻稿《CMA launches investigation into Meta preventing rival AI agents being used via WhatsApp》（页面元数据 datePublished 为 15:13 UTC，对应上海时间 23:13，落在上一采集窗；12 月 10 日日报未收）。CMA 当天依据《1998 年竞争法》立案，调查 Meta 是否对竞争的 AI 智能体通过 WhatsApp 使用施加限制，限制了英国数百万人的选择；CMA 还告知 Meta，其倾向于采取临时措施，防止 Meta 在调查期间限制竞争 AI 智能体接入 WhatsApp。新闻稿称，Meta 于 2026 年 11 月 23 日在英国推出自己的 AI 智能体 Muse，在 WhatsApp 上提供显著而直接的入口，同时采取措施撤销并禁止多个竞争智能体接入 WhatsApp。若实施临时措施，将要求 Meta 恢复此前的条款和条件，让其他 AI 智能体在调查期间继续在 WhatsApp 上运行。CMA 写明，这是调查的开始，尚未就 Meta 是否违法作出决定；CMA 将听取 Meta 的陈述并评估受影响第三方的证据。新闻稿称，欧盟委员会等其他司法辖区也在就类似问题调查 Meta。上述为监管机构的调查启动与倾向性表述，不是违法认定。",
+    "d": "2026-12-09",
+    "src": "GOV.UK（CMA）",
+    "link": "https://www.gov.uk/government/news/cma-launches-investigation-into-meta-preventing-rival-ai-agents-being-used-via-whatsapp",
+    "m": []
+  },
+  {
     "t": "Google 宣布企业版 Gemini agent 全球开放：推出个人与团队 minis，管理员可选用 Claude 模型",
     "s": "Google 与 Alphabet 首席执行官 Sundar Pichai 于 12 月 9 日在官方博客发布《Bringing the Gemini agent to businesses everywhere》（页面元数据 datePublished 为 14:30 UTC，对应上海时间 22:30）。文中宣布，面向企业的 Gemini agent 即日起在网页和移动端全球扩大访问，并增加面向团队日常工作的新能力。该智能体于 10 月面向部分企业客户推出，用于回答问题、处理知识工作、生成图像与媒体，以及编写和运行代码。今天起，它被直接放进 Google Workspace，包括 Gmail 的 AI Inbox，一次点击即可启动起草回复、把数据写入 Sheets 或在用户许可下协调日程等多步工作；它也连接 Jira、Microsoft 365、Salesforce、ServiceNow、Slack 等。Google 称智能体可直接连接 BigQuery、业务应用和其他云上的公司数据，而不必搬移文件或支付额外传输费；Databricks 与 Snowflake 的自然语言查询处于预览。被称为“minis”的专用协作智能体今天以预览形式推出：个人 minis 是个人工作流的私有延伸，团队 minis 处理跨同事与系统的持续协调；两者都有自己的身份，团队 minis 有自己的 Workspace 账户。模型选择方面，除 Gemini 4 系列外，管理员今天可以选择同时纳入 Anthropic Claude Opus 5.5 与 Claude Sonnet 5.5，OpenAI 模型将于下周在 Gemini agent 内以预览形式陆续推出。Google 写道，一旦上线，Google Cloud 将是唯一在单一、统一的企业 AI 平台内提供这三家领先闭源前沿模型的超大规模云厂商。Google 还给出自身覆盖数字：近 90% 的财富 100 强使用 Gemini，其各项 AI 服务合计售出超过 1 亿个知识工作席位，Gemini 应用有 10 亿用户。这些是公司自述。TechCrunch 于太平洋时间上午 6:30（对应上海时间 22:30）报道了 minis 与这次企业版改版。",
     "d": "2026-12-09",

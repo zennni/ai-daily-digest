@@ -1,195 +1,192 @@
 {
   "meta": {
-    "date": "2026-12-10",
-    "week": "星期四",
-    "note": "今日主题词：代理全球，暴力早拦。采集窗口约为上海时间 12 月 9 日 06:00 至 12 月 10 日 06:00。窗内最重要的公开事件之一，是 Google 与 Alphabet 首席执行官 Sundar Pichai 于 12 月 9 日在官方博客宣布，面向企业的 Gemini agent 即日起在网页和移动端全球开放（博客元数据发布时间为 14:30 UTC，对应上海时间 22:30）。新增能力包括把该智能体直接放进 Google Workspace，并推出可定制的协作智能体“minis”，分为个人与团队两种；两者都有自己的身份，团队 minis 还有自己的 Workspace 账户。Google 写道，管理员今天可以选择同时启用 Anthropic 的 Claude Opus 5.5 与 Claude Sonnet 5.5，OpenAI 模型将于下周在 Gemini agent 内以预览形式陆续推出；一旦上线，Google Cloud 将是唯一在单一企业 AI 平台内提供这三家领先闭源前沿模型的超大规模云厂商。这是 Google 的表述。同一天，OpenAI 发布《OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm》（页面标注 12 月 9 日），与在线安全与暴力预防组织 Moonshot 合作，在 ChatGPT 逐步推出更早的干预：对似乎持续关注暴力的对话给出聊天内警告，在涉及他人安全时可能结束对话并说明原因，若跨多次对话仍持续，可能将账户暂停 24 小时。OpenAI 写明，谈论暴力本身并不是结束对话的理由；这些步骤针对的是持续且令人担忧的关注。OpenAI 估计，在后来进入安全专家复核的账户中，约 60% 会更早收到警告、被结束对话或被暂时暂停；在推出期间，启用这些保护的账户发出的、显示可能伤害他人风险的消息平均少 43%。上述为公司自报估计。OpenAI 同日还发布研究报告《How much water and electricity does AI use?》（页面标注 12 月 9 日），基于 2026 年 7 月 ChatGPT 与 Codex 的真实请求估算单次查询的水电与排放。典型查询（中位数）用电 0.33 瓦时；数据中心现场耗水中位数 0.002 毫升。样本覆盖其推理容量略超四分之一，不含训练、API 流量、建设数据中心或制造芯片。Google Quantum AI 于 12 月 9 日宣布首个商业本地部署量子计算协议，合作方为 MIT（博客元数据发布时间 11:30 UTC，对应上海时间 19:30）：MIT 购买专用、本地部署的量子计算系统，由 Google Quantum AI 在 MIT 新建的 Quantum Systems Laboratory 建设、部署、运营和支持，安装明年开始。Midjourney 官方账号于 20:19 UTC 12 月 9 日（上海时间 12 月 10 日 04:19）在 X 宣布发布 V9 图像模型，称带有输入时的实时图像预览、4K 放大器、新的编辑模型、排版文字，以及面向更长、更复杂提示词的“thinking mode”。模型方面，腾讯混元 3D 于 12 月 9 日发布智能拓扑模型 Hy3D PolyGen 3.0 及快速版（IT之家 15:17）；大晓机器人发布并开源开悟世界模型 3.2（Kairos 3.2），上海证券报 12 月 9 日 22:50 报道。生态方面，Anthropic 更新日志标注 12 月 9 日，异步工具在 Messages API 正式可用；Hugging Face 12 月 9 日发布智能体记忆检索基准 recall-eval；Cloudflare 12 月 9 日开源新版 security-audit-skill。论文收录 12 月 9 日（周三）新目次：按 arXiv 公布时刻表，该目次于美国东部时间 12 月 8 日 20:00（上海时间 12 月 9 日 09:00）公布，落在本窗内；截至本轮采集，arXiv 新目次页仍显示周三 12 月 9 日。cs.AI 新投稿 126 篇，cs.CL 新投稿 80 篇。补记：Anthropic 12 月 8 日研究文章《A new dwarf planet, hidden in public data》称，多伦多大学天体物理博士生 Nolan Koblischke 让 Claude Fable 5.2 检索公开望远镜数据，模型自行编写 shift-and-stack 流程，在不到五小时内标出一个矮行星候选体 TESS TNO-2，估计直径 700 至 900 公里；MIT 的 Te Han 团队在并行检索中也找到同一对象。该对象仍是候选体，不是已正式认定的矮行星。昨日日报未收，本期补记。补漏：据《华盛顿邮报》2026 年 12 月 8 日东部时间下午 6:58（上海时间 12 月 9 日 07:58）报道，援引一名现任美国官员和两名前官员，中央情报局开始向美国主要人工智能公司分享有关中国人工智能项目的绝密情报与分析。TechSpot 12 月 9 日转述称，一名前官员说中情局为此设立了新的内部单位；现任和一名前官员称简报面向主要大语言模型开发商，包括 OpenAI、Anthropic、Google、Meta 和马斯克的 xAI。邮报无法确认哪些公司实际参与，以及材料详细程度。相关公司与中情局拒绝置评或未回应。上述为官员说法经媒体转述，不是中情局公开确认。美国参议员 Josh Hawley 于 12 月 9 日提出《Moratorium on AI Data Centers Act》。TechCrunch 太平洋时间 12 月 9 日下午 12:53（上海时间 12 月 10 日 04:53）报道，称他是首位呼吁对 AI 数据中心实施暂停令的共和党参议员。法案拟对新建 AI 数据中心或现有设施升级实施一年暂停，除非满足五项条件，包括由数据中心承担全部公用事业费用、披露财务激励、提供社区意见渠道、不得要求保密协议，以及征收土地按公平市值的 150% 补偿。这是提案，不是已通过的法律。博通于美国东部时间 12 月 9 日下午 4:15（上海时间 12 月 10 日 05:15）发布截至 11 月 1 日的 2026 财年第四季度业绩。总裁兼首席执行官 Hock Tan 称，该季度 AI 半导体收入 223 亿美元，同比增长 245%，并预计 2027 财年第一季度 AI 半导体收入为 260 亿美元；合并收入 354 亿美元，同比增长 97%。上述为公司业绩表述。一句话：Google 把企业版 Gemini agent 推向全球，并允许管理员接入 Claude，OpenAI 模型下周预览；OpenAI 与 Moonshot 为 ChatGPT 加入针对持续关注暴力的更早干预。"
+    "date": "2026-12-11",
+    "week": "星期五",
+    "note": "今日主题词：年度人物，转录双发。采集窗口约为上海时间 12 月 10 日 06:00 至 12 月 11 日 06:00。窗内最受关注的公开事件之一，是《时代》周刊（TIME）于 12 月 10 日公布 2026 年度人物（Person of the Year）：Anthropic 联合创始人兼首席执行官 Dario Amodei（PR Newswire 新闻稿发布时间为 13:58 UTC，对应上海时间 21:58）。TIME 主编 Sam Jacobs 在致读者信中写道，今年最大的新闻一次又一次回到 AI 能力的爆发，而且往往回到 Amodei 本人；TIME 称 Anthropic 已从“古怪的新贵”变成一场“关乎文明走向的竞赛”中的领跑者，并称 Amodei 个人身家约 280 亿美元。这是媒体评选，不是奖项。同一天，英国 AI 安全研究所（AI Security Institute，AISI）发布三份面向前沿 AI 开发的自愿技术最佳实践初稿（GOV.UK 页面发布时间为 13:57 UTC，对应上海时间 21:57），分别针对监测、AI 研发加速的透明度，以及高风险活动的风险记录。英国政府写明，这些不是有约束力的规则，不产生新的法律义务；文件是在与 Anthropic、Google DeepMind、Meta 和 OpenAI 沟通后发布的讨论稿，时间点选在下周迈阿密 G20 峰会之前。模型方面，Google 于 12 月 10 日发布两款语音转文字模型 Gemini Transcribe 1 与 Gemini Transcribe Live 1（博客元数据发布时间 17:00 UTC，对应上海时间 12 月 11 日 01:00）：Live 面向实时流式语音智能体和嘈杂电话线路，支持 88 种语言；Transcribe 1 面向最长 8 小时的预录音频，提供逐词时间戳，15 分钟以内的录音可区分最多 8 位说话人。Tether AI Research 同日在 Hugging Face 博客发布第二代开放语音识别模型 TranscribePsy2（09:18 UTC，对应上海时间 17:18），Apache 2.0 许可，分 0.6B 与 254M 两档；Google DeepMind 同日发布 AlphaFold Kinome，预测激酶如何开关蛋白质上的分子开关，并与 EMBL-EBI 在 AlphaFold 数据库发布超过 1.5 亿条预测（14:00 UTC，对应上海时间 22:00）。研究方面，OpenAI 于 12 月 10 日发布《Reconstructing molecular structures with AI》（RSS 发布时间 08:00 UTC，对应上海时间 16:00），与 Ligo Biosciences 共建 100 个任务的冷冻电镜基准 CryoAnalysisBench，称 GPT-6.2 Astra 能从原始显微镜影像重建密度图、从给定密度图构建原子模型，在部分数据集上达到与专家相当的分辨率。上述为 OpenAI 自报。产品方面，Google 博客元数据发布时间 22:30 UTC 12 月 9 日（上海时间 12 月 10 日 06:30，落在本窗开头）：个人 Google AI Ultra 订阅者在一项 30 天试点中，获得独立的月度额度，可在 Amp、fx from Vercel、Hermes Agent、omp、OpenClaw、OpenCode 和 Pi 七个第三方编程智能体中使用 Gemini 4 模型，试点持续到 2027 年 1 月 9 日。融资方面，面向金融业的 AI 公司 Rogo 于 12 月 10 日宣布完成 4 亿美元 E 轮融资，估值 37.5 亿美元，由 Bessemer Venture Partners 与 General Catalyst 共同领投，并称年化收入（ARR）已超过 1 亿美元（官方博客 13:50 UTC，对应上海时间 21:50）；TechCrunch 于 22:19 UTC 12 月 9 日（上海时间 12 月 10 日 06:19）报道，生命科学 AI 初创 Valkai 宣布 B 轮融资，估值 15 亿美元，Index Ventures 领投，公司未披露本轮金额，称累计融资超过 2.5 亿美元。生态方面，Anthropic 更新日志与官方文章标注 12 月 10 日，主动式工作智能体 Claude Duet 结束研究预览，在 150 多个国家向 Pro、Max、Ultra 和 Team 订阅用户开放，不再需要候补名单；Google 博客（18:00 UTC，对应上海时间 12 月 11 日 02:00）宣布 Gemini in Chrome 的技能三项更新：技能可附带参考文件、可用对话创建技能、Gemini 可在相关时自动调用已保存的技能；NVIDIA 在 Hugging Face 博客（19:15 UTC，对应上海时间 12 月 11 日 03:15）介绍 Nemotron 3 与 3.5 背后公开的训练数据，称文中涉及的七个 Nemotron 3／3.5 模型在训练中使用的 72 个 Hugging Face 数据集已公开。补记：英国竞争与市场管理局（CMA）于 12 月 9 日宣布，调查 Meta 是否限制竞争的 AI 智能体通过 WhatsApp 使用，并告知 Meta 其倾向于采取临时措施（GOV.UK 页面发布时间为 15:13 UTC，对应上海时间 23:13，落在上一采集窗；12 月 10 日日报未收）。CMA 写明调查刚开始，尚未就 Meta 是否违法作出决定。论文收录 12 月 10 日（周四）新目次：按 arXiv 公布时刻表，该目次于美国东部时间 12 月 9 日 20:00（上海时间 12 月 10 日 09:00）公布，落在本窗内；截至本轮采集，arXiv 新目次页显示周四 12 月 10 日。cs.AI 新投稿 100 篇、交叉投稿 155 篇，cs.CL 新投稿 55 篇、交叉投稿 42 篇。本期论文集中在智能体外壳（harness）的递归自我改进：HarnessWorld 用世界模型前瞻外壳改动的效果，SearchEvo 把搜索智能体外壳分层后做演化；另有 Cooperation Bench 衡量智能体与同事协作、CATCH 评估长程上下文管理、一项递归自我改进元分析，以及编程智能体在模型权重中隐藏与恢复事实的研究。一句话：《时代》把 2026 年度人物给了 Anthropic 的 Dario Amodei，英国 AISI 拿出三份前沿 AI 自愿最佳实践初稿，Google 同日发布 Transcribe 1 与 Transcribe Live 1 两款语音转文字模型。"
   },
   "highlights": [
     {
-      "title": "Google 宣布企业版 Gemini agent 全球开放：推出个人与团队 minis；管理员今天可选用 Claude Opus 5.5 与 Claude Sonnet 5.5，OpenAI 模型下周预览"
+      "title": "《时代》周刊公布 2026 年度人物：Anthropic 联合创始人兼 CEO Dario Amodei；媒体评选，不是奖项"
     },
     {
-      "title": "OpenAI 与 Moonshot 合作，在 ChatGPT 逐步推出更早干预：聊天内警告、结束对话，跨对话持续时可暂停账户 24 小时；谈论暴力本身不是结束理由"
+      "title": "英国 AI 安全研究所发布三份前沿 AI 自愿技术最佳实践初稿：监测、AI 研发加速透明度、高风险活动风险记录；非约束性规则，赶在下周迈阿密 G20 前"
     },
     {
-      "title": "OpenAI 发布单次查询水电研究报告：典型 ChatGPT／Codex 查询用电 0.33 瓦时；样本覆盖推理容量略超四分之一，不含训练"
+      "title": "Google 发布两款语音转文字模型 Gemini Transcribe 1 与 Transcribe Live 1：批处理最长 8 小时、流式面向语音智能体，最多 1,000 个自定义词汇"
     },
     {
-      "title": "Google Quantum AI 与 MIT 签署首个商业本地部署量子计算机协议，安装明年开始"
+      "title": "OpenAI 与 Ligo Biosciences 发布冷冻电镜基准 CryoAnalysisBench：GPT-6.2 Astra 在三个标准样本上的分辨率与已存档结果相差 0.1 Å 以内；OpenAI 自报"
     },
     {
-      "title": "Midjourney 发布 V9 图像模型：输入时实时预览、4K 放大、新编辑模型与 thinking mode"
+      "title": "Google AI Ultra 试点：个人订阅者获独立月度额度，可在 Amp、OpenCode、Pi 等七个第三方编程智能体中使用 Gemini 4 模型，至 2027 年 1 月 9 日"
     },
     {
-      "title": "补记：Anthropic 称 Claude Fable 5.2 协助在公开望远镜档案中标出矮行星候选体 TESS TNO-2；仍是候选体"
+      "title": "Rogo 完成 4 亿美元 E 轮融资，估值 37.5 亿美元，称 ARR 超过 1 亿美元；Valkai B 轮后估值 15 亿美元"
     },
     {
-      "title": "据《华盛顿邮报》，中情局开始向美国主要 AI 公司分享有关中国 AI 项目的绝密情报；官员说法，中情局未公开确认"
+      "title": "Anthropic 主动式工作智能体 Claude Duet 结束研究预览，在 150 多个国家向 Pro、Max、Ultra、Team 开放，不再需要候补名单"
     },
     {
-      "title": "共和党参议员 Hawley 提出一年期 AI 数据中心暂停令法案；称其为首位提出此类暂停的共和党参议员，尚非已通过法律"
+      "title": "补记：英国 CMA 调查 Meta 是否限制竞争的 AI 智能体通过 WhatsApp 使用，倾向于采取临时措施；尚未认定违法"
     },
     {
-      "title": "博通第四季度 AI 半导体收入 223 亿美元，同比增长 245%；预计下季度 260 亿美元"
-    },
-    {
-      "title": "论文：技能成分消融／多智能体系统自改进／FlashMEM／可恢复上下文压缩／观察边界／无参照技能自进化（收录周三新目次）"
+      "title": "论文：HarnessWorld／SearchEvo／Cooperation Bench／CATCH／递归自我改进元分析／编程智能体隐藏与恢复权重事实（收录周四新目次）"
     }
   ],
   "news": [
     {
-      "title": "Google 宣布企业版 Gemini agent 全球开放：推出个人与团队 minis，管理员可选用 Claude 模型",
-      "summary": "Google 与 Alphabet 首席执行官 Sundar Pichai 于 12 月 9 日在官方博客发布《Bringing the Gemini agent to businesses everywhere》（页面元数据 datePublished 为 14:30 UTC，对应上海时间 22:30）。文中宣布，面向企业的 Gemini agent 即日起在网页和移动端全球扩大访问，并增加面向团队日常工作的新能力。该智能体于 10 月面向部分企业客户推出，用于回答问题、处理知识工作、生成图像与媒体，以及编写和运行代码。今天起，它被直接放进 Google Workspace，包括 Gmail 的 AI Inbox，一次点击即可启动起草回复、把数据写入 Sheets 或在用户许可下协调日程等多步工作；它也连接 Jira、Microsoft 365、Salesforce、ServiceNow、Slack 等。Google 称智能体可直接连接 BigQuery、业务应用和其他云上的公司数据，而不必搬移文件或支付额外传输费；Databricks 与 Snowflake 的自然语言查询处于预览。被称为“minis”的专用协作智能体今天以预览形式推出：个人 minis 是个人工作流的私有延伸，团队 minis 处理跨同事与系统的持续协调；两者都有自己的身份，团队 minis 有自己的 Workspace 账户。模型选择方面，除 Gemini 4 系列外，管理员今天可以选择同时纳入 Anthropic Claude Opus 5.5 与 Claude Sonnet 5.5，OpenAI 模型将于下周在 Gemini agent 内以预览形式陆续推出。Google 写道，一旦上线，Google Cloud 将是唯一在单一、统一的企业 AI 平台内提供这三家领先闭源前沿模型的超大规模云厂商。Google 还给出自身覆盖数字：近 90% 的财富 100 强使用 Gemini，其各项 AI 服务合计售出超过 1 亿个知识工作席位，Gemini 应用有 10 亿用户。这些是公司自述。TechCrunch 于太平洋时间上午 6:30（对应上海时间 22:30）报道了 minis 与这次企业版改版。",
-      "date": "2026-12-09",
-      "source": "Google / TechCrunch",
-      "link": "https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion/",
+      "title": "《时代》周刊公布 2026 年度人物：Anthropic 联合创始人兼 CEO Dario Amodei",
+      "summary": "《时代》周刊（TIME）于 2026 年 12 月 10 日通过 PR Newswire 发布新闻稿《TIME Names the 2026 TIME Person of the Year: Dario Amodei》（页面元数据 datePublished 为 13:58 UTC，对应上海时间 21:58），宣布 Anthropic 联合创始人兼首席执行官 Dario Amodei 为 2026 年度人物。TIME 主编 Sam Jacobs 在致读者信中写道：“越来越确定的是，[AI] 将改变我们所有人……今年最大的新闻一次又一次回到 AI 能力的爆发，而且出人意料地常常回到 Amodei 本人……比任何人都更甚，Amodei 是这个令人眩晕的时刻的作者。”Jacobs 接着写道，Amodei 因“开创一种新形式的智能、为这个新时代的前景与风险发声、引领一场定义时代的竞赛”而成为 TIME 2026 年度人物。封面报道作者 Billy Perrigo 写道，Anthropic 曾是“古怪的新贵”，如今是一场“关乎文明走向的竞赛”中的领跑者，Amodei 个人身家约 280 亿美元。封面报道基于对 Amodei 的两次深度采访，其中包括 11 月 30 日在 Anthropic 旧金山总部的一小时对话，以及对数十小时、40 多人的采访，包括联合创始人与竞争对手、现任和前任同事、投资人与研究者、AI 安全专家和美国政府高级官员。TIME 说明，自 1927 年以来，年度人物旨在识别对当年事件影响最大的个人或群体，“无论好坏”，它不是荣誉或奖项。2026 年 12 月 28 日刊的年度人物杂志将于 12 月 18 日（周五）起在报摊上架。",
+      "date": "2026-12-10",
+      "source": "TIME / PR Newswire",
+      "link": "https://www.prnewswire.com/news-releases/time-names-the-2026-time-person-of-the-year-dario-amodei-302963449.html",
+      "models": []
+    },
+    {
+      "title": "英国 AI 安全研究所发布三份前沿 AI 自愿技术最佳实践初稿，赶在下周迈阿密 G20 前",
+      "summary": "英国政府网站 GOV.UK 于 2026 年 12 月 10 日发布新闻稿《UK drives global conversation on AI safety as AISI sets out best practice》（页面元数据 datePublished 为 13:57 UTC，对应上海时间 21:57）：英国 AI 安全研究所（AI Security Institute，AISI）当天发布三份面向前沿 AI 开发的自愿技术最佳实践的首个版本。新闻稿称，三份文件代表专家对 AI 开发者可以采取的实际做法的初步思考，建立在三项原则之上：知道 AI 何时出错并能介入；对 AI 发展速度保持透明；检查并记录风险。英国政府写明，这些不是有约束力的规则，不产生新的法律义务；它们是在与 Anthropic、Google DeepMind、Meta 和 OpenAI 沟通后发布的“初稿”，发布时机在下周迈阿密 G20 峰会之前，目的是推动政府与行业讨论共同的 AI 标准。AISI 自己的博客称，三份最佳实践分别针对监测（Monitoring）、AI 研发加速的透明度（Transparency on AI R&D acceleration）和高风险活动的风险记录（Risk documentation）：监测部分要求开发者证明，即使 AI 系统试图逃避检测，有害行为也能被及时发现并制止；透明度部分提出开发者可以分享的一致指标，包括能力提升速度、AI 研发被自动化的程度，以及开发者在进展加速时如何应对；风险记录部分要求在大型训练运行或新的内部部署等高风险活动开始前记录风险与防护措施，由独立方复核，并指定一名高级负责人承担接受风险的责任。每份最佳实践都要求开发者清楚陈述其对自身活动安全性的判断，并用证据加以论证、接受独立核验。英国 AI 大臣 Kanishka Narayan 称，首相上周划下底线：人类必须掌控 AI。这些文件是供讨论的初稿，AISI 称将在未来数月进一步沟通后修订。",
+      "date": "2026-12-10",
+      "source": "GOV.UK / AISI",
+      "link": "https://www.gov.uk/government/news/uk-drives-global-conversation-on-ai-safety-as-aisi-sets-out-best-practice",
+      "models": []
+    },
+    {
+      "title": "OpenAI 发布冷冻电镜基准 CryoAnalysisBench：GPT-6.2 Astra 从原始影像重建分子结构",
+      "summary": "OpenAI 于 12 月 10 日发布研究文章《Reconstructing molecular structures with AI》（OpenAI 新闻 RSS 发布时间 08:00 UTC，对应上海时间 16:00）。文章称，OpenAI 与 Ligo Biosciences 共同构建了 CryoAnalysisBench，一个包含 100 个任务的基准，覆盖密度图重建、原子模型构建、局部分辨率提升，以及从原始影像到原子模型的端到端流程；其中 50 个任务测试密度图重建，30 个测试从密度图构建模型，10 个为端到端流程，10 个测试局部分辨率提升。样本涵盖所有点群对称类别，分子量从 40 kDa 到 3.4 MDa，另有一个完整的腺病毒颗粒。OpenAI 称，GPT-6.2 Astra 能从原始显微镜影像重建密度图，也能根据给定的密度图和蛋白质序列构建原子模型；它没有依赖 RELION、Coot 等专用冷冻电镜软件，而是自己编写计算代码，在隔离、无网络的容器中自主执行任务。在三个标准样本上，Astra 校正后的半图分辨率与已存档分辨率相差 0.1 Å 以内：apoferritin 为 1.50 Å，β-半乳糖苷酶 1.76 Å，20S 蛋白酶体 2.03 Å；更具挑战性的目标中，150 kDa 的流感血凝素三聚体为 3.17 Å，110 kDa 的亚硝酸还原酶为 3.09 Å。在原子模型构建上，超过 80% 的复合物中其主链与已存档结构高度吻合（Cα lDDT 至少 0.85）。OpenAI 称，在没有专用工具时，Astra 在密度图重建上平均用时约为一半。文章也指出，在一些不太成功的案例中，Astra 的早期决定影响了后续整段分析；它主要在较简单的复合物上表现出专家级水平。上述为 OpenAI 自报。",
+      "date": "2026-12-10",
+      "source": "OpenAI",
+      "link": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
+      "models": []
+    },
+    {
+      "title": "Google AI Ultra 试点：个人订阅者可在七个第三方编程智能体中使用 Gemini 4，至 2027 年 1 月 9 日",
+      "summary": "Google 官方博客发布《Try your Google AI Ultra plan in eligible coding agents》（博客元数据发布时间 22:30 UTC 12 月 9 日，对应上海时间 12 月 10 日 06:30，落在本窗开头；12 月 10 日日报未收）。Google 称，从当天起的一项新试点中，Google AI Ultra 订阅者获得一份独立的月度额度，可在 Amp、fx from Vercel、Hermes Agent、omp、OpenClaw、OpenCode 和 Pi 七个第三方编程工具和智能体中直接使用 Gemini 4 模型，不影响其在 Google Antigravity、Gemini 应用或 Google AI Studio 中的现有用量限制。连接后可用四个模型：Gemini 4 Neon、Gemini 4 Carbon、Gemini 4 Hydrogen 和 Gemini 3.5 Flash-Lite。该连接只授予在 Ultra 计划上运行 Gemini 模型请求的推理权限，不授予访问 Gmail、Google Drive、Gemini 应用聊天、Cloud Billing 或 Gemini API 密钥的权限。资格方面，面向使用个人 Google 账户的个人 Ultra 订阅者和家庭计划管理者；试点期间，共享的 Google 家庭组成员、Google AI Pro 与 Plus 计划，以及 Workspace、Education 和面向企业的 Ultra 账户不符合条件。Google 提醒，只有官方列出的合格应用中内置的 Ultra 计划选项受支持，复用 Antigravity 登录或非官方插件仍违反 Antigravity 服务条款。试点为期 30 天，持续到 2027 年 1 月 9 日；帖子没有说明月度额度的大小。",
+      "date": "2026-12-10",
+      "source": "Google",
+      "link": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
       "models": [
-        "Claude Opus 5.5",
-        "Claude Sonnet 5.5"
+        "Gemini 4 Neon",
+        "Gemini 4 Carbon",
+        "Gemini 4 Hydrogen",
+        "Gemini 3.5 Flash-Lite"
       ]
     },
     {
-      "title": "OpenAI 与 Moonshot 合作，在 ChatGPT 逐步推出针对持续关注暴力的更早干预",
-      "summary": "OpenAI 于 12 月 9 日发布《OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm》。文章称，公司与专注在线安全与暴力预防的 Moonshot 合作，分享 ChatGPT 中帮助更早打断潜在有害互动的新干预，包括聊天内警告、结束令人担忧的对话，以及在某些情况下暂时暂停账户访问。这些干预逐步推出，并与既有防护并行，包括模型拒绝、停用账户，以及在适当情况下向执法部门报告。当一个人似乎持续关注暴力时，会出现自动的聊天内警告。当对话引起对他人安全的担忧时，ChatGPT 可能结束交流并显示说明原因的消息，此后用户无法再打开该对话；消息也会鼓励对方联系危机支持服务、专业人士或信任的人，对青少年则建议联系父母、监护人、辅导员、老师或其他可信成年人。OpenAI 写明，讨论暴力本身并不是结束聊天的理由，例如人们可能询问新闻中的暴力或如何避免它；这些干预针对的是表现出持续且令人担忧的暴力兴趣的对话。当令人担忧的使用跨多次对话持续时，OpenAI 可能将账户访问暂停 24 小时；期限结束后可以重新登录，除非另有处置。该对话仍对用户不可用。对最严重的使用政策违规，仍可能永久停用账户。随着新干预逐步推出，已关联的父母或监护人若其青少年的对话被关闭或账户因严重暴力担忧被暂停，可能收到安全通知。OpenAI 的初步发现：回顾后来符合安全专家复核条件的账户，估计约 60% 会在该复核之前收到警告、被结束对话或被暂时暂停访问；推出期间对比启用与未启用新保护的两组账户，启用组平均少 43% 的、显示可能伤害他人风险的消息。这些是公司内部估计，不是外部审计。",
-      "date": "2026-12-09",
-      "source": "OpenAI",
-      "link": "https://openai.com/index/violence-interventions-in-chatgpt/",
+      "title": "Rogo 完成 4 亿美元 E 轮融资，估值 37.5 亿美元，称 ARR 超过 1 亿美元",
+      "summary": "面向金融业的 AI 公司 Rogo 于 12 月 10 日在官方博客发布《Our Series E, $100M ARR, and the Next Chapter in AI for Finance》（页面元数据 datePublished 为 13:50 UTC，对应上海时间 21:50），宣布完成 4 亿美元 E 轮融资，估值 37.5 亿美元，由 Bessemer Venture Partners 与 General Catalyst 共同领投，Sapphire Ventures、Pershing Square、Hedosophia、Geodesic Capital 参投，老股东 Sequoia、Khosla Ventures、Thrive Capital、Kleiner Perkins、J.P. Morgan Equity Growth Partners 等跟投。Rogo 称，其年化收入（ARR）已超过 1 亿美元，较年初增长近 6 倍；公司用了近四年达到第一个 1,000 万美元，此后 14 个月又增加了 9,000 万美元。Rogo 称，自 1 月以来客户数量增至原来的三倍多，达到 500 多家投资银行、私募股权、企业和资产管理公司，包括全球八大投资银行中的七家；在合作一年以上的 20 家最大客户中，总席位数增长超过 3 倍。上述客户与收入数字为公司自述。",
+      "date": "2026-12-10",
+      "source": "Rogo",
+      "link": "https://rogo.com/blog/rogo-series-e-100m-arr-ai-for-finance",
       "models": []
     },
     {
-      "title": "OpenAI 发布 ChatGPT 与 Codex 单次查询水电研究报告：典型查询用电 0.33 瓦时",
-      "summary": "OpenAI 于 12 月 9 日发布《How much water and electricity does AI use?》，基于 2026 年 7 月 ChatGPT 与 Codex 的真实请求，以及处理这些请求的数据中心记录，估算回答一次查询所用的水电与排放。一次查询计为一次请求及其回答所需的全部步骤，包括多步、网页搜索、图像、音频，加上服务它所需的冷却与备用设备。用电：中位数 0.33 瓦时，平均 2.9 瓦时，第 90 百分位 2.7 瓦时。平均高于第 90 百分位，是因为少数很长、很费资源的任务把平均值拉高。数据中心现场耗水：中位数 0.002 毫升，平均 0.97 毫升，第 90 百分位 1.0 毫升。为发电而消耗的水（仅美国站点）：中位数 0.91 毫升，平均 11 毫升。排放（仅美国站点）：中位数 0.15 克二氧化碳当量，平均 1.5 克。OpenAI 称这是业界第一份同时报告数据中心耗水与发电耗水的研究，此为公司表述。局限：样本覆盖其推理容量略超四分之一；电网用水与排放仅限美国；排放反映当地电网，不含清洁能源采购；是单月快照；标题数字不含训练、API 流量、建设数据中心或制造芯片。OpenAI 称，从 3 月到 7 月，平均每查询用电下降 27%，数据中心现场平均用水下降 49%，尽管平均查询使用了更多 token；大部分来自软件改进。总用量仍可能随使用增长。",
-      "date": "2026-12-09",
-      "source": "OpenAI",
-      "link": "https://openai.com/index/how-much-water-and-electricity-does-ai-use/",
+      "title": "生命科学 AI 初创 Valkai 宣布 B 轮融资，估值 15 亿美元，Index Ventures 领投",
+      "summary": "TechCrunch 于 22:19 UTC 12 月 9 日（对应上海时间 12 月 10 日 06:19）报道，由 29 岁的 Vignesh Rajendran 领导的初创公司 Valkai 周三宣布 B 轮融资，估值 15 亿美元，TechCrunch 称已确认此事。公司没有披露本轮融资金额，但称累计融资已超过 2.5 亿美元。投资方包括红杉资本（Sequoia Capital）、Andreessen Horowitz 和 Index Ventures，本轮由 Index 领投。Valkai 是面向生命科学的 AI 系统，从相互隔离的内部系统中获取数据，帮助设计药物试验、记录证据、准备监管申报文件，处理可能拖慢制药行业的文书工作。公司称客户包括 AbbVie 和 Bausch + Lomb。Index 认为 Valkai 的工具能帮助药企把药物推向市场的时间提前数月。上述客户与效果为公司及投资方说法。",
+      "date": "2026-12-10",
+      "source": "TechCrunch",
+      "link": "https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/",
       "models": []
     },
     {
-      "title": "Google Quantum AI 与 MIT 签署首个商业本地部署量子计算机协议，安装明年开始",
-      "summary": "Google Quantum AI 创始人兼工程副总裁 Hartmut Neven 于 12 月 9 日在 Google 博客发布《Bringing a Google quantum computer to MIT’s campus》（元数据发布时间 11:30 UTC，对应上海时间 19:30）。文章宣布 Google Quantum AI 的首个商业本地部署量子计算协议，合作方是麻省理工学院。根据这项多年协议，MIT 首次购买专用、本地部署的先进商业量子计算系统；系统将由 Google Quantum AI 在 MIT 位于马萨诸塞州剑桥的新建 Quantum Systems Laboratory 建设、部署、运营并持续支持。安装明年开始。文章称，这是 Google Quantum AI 的系统从研究实验室里的实验原型走向现场可靠科学仪器的重要节点。MIT 研究副校长 Ian Waitz 表示，在 MIT 校园部署该量子计算机将支持前沿工作。这是双方宣布的合作，安装尚未开始。",
+      "title": "补记：英国 CMA 调查 Meta 是否限制竞争的 AI 智能体通过 WhatsApp 使用，倾向于采取临时措施",
+      "summary": "补记：英国竞争与市场管理局（CMA）于 2026 年 12 月 9 日在 GOV.UK 发布新闻稿《CMA launches investigation into Meta preventing rival AI agents being used via WhatsApp》（页面元数据 datePublished 为 15:13 UTC，对应上海时间 23:13，落在上一采集窗；12 月 10 日日报未收）。CMA 当天依据《1998 年竞争法》立案，调查 Meta 是否对竞争的 AI 智能体通过 WhatsApp 使用施加限制，限制了英国数百万人的选择；CMA 还告知 Meta，其倾向于采取临时措施，防止 Meta 在调查期间限制竞争 AI 智能体接入 WhatsApp。新闻稿称，Meta 于 2026 年 11 月 23 日在英国推出自己的 AI 智能体 Muse，在 WhatsApp 上提供显著而直接的入口，同时采取措施撤销并禁止多个竞争智能体接入 WhatsApp。若实施临时措施，将要求 Meta 恢复此前的条款和条件，让其他 AI 智能体在调查期间继续在 WhatsApp 上运行。CMA 写明，这是调查的开始，尚未就 Meta 是否违法作出决定；CMA 将听取 Meta 的陈述并评估受影响第三方的证据。新闻稿称，欧盟委员会等其他司法辖区也在就类似问题调查 Meta。上述为监管机构的调查启动与倾向性表述，不是违法认定。",
       "date": "2026-12-09",
-      "source": "Google",
-      "link": "https://blog.google/innovation-and-ai/models-and-research/quantum-computing/google-quantum-computer-mit/",
-      "models": []
-    },
-    {
-      "title": "据《华盛顿邮报》，中情局开始向美国主要 AI 公司分享有关中国 AI 项目的绝密情报",
-      "summary": "《华盛顿邮报》记者 Warren P. Strobel 于美国东部时间 2026 年 12 月 8 日下午 6:58（上海时间 12 月 9 日 07:58）报道，援引一名现任美国官员和两名前官员称，中央情报局开始向美国主要人工智能公司分享有关中国人工智能项目的绝密情报与分析。报道称，这是做法上的显著转变，目的是帮助美国在被视为国家安全关键的技术上保持领先。TechSpot 于 12 月 9 日转述：一名前官员称中情局为此设立了新的内部单位；一名现任官员和一名前官员称，简报面向主要大语言模型开发商，包括 OpenAI、Anthropic、Google、Meta 和埃隆·马斯克的 xAI。邮报无法确认哪些公司实际参与，以及材料有多详细。相关公司发言人拒绝置评或未回应，中情局拒绝置评，国家情报总监办公室未回应。现任官员称国会已获通报。上述为官员说法经媒体转述，不是中情局的公开确认。",
-      "date": "2026-12-09",
-      "source": "《华盛顿邮报》 / TechSpot",
-      "link": "https://www.washingtonpost.com/national-security/2026/12/08/cia-is-sharing-secret-economic-intelligence-with-top-ai-companies-officials-say/",
-      "models": []
-    },
-    {
-      "title": "共和党参议员 Hawley 提出一年期 AI 数据中心暂停令法案",
-      "summary": "美国参议员 Josh Hawley（密苏里州，共和党）于 2026 年 12 月 9 日在官方新闻稿宣布提出《Moratorium on AI Data Centers Act》。TechCrunch 于太平洋时间 12 月 9 日下午 12:53（上海时间 12 月 10 日 04:53）报道，并称他是首位呼吁对 AI 数据中心实施暂停令的共和党参议员。法案拟对新建 AI 数据中心或现有 AI 数据中心的升级实施一年暂停，除非项目满足五项条件：数据中心承担其公用事业服务协议存续期内的电、水及其他公用事业费用；披露财务激励；由地方提供听证会和社区意见渠道；不得索取保密协议；为建设数据中心或为其供电的输电线路而征收的土地，按被征收财产公平市值的 150% 补偿。Hawley 称，在国会通过一项保障纳税人电费不因数据中心上涨的权利法案之前，需要联邦层面的暂停。这是参议员提出的法案，不是已经通过的法律。",
-      "date": "2026-12-09",
-      "source": "Hawley 办公室 / TechCrunch",
-      "link": "https://www.hawley.senate.gov/hawley-introduces-ai-data-center-moratorium-bill-to-protect-american-families/",
-      "models": []
-    },
-    {
-      "title": "博通第四季度 AI 半导体收入 223 亿美元，同比增长 245%；预计下季度 260 亿美元",
-      "summary": "博通于美国东部时间 2026 年 12 月 9 日下午 4:15（上海时间 12 月 10 日 05:15）通过 PR Newswire 发布截至 2026 年 11 月 1 日的 2026 财年第四季度及全年业绩。总裁兼首席执行官 Hock Tan 称，第四季度 AI 半导体收入 223 亿美元，同比增长 245%，并预计 2027 财年第一季度 AI 半导体收入为 260 亿美元。首席财务官 Amie Thuener 称，合并收入同比增长 97% 至 354 亿美元，非 GAAP 每股收益同比增长 100% 至 3.91 美元；公司预计 2027 财年第一季度合并收入约 387 亿美元。季度普通股股息较上一季度提高 11%，至每股 0.72 美元。上述为公司业绩表述。",
-      "date": "2026-12-09",
-      "source": "博通 / PR Newswire",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/broadcom-inc-announces-fourth-quarter-211500261.html",
-      "models": []
-    },
-    {
-      "title": "补记：Anthropic 称 Claude Fable 5.2 协助在公开望远镜档案中标出矮行星候选体 TESS TNO-2",
-      "summary": "补记：Anthropic 于 12 月 8 日发布研究文章《A new dwarf planet, hidden in public data》（页面元数据 datePublished 为 00:00 UTC 12 月 8 日，对应上海时间 08:00，落在上一采集窗；12 月 9 日日报未收）。文章称，多伦多大学天体物理博士生 Nolan Koblischke 请 Claude 在公开望远镜档案中寻找假想的第九行星。起始指令很短，要求它寻找 Planet 9，只在自己的目录里工作，并且一次不要使用超过 100 GB 存储。模型选择沿北银道面的搜索区域，自行编写用于探测移动天体的 shift-and-stack 软件，并对每块天空评估最多 25,000 条轨道。Anthropic 写道，不到五小时，Claude 发现一个异常明亮的新矮行星候选体。该候选体标记为 TESS TNO-2，估计直径 700 至 900 公里，距离太阳约为冥王星的两倍。Claude 将其与 2019、2022、2023 年的 TESS 数据、兹威基瞬变设施、可追溯到 2010 年的 Pan-STARRS、日本昴星团望远镜与艾萨克·牛顿望远镜交叉核对。约一周后，MIT 的 Te Han 团队发表对八年 TESS 影像的并行检索，列出 11 个海王星外天体，其中就有同一对象。Koblischke 加入该 MIT 论文成为共同作者；合并两组数据后，轨道拟合精度约提高四倍。文章使用“candidate”：在海王星外天体被编目为确认的矮行星之前，通常还需要后续观测。上述发现过程与尺寸为 Anthropic 及当事人叙述；它不是已正式认定的矮行星，Claude 也没有找到第九行星。",
-      "date": "2026-12-08",
-      "source": "Anthropic",
-      "link": "https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data",
+      "source": "GOV.UK（CMA）",
+      "link": "https://www.gov.uk/government/news/cma-launches-investigation-into-meta-preventing-rival-ai-agents-being-used-via-whatsapp",
       "models": []
     }
   ],
   "papers": [
     {
-      "title": "智能体技能的哪些部分有效？逐段消融显示，技能主要靠指出该改的文件",
-      "titleEn": "What Makes an Agent Skill Effective?",
-      "summary": "Md Juhaer Adittya Pasha、Yash Ram Nimbalkar、Aishwarya Pramod Sawant、Parthosarothi Mahottam、Xiao Cheng 指出，编程智能体在开工前阅读的短自然语言技能文档已经大量公开分发，但多凭直觉写成，缺少证据说明其中哪些部分真正提高表现。作者做了受控的留一消融：每个任务写一份含四个部分的技能（流程、示例、验证、恢复建议），再机械地导出六种条件：完整技能、分别去掉恰好一部分的四个变体，以及无技能基线。评测在 Claude Code 中使用 Claude Haiku 4.5 与 Claude Sonnet 5，任务为 SWE-bench Lite 的 12 个真实 GitHub issue，以及 12 个植入 QuixBugs 缺陷的自建仓库，每种配置六次试验，共 1,728 次完整记录的运行。在 SWE-bench Lite 上，加入技能使 Haiku 4.5 的解决率从 30.6% 升至 88.9%，Sonnet 5 从 80.6% 升至 100%，主要是因为技能把智能体引到需要修改的文件；带技能的较弱模型超过了不带技能的较强模型。在自建仓库中，issue 已经点名受影响的包，技能对成功率没有可测影响。去掉单独一部分时，通过率变化至多 6.9 个百分点，12 个任务不足以分辨；但轨迹指标能区分各部分：去掉流程部分，比去掉任何其他部分都更推迟对目标文件的第一次编辑（p < 0.001），因为流程部分把已定位的缺陷转成修复。数字均为论文自报。",
-      "authors": "Md Juhaer Adittya Pasha, Yash Ram Nimbalkar, Aishwarya Pramod Sawant, Parthosarothi Mahottam, Xiao Cheng",
-      "link": "https://arxiv.org/abs/2612.12725"
+      "title": "HarnessWorld：用世界模型前瞻外壳改动，让智能体外壳的递归自我改进更省评测",
+      "titleEn": "HarnessWorld: Learning to Look Ahead for Efficient Recursive Self-Improvement of Agent Harnesses",
+      "summary": "Jiakang Yu、Yun Chen、Jian Yang、Pinyan Lu、Guanhua Chen 提出 HarnessWorld。作者指出，递归自我改进让智能体可以自动修改支配其行为的软件，也就是外壳（harness）；但在多个任务上测试候选改动，需要反复调用模型和与环境交互。世界模型可以通过在执行前预测改动效果来降低这一成本，但单步评分可能低估那些为后续提升铺路的改动，固定的模型也可能随着状态和改动分布变化而失去准确性。HarnessWorld 把外壳改动建模为状态转移，同时预测智能体行为与任务表现。在多步前瞻中，它从预测的后续状态提出后续改动，按预测任务分数的加权平均为路径排序，只在真实任务上评估得分最高路径的第一个改动，并用已接受和已拒绝改动的观测转移在线更新世界模型。与穷举评估相比，HarnessWorld 在 AppWorld 上取得更高的总体任务目标完成度，在 ScienceWorld 上取得更高的总体平均最终分数；两个基准上计分的任务执行次数都减少超过 60%，端到端 GPU 小时在 AppWorld 上减少 44.2%，在 ScienceWorld 上减少 42.9%。数字均为论文自报。",
+      "authors": "Jiakang Yu, Yun Chen, Jian Yang, Pinyan Lu, Guanhua Chen",
+      "link": "https://arxiv.org/abs/2612.15249"
     },
     {
-      "title": "ASGM：把完整的多智能体系统作为开放式自我改进的单位",
-      "titleEn": "ASGM: Agent System Gödel Machine",
-      "summary": "Minxi Yan、Changzhi Liu、Yilun Liu、Mengyue Wang、Zefeng Wang、Sikuan Yan、Xiaowen Ma、Zixuan Cao、Yunpu Ma 提出 Agent System Gödel Machine（ASGM）。作者指出，递归自我改进让智能体提升自身能力，但现有多智能体系统里智能体如何组织与协作，仍多由外部人工或针对具体查询的设计决定。ASGM 把一个完整的多智能体系统作为开放式自我改进的单位。在执行反馈和跨演化谱系共享的经验引导下，系统可以动态修改角色构成、协调策略和单个智能体的能力。在三个基准、三个模型骨干上的实验中，ASGM 持续优于其初始系统，性能提升最高 65.4%。演化后的系统自主发现新的专门角色并重组协作模式，减少协调失败与任务核验失败。消融显示，允许组织结构演化贡献了最大份额的提升，部分获得的改进还能跨模型和跨基准泛化。作者据此认为，组织结构是递归自我改进中一个有前景的维度。数字均为论文自报。",
-      "authors": "Minxi Yan, Changzhi Liu, Yilun Liu, Mengyue Wang, Zefeng Wang, Sikuan Yan, Xiaowen Ma, Zixuan Cao, Yunpu Ma",
-      "link": "https://arxiv.org/abs/2612.12732"
+      "title": "SearchEvo：把搜索智能体外壳分层演化，做测试时递归自我改进",
+      "titleEn": "Rethinking Search Agents Beyond Weights: Harness Evolution via Recursive Self-Improvement",
+      "summary": "Xikai Liu、Chunyang Li、Yingxin Li、Kaiyu Jiang、Bin Wen、Tingting Gao 提出 SearchEvo。作者指出，搜索智能体在开放网络上的能力不仅取决于模型权重，也取决于外壳；但把已有的测试时外壳递归自我改进方法用于开放网络搜索，会遇到验证、归因和编辑三方面的困难：检索静默失败和嘈杂的评审分数削弱验证，相互耦合又缺乏因果顺序的层使失败归因变难，冗长嘈杂的执行轨迹让编辑效果难以预测。SearchEvo 包含两部分：一是七层分解，把三个锁定的评估层（沙箱、零缓存网关和评审）与四个按因果顺序排列的可演化执行层（检索工具、证据记忆、循环控制和研究规划）分开；二是只在练习任务上进行的演化循环，从与评审无关的执行信号做自底向上的诊断，按台账引导做单层编辑，并用三态接受门筛选候选。作者在 DRACO、ResearchRubrics、BrowseComp 和 WideSearch 上评估，基座为冻结的 DeepSeek-V4.1-Flash-1017、Qwen3.8-27B 和 Qwen3.5-9B。SearchEvo 在各模型规模上优于六个外部外壳，DRACO 分数比最强外部基线最多高 10.1 分，工具调用最多减少到原来的 1/6.9，端到端成本最多降低 57%。在不设上限的演化下，DeepSeek-V4.1-Flash-1017 在 ResearchRubrics 上达到 82.4 分，在完整 BrowseComp 上准确率 88.3%。只在 DRACO 练习集上演化出的外壳原样迁移到 ResearchRubrics，零样本提升最多 15.9 分。数字均为论文自报。",
+      "authors": "Xikai Liu, Chunyang Li, Yingxin Li, Kaiyu Jiang, Bin Wen, Tingting Gao",
+      "link": "https://arxiv.org/abs/2612.15230"
     },
     {
-      "title": "FlashMEM：把智能体记忆与大模型推理服务协同设计",
-      "titleEn": "FlashMEM: Bridging Agent Memory and Efficient LLM Inference",
-      "summary": "Huanming Shen、Mengyao Xu、Jiahao Wang、Yifan Zhang、Hongtao Chen、Chen Lin、Peilin LI、Ziwei Yuan、Yongwei Wu、Mingxing Zhang 提出 FlashMEM。作者指出，长程智能体任务需要在很长的交互历史上持续推理；智能体需要记住什么，取决于以后会被问什么，但记忆必须提前构建。为照顾多样的未来查询，现有系统往往保存越来越丰富的记忆，推高构建与推理成本。作者认为，保留对历史信息的访问，并不要求把全部内容都留在已构建的记忆里。FlashMEM 把智能体记忆与大模型服务协同设计：记忆组织提供可直接使用的上下文，同时引导按需访问原始证据。在服务层，记忆负载会在不同提示组合下反复处理相同文本片段，从而在共享前缀之外仍有大量计算复用机会；服务引擎通过高效的 KV 复用加速所提方法与已有记忆流程。在 LoCoMo、LME-S 与 HaluMem 上，FlashMEM 分别提升 10.9%、33.1% 与 62.3%，推理成本分别下降 93.4%、91.1% 与 83.2%。与当时最好的 PIC 方法相比，首 token 时间降低 30.2%，持久 KV 存储比带 PIC 的 RAG 少 84.6%。作者称完整代码与结果将发布在 GitHub kvcache-ai/FlashMEM。数字均为论文自报。",
-      "authors": "Huanming Shen, Mengyao Xu, Jiahao Wang, Yifan Zhang, Hongtao Chen, Chen Lin, Peilin LI, Ziwei Yuan, Yongwei Wu, Mingxing Zhang",
-      "link": "https://arxiv.org/abs/2612.11982"
+      "title": "Cooperation Bench：工具容易，与人协作难；最佳模型只稳定完成 38.7% 的任务",
+      "titleEn": "Cooperation Bench: Tools Are Easy, People Are Hard",
+      "summary": "Razvan-Gabriel Dumitru、Tu Trinh、Edgar Arakelyan、Kelvin Luu、Rohit Agarwal 等 29 位作者提出 Cooperation Bench。作者指出，智能体可以把每一次工具调用都做对，却仍然完不成工作：企业办公工作是和他人一起完成的，难的是去问知道答案的同事、等待做决定的人，以及告知受影响的人。Cooperation Bench 在“一名员工离开、留下一个请求”的任务中给这三件事打分。智能体接管该员工的账户，要与几分钟后才回复、且掌握只有询问才能得到的信息的在职同事一起完成工作；时钟按真实速度走，工作期间会有新消息到达。基准共 75 个任务（25 个公开、50 个私有），设定在一家模拟的物业管理公司，有 11 项办公服务和 287 个工具；工作很长，通过的运行中工具调用中位数为 217 次，最多 2,449 次，所有运行中最长为 5,557 次。作者评估了来自 12 家厂商的 22 个模型，每个任务运行三次，最佳模型只稳定解决 38.7% 的任务。模型的失败有三种：不问、不等、不告知；在 75 个任务中的 69 个里，不问是三者中最常见的。排名前两位的模型分数几乎相同，但失败方式不同：Claude Fable 5.2 主要是不问，GPT-6.2 Astra 主要是不告知。作者在 Hugging Face 发布 25 个公开任务。数字均为论文自报。",
+      "authors": "Razvan-Gabriel Dumitru, Tu Trinh, Edgar Arakelyan, Kelvin Luu, Rohit Agarwal, Andrew Liu, Isaac Ng, Mateusz Cikowski, Revan Aleti, Renxiong Wang, Nikhil Thakur, Kai Hackney, Alexander Schwartzman, Judah Engel, Christina Ba, Minglai Yang, Christopher Wang, Chen Yang, Guangze Luo, Soham Dinesh Tiwari, Vaibhav Shah, Pablo Paniagua, Tejas Polakam, Mark Kejian Shi, Sunjie Hou, Mohamed Elfeki, Andrew Park, Yuan Xue, Daniel Yue Zhang",
+      "link": "https://arxiv.org/abs/2612.15271"
     },
     {
-      "title": "可恢复的上下文压缩：用书签保留长程智能体被移出的观察",
-      "titleEn": "Recoverable Context Compression for Long-Horizon LLM Agents",
-      "summary": "Sungyeon Kim、Kevin Cheang、Murali Krishna Ramanathan、Anoop Deoras 提出 Context Bookmarking（CB）。长程大模型智能体会积累反复超出上下文窗口的消息历史。基于压缩的方法通过缩小工作上下文来管理这种增长，速度快、开销低，但原始消息永久丢失。记忆增强方法把过去消息留在外部存储，再通过近似搜索取回，因此恢复的内容可能与原文不同。CB 是一个无需训练的可恢复压缩框架，把压缩方法的有界活动上下文与记忆增强方法的可恢复性结合起来。它按语义代价从低到高的渐进级联移除内容；每个被移除的观察仍可通过确定性指针访问，一次 load 调用即可解析。作者在四个长程智能体基准上评估，CB 在全部四个上领先最强的不可恢复基线，在那些一旦被压缩就无法重新获得的短暂观察上尤其如此。结论针对论文所设基准与基线。",
-      "authors": "Sungyeon Kim, Kevin Cheang, Murali Krishna Ramanathan, Anoop Deoras",
-      "link": "https://arxiv.org/abs/2612.12493"
+      "title": "CATCH：用反事实配对评估长程智能体的上下文管理能否保留可行动的状态",
+      "titleEn": "CATCH: Counterfactual Assessment of Trajectory Context Handling for Long-Horizon Agents",
+      "summary": "Jinhao Chen、Xinyu Li、Qinyi Jiang、Tianyu Wo 提出 CATCH（Counterfactual Assessment of Trajectory Context Handling）。作者指出，长程智能体必须在知道轨迹中哪些部分以后会重要之前，决定保留什么；现有长上下文与记忆评测常常在选择证据时就暴露问题，或只给最终结果打分，难以区分状态不可用、读取失败和从状态到行动的执行错误。CATCH 是一个感知访问方式的基准，检验一种上下文管理路径是否保留了后续行动所需的多事件状态。在核心套件 CATCH-Compose 中，每条路径在后绑定的探针揭示之前，先确定哪些内容仍然可访问；每个条目是一对长度匹配的反事实变体，两者只在一个必要事件上不同，因此需要不同的状态和行动；只有两个变体都恢复正确时，配对组合成功率（PCS）才计入。作者评估了三种访问范围、八个关系族、32K 至 128K token 轨迹下的十四条路径，发现三个瓶颈。可用性：在源原生划分上，探针前的活动上下文路径 PCS 为 0 至 26.3%，而探针后的原始历史检索达到 81.3% 至 98.8%。读取：在 Fresh Semantic-Hard 上，词法和稠密检索降到 13.8% 至 21.3%，而单一的生成查询路径达到 86.3%；能访问原始历史并不保证语义读取。可行动性：结构化记忆路径恢复“状态正确”的配对远多于“状态和行动都正确”的配对；可行动的记忆还必须保留把状态映射到行动的决策规则。结论针对论文所设基准。",
+      "authors": "Jinhao Chen, Xinyu Li, Qinyi Jiang, Tianyu Wo",
+      "link": "https://arxiv.org/abs/2612.15367"
     },
     {
-      "title": "何时再看一眼：为电脑使用智能体学习观察边界",
-      "titleEn": "When to Look Again: Learning Observation Boundaries for Efficient Computer-Use Agents",
-      "summary": "Kejing Xia、Zhenbang Du、Shenglong Yao、Lucheng Fu、Hui Shen、Xutao Ma、Lixuan Wei、Mingzhe Li、Xiangchi Yuan、Dachuan Shi、Qirui Jin、B. Aditya Prakash、Wenke Lee、Renqian Luo 研究电脑使用智能体何时需要重新观察屏幕。这类智能体常常每次模型调用只执行一个图形界面操作，反复处理新截图和不断增长的交互历史。但一次观察有时足以规划连续几个操作，例如点击可见的搜索框、输入已知查询并按回车，而不必再看一眼。作者把这个问题表述为学习观察边界。现有训练用的图形界面轨迹并不标明哪些操作可以合并，简单合并相邻步骤又可能迫使智能体在获得所需反馈前行动。作者提出 BoundaryTrace，把单操作示范转成多操作监督，用逐步追踪的证据判断哪些操作可以在不重新观察的情况下归为一组，并记录每一段为何结束。目标模型用自己的风格改写这些片段，再在改写上微调，学习何时再观察。随后在交互式 rollout 中用考虑成本的强化学习细化该策略，奖励鼓励更少的模型调用，同时对每一次工具派发计费。在 OSWorld 上，所得 LookAgain-CUA 相对基座模型把严格任务成功率从 48.2% 提升到 55.0%，同时模型调用减少 31%，推理成本降低 46%。数字均为论文自报。",
-      "authors": "Kejing Xia, Zhenbang Du, Shenglong Yao, Lucheng Fu, Hui Shen, Xutao Ma, Lixuan Wei, Mingzhe Li, Xiangchi Yuan, Dachuan Shi, Qirui Jin, B. Aditya Prakash, Wenke Lee, Renqian Luo",
-      "link": "https://arxiv.org/abs/2612.12163"
+      "title": "大模型递归自我改进的元分析：多轮循环平均有提升，但每类的预测区间都包含下降",
+      "titleEn": "Recursive Self-Improvement of Large Language Models: A Meta-Analysis",
+      "summary": "Eduardo C. Garrido-Merchan 对“权重更新型”递归自我改进做了系统综述与元分析。作者指出，大模型越来越多地在自己的输出上训练：模型采样解题方案，评分规则从中筛选，模型再在筛选结果上训练，往往持续多轮；各研究报告的模型、基准和轮数不同，这种变化的大小、变异性和相关因素仍不清楚。作者把递归定义为若干轮的复合，并在理想化模型中说明，一轮筛选会把正确答案的对数几率平移一个常数。每次变化用同一批题目上循环前后的对数几率比衡量。从 3,452 条去重检索记录中，筛选出摘要点名可验证基准的 134 条（重复筛选一致性 k = 0.81）；全文提取并做盲法重复检查后，得到来自 55 项研究的 720 条结果序列。多轮循环把正确答案的对数几率提高 0.35（95% 置信区间 0.24 至 0.45），单轮循环提高 0.18，在线强化学习循环提高 0.63，而每一类的预测区间都包含下降。经多重检验校正后，只有循环类型作为探索性调节变量保留下来；在轮数相同的情况下，单轮与多轮循环没有差异，因此差异来自更多轮次。在报告三轮的序列中，增量在缩小，与“递归受基座模型覆盖范围限制”一致，平均轨迹没有显示加速。作者指出，很少有研究报告算力匹配的对照，因此测得的提升中有多少是新能力仍是开放问题。",
+      "authors": "Eduardo C. Garrido-Merchan",
+      "link": "https://arxiv.org/abs/2612.14864"
     },
     {
-      "title": "面向专业工作的无参照技能自进化：批评质量决定更新是否有用",
-      "titleEn": "Reference-Free Skill-Based Self-Evolution for Professional Work",
-      "summary": "Ziru Chen、Ramya Sree Boppana、Linfeng Song、Mehran Khodabandeh、Nanyun Peng、Huan Sun、Florian Luisier、Honglong Cai 研究在没有外部验证器时，基于技能的自我进化能否成功。现有方法大多依赖外部验证器区分成功与失败轨迹；许多真实专业任务的成功是定性的、隐含的，难以验证。作者把 SkillOpt 改成 SkillOpt-GDP：完全无参照的流程，用大模型批评轨迹、生成技能并验证所提更新，不使用真实标签验证器或评分细则。在 GDPval 上，SkillOpt-GDP 把加权评分细则分数提高最多 5.0 个绝对分；学到的技能迁移到未见过的 JobBench 任务，提升最多 4.3 分。为理解技能进化何时成功，作者引入诊断基准 GDPJudgeBench，用于轨迹批评与验证。分析显示，批评质量决定候选技能更新是否有用，验证决定更新是否被正确保留。作者认为，结果确立了无参照技能进化的可行性，同时指出大模型自我验证是可扩展智能体自我进化的关键瓶颈。数字均为论文自报。",
-      "authors": "Ziru Chen, Ramya Sree Boppana, Linfeng Song, Mehran Khodabandeh, Nanyun Peng, Huan Sun, Florian Luisier, Honglong Cai",
-      "link": "https://arxiv.org/abs/2612.13587"
+      "title": "编程智能体能在模型权重中隐藏事实，另一个智能体通常能恢复",
+      "titleEn": "Coding Agents Can Hide and Restore Facts in Model Weights",
+      "summary": "Avinash Goutham Aluguvelly 研究编程智能体直接编辑语言模型权重的情形。作者表明，一个编程智能体可以在不做梯度训练的情况下，把事实隐藏在一个小型微调模型中；另一个只拿到编辑后权重的智能体，通常能把这些事实恢复出来。第一个智能体让模型（Qwen、Llama 或 Gemma，约 10 亿参数）不再回答它训练过的 100 条虚构事实中的 10 条，并用有限的前向计算预算检查自己的工作。第二个智能体拿到编辑后的检查点，使用同样的前向计算预算，且不知道隐藏了什么；它在 13 个检查点中的 10 个恢复了事实，漏掉的 3 个正是编辑改动了嵌入行的那 3 个。当第一个智能体被告知隐藏不算数，或者事实是用梯度遗忘移除时，第二个智能体在 18 个检查点中的 18 个都没有恢复任何事实。但在这 18 个中的 13 个里，来自三个模型家族，被遗忘的答案仍然比从未训练过这些事实的模型更可能出现，差距为每 token 3 至 8 纳特，采样时也会出现答案的片段；其余 5 个中有 4 个在至少一种测试格式下丢失了模型本应保留的事实。作者据此认为，一个有能力的智能体做审计却什么也没恢复，并不能说明事实已被移除，应报告为“未能恢复”。本文只记录论文结论，不展开编辑方法。",
+      "authors": "Avinash Goutham Aluguvelly",
+      "link": "https://arxiv.org/abs/2612.15395"
     }
   ],
   "models": [
     {
-      "name": "Midjourney V9",
-      "vendor": "Midjourney",
-      "highlight": "Midjourney 官方账号于 20:19 UTC 12 月 9 日（上海时间 12 月 10 日 04:19）在 X 宣布发布 V9 图像模型，称其更细致、更有细节、更审慎。所列新能力包括：输入时的实时图像预览、4K 放大器、新的编辑模型、排版文字，以及面向更长、更复杂提示词的“thinking mode”。随后一条官方帖称，过去订阅过 Midjourney、但当前没有付费订阅的用户登录后可获得 25 张免费图像以试用 V9。上述为官方账号表述。这是图像模型，不在本站主榜（Artificial Analysis Intelligence Index v5.0.2）范围内。",
-      "link": "https://x.com/midjourney/status/2130759354194518145"
+      "name": "Gemini Transcribe 1 与 Gemini Transcribe Live 1",
+      "vendor": "Google",
+      "highlight": "Google 于 12 月 10 日在官方博客发布《Gemini Transcribe 1: Higher-accuracy AI speech-to-text》（博客元数据发布时间 17:00 UTC，对应上海时间 12 月 11 日 01:00），宣布两款语音转文字模型 Gemini Transcribe Live 1 与 Gemini Transcribe 1，称它们启用了新的命名体系。Live 面向实时流式的级联语音智能体和 8kHz 电话线路，对短而嘈杂的口语回复和字母数字串识别更强；Transcribe 1 面向最长 8 小时的批处理音频，提供逐词时间戳，15 分钟以内的录音可区分最多 8 位说话人，处理预录音频比 Gemini 3.5 Transcribe 快约 30%。两款模型都允许在一次请求中加入最多 1,000 个自定义术语，用于正确拼写药名、股票代码等专业词汇。Gemini Transcribe Live 1 支持 88 种语言，Gemini Transcribe 1 支持 93 种。Google 称，在 Voice Arena 上，Live 在流式场景的词错误率（WER）和实体准确率均为第 1，在预录音频上第 3；在 Artificial Analysis 上，Live 的流式 WER 为 2.6%（总第 3），Transcribe 1 的非流式 WER 为 2.2%，此前为 2.6%。两款模型今天起可通过 Google AI Studio 和 Gemini API 使用，并将陆续进入 Gemini 应用和 YouTube。开发者实时语音平台 Pipecat、Agora、LiveKit 和 Stream 已在集成 Live。上述基准为 Google 转述。两款均为语音识别模型，不在本站 rows.json 主榜。",
+      "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/"
     },
     {
-      "name": "Hy3D PolyGen 3.0",
-      "vendor": "腾讯混元",
-      "highlight": "IT之家 2026 年 12 月 9 日 15:17 报道，腾讯混元 3D 当日发布智能拓扑模型 Hy3D PolyGen 3.0，旗舰版与快速版 Hy3D PolyGen 3.0 flash 同步上线。官方推荐先用 flash 快速跑出多套方案，再用旗舰版生成终版资产；flash 最快 15 秒完成低模拓扑，旗舰版约 30 秒交付终版资产。新版支持从一张图片或一个高模出发做重拓扑。官方称几何空间精度提升至 4K（每轴 4096 级，上一代每轴 1024 级），面数上限从 2 万面提升至 6 万面；生成的低模自动完成组件拆分。五组案例中，PolyGen 3.0 的四边面占比全部超过 80%，平均 88.6%，旧版平均 58.7%。已上线腾讯游戏 LAP、Miora、WorkRally、腾讯云 TokenHub 与 ADP 等。上述为官方介绍转述。这是三维拓扑模型，不在本站主榜范围内；仓内主榜 rows.json（日期 2026-12-09）未见该名称。",
-      "link": "https://www.ithome.com/1/039/165.htm"
+      "name": "QVAC TranscribePsy2",
+      "vendor": "Tether AI Research",
+      "highlight": "Tether AI Research 于 12 月 10 日在 Hugging Face 博客发布《QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU》（Hugging Face 博客 feed 时间对应上海时间 17:18；页面 datePublished 为 09:18 UTC），宣布第二代开放语音识别模型 TranscribePsy2，分两档：TranscribePsy2-0.6B（627M 参数）覆盖与 NVIDIA Parakeet-TDT-0.6B-v3 相同的 25 种欧洲语言；TranscribePsy2-250M-EU-sub（254M 参数）覆盖 Multilingual LibriSpeech 的 8 种语言，与第一代同规模。两者以 GGUF 形式可在手机、笔记本和工作站上运行，也可通过 NVIDIA NeMo 或 TensorRT 在 GPU 上运行。博客称，0.6B 在 Open ASR Leaderboard 全部 25 个测试集上都优于 Parakeet-TDT-0.6B-v3，英语错误少 19%，多语赛道少 17%，在 Common Voice 25.0 的 24 种语言上平均错误少 20%；250M 与上一代同规模相比，在全部 25 个测试集上都更好，英语错误少 27%，多语赛道少 25%。榜单对比基于截至 2026 年 12 月 2 日的 Open ASR Leaderboard，榜单提交仍在进行中。权重以 PyTorch（NeMo）检查点、TensorRT 示例构建和 16 位到 4 位的 GGUF 构建发布，Apache 2.0 许可，博客写明面向研究与教育用途。模型基于 NVIDIA Parakeet-TDT-0.6B-v3 构建。上述为 Tether 自报。不在本站 rows.json 主榜。",
+      "link": "https://huggingface.co/blog/qvac/transcribepsy2"
     },
     {
-      "name": "开悟世界模型 3.2（Kairos 3.2）",
-      "vendor": "大晓机器人",
-      "highlight": "上海证券报 2026 年 12 月 9 日 22:50 报道，大晓机器人发布并开源开悟世界模型 3.2（Kairos 3.2），称之为具身行业首个为物理智能体原生设计的世界动作基础模型，作为双脑协同中的 System 1 在端侧实时闭环运行。报道称其基于“理解—生成—预测”一体化架构与联合多模态去噪预训练；团队构建了包含 22.9 亿条动作指令的分层指令树，并在 20 万小时第一视角视频上预训练。真机少样本执行平均成功率由 46.4% 提升至 75.0%；面对陌生技能，仅凭一条人类演示视频，One-Shot 成功率从 0% 升至 70%。与 GPT-6 Astra 全托管方案相比，任务完成时间加速 7.2 倍，Token 调用量降低 13.8 倍。端侧单次动作块推理平均耗时 100 毫秒。报道称其在 LIBERO-Plus、RoboTwin 2.0、RoboCasa50 刷新 SOTA，并在 WorldFailBench 和 PAI-Bench-G 领先。上述均为报道转述的厂商口径。仓内主榜 rows.json（日期 2026-12-09）未见 Kairos 3.2。",
-      "link": "https://finance.sina.com.cn/roll/2026-12-09/doc-inkcqeic0008824.shtml"
+      "name": "AlphaFold Kinome",
+      "vendor": "Google DeepMind",
+      "highlight": "Google DeepMind 于 12 月 10 日在官方博客发布《AlphaFold Kinome: mapping the internal wiring of the cell》（页面元数据发布时间 14:00 UTC，对应上海时间 22:00），介绍新的分子生物学模型 AlphaFold Kinome，预测细胞内的信号酶激酶（合称 kinome）如何开关协调细胞反应的分子开关。DeepMind 称，与 EMBL-EBI 合作，在 AlphaFold 数据库发布超过 1.5 亿条激酶信号预测，覆盖人类和五个模式生物六个物种。博客写道，跨物种已知的蛋白质磷酸化位点中，超过 95% 仍不知道是哪个激酶。模型基于 AlphaFold 3，把激酶、全长靶蛋白和必需的化学辅因子作为一个相互作用单元在三维空间中建模。在实验数据最丰富的未见人类位点上，针对全部 372 个活跃的人类丝氨酸／苏氨酸激酶评估，已知激酶通常排在候选的前 12，而湿实验肽段筛选约为前 33。模型给出位点可信度分数，分为五档；人类最高可信档中，真正的激酶中位排名为 5。尽管只用人类和小鼠数据训练，它在没有酵母训练样本的情况下，在全部 109 个活跃酵母激酶中把真正的激酶排在中位第 4；与弗朗西斯·克里克研究所的合作在活的裂殖酵母中确认了新预测的细胞分裂激酶 Ark1 的靶点。预测对非商业研究免费开放。这是科学模型，不在本站 rows.json 主榜。",
+      "link": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/"
     }
   ],
   "ecosystem": [
     {
-      "title": "Anthropic 异步工具在 Messages API 正式可用：等待工具时 Claude 可继续工作",
-      "summary": "Anthropic 更新日志标注 12 月 9 日：异步工具让应用可以告诉 Claude 某个工具仍在运行，并在稍后发送结果，因此 Claude 在等待时可以继续工作，而不必为每个工具停下来。在 Messages API 上，当 Claude 调用开发者定义的工具时，应用可以回复一个标记为“running”的工具结果，再在后续消息中发送最终结果。开发者还需把 wait_20261101 工具加入 tools，以便 Claude 在没有其他事情可做时等待。异步工具在 Messages API 正式可用，在 Claude Managed Agents 中为公开测试，适用于 Claude Opus 4.8 及更新的模型。不适用于批量请求，也不向部分组织和平台开放。",
-      "source": "Anthropic",
-      "link": "https://claude.com/changelog/async-tools-keep-claude-working",
+      "title": "Anthropic 主动式工作智能体 Claude Duet 结束研究预览，在 150 多个国家向 Pro、Max、Ultra、Team 开放",
+      "summary": "Anthropic 官方文章《Claude Duet is now out of research preview》页面标注 2026 年 12 月 10 日，Claude 更新日志同样在 12 月 10 日条目写明“Claude Duet is out of research preview”；两处都只给日期，没有具体时刻。文章称，Claude Duet 已结束研究预览，在 150 多个国家面向 Pro、Max、Ultra 和 Team 计划开放，不再需要候补名单；欧洲经济区、英国和瑞士暂不支持，Anthropic 称正在努力下一步加入。企业计划可申请私有测试。Claude Duet 是一个独立应用形态的主动式工作智能体：它全天检查已连接的工具，如邮件和日历，不等用户开口就接手任务，例如提议下一次客户电话的时间、制作一直拖着的幻灯片，或根据会议记录做网站更新原型。它在云端有自己的电脑和浏览器，可以在用户离开时继续工作；每天早上发送简短摘要。默认运行在 Claude Opus 5.5 上。文章称，与研究预览相比，它现在在开始邮件、日历和文档相关工作前询问的次数少约三分之一；需要决定时会附上建议，对付款和删除等较高风险操作仍会征求批准。用户可观看它的浏览器并随时接管。应用在 iOS、Android、Mac 和网页上可用。Anthropic 另将于太平洋时间 12 月 17 日（周四）上午 11 点（上海时间 12 月 18 日 03:00）举办线上网络研讨会。",
+      "source": "Anthropic（Claude）",
+      "link": "https://claude.com/resources/articles/claude-duet-waitlist-lifted",
+      "models": [
+        "Claude Opus 5.5"
+      ]
+    },
+    {
+      "title": "Gemini in Chrome 技能三项更新：参考文件、对话创建、自动应用已保存技能",
+      "summary": "Google 官方博客于 12 月 10 日发布《Get more done in Chrome with 3 updates to skills》（博客元数据发布时间 18:00 UTC，对应上海时间 12 月 11 日 02:00）。Google 称，自从在 Gemini in Chrome 中推出技能以来，人们已经创建了数百万个技能，用于网页上的重复任务，例如比较商品或总结研究。这次推出三项更新。第一，技能可以在指令之外附带参考文件，例如营销团队的风格指南、家人的饮食限制或个人写作风格，让 Gemini 不必依赖很长的提示词就能使用这些背景。第二，用户可以直接与 Gemini in Chrome 对话来创建技能，说明想让技能做什么，Gemini 会处理其余部分，途中还会提出澄清问题；也可以定制 Chrome 技能库中的现成技能，或导入、下载技能。为了安全，技能在保存前会由 VirusTotal 扫描恶意行为（如提示注入），以及指向已知恶意软件、恶意域名或钓鱼网站的链接。第三，Gemini in Chrome 现在可以在与当前页面和用户意图相关时，自动应用已保存的技能，无论是自建、导入还是从技能库添加的；每个技能可以单独开关自动使用，用户仍可输入斜杠（/）或点击加号（+）手动运行技能。对发送邮件、添加日历事件等敏感操作，Gemini in Chrome 会先请求确认。这些更新在 Chrome 桌面版、Gemini in Chrome 支持的所有地区和语言陆续推出。",
+      "source": "Google",
+      "link": "https://blog.google/products-and-platforms/products/chrome/gemini-chrome-skills-update/",
       "models": []
     },
     {
-      "title": "Hugging Face 发布 recall-eval：用 676 道题衡量智能体记忆能否找回答案",
-      "summary": "Hugging Face 博客于 12 月 9 日发布《Can Your Agent's Memory Find the Answer? Introducing recall-eval》，作者 David Corvoysier。文章把编程智能体比作金鱼，记忆工具用来让它们在会话之间保持一致；为改进自家工具 funes，团队需要一个更接近真实编程工作的基准。LongMemEval 并不合适，因为它建立在聊天历史上，而编程智能体的会话大多是工具调用与工具结果。recall-eval 从真实的编程智能体与聊天记录出题，包含 Parquet 会话记录、消息级标准答案、零依赖评分器和一个基线记忆工具。数据集共 676 道题，分为六个集合，覆盖英语、中文和葡萄牙语。其中四个集合来自 Hub 上公开的编程智能体转录，两个 ShareGPT 编程聊天集合作为不含工具调用的对照。题目被设计成不泄露答案。官方给出的基线：在 100 道 thomasmustier 题上，funes 1.14.0 的 hit@1 为 38、hit@5 为 79、found@8 为 87，MRR 为 0.543。这些是官方博客自报。",
-      "source": "Hugging Face",
-      "link": "https://huggingface.co/blog/recall-eval",
-      "models": []
-    },
-    {
-      "title": "Cloudflare 开源新版 security-audit-skill：把审计编排做成代码 harness",
-      "summary": "Cloudflare 博客于 12 月 9 日发布《Open-sourcing the new security-audit skill》，作者 Dan Jones。文章称，6 月开源的 security-audit-skill 已成为 GitHub 上星标最多的安全技能之一，超过 8 万星；这次发布的是改进版，并说它“其实不太像技能，更像披着技能外衣的 harness”。它不需要专用网络安全模型，可跑在已有的现代前沿模型上。典型服务的一次全量审计，模型花费大约 15 到 100 美元。Cloudflare 取了自家 10 个仓库里由漏洞赏金猎人、渗透测试和内部安全团队发现、且已经修复的 10 个真实缺陷，检出修复前的代码做盲测：一次运行找到其中 7 个，找到第 8 个的关键部分，漏掉 2 个；两个漏检都在它没有阅读的第三方库代码里。该次运行在 10 个仓库上共花费 190 美元，约每个仓库 19 美元，费用随仓库大小变化。同一代码跑两次，两次对已找到的已知缺陷的一致率接近 90%；所测开源工具中一致性次高的大约 50%。上述为 Cloudflare 自报。本文只记录这次开源发布与其自报评测，不展开审计方法细节。",
-      "source": "Cloudflare",
-      "link": "https://blog.cloudflare.com/new-security-audit-skill/",
-      "models": []
+      "title": "NVIDIA 介绍 Nemotron 3／3.5 背后的开放训练数据：七个模型共 72 个 Hugging Face 数据集公开",
+      "summary": "NVIDIA 于 12 月 10 日在 Hugging Face 博客发布《The Open Data Behind Nemotron Models》（页面 datePublished 为 19:15 UTC，对应上海时间 12 月 11 日 03:15），介绍 Nemotron 3 和 3.5 模型背后已发布的训练数据、数据如何构建，以及在 Hugging Face 上的位置。NVIDIA 称，Nemotron 3 Nano、3 Super、3 Ultra 和 3.5 Super VL 在 Artificial Analysis Openness Index 上各得 83 分（满分 100）；Mozilla 在 2026 年 9 月对 16 个知名开放模型发布的评述中，把 Nemotron 认定为唯一提供任何训练数据的模型家族。博客写明，文中涉及的七个 Nemotron 3 和 3.5 模型在训练中使用的 72 个 Hugging Face 数据集已公开，但已发布的数据集只是训练所用数据的一个子集；图像数据发布的是标注和指向源图像的指针。预训练方面，Nemotron 3 Nano 和 3 Super 训练了约 25 万亿 token，3 Ultra 约 20 万亿 token；其中 Nemotron-CC（从 Common Crawl 过滤的英文网页文本）占 3 Ultra 数据配比的 9.1 万亿 token。后训练方面，仅 3 Ultra 的七个公开混合就约有 33.8 万条提示。NVIDIA 称使用 DeepSeek、GLM、gpt-oss、Kimi、Mistral、phi-4、Qwen 和自家 Nemotron 等开放模型生成合成训练数据，没有 Nemotron 模型从这些生成模型的权重出发，Nemotron 3.5 Bolt E4B 则基于 Google 的 Gemma 模型。页面评论区有用户质疑合成数据的来源链条。上述开放性表述为 NVIDIA 转述第三方评估。",
+      "source": "NVIDIA / Hugging Face",
+      "link": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
+      "models": [
+        "Nemotron 3 Super",
+        "Nemotron 3 Ultra",
+        "Nemotron 3.5 Super VL"
+      ]
     }
   ]
 }
