@@ -2,7 +2,7 @@
   "meta": {
     "date": "2026-12-11",
     "week": "星期五",
-    "note": "今日主题词：年度人物，转录双发。采集窗口约为上海时间 12 月 10 日 06:00 至 12 月 11 日 06:00。窗内最受关注的公开事件之一，是《时代》周刊（TIME）于 12 月 10 日公布 2026 年度人物（Person of the Year）：Anthropic 联合创始人兼首席执行官 Dario Amodei（PR Newswire 新闻稿发布时间为 13:58 UTC，对应上海时间 21:58）。TIME 主编 Sam Jacobs 在致读者信中写道，今年最大的新闻一次又一次回到 AI 能力的爆发，而且往往回到 Amodei 本人；TIME 称 Anthropic 已从“古怪的新贵”变成一场“关乎文明走向的竞赛”中的领跑者，并称 Amodei 个人身家约 280 亿美元。这是媒体评选，不是奖项。同一天，英国 AI 安全研究所（AI Security Institute，AISI）发布三份面向前沿 AI 开发的自愿技术最佳实践初稿（GOV.UK 页面发布时间为 13:57 UTC，对应上海时间 21:57），分别针对监测、AI 研发加速的透明度，以及高风险活动的风险记录。英国政府写明，这些不是有约束力的规则，不产生新的法律义务；文件是在与 Anthropic、Google DeepMind、Meta 和 OpenAI 沟通后发布的讨论稿，时间点选在下周迈阿密 G20 峰会之前。模型方面，Google 于 12 月 10 日发布两款语音转文字模型 Gemini Transcribe 1 与 Gemini Transcribe Live 1（博客元数据发布时间 17:00 UTC，对应上海时间 12 月 11 日 01:00）：Live 面向实时流式语音智能体和嘈杂电话线路，支持 88 种语言；Transcribe 1 面向最长 8 小时的预录音频，提供逐词时间戳，15 分钟以内的录音可区分最多 8 位说话人。Tether AI Research 同日在 Hugging Face 博客发布第二代开放语音识别模型 TranscribePsy2（09:18 UTC，对应上海时间 17:18），Apache 2.0 许可，分 0.6B 与 254M 两档；Google DeepMind 同日发布 AlphaFold Kinome，预测激酶如何开关蛋白质上的分子开关，并与 EMBL-EBI 在 AlphaFold 数据库发布超过 1.5 亿条预测（14:00 UTC，对应上海时间 22:00）。研究方面，OpenAI 于 12 月 10 日发布《Reconstructing molecular structures with AI》（RSS 发布时间 08:00 UTC，对应上海时间 16:00），与 Ligo Biosciences 共建 100 个任务的冷冻电镜基准 CryoAnalysisBench，称 GPT-6.2 Astra 能从原始显微镜影像重建密度图、从给定密度图构建原子模型，在部分数据集上达到与专家相当的分辨率。上述为 OpenAI 自报。产品方面，Google 博客元数据发布时间 22:30 UTC 12 月 9 日（上海时间 12 月 10 日 06:30，落在本窗开头）：个人 Google AI Ultra 订阅者在一项 30 天试点中，获得独立的月度额度，可在 Amp、fx from Vercel、Hermes Agent、omp、OpenClaw、OpenCode 和 Pi 七个第三方编程智能体中使用 Gemini 4 模型，试点持续到 2027 年 1 月 9 日。融资方面，面向金融业的 AI 公司 Rogo 于 12 月 10 日宣布完成 4 亿美元 E 轮融资，估值 37.5 亿美元，由 Bessemer Venture Partners 与 General Catalyst 共同领投，并称年化收入（ARR）已超过 1 亿美元（官方博客 13:50 UTC，对应上海时间 21:50）；TechCrunch 于 22:19 UTC 12 月 9 日（上海时间 12 月 10 日 06:19）报道，生命科学 AI 初创 Valkai 宣布 B 轮融资，估值 15 亿美元，Index Ventures 领投，公司未披露本轮金额，称累计融资超过 2.5 亿美元。生态方面，Anthropic 更新日志与官方文章标注 12 月 10 日，主动式工作智能体 Claude Duet 结束研究预览，在 150 多个国家向 Pro、Max、Ultra 和 Team 订阅用户开放，不再需要候补名单；Google 博客（18:00 UTC，对应上海时间 12 月 11 日 02:00）宣布 Gemini in Chrome 的技能三项更新：技能可附带参考文件、可用对话创建技能、Gemini 可在相关时自动调用已保存的技能；NVIDIA 在 Hugging Face 博客（19:15 UTC，对应上海时间 12 月 11 日 03:15）介绍 Nemotron 3 与 3.5 背后公开的训练数据，称文中涉及的七个 Nemotron 3／3.5 模型在训练中使用的 72 个 Hugging Face 数据集已公开。补记：英国竞争与市场管理局（CMA）于 12 月 9 日宣布，调查 Meta 是否限制竞争的 AI 智能体通过 WhatsApp 使用，并告知 Meta 其倾向于采取临时措施（GOV.UK 页面发布时间为 15:13 UTC，对应上海时间 23:13，落在上一采集窗；12 月 10 日日报未收）。CMA 写明调查刚开始，尚未就 Meta 是否违法作出决定。论文收录 12 月 10 日（周四）新目次：按 arXiv 公布时刻表，该目次于美国东部时间 12 月 9 日 20:00（上海时间 12 月 10 日 09:00）公布，落在本窗内；截至本轮采集，arXiv 新目次页显示周四 12 月 10 日。cs.AI 新投稿 100 篇、交叉投稿 155 篇，cs.CL 新投稿 55 篇、交叉投稿 42 篇。本期论文集中在智能体外壳（harness）的递归自我改进：HarnessWorld 用世界模型前瞻外壳改动的效果，SearchEvo 把搜索智能体外壳分层后做演化；另有 Cooperation Bench 衡量智能体与同事协作、CATCH 评估长程上下文管理、一项递归自我改进元分析，以及编程智能体在模型权重中隐藏与恢复事实的研究。一句话：《时代》把 2026 年度人物给了 Anthropic 的 Dario Amodei，英国 AISI 拿出三份前沿 AI 自愿最佳实践初稿，Google 同日发布 Transcribe 1 与 Transcribe Live 1 两款语音转文字模型。"
+    "note": "今日主题词：年度人物，转录双发。采集窗口约为上海时间 12 月 10 日 06:00 至 12 月 11 日 06:00。窗内最受关注的公开事件之一，是《时代》周刊（TIME）于 12 月 10 日公布 2026 年度人物（Person of the Year）：Anthropic 联合创始人兼首席执行官 Dario Amodei（PR Newswire 新闻稿发布时间为 13:58 UTC，对应上海时间 21:58）。TIME 主编 Sam Jacobs 在致读者信中写道，今年最大的新闻一次又一次回到 AI 能力的爆发，而且往往回到 Amodei 本人；TIME 称 Anthropic 已从“古怪的新贵”变成一场“关乎文明走向的竞赛”中的领跑者，并称 Amodei 个人身家约 280 亿美元。这是媒体评选，不是奖项。同一天，英国 AI 安全研究所（AI Security Institute，AISI）发布三份面向前沿 AI 开发的自愿技术最佳实践初稿（GOV.UK 页面发布时间为 13:57 UTC，对应上海时间 21:57），分别针对监测、AI 研发加速的透明度，以及高风险活动的风险记录。英国政府写明，这些不是有约束力的规则，不产生新的法律义务；文件是在与 Anthropic、Google DeepMind、Meta 和 OpenAI 沟通后发布的讨论稿，时间点选在下周迈阿密 G20 峰会之前。模型方面，Google 于 12 月 10 日发布两款语音转文字模型 Gemini Transcribe 1 与 Gemini Transcribe Live 1（博客元数据发布时间 17:00 UTC，对应上海时间 12 月 11 日 01:00）：Live 面向实时流式语音智能体和嘈杂电话线路，支持 88 种语言；Transcribe 1 面向最长 8 小时的预录音频，提供逐词时间戳，15 分钟以内的录音可区分最多 8 位说话人。Tether AI Research 同日在 Hugging Face 博客发布第二代开放语音识别模型 TranscribePsy2（09:18 UTC，对应上海时间 17:18），Apache 2.0 许可，分 0.6B 与 254M 两档；Google DeepMind 同日发布 AlphaFold Kinome，预测激酶如何开关蛋白质上的分子开关，并与 EMBL-EBI 在 AlphaFold 数据库发布超过 1.5 亿条预测（14:00 UTC，对应上海时间 22:00）。研究方面，OpenAI 于 12 月 10 日发布《Reconstructing molecular structures with AI》（RSS 发布时间 08:00 UTC，对应上海时间 16:00），与 Ligo Biosciences 共建 100 个任务的冷冻电镜基准 CryoAnalysisBench，称 GPT-6.2 Astra 能从原始显微镜影像重建密度图、从给定密度图构建原子模型，在部分数据集上达到与专家相当的分辨率。上述为 OpenAI 自报。产品方面，Google 博客元数据发布时间 22:30 UTC 12 月 9 日（上海时间 12 月 10 日 06:30，落在本窗开头）：个人 Google AI Ultra 订阅者在一项 30 天试点中，获得独立的月度额度，可在 Amp、fx from Vercel、Hermes Agent、omp、OpenClaw、OpenCode 和 Pi 七个第三方编程智能体中使用 Gemini 4 模型，试点持续到 2027 年 1 月 9 日。融资方面，面向金融业的 AI 公司 Rogo 于 12 月 10 日宣布完成 4 亿美元 E 轮融资，估值 37.5 亿美元，由 Bessemer Venture Partners 与 General Catalyst 共同领投，并称年化收入（ARR）已超过 1 亿美元（官方博客 13:50 UTC，对应上海时间 21:50）；TechCrunch 于 22:19 UTC 12 月 9 日（上海时间 12 月 10 日 06:19）报道，生命科学 AI 初创 Valkai 宣布 B 轮融资，估值 15 亿美元，Index Ventures 领投，公司未披露本轮金额，称累计融资超过 2.5 亿美元。生态方面，Anthropic 更新日志与官方文章标注 12 月 10 日，主动式工作智能体 Claude Duet 结束研究预览，在 150 多个国家向 Pro、Max、Ultra 和 Team 订阅用户开放，不再需要候补名单；Google 博客（18:00 UTC，对应上海时间 12 月 11 日 02:00）宣布 Gemini in Chrome 的技能三项更新：技能可附带参考文件、可用对话创建技能、Gemini 可在相关时自动调用已保存的技能；NVIDIA 在 Hugging Face 博客（19:15 UTC，对应上海时间 12 月 11 日 03:15）介绍 Nemotron 3 与 3.5 背后公开的训练数据，称文中涉及的七个 Nemotron 3／3.5 模型在训练中使用的 72 个 Hugging Face 数据集已公开。补记：英国竞争与市场管理局（CMA）于 12 月 9 日宣布，调查 Meta 是否限制竞争的 AI 智能体通过 WhatsApp 使用，并告知 Meta 其倾向于采取临时措施（GOV.UK 页面发布时间为 15:13 UTC，对应上海时间 23:13，落在上一采集窗；12 月 10 日日报未收）。CMA 写明调查刚开始，尚未就 Meta 是否违法作出决定。论文收录 12 月 10 日（周四）新目次：按 arXiv 公布时刻表，该目次于美国东部时间 12 月 9 日 20:00（上海时间 12 月 10 日 09:00）公布，落在本窗内；截至本轮采集，arXiv 新目次页显示周四 12 月 10 日。cs.AI 新投稿 100 篇、交叉投稿 155 篇，cs.CL 新投稿 55 篇、交叉投稿 42 篇。本期论文集中在智能体外壳（harness）的递归自我改进：HarnessWorld 用世界模型前瞻外壳改动的效果，SearchEvo 把搜索智能体外壳分层后做演化；另有 Cooperation Bench 衡量智能体与同事协作、CATCH 评估长程上下文管理、一项递归自我改进元分析，以及编程智能体在模型权重中隐藏与恢复事实的研究。补漏：TechCrunch 太平洋时间 12 月 10 日下午 1:20（上海时间 12 月 11 日 05:20）报道，黄仁勋在众议院情报委员会闭门简报的书面陈述中称，英伟达将采用端到端合规模式，保留向云厂商交付的 AI 系统所有权，并要求云厂商披露最终用户，以应对芯片转运；The Verge 称新框架下最新 Vera Rubin 芯片只向区域云提供商开放。这是书面陈述，不是新法规。TechCrunch 太平洋时间 12 月 10 日上午 6:58（上海时间 12 月 10 日 22:58）报道，Nscale 称西弗吉尼亚 Monarch 数据中心因融资问题开始有序收缩施工并预计暂时暂停，暂停可能延续到 2027 年；该园区原计划把初始 1.38 吉瓦容量中约三分之一提供给 Anthropic。一句话：《时代》把 2026 年度人物给了 Anthropic 的 Dario Amodei，英国 AISI 拿出三份前沿 AI 自愿最佳实践初稿，Google 同日发布 Transcribe 1 与 Transcribe Live 1 两款语音转文字模型。"
   },
   "highlights": [
     {
@@ -28,6 +28,12 @@
     },
     {
       "title": "补记：英国 CMA 调查 Meta 是否限制竞争的 AI 智能体通过 WhatsApp 使用，倾向于采取临时措施；尚未认定违法"
+    },
+    {
+      "title": "黄仁勋在众议院情报委员会闭门简报的书面陈述中称，英伟达将保留向云厂商交付的 AI 系统所有权，以应对芯片转运；陈述口径"
+    },
+    {
+      "title": "Nscale 称西弗吉尼亚 Monarch 数据中心因融资问题将暂时暂停施工；该园区原计划向 Anthropic 提供部分初始容量"
     },
     {
       "title": "论文：HarnessWorld／SearchEvo／Cooperation Bench／CATCH／递归自我改进元分析／编程智能体隐藏与恢复权重事实（收录周四新目次）"
@@ -85,6 +91,22 @@
       "date": "2026-12-10",
       "source": "TechCrunch",
       "link": "https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/",
+      "models": []
+    },
+    {
+      "title": "黄仁勋在众议院情报委员会闭门简报的书面陈述中称，英伟达将保留向云厂商交付的 AI 系统所有权，以应对芯片转运",
+      "summary": "TechCrunch 于太平洋时间 12 月 10 日下午 1:20（页面元数据 21:20 UTC，对应上海时间 12 月 11 日 05:20）报道，英伟达首席执行官黄仁勋在本月第三次出席国会时，向众议院情报委员会闭门简报提交书面开场陈述。他在陈述中说，公司在交付英伟达 AI 基础设施时将采用“端到端合规业务模式”：向云厂商提供完整的计算机系统，而不是单个部件；英伟达将在这些系统的整个使用期间保留所有权，并要求云厂商向英伟达披露全部最终用户；在向这些用户提供访问之前，云厂商须在需要时取得美国商务部的许可。黄仁勋称，这些变化将让英伟达“看到每一套系统在哪里、由谁使用”，公司还将对这些计算机进行实地检查，核实云客户是否遵守其安全标准。TechCrunch 称，英伟达此前已表示，将要求所有美国以外的新兴云（neocloud）客户使用其 Fleet intelligence 软件，这是一款追踪部署后 GPU 活动的开源监控程序。The Verge 于 21:28 UTC（上海时间 05:28）报道，书面陈述还称英伟达正与美国政府合作，在新框架下只向“区域云提供商”开放其最新的 Vera Rubin 芯片。黄仁勋写道：“如果这一模式此前已经到位，本可解决围绕 Megaspeed 提出的转运担忧：云厂商无法转售自己并不拥有的系统。”他也写道，近期报道似乎确认英伟达芯片已被转运到中国，“这种复杂性可以解释转运如何发生，但不能成为借口。”上述为黄仁勋的书面陈述及媒体转述，不是新的出口管制法规。",
+      "date": "2026-12-11",
+      "source": "TechCrunch / The Verge",
+      "link": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/",
+      "models": []
+    },
+    {
+      "title": "Nscale 称西弗吉尼亚 Monarch 数据中心因融资问题将暂时暂停施工；该园区原计划向 Anthropic 提供部分初始容量",
+      "summary": "TechCrunch 于太平洋时间 12 月 10 日上午 6:58（页面元数据 14:58 UTC，对应上海时间 12 月 10 日 22:58）报道，英国数据中心开发商 Nscale 正暂停其位于西弗吉尼亚、规划规模 8 吉瓦的数据中心，原因是该设施融资受阻。Nscale 在项目的 Facebook 页面写道：“我们开始对 Monarch Compute Campus 的工作进行有序收缩，预计工作将暂时暂停，以处理项目融资。”TechCrunch 称，West Virginia MetroNews 最先报道这次暂停；Monarch 原定在假期暂停施工，但这次暂停现在看起来可能延续到 2027 年。Nscale 称希望在第一季度完成新融资，但“当前市场状况使这一过程需要更多时间”。报道称，Nscale 原计划把 Monarch 初始 1.38 吉瓦容量中约三分之一提供给 Anthropic；Anthropic 曾表示，将花费最多 450 亿美元使用托管在 Monarch 的英伟达芯片。报道还称，这家英国开发商原计划在 11 月上市，已把 IPO 推迟到明年。上述暂停与融资表述来自 Nscale 项目页面及媒体报道。",
+      "date": "2026-12-10",
+      "source": "TechCrunch",
+      "link": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/",
       "models": []
     },
     {
