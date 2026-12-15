@@ -1,5 +1,23 @@
 [
   {
+    "d": "2026-12-16",
+    "w": "星期三",
+    "pts": [
+      "Google DeepMind 发布决策模型 Gemini Decision 2：Artificial Analysis Decision Index 79 分并列第一，比前代高 13 分，原生支持文本、图像、音频、视频和 PDF；价格不变",
+      "NVIDIA 发布首个决策模型 Nemotron 3.5 Decision：开放权重、可后训练的 8B 模型，OpenMDW 1.1 许可",
+      "《纽约时报》与 Google 达成多年期 AI 内容授权协议：Google 可用时报文章训练模型，并在 AI 产品中使用摘要和摘录；时报仍在起诉 OpenAI 等公司",
+      "据路透社，英伟达暂停向中国发运部分 AI 芯片，包括 L20、RTX Pro 5000 和 RTX Pro 6000D；匿名消息人士说法，英伟达未回应",
+      "Anthropic Institute 报告：10 月内部平台同时运行约 43,000 个智能体，员工约 5,300 人；一个智能体团队一天内请求许可 61,435 次",
+      "macOS 版 Gemini 应用的电脑操作功能改为免费；Google Flow 智能体早期访问开放，可制作最长 60 秒的多镜头视频",
+      "Google DeepMind 发布音乐模型 Lyria 4：先规划歌曲结构，支持分段编辑、分轨替换和换风格",
+      "补记：英国 CMA 对 Meta 施加临时措施，要求允许其他 AI 智能体按立案前条件在 WhatsApp 上运行；上一采集窗发布，昨日日报未收",
+      "论文：RSI-Drift／RSI-Audit／CLOVER／CloudGym／WaOps／WorkMem（收录周二新目次）"
+    ],
+    "link": "AI日报-2026-12-16.html",
+    "m": [],
+    "bf": false
+  },
+  {
     "d": "2026-12-15",
     "w": "星期二",
     "pts": [
