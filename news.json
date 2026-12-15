@@ -1,5 +1,111 @@
 [
   {
+    "t": "美国政府网站遭新一轮网络攻击，利用微软服务器漏洞 NemesIIS",
+    "s": "TechCrunch 于 2026 年 12 月 14 日 16:38 UTC（对应上海时间 12 月 15 日 00:38）报道，在安全研究人员披露微软 Web 服务器软件中的一个新漏洞后，美国政府网站周末遭到新一轮网络攻击。该漏洞被称为 NemesIIS，允许黑客在不需要凭证或密码的情况下控制存在漏洞的 Web 服务器。微软于 12 月 8 日发布了紧急安全补丁，但许多受影响网站的所有者来不及安装修复，漏洞披露后数小时内黑客就开始大规模利用。报道称，安全研究人员检测到至少 80 个政府系统遭到使用 AI 驱动黑客工具 Artex 的攻击；由于攻击者把 Artex 系统暴露在互联网上，研究人员得以查看并识别目标。目前不清楚谁是这些攻击的幕后黑手，但两家安全公司都表示，使用 Artex 的黑客用中文写笔记。安全公司没有点名受影响的政府机构；报道称，据对底层数据的审查，美国航天局 NASA、国家公园管理局和能源部在被攻破的政府域名之列，美国专利局确认发生了“非常有限”的入侵。安全研究人员 Anurag Sen 对 TechCrunch 表示，美国联邦 .gov 域名下至少还有 1,800 台存在漏洞的服务器尚未修补。",
+    "d": "2026-12-15",
+    "src": "TechCrunch",
+    "link": "https://techcrunch.com/2026/12/14/a-fresh-wave-of-ai-led-hacks-hit-dozens-of-u-s-government-websites/",
+    "m": []
+  },
+  {
+    "t": "The Verge：诉讼文件显示 Meta 曾规划购买并扫描实体书训练 AI 的“Project Vellum”",
+    "s": "The Verge 于 2026 年 12 月 14 日 15:27 UTC（对应上海时间 23:27）报道，针对 Meta 的版权诉讼中披露的内部文件显示了一项名为“Project Vellum”的行动：Meta 为避免用 AI 模型训练时的盗版书问题，购买大量实体书并用工业扫描仪扫描，过程中可能销毁这些书。文件显示，该计划一度包括在数月内购买并扫描多达 2000 万本书。出版商和数百名作者起诉 Meta，指控其为训练 Muse Spark 模型使用盗版书籍副本，并在未经许可的情况下扫描实体书。这些是诉讼中披露的文件和原告指控，不是法院认定的事实。",
+    "d": "2026-12-15",
+    "src": "The Verge",
+    "link": "https://www.theverge.com/tech/1055677/meta-project-vellum-book-scanning",
+    "m": []
+  },
+  {
+    "t": "Perplexity 称完成估值 350 亿美元的融资，获英伟达支持",
+    "s": "TechCrunch 于 2026 年 12 月 14 日 20:41 UTC（对应上海时间 12 月 15 日 04:41）报道，Perplexity CEO Aravind Srinivas 分享了一系列年终公司信息，其中包括融资消息。据 Srinivas 所说，Perplexity 最近完成一轮融资，估值 350 亿美元，并获得“英伟达的大力支持”；他没有透露这一轮的金额。报道称，Perplexity 上一次融资是 2025 年 9 月以 200 亿美元估值融资 2 亿美元。Srinivas 写道：“企业业务占收入的 48%，其中包括 52 家财富 100 强公司。我们今年迄今已处理超过 1 千万亿个 token，其中 74% 是 Computer 或 Teammates 中的智能体任务。”上述经营数据为公司自述。",
+    "d": "2026-12-15",
+    "src": "TechCrunch",
+    "link": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
+    "m": []
+  },
+  {
+    "t": "ClickHouse 完成 5 亿美元 E 轮融资，估值 250 亿美元",
+    "s": "TechCrunch 于 2026 年 12 月 14 日 19:20 UTC（对应上海时间 12 月 15 日 03:20）报道，为 AI 智能体提供数据库和其他数据基础设施的初创公司 ClickHouse 宣布完成 5 亿美元 E 轮融资，估值 250 亿美元，由 Goldman Sachs Alternatives 旗下 Growth Equity 领投。公司此前在 1 月完成 4 亿美元 D 轮融资，估值 150 亿美元，由 Dragoneer 领投。ClickHouse 提供托管 Postgres 数据库服务，以及可观测性和安全服务；公司称其数据库可存储 PB 级数据，即使被大量并发工作的 AI 智能体访问，也能在毫秒级返回查询结果。上一轮融资后，公司收购了开源大模型可观测性平台 Langfuse。公司称截至 12 月拥有超过 5,000 家客户，包括 Cisco、Lovable、Meta、Ramp、Sierra、Tesla 和 Visa。",
+    "d": "2026-12-15",
+    "src": "TechCrunch",
+    "link": "https://techcrunch.com/2026/12/14/clickhouse-raises-500m-at-25b-valuation-from-goldman-sachs/",
+    "m": []
+  },
+  {
+    "t": "苹果推迟 Siri Recap 和 Live Rewind 的正式发布",
+    "s": "TechCrunch 于 2026 年 12 月 14 日 19:32 UTC（对应上海时间 12 月 15 日 03:32）报道，苹果最新软件版本为设备带来新的 Siri AI 功能，但不包括音频智能工具 Siri Recap 和 Live Rewind。苹果表示，27.3 软件更新将专注于让 Siri AI 在与应用协作时更强大，并把升级后的 Siri 带到更多地方，包括 HomePod mini 2 和 iPad 的相机应用。苹果在周一的公告中说，这两项音频智能功能将继续在开发者和公开测试版中提供。这两项功能让用户借助 Apple Watch 录制并转录实时音频。苹果在声明中表示：“我们正在推迟 Siri Recap 和 Live Rewind 的公开发布，同时继续完善它们，并回应客户和更广泛社区的反馈。两项功能都将保留在开发者和公开测试版中，我们期待很快把它们带给更多用户。”报道称，27.3 更新将为 Siri AI 新增四种语言：繁体中文、挪威语、土耳其语和越南语。",
+    "d": "2026-12-15",
+    "src": "TechCrunch",
+    "link": "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/",
+    "m": []
+  },
+  {
+    "t": "Tracebit 研究：经典游戏可分散进攻型 AI 智能体，减少其完成的目标",
+    "s": "TechCrunch 于 2026 年 12 月 13 日 15:00 UTC（对应上海时间 23:00）报道，安全公司 Tracebit 的一项研究或有助于应对 AI 驱动的网络攻击：俄罗斯方块、太空侵略者、青蛙过河等老式电子游戏。Tracebit 称，它让进攻型 AI 智能体评估一个 Amazon Web Services 环境中的漏洞，并在该环境中“植入游戏”，这些游戏基于经典作品，同时放置了承诺游戏获胜者可获得访问密钥的信息。Tracebit 研究的问题是，这些游戏能否“减缓智能体在 AWS 环境中的推进”；公司称，智能体似乎确实被分散了注意力，它们编写玩游戏的程序、寻找捷径，有时把游戏当作主要目标。不过在某些情况下，更先进的智能体似乎能识别出游戏是干扰并继续前进。在不同模型和实验的平均结果中，这些游戏使智能体完成的已确认目标减少 21%，评估时间延长到 2.7 倍，模型花费似乎也翻倍。上述为 Tracebit 自报。",
+    "d": "2026-12-14",
+    "src": "TechCrunch",
+    "link": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
+    "m": []
+  },
+  {
+    "t": "Anthropic 调查 490,074 名 Claude 用户：最常见的诉求是更安全地开发 AI",
+    "s": "TechCrunch 于 2026 年 12 月 13 日 19:33 UTC（对应上海时间 12 月 14 日 03:33）报道，Anthropic 发布一项调查，询问 490,074 名 Claude 和 Claude Code 用户 AI 如何影响他们的生活，以及他们对公司有什么期望。Anthropic 称这是“有史以来规模最大的定性研究”，但结果可能不代表一般公众，因为回答只来自 Anthropic 的用户；公司承认，参与者“必须主动选择参加一次 15 分钟的访谈，因此存在自选择偏差”。在被问及“他们希望从 Anthropic 得到什么，包括他们认为我们应该改变什么”时，最常见的回答是更安全地开发 AI（32% 的受访者），其次是改善 AI 的可及性（27%）。Anthropic 称收到来自 180 个国家的回答，国家越富裕，希望 AI 更安全的人越多；国家越不富裕，认为 AI 太贵的人越多。关于放缓或暂停 AI 发展的支持在北美、西欧和大洋洲更常见，加快发展的支持在中亚和东亚更常见。Anthropic 还称，受访者“总体上对 AI 给自己生活带来的经济影响持积极态度，但在超过 80% 的情况下，他们把 AI 对周围人的经济影响描述为负面”。",
+    "d": "2026-12-14",
+    "src": "TechCrunch / Anthropic",
+    "link": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
+    "m": []
+  },
+  {
+    "t": "据《华尔街日报》，OpenAI 11 月未达大部分收入目标，增长明显放缓",
+    "s": "TechCrunch 于 2026 年 12 月 12 日 17:27 UTC（对应上海时间 12 月 13 日 01:27）援引《华尔街日报》报道，OpenAI 11 月没有达到大部分收入目标，增长较夏季和初秋明显放缓。据报道，OpenAI 企业产品销售额比公司收入目标低 42%；消费者订阅也未达到目标，公司在扩大大型广告主支出方面也遇到困难。报道称，公司对企业客户的销售额环比仅增长 1%，消费者业务增长 6%；《华尔街日报》还称，GitHub、Jane Street 和 OpenRouter 等关键客户的支出大幅下降。报道称，OpenAI 11 月底的年化收入约为 500 亿美元，意味着过去几个月增长停滞。报道提到的可能原因包括今年早些时候的降价，以及 GPT 6.2 发布反响平平；CEO Sam Altman 曾承认“显然 6.2 有人们不喜欢的地方”。这是媒体援引报道，本期未找到 OpenAI 的公开确认。",
+    "d": "2026-12-13",
+    "src": "TechCrunch / WSJ",
+    "link": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
+    "m": []
+  },
+  {
+    "t": "前 Anthropic、OpenAI 安全员工加入 Encode，推动立法约束 AI 实验室",
+    "s": "TechCrunch 于 2026 年 12 月 12 日 18:00 UTC（对应上海时间 12 月 13 日 02:00）报道，过去一周，两名前安全员工——分别来自 Anthropic 和 OpenAI——宣布把争取 AI 安全的努力从实验室带到立法领域。前 Anthropic 员工宣布辞职加入非营利组织 Encode；前 OpenAI 安全员工 Jasmine Wang 也加入 Encode，两人将就 AI 政策制定的技术方面提供建议。报道引述 Weinberg 对 TechCrunch 说：“我们离拥有超人能力如此之近，离确保它们在超级智能阶段安全却如此之远……通过政策解决这一集体行动问题是最重要的事。”Encode 成立于 2020 年，曾联合支持加州 2025 年要求大型 AI 开发者提高安全透明度的 SB 53，并称帮助推动了纽约 RAISE 法案通过；如今它联合支持加州法案 SB 27，即《Keeping Human Control of AI Act》，该法案将赋予州政府逐步升级的手段迫使放缓，例如允许限制用于前沿 AI 研发（包括递归自我改进）的算力。Weinberg 说，他加入 Anthropic 时，公司的 Claude 主导约 1% 的研发；到 8 月，这一比例增长到约 26%。SB 27 尚非已通过的法律。",
+    "d": "2026-12-13",
+    "src": "TechCrunch",
+    "link": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+    "m": []
+  },
+  {
+    "t": "据 Forbes，Google 暂停与数据标注初创公司 Mercor 的合作",
+    "s": "TechCrunch 于 2026 年 12 月 12 日 20:50 UTC（对应上海时间 12 月 13 日 04:50）报道，据 Forbes 报道，Google 已暂停与 AI 数据标注初创公司 Mercor 的合作；Mercor 最近几周一直在回应有关其帮助中国 AI 公司追赶美国竞争对手的指责。消息人士称，这一决定与 Mercor 在中国的业务无关。Google 发言人拒绝对 Forbes 的报道置评；TechCrunch 也已联系 Mercor 请求置评。报道回顾，争议始于 Mercor 的竞争对手 Micro1 发帖称，中国 AI 公司通过“蒸馏美国模型，并从同样的美国供应商购买同样的专家后训练数据”缩小与美国的差距；Mercor CEO Brendan Foody 回应称“这些指控是错误的”，并坚称公司“有严格禁止蒸馏的政策”，还说“对中国的销售占我们收入不到 1%”。",
+    "d": "2026-12-13",
+    "src": "TechCrunch / Forbes",
+    "link": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
+    "m": []
+  },
+  {
+    "t": "OpenAI 发布新旗舰模型 GPT-6.3 Astra",
+    "s": "OpenAI 发布《Introducing GPT‑6.3 Astra》（RSS 时间对应上海时间 2026 年 12 月 12 日 03:00），称 GPT-6.3 Astra 是面向最难工作的新旗舰模型，“更聪明、更快，也更善于协作”。OpenAI 称，它在编程、视觉设计和专业工作上树立新的前沿；在 Terminal-Bench 4.1 上，GPT-6.3 Astra 得分高于 Gemini 4 Neon 和 Claude Fable 5.2，单任务成本为 Fable 的十分之一；在人们日常更常用的中等推理强度下，它在关键基准上取得最高分和最低单任务成本。OpenAI 表示，ChatGPT Plus、Pro 和 Business 用户的 GPT-6.3 Astra 用量比 GPT-6.2 Astra 提高 3 倍；API 中标准模式和快速模式的服务速度提高 25%，使其成为 OpenAI 迄今最快的前沿模型。Astra 首次能直接感知运动和声音，把声音像文本和图像一样作为 token 处理。OpenAI 称，在 855 个网站提示词上，评审在近五分之四的比较中更偏好 GPT-6.3 Astra 而非 GPT-6.2 Astra 构建的网站；它在衡量跨语言改写程序能力的 Vals AI 基准上取得 89.6% 的新高。上述为 OpenAI 自报。",
+    "d": "2026-12-12",
+    "src": "OpenAI",
+    "link": "https://openai.com/index/introducing-gpt-6-3-astra",
+    "m": [
+      "GPT-6.3 Astra"
+    ]
+  },
+  {
+    "t": "黄仁勋出席众议院情报委员会闭门听证，会后议员反应负面",
+    "s": "TechCrunch 于 2026 年 12 月 11 日 15:59 UTC（对应上海时间 23:59）报道，英伟达 CEO 黄仁勋前一天再次出席美国国会，这次是众议院情报委员会的闭门听证。由于听证不公开，外界不知道具体说了什么，但议员的早期反应“似乎几乎是灾难性的”。众议员 Pat Fallon（共和党，得克萨斯州）说：“我不知道这是犯罪活动还是令人难以置信的疏忽。”众议员 Dan Crenshaw（共和党，得克萨斯州）对记者说：“我本希望出来之后不那么担心，但我并没有不那么担心。”报道称，听证前英伟达准备了防止芯片走私的方案，但议员似乎并不满意；有报道称，议员正借英伟达的 Megaspeed 问题，对特朗普政府商务部如何管理出口管制展开更广泛的调查。",
+    "d": "2026-12-12",
+    "src": "TechCrunch",
+    "link": "https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress/",
+    "m": []
+  },
+  {
+    "t": "Karman Industries 完成 3.2 亿美元融资，转向数据中心冷却",
+    "s": "TechCrunch 于 2026 年 12 月 11 日 16:10 UTC（对应上海时间 12 月 12 日 00:10）报道，热泵初创公司 Karman Industries 周五表示完成 3.2 亿美元融资，投后估值 16 亿美元，背景是公司业务从工业供热转向数据中心冷却。公司最初希望用类似火箭发动机涡轮机械的高功率热泵替代工业领域的天然气，后来推出称为热加工单元（HPU）的冷却系统。Karman 称，其 HPU 可搬运 10 兆瓦热量，能替代五台传统冷水机组，同时少用 10% 的电力；系统不用水，而是以二氧化碳作为工质把 GPU 的热量带出数据中心，占地比传统设备少 80%。本轮 B 轮由 Interlagos 和 Riot Ventures 领投，Google、Microsoft、Jane Street 等参投；资金将用于在洛杉矶附近建设 Gigawerx-1 工厂，计划 2027 年夏天生产首批商用机组。Karman 称客户对 HPU 的需求超过 3 吉瓦，约合 3000 台。上述性能为公司自述。",
+    "d": "2026-12-12",
+    "src": "TechCrunch",
+    "link": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
+    "m": []
+  },
+  {
     "t": "《时代》周刊公布 2026 年度人物：Anthropic 联合创始人兼 CEO Dario Amodei",
     "s": "《时代》周刊（TIME）于 2026 年 12 月 10 日通过 PR Newswire 发布新闻稿《TIME Names the 2026 TIME Person of the Year: Dario Amodei》（页面元数据 datePublished 为 13:58 UTC，对应上海时间 21:58），宣布 Anthropic 联合创始人兼首席执行官 Dario Amodei 为 2026 年度人物。TIME 主编 Sam Jacobs 在致读者信中写道：“越来越确定的是，[AI] 将改变我们所有人……今年最大的新闻一次又一次回到 AI 能力的爆发，而且出人意料地常常回到 Amodei 本人……比任何人都更甚，Amodei 是这个令人眩晕的时刻的作者。”Jacobs 接着写道，Amodei 因“开创一种新形式的智能、为这个新时代的前景与风险发声、引领一场定义时代的竞赛”而成为 TIME 2026 年度人物。封面报道作者 Billy Perrigo 写道，Anthropic 曾是“古怪的新贵”，如今是一场“关乎文明走向的竞赛”中的领跑者，Amodei 个人身家约 280 亿美元。封面报道基于对 Amodei 的两次深度采访，其中包括 11 月 30 日在 Anthropic 旧金山总部的一小时对话，以及对数十小时、40 多人的采访，包括联合创始人与竞争对手、现任和前任同事、投资人与研究者、AI 安全专家和美国政府高级官员。TIME 说明，自 1927 年以来，年度人物旨在识别对当年事件影响最大的个人或群体，“无论好坏”，它不是荣誉或奖项。2026 年 12 月 28 日刊的年度人物杂志将于 12 月 18 日（周五）起在报摊上架。",
     "d": "2026-12-10",
@@ -199,6 +305,152 @@
     "d": "2026-12-08",
     "src": "微软官方博客",
     "link": "https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/",
+    "m": []
+  },
+  {
+    "t": "TechCrunch：英伟达收购 Mellanox 时与中国监管部门达成的非公开协议再受关注",
+    "s": "TechCrunch 于 2026 年 12 月 7 日 21:23 UTC（对应上海时间 12 月 8 日 05:23）报道，英伟达 CEO 黄仁勋上周接受议员质询时，曾表示英伟达与中国政府之间的一项隐秘协议“不是秘密，而是非公开协议”。如今，这项非公开协议因与这家美国芯片设计公司可能存在的出口管制违规有关而再次受到审视。2019 年，英伟达希望收购以色列公司 Mellanox，后者生产用于连接 GPU 服务器的 InfiniBand 高速网络设备；收购金额 69 亿美元。报道称，中国反垄断监管部门要求英伟达同意若干非公开条款，以确保中国企业仍能获得相关技术，其中一项是 Mellanox 的关键技术不会转移到美国。英伟达发言人 Chris Martin 对 TechCrunch 表示，Mellanox 收购帮助英伟达加快为美国客户和生态开发新技术，“我们承诺支持 Mellanox 的路线图及其在以色列的办公室，这一直是原计划，并惠及美国”。报道称，DeepSeek 在介绍 V3 构建过程的报告中描述了如何配置 InfiniBand 网络系统，以弥补 H800 芯片 GPU 间带宽不足；CBS News 此前报道了 Mellanox 交易与 DeepSeek 使用 InfiniBand 网络技术之间的联系。报道也指出，美国芯片出口体系还存在其他更大的漏洞。",
+    "d": "2026-12-08",
+    "src": "TechCrunch",
+    "link": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
+    "m": []
+  },
+  {
+    "t": "氛围编程初创公司 Anything 宣布关闭 AI 应用构建器",
+    "s": "TechCrunch 于 2026 年 12 月 6 日 21:42 UTC（对应上海时间 12 月 7 日 05:42）报道，旧金山的氛围编程初创公司 Anything 将在融资达到 1 亿美元估值一年多后，关闭其 AI 应用构建器。公司周末通过邮件通知用户关闭事宜。网站写明，将于 12 月 11 日停用应用编辑器，并于 2027 年 1 月 4 日停止托管服务，届时平台上运行的应用将下线；用户在 3 月 4 日前可导出或迁移项目，之后代码、数据库和其他资产将被永久删除。Anything 建议用户把应用迁移到同类平台 Replit，也可以把代码、数据库、资产和密钥导出为一个 ZIP 文件，并把域名转移到其他注册商。公司由 Dhruv Amin 和 Marcus Lowe 创立，去年从 Footwork、Uncork Capital、Bessemer Venture Partners 和 M13 等投资方融资 1100 万美元，估值 1 亿美元。公司在给用户的邮件中说：“我们做出了艰难的决定，让 Anything 走向新方向。它将不再是 AI 应用构建器。”报道还提到，Anything 8 月推出的智能体平台 Skydive 上周表示将于 1 月 4 日关停现有平台。",
+    "d": "2026-12-07",
+    "src": "TechCrunch",
+    "link": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
+    "m": []
+  },
+  {
+    "t": "OpenAI 与 Anthropic 联合声明：发现部分密码学弱点，称“不构成即时威胁”",
+    "s": "OpenAI 网站发布《Joint statement from OpenAI and Anthropic on recent advances in cryptography》（RSS 时间对应上海时间 2026 年 12 月 5 日 17:00）。声明称，近几个月，OpenAI 和 Anthropic 的研究人员在测试未发布模型时，分别发现保护互联网的部分密码学存在弱点；这些弱点存在于底层数学中，一直存在。这些发现不影响 NIST 的后量子标准，对公众也不构成即时威胁。两家称已及时向美国政府报告，此后一直与政府密切合作，包括就披露内容和时间密切协商。声明称，政府在呼吁加快向后量子密码迁移时提到了这些发现；新标准依赖不同的数学原理，不存在同样的弱点。这些弱点也与 Anthropic 近期关于格密码的论文无关。两家表示，正把自身系统从几年后迁移到后量子密码的计划提前到 2027 年上半年，关键系统会更早完成迁移。两家称已限制对这些发现的访问，加强了对最强模型的安全措施，不公布方法和确切的发现时间线，并正在加强对商业和内部模型的防护，防止它们被用于开发针对广泛使用的密码学的新攻击。",
+    "d": "2026-12-06",
+    "src": "OpenAI / Anthropic",
+    "link": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+    "m": []
+  },
+  {
+    "t": "TechCrunch 后续：OpenAI 与 Anthropic 称新发现的密码学弱点“不构成即时威胁”",
+    "s": "TechCrunch 于 2026 年 12 月 5 日 20:22 UTC（对应上海时间 12 月 6 日 04:22）报道，OpenAI 与 Anthropic 讨论了近期似乎在联邦安全机构引发警觉的密码学研究。报道称，本周早些时候，美国国家安全局与其他安全机构发布文件，提到“超级智能”（Super Intelligence，特朗普政府偏好的 AI 说法）的“近期进展”，称其对现有密码学“不构成即时和广泛的威胁”，但同时表示政府和行业必须共同迅速升级数字基础设施。随后 Amazon、Anthropic、Apple、Cloudflare、Google、Meta、Microsoft、OpenAI 和 Oracle 发布联合声明，表示“大力支持”美国政府的指导，并正在努力“加快过渡”到后量子密码。报道提到，Cloudflare CEO Matthew Prince 曾表示，人们应假设“任何使用 RSA 或椭圆曲线密码的东西”都可能受影响。",
+    "d": "2026-12-06",
+    "src": "TechCrunch",
+    "link": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+    "m": []
+  },
+  {
+    "t": "台积电宣布向亚利桑那园区再投资 1000 亿美元",
+    "s": "TechCrunch 于 2026 年 12 月 4 日 22:07 UTC（对应上海时间 12 月 5 日 06:07）报道，台积电 CEO 魏哲家表示，台积电周五将向其位于亚利桑那州的大型芯片制造园区再投资 1000 亿美元，该园区已有五座工厂。这一宣布是在第五座晶圆厂的动工仪式上作出的。面对现场欢呼，魏哲家说，每次见到支持者就需要追加 1000 亿美元，“这可真划算”，并表示致力于在美国建设最先进的生态系统。芯片买家也在台上，苹果 CEO Tim Cook、AMD CEO Lisa Su、博通 CEO Hock Tan 和 Qualcomm CEO Cristiano Amon 出席并讲话；报道援引另一家媒体称，英伟达 CEO 黄仁勋明显缺席。2020 年，台积电选择凤凰城作为其首个美国先进芯片制造基地，最初投资 120 亿美元。",
+    "d": "2026-12-06",
+    "src": "TechCrunch",
+    "link": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
+    "m": []
+  },
+  {
+    "t": "英国 MI6 局长在多哈论坛警告 AI“潜在灾难性风险”，呼吁全球协议",
+    "s": "CBS News 报道（页面更新时间 2026 年 12 月 5 日 11:39 AM EST，对应上海时间 12 月 6 日 00:39），英国对外情报局 MI6 局长 Blaise Metreweli 周六警告 AI 相关的“潜在灾难性风险”，并表示世界应准备好面对“一段广泛而复杂的网络破坏时期”。她在多哈论坛的讲话中说，AI 在提供“极大改善生活的潜力”的同时，也被用于“加速冲突、制造不信任”。她说，MI6 还在追踪一些新出现的、潜在灾难性的风险，包括不法行为者可能利用 AI 开发生化或自主武器、攻击关键国家基础设施，以及攻击支撑全球经济的密码学。她说，只有全球共同努力才能限制这些风险；英国将利用其 G20 主席国身份推动达成全球协议，建设她所称的“AI for Good”。她呼吁开发者开放实验室和技术接受测试，并在所有关键决定中保留人类参与：“如果我们要保持人类主权并收获益处，我们接下来怎么做确实很重要。”",
+    "d": "2026-12-06",
+    "src": "CBS News",
+    "link": "https://www.cbsnews.com/news/uk-spy-mi6-chief-blaise-metreweli-ai-risks/",
+    "m": []
+  },
+  {
+    "t": "YouTube 表示将在订阅收入分配中排除“完全由 AI 生成”的音乐",
+    "s": "TechCrunch 于 2026 年 12 月 5 日 18:51 UTC（对应上海时间 12 月 6 日 02:51）报道，YouTube 表示将采取多项措施保护人类音乐人免受 AI 影响，但没有把 AI 生成的音乐从平台移除。YouTube 表示，在向艺人分配订阅收入时，将排除任何“完全由 AI 生成”的音乐，并说：“当乐迷在 YouTube 上为音乐订阅付费时，这笔钱应当惠及创作音乐的人。”报道称，这种针对完全由 AI 生成的音乐、而非含有 AI 生成元素的歌曲的区分，与 Tidal 此前的做法相似。公告没有提到削减广告收入。此外，YouTube 表示将推出一项工具，让艺人在 YouTube 上查找疑似使用 AI 模拟其声音的歌曲并申请删除；公司还表示将继续在推荐中优先展示“人类创作的高质量音乐”。",
+    "d": "2026-12-06",
+    "src": "TechCrunch",
+    "link": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+    "m": []
+  },
+  {
+    "t": "特朗普表示支持国会调查英伟达 CEO 黄仁勋",
+    "s": "TechCrunch 于 2026 年 12 月 3 日 22:46 UTC（对应上海时间 12 月 4 日 06:46）报道，此前一直相当维护英伟达 CEO 黄仁勋的特朗普总统，如今表示支持国会调查英伟达的活动。报道称，特朗普周四批评了质询黄仁勋的两位议员 Elizabeth Warren 和 Richard Blumenthal，随后表示支持调查。他写道：“对 NVIDIA 及其领导层的调查应当强有力、严厉而简洁，但如果没有发现重要问题，被称为芯片行业‘贝比·鲁斯’的黄仁勋先生，必须被允许继续做他比世界上任何人都做得更好的事，而且差距不小！”特朗普另对《纽约时报》表示：“我觉得共和党人可以做任何他们想做的事，只要让他们放心。我希望全部真相浮出水面。”",
+    "d": "2026-12-05",
+    "src": "TechCrunch",
+    "link": "https://techcrunch.com/2026/12/03/trump-backs-congressional-investigation-into-nvidia-ceo-jensen-huang/",
+    "m": []
+  },
+  {
+    "t": "推理基础设施公司 Baseten 完成 30 亿美元 G 轮融资",
+    "s": "TechCrunch 于 2026 年 12 月 3 日 23:49 UTC（对应上海时间 12 月 4 日 07:49）报道，Baseten 完成 30 亿美元 G 轮融资，分两批，一批估值 260 亿美元，另一批估值 300 亿美元，由 Sands Capital 和 Altimeter Capital 领投。这一轮距其 6 月分两批、估值 110 亿和 130 亿美元的融资仅六个月。为解释投资人的热情，公司称其年化收入已增至三倍。Baseten 提供管理企业使用多种 AI 模型的工具，包括 AI 网关、护栏和智能体沙箱，并通过 Loops 产品进入训练领域，帮助企业用自有数据对开放权重模型做后训练。公司列出的主要客户包括 Canva、Cognition、Coinbase、Datadog 和 HubSpot。其他投资方包括 Battery Ventures、CapitalG、General Atlantic、Greylock、IVP、英伟达等。",
+    "d": "2026-12-05",
+    "src": "TechCrunch",
+    "link": "https://techcrunch.com/2026/12/03/inference-startup-baseten-raises-3b-at-30b-valuation/",
+    "m": []
+  },
+  {
+    "t": "英国国王查尔斯三世首次公布十条 AI 发展指导原则",
+    "s": "Politico 于 2026 年 12 月 4 日 13:08 UTC（对应上海时间 21:08）报道，英国国王查尔斯三世周五再次召集 AI 行业精英，发布一批 AI 发展指导原则。原则的起草始于 9 月国王在苏格兰 Dumfries House 主持的活动，由非营利机构 Ditchley Foundation 主持，并与 AI 行业成员共同制定。这十条原则周五首次公布，地点是白金汉宫，首相 Andy Burnham 出席；科技界出席者包括 Google DeepMind 董事长 Demis Hassabis、Anthropic 对外事务负责人 Liam Booth Smith 和 OpenAI 国际政策负责人 George Osborne。国王在开场讲话中说，自 9 月会议以来，“负责任地使用 AI 的问题如果说有变化，也只是变得更加紧迫”，并提醒这些原则“不是、也永远不可能是”这一快速演变议题的最终结论。这些不具约束力的原则较为宏观和哲学化，例如“AI 是人类进步的重要引擎”“AI 必须服务于人类和环境”“在利害攸关之处必须有人类问责”。每条原则都列出“实际含义”，例如在健康、司法、教育和安全等公共和商业服务的重大决定上，“每个人都应有权向人类申诉”；文本还提到儿童和弱势成年人需要特别保护，以及缺乏社区参与、破坏环境的基础设施可能在环境和政治上都难以持续。",
+    "d": "2026-12-05",
+    "src": "Politico Europe",
+    "link": "https://www.politico.eu/article/big-tech-ai-principles-king-charles-andy-burnham-anthropic-openai-deepmind/",
+    "m": []
+  },
+  {
+    "t": "特朗普签署两党许可改革法案 BAAJA：数据中心不得把并网和发电成本转嫁给其他用电户",
+    "s": "TechCrunch 于 2026 年 12 月 4 日 14:14 UTC（对应上海时间 22:14）报道，特朗普总统周四签署成为法律的两党 American Affordability and Jobs Act（BAAJA），改写《国家环境政策法》和《国家历史保护法》等现有许可法律，目标是加快全美新基础设施项目的建设。报道称，这项法律带来的最大变化之一，是数据中心今后不得把并网和发电成本转嫁给其他用电户。报道认为具体影响尚难判断，两种极端可能是：迫使数据中心改造电网、扩大发电能力，惠及其他用电户；或者数据中心避开更高的并网成本，完全改用现场发电。报道称，正是 AI 建设带来的能源紧张，最终推动国会在多年讨论之后采取行动。新法还意在限制反对项目的途径，并防止未来的政府撤销已发放的许可。",
+    "d": "2026-12-05",
+    "src": "TechCrunch",
+    "link": "https://techcrunch.com/2026/12/04/data-centers-and-startups-face-big-changes-with-new-permitting-bill/",
+    "m": []
+  },
+  {
+    "t": "黄仁勋出席参议院银行委员会听证，就芯片流入中国受质询",
+    "s": "TechCrunch 于 2026 年 12 月 3 日 19:52 UTC（对应上海时间 12 月 4 日 03:52）报道，英伟达 CEO 黄仁勋周四在参议院银行委员会受到激烈质询，问题集中在英伟达的高性能芯片如何违反出口禁令流入中国。与此前表态一致，黄仁勋一再表示，英伟达向新加坡云厂商 Megaspeed 出售价值数十亿美元的芯片时，他不认为对方在把芯片转运到中国。他说：“我相信英伟达没有向任何它认为正在或将会把芯片转运到中国的客户出售受限芯片。”参议员 Elizabeth Warren（民主党，马萨诸塞州）不接受这一回答，并问道：“你是世界上唯一一个不读关于自己公司头版报道的 CEO 吗？”报道提到，Megaspeed 据报购买了价值 46 亿美元的英伟达芯片，但在 2025 年被列入英伟达的“禁售”名单。黄仁勋回应：“那不是谎言。我相信 Megaspeed 没有把芯片转运到中国。”之后他说：“英伟达卖芯片，尽管我们完全遵守出口管制，我们是卖给电脑公司”，这些公司再把电脑卖给数据中心和云服务商，“这条供应链相当庞大而复杂”。",
+    "d": "2026-12-04",
+    "src": "TechCrunch",
+    "link": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/",
+    "m": []
+  },
+  {
+    "t": "Cognition 融资超过 30 亿美元，估值 780 亿美元，距 9 月上一轮仅三个月",
+    "s": "TechCrunch 于 2026 年 12 月 3 日 21:43 UTC（对应上海时间 12 月 4 日 05:43）报道，编程智能体 Devin 的开发商 Cognition 宣布融资超过 30 亿美元，估值 780 亿美元，参投方包括 Founders Fund、General Catalyst、Lightspeed、Khosla Ventures 和 Avenir。这一轮距 Cognition 9 月以 480 亿美元估值融资仅三个月；9 月那一轮由新投资方 Andreessen Horowitz 和 Accel 领投。Cognition 称，估值在这么短时间内大幅跃升，是因为其年化收入从 9 月的近 9 亿美元增长到如今超过 14 亿美元。9 月那一轮又距 5 月融资 10 亿美元仅四个月；报道称，约半年内公司累计融资超过 60 亿美元，估值增至三倍。Cognition 总部位于旧金山，成立于 2023 年。",
+    "d": "2026-12-04",
+    "src": "TechCrunch",
+    "link": "https://techcrunch.com/2026/12/03/cognition-reaches-78b-valuation-just-3-months-after-hitting-48b/",
+    "m": []
+  },
+  {
+    "t": "美国国家安全局声明要求“立即加快向后量子密码迁移”，Ars Technica 解读",
+    "s": "Ars Technica 于 2026 年 12 月 3 日 19:28 UTC（对应上海时间 12 月 4 日 03:28）发布解读文章《NSA advises immediate transition to quantum-safe crypto. What you should know.》，称美国国家安全局（NSA）周三发布声明，建议立即向后量子密码迁移。文章指出，人们几十年来就知道，量子计算机达到一定成熟度后能破解构成当今大多数安全控制基础的 RSA 和椭圆曲线密码体系。文章称，NSA 要求相关方“立即加快向后量子密码（PQC）迁移”，严格来说该建议针对国家安全系统（NSS）的所有者、运营者和供应商；文章同时认为，NSA 表述含糊，难以判断究竟发生了什么。",
+    "d": "2026-12-04",
+    "src": "Ars Technica",
+    "link": "https://arstechnica.com/security/2026/12/nsa-advises-immediate-transition-to-quantum-safe-crypto-what-you-should-know/",
+    "m": []
+  },
+  {
+    "t": "AWS 与 Anthropic 宣布企业可在自有数据中心运行 Claude",
+    "s": "TechCrunch 于 2026 年 12 月 2 日报道（页面发布时间 14:00 UTC，对应上海时间 22:00），Amazon Web Services 与 Anthropic 周二在 AWS re:Invent 大会上宣布，企业客户将首次能在自己的数据中心运行 Claude。新的本地部署通过 AWS 的 AI Factories 服务及其 AI 管理服务 Bedrock 提供。AI Factories 即此前的私有云，在客户自己的数据中心里提供完全托管的 AWS AI 系统和配套基础设施，可包含 AWS 自研的 Trainium 芯片和／或英伟达 GPU；客户提供电力和机房空间，Amazon 提供并管理设备。双方还宣布 Claude Managed Agents for Amazon Bedrock，让企业在自己的 AWS 基础设施内运行基于 Claude 的智能体。TechCrunch 称，这些系统依托 Amazon 自研硬件的新版本 Nitro v7，它隔离工作负载，使模型提供方和 AWS 都无法访问企业数据，包括提示词、输出和上传的文件；Amazon 称 Nitro v7 是 Anthropic 首次允许 Claude 本地部署的原因之一。",
+    "d": "2026-12-03",
+    "src": "TechCrunch",
+    "link": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
+    "m": [
+      "Claude"
+    ]
+  },
+  {
+    "t": "参议员 Bernie Sanders 在参议院称 AI 为“国家紧急状态”，呼吁国会“防止人类灾难”",
+    "s": "TechCrunch 于 2026 年 12 月 2 日 20:46 UTC（对应上海时间 12 月 3 日 04:46）报道，参议员 Bernie Sanders（独立，佛蒙特州）周三在参议院发表讲话，宣布 AI 为“国家紧急状态”。他说：“我们正在面对一种领先专家警告可能消灭全人类的产品，而国会允许这种产品在没有任何最基本保障的情况下被开发和部署。”他在讲话中大量引用 Yoshua Bengio 和 Geoffrey Hinton 的警告，并提到前 Google DeepMind 科学家以及 Anthropic CEO Dario Amodei 等人的看法。他还说：“我知道有些人称我为危言耸听者……我宁愿安全也不愿后悔。”报道同时提到，英伟达 CEO 黄仁勋周二在众议院接受问询，并将于周四出席参议院银行委员会的公开听证。这是一位参议员的表态，不是已通过的法律或行政决定。",
+    "d": "2026-12-03",
+    "src": "TechCrunch",
+    "link": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/",
+    "m": []
+  },
+  {
+    "t": "Perplexity 发布事后分析：抵挡一次试图窃取令牌、劫持 Bedrock 账户的 AI 驱动攻击",
+    "s": "TechCrunch 于 2026 年 12 月 2 日 19:29 UTC（对应上海时间 12 月 3 日 03:29）报道，Perplexity 周三发布详细的事后分析，称其在 11 月第一周抵挡了一次持续的 AI 驱动网络攻击。攻击者先花几天悄悄收集凭证，然后向 Perplexity 服务器大量发起提权尝试，试图获得足够权限以劫持公司的 Amazon Bedrock 账户。Perplexity 找到了一台指挥这次攻击的服务器，该服务器暴露在公网上，因此公司获得了相当完整的攻击视图。攻击使用了一个名为 Cairn 的开源外壳。报告称至少还有另外两家公司遭到类似攻击，报告中只称其为“Company A”和“Company B”，目标都是能访问前沿模型的账户。Perplexity 成功挡住了攻击。",
+    "d": "2026-12-03",
+    "src": "TechCrunch",
+    "link": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/",
+    "m": []
+  },
+  {
+    "t": "九家科技公司联合声明，支持美国政府关于尽快迁移到后量子密码的呼吁",
+    "s": "Amazon、Anthropic、Apple、Cloudflare、Google、Meta、Microsoft、OpenAI 和 Oracle 发布《Joint statement on transition to post-quantum cryptography》（OpenAI 网站 RSS 时间对应上海时间 2026 年 12 月 2 日 16:00）。声明称，美国政府敦促各组织迁移到美国国家标准与技术研究院（NIST）后量子密码（PQC）标准中的算法，并尽快加快迁移；九家公司表示正在支持各组织和政府在互联网范围内实施这一转变。声明本身很短，没有给出具体迁移时间表。",
+    "d": "2026-12-03",
+    "src": "OpenAI / 联合声明",
+    "link": "https://openai.com/index/joint-statement-post-quantum-cryptography",
     "m": []
   },
   {

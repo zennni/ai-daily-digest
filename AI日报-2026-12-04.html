@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>每日AI前沿日报 · 2026-12-04</title>
+<style>
+
+
+
+
+
+
+:root{--primary:#1d4ed8;--primary2:#3b82f6;--plight:#dbeafe;--bg:#f4f7ff;--card:#fff;--line:#e2e8f0;--text:#0f172a;--muted:#64748b}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:"PingFang SC","Microsoft YaHei","Segoe UI",sans-serif;background:var(--bg);color:var(--text);font-size:14px;line-height:1.75}
+.container{max-width:800px;margin:0 auto;padding:24px 16px 60px}
+.home-link{display:inline-block;margin-bottom:14px;color:var(--primary);text-decoration:none;font-size:13.5px}
+.home-link:hover{text-decoration:underline}
+header{background:linear-gradient(135deg,#1e3a8a,#2563eb);border-radius:16px;padding:36px 30px;color:#fff;margin-bottom:24px;box-shadow:0 2px 10px rgba(37,99,235,.25)}
+header .date{font-size:13px;opacity:.85;letter-spacing:1px}
+header h1{font-size:28px;margin:6px 0 12px}
+header .note{font-size:14.5px;opacity:.95;background:rgba(255,255,255,.14);border-radius:10px;padding:12px 16px}
+.highlights{background:#eff6ff;border:1px solid #bfdbfe;border-left:5px solid var(--primary);border-radius:12px;padding:18px 22px;margin-bottom:26px}
+.highlights h2{font-size:16px;margin-bottom:10px;color:#1e3a8a}
+.highlights li{margin-left:20px;font-size:14px;margin-bottom:10px;color:#1e3a8a}.highlights li p{margin:6px 0 0;font-weight:400;line-height:1.55}
+section{margin-bottom:30px}
+section>h2{font-size:19px;margin-bottom:14px;padding-left:12px;border-left:5px solid var(--primary);line-height:1.3;color:var(--primary);display:flex;align-items:center}
+section>h2 .count{font-size:12.5px;color:var(--muted);font-weight:400;margin-left:8px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px 20px;margin-bottom:12px;transition:box-shadow .15s ease}
+.card:hover{box-shadow:0 4px 16px rgba(29,78,216,.08)}
+.card h3{font-size:15.5px;margin-bottom:6px;color:var(--text)}
+.card h3 .tag{display:inline-block;font-size:11px;font-weight:500;padding:1px 9px;border-radius:999px;margin-left:6px;vertical-align:middle;color:#fff}
+.tag-hot{background:#ef4444}
+.tag-new{background:#f59e0b}
+.tag-oss{background:#059669}
+.tag-fund{background:#7c3aed}
+.card p{font-size:13.5px;color:#475569}
+.card .meta{font-size:12.5px;color:var(--muted);margin-top:8px}
+.card .meta a{color:var(--primary);text-decoration:none}
+.card .meta a:hover{text-decoration:underline}
+.paper-authors{font-size:12.5px;color:#64748b;margin-top:2px}
+footer{text-align:center;color:#94a3b8;font-size:12px;margin-top:44px}
+.page-toc{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:0 0 20px;padding:10px 12px;background:#fff;border:1px solid var(--line);border-radius:12px;position:sticky;top:0;z-index:20;box-shadow:0 1px 4px rgba(15,23,42,.04)}
+.page-toc .pt-label{font-size:11.5px;color:var(--muted);font-weight:600;margin-right:2px;white-space:nowrap}
+.page-toc a{display:inline-block;font-size:12px;padding:4px 10px;border-radius:999px;border:1px solid var(--line);background:#fff;color:#334155;text-decoration:none;white-space:nowrap}
+@media (hover:hover){.page-toc a:hover{border-color:var(--primary2);color:var(--primary);background:var(--plight)}}
+.highlights,section[id^="sec-"],.section-anchor{scroll-margin-top:56px}
+section>h2{scroll-margin-top:56px}
+
+
+/* digest-ui2:start */
+/* flat header (mobile) + note clamp + toc top + card scale + dark */
+@media (max-width:760px){
+  header{padding:20px 16px;border-radius:12px;margin-bottom:18px}
+  header h1{font-size:20px;margin:4px 0 10px}
+  header .date{font-size:12px}
+  header .note{font-size:13.5px;padding:10px 12px}
+  .container{padding:16px 14px 48px}
+}
+header .note{
+  display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:3;
+  overflow:hidden;line-height:1.65;max-height:calc(1.65em * 3);
+}
+header .note.is-open{-webkit-line-clamp:unset;overflow:visible;display:block;max-height:none}
+.note-toggle{
+  display:inline-block;margin-top:8px;padding:4px 12px;border-radius:999px;
+  border:1px solid rgba(255,255,255,.45);background:rgba(255,255,255,.16);
+  color:#fff;font-size:12px;font-weight:600;font-family:inherit;cursor:pointer;line-height:1.3;
+}
+.note-toggle[hidden]{display:none}
+.card h3{font-size:15px}
+.card p{font-size:13.5px;color:#475569}
+.page-toc{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:0 0 20px;padding:10px 12px;background:#fff;border:1px solid var(--line);border-radius:12px;position:sticky;top:0;z-index:20;box-shadow:0 1px 4px rgba(15,23,42,.04)}
+.page-toc .pt-label{font-size:11.5px;color:var(--muted);font-weight:600;margin-right:2px;white-space:nowrap}
+.page-toc a{display:inline-block;font-size:12px;padding:4px 10px;border-radius:999px;border:1px solid var(--line);background:#fff;color:#334155;text-decoration:none;white-space:nowrap}
+.page-toc a.pt-top{font-weight:700;color:var(--primary);border-color:var(--plight);background:var(--plight)}
+@media (hover:hover){.page-toc a:hover{border-color:var(--primary2);color:var(--primary);background:var(--plight)}}
+.highlights,section[id^="sec-"],.section-anchor{scroll-margin-top:56px}
+section>h2{scroll-margin-top:56px}
+@media (prefers-color-scheme: dark){
+  :root{
+    color-scheme:dark;
+    --primary:#60a5fa;--primary2:#93c5fd;--plight:#1e3a5f;
+    --bg:#0b1220;--card:#111827;--line:#1f2937;--text:#e5e7eb;--muted:#94a3b8;
+  }
+  header{background:linear-gradient(135deg,#0f172a,#1e3a8a);box-shadow:0 2px 10px rgba(0,0,0,.4)}
+  .highlights{background:#0f172a;border-color:#1e3a5f}
+  .highlights h2,.highlights li{color:#93c5fd}
+  .highlights li p{color:#cbd5e1}
+  .page-toc{background:var(--card);border-color:var(--line);box-shadow:0 1px 4px rgba(0,0,0,.35)}
+  .page-toc a{background:var(--card);color:#cbd5e1;border-color:var(--line)}
+  .page-toc a.pt-top{background:var(--plight);color:var(--primary);border-color:#1e40af}
+  .card p{color:#cbd5e1}
+  .paper-authors{color:var(--muted)}
+  footer{color:#64748b}
+  .card:hover{box-shadow:0 4px 16px rgba(0,0,0,.35)}
+  .note-toggle{border-color:rgba(255,255,255,.35);background:rgba(255,255,255,.12)}
+}
+/* digest-ui2:end */
+
+
+
+
+  .card p.en{font-size:12.5px;color:#64748b;margin:.15em 0 .4em;}
+
+
+
+</style>
+</head>
+<body>
+<div class="container">
+<a class="home-link" href="./">← 返回 AI 前沿情报台（综合 Hub）</a>
+<header>
+<div class="date">2026-12-04 · 星期五 · Asia/Shanghai</div>
+<h1>每日AI前沿日报</h1>
+<div class="note">今日主题词：黄仁勋再受询，Cognition 新高。采集窗口约为上海时间 12 月 3 日 06:00 至 12 月 4 日 06:00。本期为 2026-12-15 按用户拍板回溯补录的日报，内容只取采集窗口内可核实的公开来源；窗内主要事件之一，是英伟达 CEO 黄仁勋周四出席美国参议院银行委员会公开听证，就英伟达芯片如何流入中国接受质询（TechCrunch 页面发布时间 19:52 UTC 12 月 3 日，对应上海时间 12 月 4 日 03:52）。黄仁勋一再表示，英伟达向新加坡云厂商 Megaspeed 出售芯片时，他不认为对方在把芯片转运到中国；参议员 Elizabeth Warren 对此提出质疑。黄仁勋后来说，英伟达供应链复杂，难以监控所有出口的最终去向。融资方面，TechCrunch 12 月 3 日 21:43 UTC（上海时间 12 月 4 日 05:43）报道，编程智能体 Devin 的开发商 Cognition 宣布融资超过 30 亿美元，估值 780 亿美元，距 9 月以 480 亿美元估值融资仅三个月；Cognition 称其年化收入从 9 月的近 9 亿美元增长到如今超过 14 亿美元。模型方面，阿里巴巴 Qwen 团队的开放权重模型 Qwen4-35B-A3B 于 12 月 3 日 02:45 UTC（上海时间 10:45）在 Hugging Face 建立仓库，Apache 2.0 许可；Hugging Face 官方博客 12 月 4 日 00:00 UTC（上海时间 08:00）发布介绍文章，称它是原生多模态的混合专家模型，主模型约 350 亿参数、每 token 激活约 38 亿，另有约 205 亿的逐层 n-gram 嵌入参数，原生支持 100 万 token 上下文。研究方面，OpenAI 发布《How we measure alignment》，介绍静态评测、生产环境观察和用 AI 智能体对抗性引出失对齐三种对齐度量方法（RSS 时间对应上海时间 12 月 3 日 20:00）。密码学方面，Ars Technica 12 月 3 日 19:28 UTC（上海时间 12 月 4 日 03:28）解读美国国家安全局周三发布的声明，该声明要求“立即加快向后量子密码迁移”。论文收录 12 月 3 日（周四）新目次，该目次于上海时间 12 月 3 日上午公布，落在本窗内；本期从 Hugging Face 当日论文页选取 6 篇。一句话：黄仁勋在参议院银行委员会就芯片流入中国受质询，Cognition 以 780 亿美元估值融资超过 30 亿美元，阿里开放权重模型 Qwen4-35B-A3B 上线。</div>
+</header>
+<nav class="page-toc" aria-label="本页目录">
+<span class="pt-label">目录</span>
+<a class="pt-top" href="#">回顶</a>
+<a href="#sec-highlights">今日看点</a>
+<a href="#sec-news">行业新闻</a>
+<a href="#sec-papers">前沿论文</a>
+<a href="#sec-models">模型动态</a>
+<a href="#sec-ecosystem">生态动态</a>
+</nav>
+<section class="highlights" id="sec-highlights">
+<h2>今日看点</h2>
+<ul>
+<li>黄仁勋出席参议院银行委员会听证，就芯片流入中国受质询；称供应链复杂，难以监控出口最终去向</li>
+<li>Cognition 融资超过 30 亿美元，估值 780 亿美元；称年化收入从 9 月近 9 亿美元增至超过 14 亿美元</li>
+<li>阿里 Qwen4-35B-A3B 开放权重上线 Hugging Face：多模态混合专家，约 350 亿参数、激活约 38 亿，原生 100 万 token 上下文，Apache 2.0</li>
+<li>美国国家安全局声明要求“立即加快向后量子密码迁移”；Ars Technica 解读</li>
+<li>OpenAI 发布《How we measure alignment》：静态评测、生产观察、对抗性审计三种对齐度量</li>
+</ul>
+</section>
+
+<section id="sec-news">
+<h2>行业新闻 <span class="count">3</span></h2>
+<div class="card">
+<h3>黄仁勋出席参议院银行委员会听证，就芯片流入中国受质询 <span class="tag tag-hot">热</span></h3>
+<p>TechCrunch 于 2026 年 12 月 3 日 19:52 UTC（对应上海时间 12 月 4 日 03:52）报道，英伟达 CEO 黄仁勋周四在参议院银行委员会受到激烈质询，问题集中在英伟达的高性能芯片如何违反出口禁令流入中国。与此前表态一致，黄仁勋一再表示，英伟达向新加坡云厂商 Megaspeed 出售价值数十亿美元的芯片时，他不认为对方在把芯片转运到中国。他说：“我相信英伟达没有向任何它认为正在或将会把芯片转运到中国的客户出售受限芯片。”参议员 Elizabeth Warren（民主党，马萨诸塞州）不接受这一回答，并问道：“你是世界上唯一一个不读关于自己公司头版报道的 CEO 吗？”报道提到，Megaspeed 据报购买了价值 46 亿美元的英伟达芯片，但在 2025 年被列入英伟达的“禁售”名单。黄仁勋回应：“那不是谎言。我相信 Megaspeed 没有把芯片转运到中国。”之后他说：“英伟达卖芯片，尽管我们完全遵守出口管制，我们是卖给电脑公司”，这些公司再把电脑卖给数据中心和云服务商，“这条供应链相当庞大而复杂”。</p>
+<div class="meta">2026-12-04 · TechCrunch · <a href="https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/" target="_blank" rel="noopener">原文 ↗</a></div>
+</div>
+<div class="card">
+<h3>Cognition 融资超过 30 亿美元，估值 780 亿美元，距 9 月上一轮仅三个月</h3>
+<p>TechCrunch 于 2026 年 12 月 3 日 21:43 UTC（对应上海时间 12 月 4 日 05:43）报道，编程智能体 Devin 的开发商 Cognition 宣布融资超过 30 亿美元，估值 780 亿美元，参投方包括 Founders Fund、General Catalyst、Lightspeed、Khosla Ventures 和 Avenir。这一轮距 Cognition 9 月以 480 亿美元估值融资仅三个月；9 月那一轮由新投资方 Andreessen Horowitz 和 Accel 领投。Cognition 称，估值在这么短时间内大幅跃升，是因为其年化收入从 9 月的近 9 亿美元增长到如今超过 14 亿美元。9 月那一轮又距 5 月融资 10 亿美元仅四个月；报道称，约半年内公司累计融资超过 60 亿美元，估值增至三倍。Cognition 总部位于旧金山，成立于 2023 年。</p>
+<div class="meta">2026-12-04 · TechCrunch · <a href="https://techcrunch.com/2026/12/03/cognition-reaches-78b-valuation-just-3-months-after-hitting-48b/" target="_blank" rel="noopener">原文 ↗</a></div>
+</div>
+<div class="card">
+<h3>美国国家安全局声明要求“立即加快向后量子密码迁移”，Ars Technica 解读</h3>
+<p>Ars Technica 于 2026 年 12 月 3 日 19:28 UTC（对应上海时间 12 月 4 日 03:28）发布解读文章《NSA advises immediate transition to quantum-safe crypto. What you should know.》，称美国国家安全局（NSA）周三发布声明，建议立即向后量子密码迁移。文章指出，人们几十年来就知道，量子计算机达到一定成熟度后能破解构成当今大多数安全控制基础的 RSA 和椭圆曲线密码体系。文章称，NSA 要求相关方“立即加快向后量子密码（PQC）迁移”，严格来说该建议针对国家安全系统（NSS）的所有者、运营者和供应商；文章同时认为，NSA 表述含糊，难以判断究竟发生了什么。</p>
+<div class="meta">2026-12-04 · Ars Technica · <a href="https://arstechnica.com/security/2026/12/nsa-advises-immediate-transition-to-quantum-safe-crypto-what-you-should-know/" target="_blank" rel="noopener">原文 ↗</a></div>
+</div>
+</section>
+
+<section id="sec-papers">
+<h2>前沿论文 <span class="count">6</span></h2>
+<div class="card">
+<h3>FantasticML：由专家验证的机器学习研究前沿智能体评测</h3>
+<div class="paper-authors">Fantastic ML Discoveries and Where to Find Them: Expert-Verified Evaluation of Agents at the Frontier of ML Research · Bohan Lyu, Hengyu Fu, Zhifei Li, Siqiao Huang, Jiaru Zhang, Fang Wu, Wenduo Cheng, Wenkun He, Zichen Wang, Ji Xie, Shuaike Shen, Bingda Tang, Qixin Xu, Haozhe Jiang, Zixuan Wang, Xingyu Dang, Jingxu Xie, Zhining Zhang, Yucheng Yang, Haixu Wu, Kazusato Oko, Gan Luo, Ruogu Chen, Ming Liu, Jayden Teoh, Kunjun Li, Zirui Wang, Zeyun Deng, Benhao Huang, Sumanth Varambally, Salva Rühling Cachay, Kun Wang, Hantao Lou, Yihan Geng, Hermann Kumbong, Yichuan Wang, Wenhao Chai, Xingyang Li, Runhan Huang, Xiangcheng Zhang, Yanay Rosen, Xinyue Ai, Zeyuan Hu, Evan Trop, Fan Nie, Haotian Ye, Yiran Zhang, Rushi Qiang, Yunjia He, Xinghan Li, Yuetai Li, Xinyang Han, Chengshuai Shi, Yadi Cao, Ruqi Zhang, Ziran Wang, Chao Beyond Zhou, Rose Yu, Serina Chang, Max Simchowitz, Louis-Philippe Morency, Jian Ma, Yilun Du, Kannan Ramchandran, Trevor Darrell, Pieter Abbeel, Jason D. Lee, Jose Blanchet, Jure Leskovec, Ravi Netravali, Tri Dao, Danqi Chen, Jiantao Jiao, Ion Stoica, Dawn Song</div>
+<p>Bohan Lyu、Hengyu Fu、Zhifei Li、Siqiao Huang 等提出 FantasticML。作者指出，大模型在数学、理论计算机科学等有可靠验证的领域已能取得超越人类的进展，但在经验性机器学习中尚未如此，因为该领域缺少可信的进展验证；已有的 AI 驱动机器学习研究基准很多是自动或众包构建的，领域专家参与和验证有限。FantasticML 是一个由专家验证的基准，包含 48 个任务，问题取自 2026 年各子领域中最重要、最活跃的前沿问题。</p>
+<div class="meta"><a href="https://arxiv.org/abs/2612.03329" target="_blank" rel="noopener">arXiv ↗</a></div>
+</div>
+<div class="card">
+<h3>Crashtral：面向整车碰撞仿真的基础模型</h3>
+<div class="paper-authors">Crashtral: A Foundation Model for Full-Vehicle Crash Simulation · Benjamin Holzschuh, Cristiana Diaconu, Yann Dreze, Louis Serrano, Maria Marchenko, Bernhard Stadlbauer, Quercus Hernández, Nathan Simpson, Léo Cotteleer, Colin Bonatti, Iván Cuevas Salazar, Aaron Abentheuer, Dennis Just, Félix Chrétien, Gabriel Mitchell, Hugo Puflett, Miks Mikelsons, Nikolay Nikolov, Sophia Escheu, Vedant Gurav, Abdelaziz Bounhar, Abhijeet Somani, Aditi Kabra, Adrian Valente, Adrien Petralia, Adrien Sadé, Alan Jeffares, Albert Jiang, Alberto Bietti, Aleksandr Timashov, Alexandre Cahill, Alexandre Gavaudan, Alexandre Laval, Alexandre Sablayrolles, Alexandros Sanchez Vassopoulos, Amelie Heliou, Amos You, André Jonasson, Andreas Fürst, Andrew Bai, Andrew Zhao, Andy Ehrenberg, Andy Lo, Angele Lenglemetz, Anmol Agarwal, Antonia Calvi, Antonio Tirone, Anupriya Singh, Arata Suzuki, Arjun Majumdar, Arthur Fournier, Artjom Joosen, Ash Kumar, Augustin Lombard, Avi Sooriyarachchi, Aylin Guliz Akkus, Aysenur Karaduman Utkur, Bachir Djermani, Baptiste Bout, Baptiste Rozière, Barna Pásztor, Baudouin De Monicault, Benjamin Tibi, Benno Stein, Bhargavi Bhaskar, Binbing Hou, Błażej Osiński, Boris van Breugel, Brennan Sprinkle, Camille Le Scao, Chaoran Yu, Charlotte Cronjäger, Chen-Yo Sun, Chris Bamford, Christian Wallenwein, Christophe Renaudin, Clémence Lanfranchi, Corentin Barreau, Corentin Sautier, Cyprien Courtot, Daniel Lopes, Daniel Marczak, Darius Dabert, David Pohl, Diba Hashemi, Dylan Rubini, Dzmitry Soupel, Elizaveta Demyanenko, Elliot Chane-Sane, Emilien Fugier, Emma Bou Hanna, Emmanuel Gottlob, Erik Aas, Etienne Duchesne, Etienne Goffinet, Fabian Paischer, Fabian Schlager, Faruk Ahmed, Federico Baldassarre, Félix Rosseeuw, Filip Szatkowski, Filippo Vicentini, Florian Wiesner, Gabrielle Berrada, Gaëtan Ecrepont, Gaspard Blanchet, Gaspard Donada Vidal, Gaurav Mahajan, Gauthier Guinet, Genevieve Hayes, George Christoglou, Georgii Novikov, Giada Pistilli, Gonzague de Carpentier, Graeme Nail, Guillaume Breton, Guillaume Kunsch, Guillaume Lample, Guillaume Martin, Guillaume Raille, Guillaume Richard, Guillem Simeon Miquel, Gunjan Dhanuka, Gunshi Gupta, Hamza Senhaji Rhazi, Han Zhou, Hédi Hadiji, Himanshu Jaju, Hope McGovern, Hubert de Parseval, Hugo Cisneros, Hugo Germain, Hugo Thimonier, Hugo Venturini, Iliass Lasri, Ilyas Oulkadda, Jacques Sun, Jade Hardouin, Jan Den Uijl, Jan Ludziejewski, Jason Rute, Jean de Becdelièvre, Jean-Malo Delignon, Jean Quentin, Jessica Chudnovsky, Jianchao Li, Jie Zhang, Joachim Studnia, Joep Barmentlo, John Harvill, Jonas Amar, Jonas Schweizer, Jonathan Roberts, Joséphine Delas, Josselin Somerville Roberts, Jules Depersin, Julia Jankowska, Julien Denize, Julien Tauran, Julien Verlaguet, Kartik Khandelwal, Kathleen Butler, Kelvin Ou, Keming Yi, Khyathi Chandu, Kilian Tep, Konstantin Mishchenko, Kriz Chan, Kush Jain, Larissa Laich, Laura Calem, Laurence Aitchison, Laurent Callot, Laurent Direr, Laurent Fainsin, Léonard Blier, Loic Chadoutaud, Loïck Chambon, Lorenzo Proietti, Louis Faucon, Louis Martin, Lu Li, Luc Boudier, Lucas Fernandes Martins, Lucas Mebille, Lucile Saulnier, Ludovic Ho Fuh, Luis Montero, Łukasz Borchmann, Maarten Buyl, Malik Hassan Raza, Manon Chossegros, Marcin Możejko, Margaret Jennings, Maria Cuder Vera, Martin Alexandre, Mathieu Poirée, Mathieu Schmitt, Mathilde Guillaumin, Mathis Felardos Saint Jean, Matthieu André, Matthieu Dinot, Matthieu Futeral, Mauro Comi, Max Mynter, Maxim Hugo Berman, Maxime Darrin, Maxime Louis, Maximilian Augustin, Maximilian Müller, Mehdi Bouaziz, Melina Jingting binti Laimon, Mert Unsal, Mia Chiquier, Michael Pilcer, Michał Pietruszka, Michał Zając, Mickaël Seznec, Mikhail Biriuchinskii, Minh-Quang Pham, Minwoo Kang, Mircea Lica, Morgane Rivière, Namit Katariya, Nathan Bout, Nathan Grinsztajn, Neeraj Aggarwal, Neil Mallinar, Nick Bührer, Nicolas Moreau, Nicolas Schuhl, Nicolò Lucchesi, Ola Mysiak, Oliver Leicht, Olivier Bousquet, Olivier Koch, Parag Jain, Patricia Wang, Patrick von Platen, Patryk Saffer, Paul Jacob, Paul Teiletche, Paul Wambergue, Paula Kurylowicz, Pavankumar Reddy Muddireddy, Philippe Formont, Philippe Pinel, Philomène Chagniot, Pierre-André Savalle, Pierre Stock, Piotr Miłoś, Poojan Shah, Prateek Gupta, Pravesh Agrawal, Quentin Desreumaux, Quentin Selle, Quentin Torroba, Quentin Wargnier, Ram Ramrakhya, Randall Isenhour, Ranjit Parva, Raphaël Balouka, Raphael Rialland, Raul Perez Pelaez, Rémi Delacourt, Rishi Shah, Rob Romijnders, Rohan Shah, Rohin Arora, Romain Sauvestre, Roman Soletskyi, Ronan Riochet, Rosalie Millner, Ruben Ohlsson, Rupert Menneer, Sagar Vaze, Samira Zahidi, Samuel Barry, Samuel Belkadi, Samuel Humeau, Samuele Papa, Sanchit Gandhi, Sandeep Subramanian, Sandeep Suresh Cranganore, Sarthak Mittal, Saskia Marie Adaime, Sean Cha, Sebastian Kaltenbach, Shashwat Verma, Sherif Waly, Shrimai Prabhumoye, Siddhant Ramesh Waghjale, Siddharth Gandhi, Simon Lepage, Siva Reddy Goli, Soham Ghosh, Sophie Marbach, Srijan Mishra, Stanislas Lange, Steve Hong, Sumukh Aithal, Szymon Antoniak, Tarun Kumar Vangani, Teddy Turquet, Teven Le Scao, Théo Cachet, Thibaut Lavril, Thomas Chabal, Thomas Coste, Thomas Defard, Thomas Foubert, Thomas Loux, Thomas Robert, Thomas Wang, Tim Dockhorn, Tim Lawson, Tim Wallis, Tobias Kronlachner, Tom Bewley, Tom Edwards, Tomas Hodan, Triantafyllos Afouras, Tuhin Das, Tyler Wang, Udit Saxena, Ulrick Blé, Umar Jamil, Umberto Tomasini, Valentin Macé, Van Phung, Vibha Masti, Victor Jouault, Victor Letzelter, Victor Paltz, Victor Poucheret, Vincent Maladière, Vincent Pfister, Virgile Richard, Vladislav Bataev, Wassim Bouaziz, Wen Ding Li, Will Flanagan, William Havard, William Marshall, Witold Jędrzejewski, Xing Han Lu, Xinghui Li, Xingran Guo, Xinyu Yang, Xuanyu Zhang, Yann Viegas, Yannic Neuhaus, Yassine El Ouahidi, Yassine Turki, Yassir Bendou, Yeajin Ahn, Yessin Moakher, Yi He, Yihan Wang, Yimu Pan, Yuying Zhu, Yves Martin, Zaccharie Ramzi, Zhenlin Xu, Zsófia Csákány, Neil Ashton, Dominik Nuss, Johannes Brandstetter</div>
+<p>Benjamin Holzschuh、Cristiana Diaconu、Yann Dreze、Louis Serrano 等提出 Crashtral。作者指出，显式有限元分析是车辆研发中评估碰撞安全的主要工具，但一次整车仿真需要在数百到数千个 CPU 核心上运行数小时到数天，新车量产前需要数万次虚拟碰撞测试。Crashtral 被称为首个面向正面整车碰撞仿真的基础模型，可跨车辆及其形状、材料等变化泛化，目标是在数秒而非数小时内近似求解器输出。</p>
+<div class="meta"><a href="https://arxiv.org/abs/2612.04257" target="_blank" rel="noopener">arXiv ↗</a></div>
+</div>
+<div class="card">
+<h3>Millie 2：在手机上以百万 token 上下文流式运行 1770 亿参数语言模型</h3>
+<div class="paper-authors">Millie 2: Streaming a 177-Billion-Parameter Language Model on Phones at Million-Token Context · Ben Krause</div>
+<p>Ben Krause 提出 Millie 2，这是一组从 Qwen3.8-Flash-Next 改造而来、可在手机上运行且精度损失很小的 1770 亿参数语言模型。在百万 token 时，其压缩权重和注意力数据占 69.5 GB。在 12 GB 内存的 iPhone Pro 上，短上下文生成速度为每秒 14.1 个 token，回答关于百万 token 文档的问题时为每秒 9.9 个 token。为高效流式加载权重，它用前一层的状态决定下一层准备哪些专家；为高效流式读取注意力缓存，引入驻留偏置注意力（RBA）。数字均为论文自报。</p>
+<div class="meta"><a href="https://arxiv.org/abs/2611.41874" target="_blank" rel="noopener">arXiv ↗</a></div>
+</div>
+<div class="card">
+<h3>多智能体交接中，预注册检验后还有哪些结论站得住</h3>
+<div class="paper-authors">What Survives Preregistered Testing in Multi-Agent Handoffs? · Xiaobo Chen, Genliang Zhu, Ziyuan Wang, Chu Wang</div>
+<p>Xiaobo Chen、Genliang Zhu、Ziyuan Wang、Chu Wang 等研究多智能体交接。场景是：用户告诉 AI 助手一周的交付延迟可以接受，或包装变更可以接受，但不能两者都接受；编排器把请求拆给并行的子智能体，每一部分都通过检查，但合并后的计划可能违反规则。研究用七层预注册实验、超过 8,000 个工作流和九个模型，测试哪些交接设计能保留这类要求，评分完全精确，不使用大模型评审。结论是没有一种接口效应在各任务集上都成立。</p>
+<div class="meta"><a href="https://arxiv.org/abs/2612.04274" target="_blank" rel="noopener">arXiv ↗</a></div>
+</div>
+<div class="card">
+<h3>Green CI, Swallowed Errors：编程智能体清掉警告却留下缺陷</h3>
+<div class="paper-authors">Green CI, Swallowed Errors: LLM Agents Clear Warnings but Keep the Bug · Xiaobo Chen, Yan Mo, Sihong He</div>
+<p>Xiaobo Chen、Yan Mo、Sihong He 等研究编程智能体修复持续集成（CI）问题。很多流水线在静态分析警告消失、构建变绿后就接受修复，研究追问构建变绿是否意味着缺陷已修复。研究设置一个陷阱：函数中被标记的异常处理，其文档字符串写明异常必须继续向上传播，隐藏测试检查文档所述行为。在两项合成代码研究中，智能体在真实缺陷上很少压制警告（最多 1.2%）；但在这些陷阱上，它们在 22.5% 至 75.0% 的情况下清掉了警告却保留了缺陷，通常是把处理范围缩小到那个必须传播的异常。</p>
+<div class="meta"><a href="https://arxiv.org/abs/2612.02421" target="_blank" rel="noopener">arXiv ↗</a></div>
+</div>
+<div class="card">
+<h3>MemRSI：通过策略与外壳的递归共同演化学习自我改进的记忆智能体</h3>
+<div class="paper-authors">MemRSI: Learning Self-Improving Memory Agents via Recursive Policy-Harness Evolution · Litong Liu, Tianxin Wei, Yuanchen Bei, Sikai Cheng, Xuying Ning, Zihao Li, Zhining Liu, Jiaru Zou, Haonan Wang, Zhenrui Yue, Dongqi Fu, Jianhui Sun, Haixu Ma, Yao Zhang, Qifei Wang, Ruiyi Li, Serena Li, Xiangjun Fan, Bo Peng, Weiwei Li, Lizhu Zhang</div>
+<p>Litong Liu、Tianxin Wei、Yuanchen Bei、Sikai Cheng 等提出 MemRSI。作者指出，记忆策略学习通常依赖事先设计好的外壳；随着策略改进，剩余的失败模式和学习需求会变化，而固定的外壳仍按原始设计组织交互、反馈和优化，可能限制进一步改进。MemRSI 通过策略与外壳的递归演化，学习能自我改进的个人记忆智能体。</p>
+<div class="meta"><a href="https://arxiv.org/abs/2611.36706" target="_blank" rel="noopener">arXiv ↗</a></div>
+</div>
+</section>
+
+<section id="sec-models">
+<h2>模型动态 <span class="count">1</span></h2>
+<div class="card">
+<h3>Qwen4-35B-A3B <span class="tag tag-oss">开源</span></h3>
+<p>阿里巴巴 Qwen 团队的开放权重模型 Qwen4-35B-A3B 的 Hugging Face 仓库创建于 2026 年 12 月 3 日 02:45 UTC（对应上海时间 10:45），许可为 Apache 2.0。Hugging Face 官方博客《Welcome Qwen 4: Cutting-edge intelligence on-device》页面 datePublished 为 12 月 4 日 00:00 UTC（对应上海时间 08:00），称该模型接续 8 月发布的 Qwen4 架构预览 Qwen3.8-Flash-Next，把 Qwen 下一代混合设计完整投入生产。它是原生多模态混合专家模型，主模型约 350 亿参数、每 token 激活约 38 亿，另有约 205 亿逐层 n-gram 嵌入（PLE）参数；输入文本、图像和视频，输出文本，原生上下文 100 万 token。解码器重复十次同一四层模式，前三层用 Gated DeltaNet，第四层用 Qwen Sparse Attention；共 256 个路由专家，每 token 使用 8 个路由专家加 1 个共享专家。推理强度有 xhigh、high、low、off 四档，默认 high。Hugging Face 称与 Qwen 团队合作，在 transformers、llama.cpp、vLLM、SGLang、MLX、Inference Providers 等实现首日支持。本站主榜已收录 Qwen4 35B A3B 各档。</p>
+<div class="meta">阿里巴巴 Qwen · <a href="https://huggingface.co/Qwen/Qwen4-35B-A3B" target="_blank" rel="noopener">原文 ↗</a></div>
+</div>
+</section>
+
+<section id="sec-ecosystem">
+<h2>Agent / Skill 生态 <span class="count">1</span></h2>
+<div class="card">
+<h3>OpenAI 发布《How we measure alignment》：介绍三种对齐度量方法</h3>
+<p>OpenAI 发布《How we measure alignment》（RSS 时间对应上海时间 2026 年 12 月 3 日 20:00）。文章称，如果不能度量对齐，就不能声称对齐取得进展；由于不可能把模型放到所有可能的环境中测试，只能依赖受限设置下的评测和观察作为代理。文章概述 OpenAI 目前投入的三种对齐度量方法：通过静态评测衡量已知风险、理解生产环境中的行为、用 AI 智能体对抗性引出失对齐。静态评测可比较模型并跟踪进展或退步，但容易受到模型揣测评测方式的影响，且只覆盖已知失败模式；生产观察能发现意外失败，包括长交互中的失败。文章称三种方法合在一起，比任何单一方法都能提供更强的对齐证据。</p>
+<div class="meta">OpenAI · <a href="https://openai.com/index/how-we-measure-alignment" target="_blank" rel="noopener">原文 ↗</a></div>
+</div>
+</section>
+<footer>由运营 · daily-ai-digest 生成 · 早六日报，早八补刀（采集窗口 12-03 06:00 至 12-04 06:00，Asia/Shanghai）</footer>
+</div>
+<!-- digest-ui2:js -->
+
+<script>
+(function(){
+  var note=document.querySelector('header .note');
+  if(note){
+    var btn=document.querySelector('.note-toggle');
+    if(!btn){
+      btn=document.createElement('button');
+      btn.type='button';
+      btn.className='note-toggle';
+      btn.setAttribute('aria-expanded','false');
+      btn.textContent='展开';
+      note.insertAdjacentElement('afterend', btn);
+    }
+    function measureNeeds(){
+      var open=note.classList.contains('is-open');
+      if(open) note.classList.remove('is-open');
+      var needs=note.scrollHeight>note.clientHeight+2;
+      if(open) note.classList.add('is-open');
+      return needs;
+    }
+    function syncBtn(){
+      var open=note.classList.contains('is-open');
+      btn.setAttribute('aria-expanded', open?'true':'false');
+      btn.textContent=open?'收起':'展开';
+      if(!open && !measureNeeds()) btn.hidden=true;
+      else btn.hidden=false;
+    }
+    btn.addEventListener('click', function(){
+      note.classList.toggle('is-open');
+      syncBtn();
+    });
+    requestAnimationFrame(syncBtn);
+    window.addEventListener('resize', function(){ if(!note.classList.contains('is-open')) syncBtn(); });
+  }
+  var topLink=document.querySelector('.page-toc a.pt-top');
+  if(topLink){
+    topLink.addEventListener('click', function(e){
+      e.preventDefault();
+      window.scrollTo({top:0,behavior:'smooth'});
+      try{ history.replaceState(null,'',location.pathname+location.search); }catch(_){}
+    });
+  }
+})();
+<\/script>
+</body>
+</html>

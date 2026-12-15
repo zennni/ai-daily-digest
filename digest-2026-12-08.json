@@ -1,0 +1,102 @@
+{
+  "meta": {
+    "date": "2026-12-08",
+    "week": "星期二",
+    "note": "今日主题词：转录更新，Mellanox 旧约。采集窗口约为上海时间 12 月 7 日 06:00 至 12 月 8 日 06:00。本期为 2026-12-15 按用户拍板回溯补录的日报，内容只取采集窗口内可核实的公开来源；窗内主要事件之一，是 Cohere 发布新版开源转录模型 Transcribe 2，并推出 4.5 亿参数、可在消费级设备上运行的 Nano 版本（TechCrunch 页面发布时间 14:00 UTC 12 月 7 日，对应上海时间 22:00）。Cohere 称 Transcribe 2 仍为 20 亿参数，词错误率低于前代，新增逐词时间戳和自动语言检测。产业与政策方面，TechCrunch 12 月 7 日 21:23 UTC（上海时间 12 月 8 日 05:23）报道，英伟达 2019 年为收购 Mellanox 与中国反垄断监管部门达成的非公开协议再次受到关注，原因是它与英伟达可能存在的出口管制违规有关；报道援引 DeepSeek V3 技术报告，称其用 InfiniBand 网络弥补 H800 芯片 GPU 间带宽不足。产品方面，Meta 宣布个人 AI 智能体 Muse 在欧盟上线，免费使用，可选订阅计划（Meta 官方页面 datePublished 为 14:00 UTC 12 月 7 日，对应上海时间 22:00）。生态方面，Hugging Face 发布《Post-quantum SSH on the Hub》（页面 datePublished 为 12 月 8 日 00:00 UTC，对应上海时间 08:00），为 Hub 的 SSH 访问加入后量子主机密钥。论文收录 12 月 7 日（周一）新目次，该目次于上海时间 12 月 7 日 09:00 公布，落在本窗内；本期从 Hugging Face 当日论文页选取 6 篇。一句话：Cohere 发布 Transcribe 2 和 Nano 转录模型，英伟达与中国监管部门的 Mellanox 旧约再受关注，Meta 的 Muse 在欧盟上线。"
+  },
+  "highlights": [
+    {
+      "title": "Cohere 发布开源转录模型 Transcribe 2 和 4.5 亿参数的 Nano 版本：新增逐词时间戳与自动语言检测"
+    },
+    {
+      "title": "TechCrunch：英伟达 2019 年收购 Mellanox 时与中国监管部门达成的非公开协议再受关注"
+    },
+    {
+      "title": "Meta 个人 AI 智能体 Muse 在欧盟上线，免费使用，可选订阅"
+    },
+    {
+      "title": "Hugging Face 为 Hub 的 SSH 访问加入后量子主机密钥"
+    },
+    {
+      "title": "论文：ORGWorld／MiniMax Sparse Attention 2／异步智能体投毒／MobileWorld-Safety 等（收录周一新目次）"
+    }
+  ],
+  "news": [
+    {
+      "title": "TechCrunch：英伟达收购 Mellanox 时与中国监管部门达成的非公开协议再受关注",
+      "summary": "TechCrunch 于 2026 年 12 月 7 日 21:23 UTC（对应上海时间 12 月 8 日 05:23）报道，英伟达 CEO 黄仁勋上周接受议员质询时，曾表示英伟达与中国政府之间的一项隐秘协议“不是秘密，而是非公开协议”。如今，这项非公开协议因与这家美国芯片设计公司可能存在的出口管制违规有关而再次受到审视。2019 年，英伟达希望收购以色列公司 Mellanox，后者生产用于连接 GPU 服务器的 InfiniBand 高速网络设备；收购金额 69 亿美元。报道称，中国反垄断监管部门要求英伟达同意若干非公开条款，以确保中国企业仍能获得相关技术，其中一项是 Mellanox 的关键技术不会转移到美国。英伟达发言人 Chris Martin 对 TechCrunch 表示，Mellanox 收购帮助英伟达加快为美国客户和生态开发新技术，“我们承诺支持 Mellanox 的路线图及其在以色列的办公室，这一直是原计划，并惠及美国”。报道称，DeepSeek 在介绍 V3 构建过程的报告中描述了如何配置 InfiniBand 网络系统，以弥补 H800 芯片 GPU 间带宽不足；CBS News 此前报道了 Mellanox 交易与 DeepSeek 使用 InfiniBand 网络技术之间的联系。报道也指出，美国芯片出口体系还存在其他更大的漏洞。",
+      "date": "2026-12-08",
+      "source": "TechCrunch",
+      "link": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
+      "models": []
+    }
+  ],
+  "papers": [
+    {
+      "title": "ORGWorld：在逼真公司环境中评测 AI 智能体作为协作同事",
+      "titleEn": "ORGWorld: Benchmarking AI Agents as Collaborative Coworkers in Realistic Company Environments",
+      "summary": "Yingpeng Ma、Yifei Leng、Yixin Huang、Yurun Chen、Chiyu Song 等提出 ORGWorld。作者追问智能体能否在无人监督下正确完成一整天的组织工作：这类工作要求推断职责、随条件变化重新排定优先级，并在时间约束下与同事协调。ORGWorld 包含 56 个模拟公司环境，每个是完整的九小时工作日，围绕九个业务系统、一本公司手册和 15 位模拟同事构建；每个工作日结合例行运营职责和一个跨部门项目，项目中的子任务只有同事能完成。",
+      "authors": "Yingpeng Ma, Yifei Leng, Yixin Huang, Yurun Chen, Chiyu Song, Shudong Liu, Jianing Zhao, Pu Shi, Xinyi Yang, Yafu Li, Jianhao Yan, Yun Luo, Dehan Kong, Derek F. Wong",
+      "link": "https://arxiv.org/abs/2612.04464"
+    },
+    {
+      "title": "MiniMax Sparse Attention 2：面向前沿规模、与硬件协同设计的长上下文建模",
+      "titleEn": "MiniMax Sparse Attention 2: Hardware-Efficient Long-Context Modeling at Frontier Scale",
+      "summary": "Xunhao Lai、Vito Zhang、Yufeng Yang、Weiqi Xu、Xiaoyu He 等提出 MiniMax Sparse Attention 2（MSA2）。作者指出，稀疏注意力限制每个查询关注的 token 数，但理论上的计算量下降不会自动变成端到端加速；在现代 GPU 上，实际效率取决于矩阵单元的算术强度、特殊函数硬件吞吐，以及计算、通信和内存访问的编排。MSA2 与这些硬件约束协同设计：主分支引入共享 KV 的 MQA，索引分支只用低精度矩阵乘法和最大值归约给块打分，并用学习到的 softmax 池化压缩键。",
+      "authors": "Xunhao Lai, Vito Zhang, Yufeng Yang, Weiqi Xu, Xiaoyu He, Xiaolong Li, Yanxi Wu, Haichao Zhu, Qingliang Zhang, Da Chen, Zihang Ma, Xingyi Han, Yulong Ao, Songquan Zhu, Jinkai Hu, Zhaowu Pan, Zekun Li, Jiayao Li, Ziyao Ren, Simin Xiong, Jingkai Zhou, Haohai Sun, Pengyu Zhao",
+      "link": "https://arxiv.org/abs/2612.07395"
+    },
+    {
+      "title": "异步智能体投毒：记忆演化成为延迟攻击通道",
+      "titleEn": "Asynchronous Agentic Poisoning",
+      "summary": "Guangnian Wan、Shizun Wang、Qi Li、Xinchao Wang 研究能在部署中通过记忆演化自我进化的大模型智能体。作者指出，记忆演化本意是提升智能体表现，但也形成反馈回路，使模型生成的内容跨任务保留并影响后续决策。论文提出异步智能体投毒，这是一种提供方侧威胁：恶意提供方发布一个在全新上下文评测下看似安全的模型，但在通过记忆演化自我进化后表现出不安全行为。",
+      "authors": "Guangnian Wan, Shizun Wang, Qi Li, Xinchao Wang",
+      "link": "https://arxiv.org/abs/2612.06851"
+    },
+    {
+      "title": "MobileWorld-Safety：评测手机操作智能体的安全与合规",
+      "titleEn": "MobileWorld-Safety: Benchmarking Safe and Compliant Mobile-Use Agents",
+      "summary": "Gongjie Zhang、Lanting Zeng、Hang-Yu Fan、Zuping Xi、Xinyi Wu 等提出 MobileWorld-Safety。作者指出，通过图形界面操作智能手机的智能体正从研究原型走向商业个人助理，它们能访问个人数据、支付和设备设置，安全成为部署的核心挑战。现有基准只覆盖部分风险，忽视规定智能体可执行哪些操作的细粒度应用规则，也没有充分评估自主性，即智能体是否只在必要时寻求澄清或授权。该交互式基准包含 180 个任务，覆盖 10 类安全。",
+      "authors": "Gongjie Zhang, Lanting Zeng, Hang-Yu Fan, Zuping Xi, Xinyi Wu, Siquan Li, Yihe Huang, Quyu Kong, Panrong Tong, Hui Xue, Jianan Zhang, Steven Hoi, Jialing Tao, Geng Hong, Yue Wang",
+      "link": "https://arxiv.org/abs/2612.07271"
+    },
+    {
+      "title": "ProgramGen：为长程编程智能体规模化构建训练环境",
+      "titleEn": "ProgramGen: Scalable Environment Construction for Long-Horizon Coding Agents",
+      "summary": "Conghao Xiong、Chaofan Tao、Jierun Chen、Yuxin Jiang、Ruoyu Wang 等提出 ProgramGen。作者指出，编程智能体正从问题级修复走向长程开发，但具备真实项目复杂度、目标清晰、工作区可运行且评测可靠的训练环境仍然稀缺。ProgramGen 把真实仓库转化为这类环境：正向模式下，智能体根据规格实现仓库，由仓库测试评分；反向模式下，智能体在看不到源代码的情况下重新实现参考程序，由该流程生成的测试评分。构建分三步：构建仓库、生成任务、验证结果。",
+      "authors": "Conghao Xiong, Chaofan Tao, Jierun Chen, Yuxin Jiang, Ruoyu Wang, Sidi Yang, Xiao-Hui Li, Lifeng Shang, Hao Chen, Joseph J. Y. Sung, Haoli Bai, Irwin King",
+      "link": "https://arxiv.org/abs/2612.03336"
+    },
+    {
+      "title": "学习到的行为成为环境权限：约束自我进化智能体的跨上下文泄露漂移",
+      "titleEn": "Learned Behavior as Ambient Authority: Confining Cross-Context Disclosure Drift in Self-Evolving LLM Agents",
+      "summary": "Faouzi El Yagoubi、Alejandro Quintero、Ranwa Al Mallah 研究自我进化的大模型智能体。这类智能体从自身交互中写下流程和记忆笔记，并在之后的请求中复用；没有任何机制把在某个授权上下文中学到的经验限制在该上下文内，因此学习到的行为起到了环境权限的作用。研究测量在无人攻击时的代价：反馈只奖励任务完成，数据未被投毒，但学习后的智能体会向授权上下文从未被学习过的请求者放出更多策略禁止的数据。在六个 7B 至 32B 参数的开放模型上，六代学习使这类放出增加 1.7 至 3.2 倍，最终增量的 59% 至 79% 在第一次整合进记忆笔记后就已出现。",
+      "authors": "Faouzi El Yagoubi, Alejandro Quintero, Ranwa Al Mallah",
+      "link": "https://arxiv.org/abs/2612.07857"
+    }
+  ],
+  "models": [
+    {
+      "name": "Cohere Transcribe 2 与 Transcribe Nano",
+      "vendor": "Cohere",
+      "highlight": "TechCrunch 于 2026 年 12 月 7 日报道（页面发布时间 14:00 UTC，对应上海时间 22:00），Cohere 发布新版转录模型 Transcribe 2，词错误率低于前代，并推出 4.5 亿参数、可在消费级设备上运行的 Nano 版本。Cohere 3 月发布首个转录模型，支持 14 种语言。Transcribe 2 仍为 20 亿参数，新增逐词时间戳和自动语言检测，并提供逐字（verbatim）和整洁（clean）两个版本，后者适用于 Superwhisper、Handy、TypeWhisper 等允许用户使用自有模型的听写应用。公司称 Transcribe 2 是 Hugging Face Open ASR 排行榜上排名最高的开放模型，并优于一些闭源模型；还称该模型经过充分训练，能处理背景噪声、远场语音和回声。上述排名与性能为 Cohere 自报。语音识别模型，不在本站 rows.json 主榜。",
+      "link": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/"
+    }
+  ],
+  "ecosystem": [
+    {
+      "title": "Meta 个人 AI 智能体 Muse 在欧盟上线",
+      "summary": "Meta 官方页面《Meet Muse: Your Personal AI Agent, Now in the EU》（datePublished 为 2026 年 12 月 7 日 14:00 UTC，对应上海时间 22:00）宣布，Muse 现已在欧盟可用。Muse 是 Meta 的个人 AI 智能体，帮助用户执行任务、推进目标；免费使用，需要更多用量的用户可选择订阅计划。用户可以给 Muse 起名字、选择外观和性格，并让它构建家庭计划表、储蓄追踪器等自定义空间；可以在应用中或 WhatsApp 上与同一个 Muse 交流。Meta 称，Muse 在代用户发送邮件或购物等操作前会先询问，无法看到用户的密码或银行卡信息，并展示它做过的所有事情。每个 Muse 在云端拥有自己的虚拟电脑，用户信息和登录凭证保存在那里，而不是 Meta 的其他服务中。Muse 由 Meta Superintelligence Labs 的首个模型驱动。",
+      "source": "Meta",
+      "link": "https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu/",
+      "models": []
+    },
+    {
+      "title": "Hugging Face 为 Hub 的 SSH 访问加入后量子主机密钥",
+      "summary": "Hugging Face 博客发布《Post-quantum SSH on the Hub》（页面 datePublished 为 2026 年 12 月 8 日 00:00 UTC，对应上海时间 08:00）。文章称，每一组新的 SSH 主机密钥都包含一个后量子主机密钥，用户也可以选择在账户上使用后量子 SSH 密钥。受影响的是通过 SSH 连接 Hub 的用户，包括本机和 CI 环境。文章称，任何大小的 RSA 密钥都能继续使用，因为自 2016 年的 OpenSSH 7.2 起所有 OpenSSH 客户端都用 SHA-2 签名；只有更老的客户端或总是用 SHA-1 签名的库会受影响。文章给出了更新 known_hosts 的方法，并提醒早于 OpenSSH 10.6 的客户端不认识 ssh-mldsa44-ed25519，应跳过这些行。",
+      "source": "Hugging Face",
+      "link": "https://huggingface.co/blog/ssh-post-quantum",
+      "models": []
+    }
+  ]
+}

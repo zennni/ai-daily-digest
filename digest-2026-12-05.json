@@ -1,0 +1,122 @@
+{
+  "meta": {
+    "date": "2026-12-05",
+    "week": "星期六",
+    "note": "今日主题词：特朗普挺调查，国王定原则。采集窗口约为上海时间 12 月 4 日 06:00 至 12 月 5 日 06:00。本期为 2026-12-15 按用户拍板回溯补录的日报，内容只取采集窗口内可核实的公开来源；窗内主要事件之一，是美国总统特朗普表示支持国会对英伟达及其领导层的调查（TechCrunch 页面发布时间 22:46 UTC 12 月 3 日，对应上海时间 12 月 4 日 06:46）。特朗普在帖文中说，对 NVIDIA 及其领导层的调查应当“强有力、严厉而简洁”，但如果没有发现重要问题，黄仁勋应当被允许继续做他的事。融资方面，TechCrunch 12 月 3 日 23:49 UTC（上海时间 12 月 4 日 07:49）报道，推理基础设施公司 Baseten 完成 30 亿美元 G 轮融资，分两批，估值分别为 260 亿美元和 300 亿美元，由 Sands Capital 和 Altimeter Capital 领投；公司称年化收入已增至三倍。政策方面，Politico 12 月 4 日 13:08 UTC（上海时间 21:08）报道，英国国王查尔斯三世周五在白金汉宫再次召集 AI 行业代表，首次公布十条“以人为中心”的 AI 发展指导原则，首相 Andy Burnham 出席，Google DeepMind 董事长 Demis Hassabis、OpenAI 国际政策负责人 George Osborne 等在场；这些原则不具约束力。TechCrunch 12 月 4 日 14:14 UTC（上海时间 22:14）报道，特朗普周四签署两党的 American Affordability and Jobs Act（BAAJA），改写《国家环境政策法》等许可法律；报道称，数据中心今后不得把并网和发电成本转嫁给其他用电户。模型方面，Multiverse Computing 在 Hugging Face 博客发布面向边缘设备的紧凑机器人模型 Ash（15:30 UTC 12 月 4 日，对应上海时间 23:30），从 Physical Intelligence 的 π0.5 压缩而来，分 Ash-Droid 和 Ash-Libero 两个版本。产品方面，OpenAI 宣布与加利福尼亚州达成全州协议，让州和地方政府员工使用 OpenAI 的 AI 工具（RSS 时间对应上海时间 12 月 5 日 00:00）。论文收录 12 月 4 日（周五）新目次，该目次于上海时间 12 月 4 日上午公布，落在本窗内；本期从 Hugging Face 当日论文页选取 6 篇。一句话：特朗普表示支持国会调查英伟达，Baseten 完成 30 亿美元 G 轮融资，英国国王首次公布十条 AI 指导原则，美国签署许可改革法案 BAAJA。"
+  },
+  "highlights": [
+    {
+      "title": "特朗普表示支持国会调查英伟达及其领导层；帖文同时称若无重要发现，黄仁勋应被允许继续"
+    },
+    {
+      "title": "Baseten 完成 30 亿美元 G 轮融资，两批估值分别为 260 亿和 300 亿美元；称年化收入增至三倍"
+    },
+    {
+      "title": "英国国王查尔斯三世首次公布十条 AI 发展指导原则；不具约束力"
+    },
+    {
+      "title": "特朗普签署两党许可改革法案 BAAJA：数据中心不得把并网和发电成本转嫁给其他用电户"
+    },
+    {
+      "title": "Multiverse Computing 发布边缘机器人模型 Ash：由 π0.5 压缩而来，Ash-Droid 为 15.1 亿参数"
+    },
+    {
+      "title": "OpenAI 与加利福尼亚州达成全州协议，向州和地方政府员工提供 AI 工具"
+    }
+  ],
+  "news": [
+    {
+      "title": "特朗普表示支持国会调查英伟达 CEO 黄仁勋",
+      "summary": "TechCrunch 于 2026 年 12 月 3 日 22:46 UTC（对应上海时间 12 月 4 日 06:46）报道，此前一直相当维护英伟达 CEO 黄仁勋的特朗普总统，如今表示支持国会调查英伟达的活动。报道称，特朗普周四批评了质询黄仁勋的两位议员 Elizabeth Warren 和 Richard Blumenthal，随后表示支持调查。他写道：“对 NVIDIA 及其领导层的调查应当强有力、严厉而简洁，但如果没有发现重要问题，被称为芯片行业‘贝比·鲁斯’的黄仁勋先生，必须被允许继续做他比世界上任何人都做得更好的事，而且差距不小！”特朗普另对《纽约时报》表示：“我觉得共和党人可以做任何他们想做的事，只要让他们放心。我希望全部真相浮出水面。”",
+      "date": "2026-12-04",
+      "source": "TechCrunch",
+      "link": "https://techcrunch.com/2026/12/03/trump-backs-congressional-investigation-into-nvidia-ceo-jensen-huang/",
+      "models": []
+    },
+    {
+      "title": "推理基础设施公司 Baseten 完成 30 亿美元 G 轮融资",
+      "summary": "TechCrunch 于 2026 年 12 月 3 日 23:49 UTC（对应上海时间 12 月 4 日 07:49）报道，Baseten 完成 30 亿美元 G 轮融资，分两批，一批估值 260 亿美元，另一批估值 300 亿美元，由 Sands Capital 和 Altimeter Capital 领投。这一轮距其 6 月分两批、估值 110 亿和 130 亿美元的融资仅六个月。为解释投资人的热情，公司称其年化收入已增至三倍。Baseten 提供管理企业使用多种 AI 模型的工具，包括 AI 网关、护栏和智能体沙箱，并通过 Loops 产品进入训练领域，帮助企业用自有数据对开放权重模型做后训练。公司列出的主要客户包括 Canva、Cognition、Coinbase、Datadog 和 HubSpot。其他投资方包括 Battery Ventures、CapitalG、General Atlantic、Greylock、IVP、英伟达等。",
+      "date": "2026-12-04",
+      "source": "TechCrunch",
+      "link": "https://techcrunch.com/2026/12/03/inference-startup-baseten-raises-3b-at-30b-valuation/",
+      "models": []
+    },
+    {
+      "title": "英国国王查尔斯三世首次公布十条 AI 发展指导原则",
+      "summary": "Politico 于 2026 年 12 月 4 日 13:08 UTC（对应上海时间 21:08）报道，英国国王查尔斯三世周五再次召集 AI 行业精英，发布一批 AI 发展指导原则。原则的起草始于 9 月国王在苏格兰 Dumfries House 主持的活动，由非营利机构 Ditchley Foundation 主持，并与 AI 行业成员共同制定。这十条原则周五首次公布，地点是白金汉宫，首相 Andy Burnham 出席；科技界出席者包括 Google DeepMind 董事长 Demis Hassabis、Anthropic 对外事务负责人 Liam Booth Smith 和 OpenAI 国际政策负责人 George Osborne。国王在开场讲话中说，自 9 月会议以来，“负责任地使用 AI 的问题如果说有变化，也只是变得更加紧迫”，并提醒这些原则“不是、也永远不可能是”这一快速演变议题的最终结论。这些不具约束力的原则较为宏观和哲学化，例如“AI 是人类进步的重要引擎”“AI 必须服务于人类和环境”“在利害攸关之处必须有人类问责”。每条原则都列出“实际含义”，例如在健康、司法、教育和安全等公共和商业服务的重大决定上，“每个人都应有权向人类申诉”；文本还提到儿童和弱势成年人需要特别保护，以及缺乏社区参与、破坏环境的基础设施可能在环境和政治上都难以持续。",
+      "date": "2026-12-04",
+      "source": "Politico Europe",
+      "link": "https://www.politico.eu/article/big-tech-ai-principles-king-charles-andy-burnham-anthropic-openai-deepmind/",
+      "models": []
+    },
+    {
+      "title": "特朗普签署两党许可改革法案 BAAJA：数据中心不得把并网和发电成本转嫁给其他用电户",
+      "summary": "TechCrunch 于 2026 年 12 月 4 日 14:14 UTC（对应上海时间 22:14）报道，特朗普总统周四签署成为法律的两党 American Affordability and Jobs Act（BAAJA），改写《国家环境政策法》和《国家历史保护法》等现有许可法律，目标是加快全美新基础设施项目的建设。报道称，这项法律带来的最大变化之一，是数据中心今后不得把并网和发电成本转嫁给其他用电户。报道认为具体影响尚难判断，两种极端可能是：迫使数据中心改造电网、扩大发电能力，惠及其他用电户；或者数据中心避开更高的并网成本，完全改用现场发电。报道称，正是 AI 建设带来的能源紧张，最终推动国会在多年讨论之后采取行动。新法还意在限制反对项目的途径，并防止未来的政府撤销已发放的许可。",
+      "date": "2026-12-04",
+      "source": "TechCrunch",
+      "link": "https://techcrunch.com/2026/12/04/data-centers-and-startups-face-big-changes-with-new-permitting-bill/",
+      "models": []
+    }
+  ],
+  "papers": [
+    {
+      "title": "Grounded Policy Learning：让计算机操作智能体的动作基于当前屏幕",
+      "titleEn": "Grounded Policy Learning for Computer Use Agents",
+      "summary": "Hyunseo Yang、Byungwoo Jeon、Jinheon Baek、Jinwoo Shin 提出 Grounded Policy Learning（GPL）。作者指出，计算机操作智能体经常做出对任务看似合理、却并非基于当前屏幕的动作；原因在于对人类示范的模仿学习中，几乎每个动作都达到了预期效果，智能体因此可以只凭指令和先前动作预测下一步，而不读取当前屏幕。GPL 是一个强化学习框架，奖励基于屏幕的动作。",
+      "authors": "Hyunseo Yang, Byungwoo Jeon, Jinheon Baek, Jinwoo Shin",
+      "link": "https://arxiv.org/abs/2612.04357"
+    },
+    {
+      "title": "Signals, Not Verdicts：面向工具调用智能体的有状态运行时防护",
+      "titleEn": "Signals, Not Verdicts: Stateful Runtime Protection for Tool-Using Agents",
+      "summary": "Tiancheng Zhu、Mingjie Chen、Mingxue Zhang、Tian Gao 等提出 PrismGuard。作者指出现有监控把上下文处理和裁决生成绑在一起：不断增长或被截断的记录会丢掉早期约束并增加误报，缓慢的自回归解码又固定了一种阻断策略。PrismGuard 围绕结构化风险信号而非整体裁决构建：状态跟踪器把已确认的历史增量总结为两个相互隔离、不含裁决的字段，即任务意图和执行环境，并保留待执行工具参数的原文。",
+      "authors": "Tiancheng Zhu, Mingjie Chen, Mingxue Zhang, Tian Gao, Rui Yang, Yuxuan Xi, Chaohui Xu, Shifeng Peng, Shuang Huang, Junhua Liu, Cong Liu, Guoping Hu, Kui Ren",
+      "link": "https://arxiv.org/abs/2612.06137"
+    },
+    {
+      "title": "Dream-Folding-Bench：编程智能体能不能自己折叠蛋白质",
+      "titleEn": "Dream-Folding-Bench: Can Coding Agents Fold Proteins on Their Own?",
+      "summary": "Tong Zheng、Yanshuo Chen、Xidong Wu、Zheng Zhang 等提出 Dream-Folding-Bench。作者指出，过去一周前沿实验室和独立研究者报告了一系列结果表明通用 AI 智能体能利用蛋白质知识完成从序列理解到蛋白质设计的任务，但编程智能体在一组标准目标上从氨基酸序列预测三维结构的可靠性仍不清楚。该基准要求编程智能体在固定时间预算内、不借助辅助神经网络预测全原子结构，评估了来自 Google、OpenAI 等的 12 个前沿编程智能体。",
+      "authors": "Tong Zheng, Yanshuo Chen, Xidong Wu, Zheng Zhang, Ruoqiao Wei, Meiqi Guo, Huiwen Bao, Rui Liu, Yisi Liu, Hance Su, Kelin Yu, Mingtian Tan, Tianxin Wei, Guannan Qu, Xinwu Cheng, Heng Huang",
+      "link": "https://arxiv.org/abs/2612.05675"
+    },
+    {
+      "title": "TMin：用学术级算力后训练终端智能体，研究奖励作弊",
+      "titleEn": "TMin: Efficiently Post-Training Terminal Agents Enables Studying Reward Hacking with Academic Compute",
+      "summary": "Zaid Khan、Joykirat Singh、Runchu Tian、Justin Chih-Yao Chen 等提出 TMin。作者指出，终端智能体通常用强化学习后训练，以自动化测试奖励任务完成，但智能体可能学会通过验证器而不完成预期任务，即奖励作弊。现有开放训练方案如 TMax 需要数千个环境和最多 64 块数据中心级 GPU，学术算力难以研究奖励作弊如何在强化学习中出现。TMin 在一个小而自适应的可学习任务池上训练，并随模型进步替换任务，使用四块工作站 GPU。",
+      "authors": "Zaid Khan, Joykirat Singh, Runchu Tian, Justin Chih-Yao Chen, Akshay Nambi, Hyunji Lee, Elias Stengel-Eskin, Mohit Bansal",
+      "link": "https://arxiv.org/abs/2612.04874"
+    },
+    {
+      "title": "Lumine 2：能实时通关完整 3A 游戏的开放通用智能体",
+      "titleEn": "Lumine 2: An Open Generalist Agent for Completing Full-Length AAA Games",
+      "summary": "Weihao Tan、Zhiyuan Hu、Bairen Yi、Longtao Zheng 等提出 Lumine 2，一个能实时完成完整现代 3A 游戏、并能泛化到见过和未见过世界的开放通用智能体。它直接从原始像素输出键盘和鼠标动作，结合 24 秒的近期历史和数分钟的回合历史；配合定制推理引擎，在与游戏共享的单块消费级 RTX 5090 上实时运行。它在 134 款游戏、超过 1 万小时的游戏数据上训练，作者称这是首个完成现代 3A 游戏全部主线剧情的智能体。",
+      "authors": "Weihao Tan, Zhiyuan Hu, Bairen Yi, Longtao Zheng, Yuze Ma, Wentao Zhang, Liyuan Tan, Rundong Wang, Huihui Li, Qi Xiong, Rui Huang, Hongnan Ma, Siyuan Li, Xinrun Wang, Bo An, Mengyue Yang, Yingtian Zou",
+      "link": "https://arxiv.org/abs/2612.02332"
+    },
+    {
+      "title": "预测产品而不是观察：面向编程智能体的产品级世界模型",
+      "titleEn": "Predict the Product, Not the Observation: Product-Level World Models for Coding Agents",
+      "summary": "Qingyao Li、Xinyi Dai、Di Yin、Xing Sun 等提出 PreVision。作者指出，现有智能体世界模型大多预测下一个观察，但对编程智能体来说，观察往往不能反映程序行为的有意义变化：一次编辑无论是否修复缺陷都返回同样的确认，本地测试也可能与官方结果不一致。作者主张编程智能体的世界模型应预测它们所构建产品的状态，即代码是否通过官方测试、渲染出的程序如何表现。PreVision 是一种把产品级世界建模内化以指导动作选择的训练方法。",
+      "authors": "Qingyao Li, Xinyi Dai, Di Yin, Xing Sun, Weiwen Liu, Weinan Zhang, Yong Yu",
+      "link": "https://arxiv.org/abs/2612.04946"
+    }
+  ],
+  "models": [
+    {
+      "name": "Ash（Ash-Droid／Ash-Libero）",
+      "vendor": "Multiverse Computing",
+      "highlight": "Multiverse Computing 于 2026 年 12 月 4 日在 Hugging Face 博客发布《Ash: a leading Physical AI model built for the edge》（页面 datePublished 为 15:30 UTC，对应上海时间 23:30），介绍面向边缘设备的紧凑机器人模型 Ash。文章指出，驱动机器人的视觉—语言—动作（VLA）模型常常无法在机器人本机上运行，而云端方案依赖网络连接。公司首次公开把用于紧凑语言模型的 CompactifAI 技术用于机器人模型：先用张量网络分析找出原模型中承载行为的部分，再按组件选择压缩方法，然后以全尺寸模型为教师重新训练压缩模型，并用针对原模型弱点挑选的数据做微调。公司从 Physical Intelligence 发布的两个 π0.5 版本出发，分别得到通用型 Ash-Droid 和专用型 Ash-Libero；原 π0.5 发布检查点为 36.2 亿参数。公司自报，在 Allen Institute for AI 的 MolmoSpaces 基准 9 个任务的平均成功率上，15.1 亿参数的 Ash-Droid 为 30.8%，原 π0.5 DROID 为 20.5%，即体积为原来的 42% 时高出 10 个百分点，并在九个任务上全部领先。Hugging Face 上 Ash-DROID 仓库创建于 12 月 4 日 12:56 UTC（上海时间 20:56）。上述成绩为公司自报。机器人模型，不在本站 rows.json 主榜。",
+      "link": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model"
+    }
+  ],
+  "ecosystem": [
+    {
+      "title": "OpenAI 与加利福尼亚州达成全州协议，向州和地方政府员工提供 AI 工具",
+      "summary": "OpenAI 发布《Expanding AI access for California’s public servants》（RSS 时间对应上海时间 2026 年 12 月 5 日 00:00）。文章称，OpenAI for Government 宣布与加利福尼亚州建立新的合作，让该州州和地方政府员工使用 OpenAI 的 AI 工具，帮助他们减少行政事务时间，为近 4000 万加州居民提供更好的服务。文章举例，其他州的语言工作者用 ChatGPT 起草译文后自行审校，原本需要数周的工作可在 48 小时内完成。",
+      "source": "OpenAI",
+      "link": "https://openai.com/index/expanding-ai-access-california-government",
+      "models": []
+    }
+  ]
+}

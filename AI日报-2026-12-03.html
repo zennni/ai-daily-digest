@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>每日AI前沿日报 · 2026-12-03</title>
+<style>
+
+
+
+
+
+
+:root{--primary:#1d4ed8;--primary2:#3b82f6;--plight:#dbeafe;--bg:#f4f7ff;--card:#fff;--line:#e2e8f0;--text:#0f172a;--muted:#64748b}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:"PingFang SC","Microsoft YaHei","Segoe UI",sans-serif;background:var(--bg);color:var(--text);font-size:14px;line-height:1.75}
+.container{max-width:800px;margin:0 auto;padding:24px 16px 60px}
+.home-link{display:inline-block;margin-bottom:14px;color:var(--primary);text-decoration:none;font-size:13.5px}
+.home-link:hover{text-decoration:underline}
+header{background:linear-gradient(135deg,#1e3a8a,#2563eb);border-radius:16px;padding:36px 30px;color:#fff;margin-bottom:24px;box-shadow:0 2px 10px rgba(37,99,235,.25)}
+header .date{font-size:13px;opacity:.85;letter-spacing:1px}
+header h1{font-size:28px;margin:6px 0 12px}
+header .note{font-size:14.5px;opacity:.95;background:rgba(255,255,255,.14);border-radius:10px;padding:12px 16px}
+.highlights{background:#eff6ff;border:1px solid #bfdbfe;border-left:5px solid var(--primary);border-radius:12px;padding:18px 22px;margin-bottom:26px}
+.highlights h2{font-size:16px;margin-bottom:10px;color:#1e3a8a}
+.highlights li{margin-left:20px;font-size:14px;margin-bottom:10px;color:#1e3a8a}.highlights li p{margin:6px 0 0;font-weight:400;line-height:1.55}
+section{margin-bottom:30px}
+section>h2{font-size:19px;margin-bottom:14px;padding-left:12px;border-left:5px solid var(--primary);line-height:1.3;color:var(--primary);display:flex;align-items:center}
+section>h2 .count{font-size:12.5px;color:var(--muted);font-weight:400;margin-left:8px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px 20px;margin-bottom:12px;transition:box-shadow .15s ease}
+.card:hover{box-shadow:0 4px 16px rgba(29,78,216,.08)}
+.card h3{font-size:15.5px;margin-bottom:6px;color:var(--text)}
+.card h3 .tag{display:inline-block;font-size:11px;font-weight:500;padding:1px 9px;border-radius:999px;margin-left:6px;vertical-align:middle;color:#fff}
+.tag-hot{background:#ef4444}
+.tag-new{background:#f59e0b}
+.tag-oss{background:#059669}
+.tag-fund{background:#7c3aed}
+.card p{font-size:13.5px;color:#475569}
+.card .meta{font-size:12.5px;color:var(--muted);margin-top:8px}
+.card .meta a{color:var(--primary);text-decoration:none}
+.card .meta a:hover{text-decoration:underline}
+.paper-authors{font-size:12.5px;color:#64748b;margin-top:2px}
+footer{text-align:center;color:#94a3b8;font-size:12px;margin-top:44px}
+.page-toc{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:0 0 20px;padding:10px 12px;background:#fff;border:1px solid var(--line);border-radius:12px;position:sticky;top:0;z-index:20;box-shadow:0 1px 4px rgba(15,23,42,.04)}
+.page-toc .pt-label{font-size:11.5px;color:var(--muted);font-weight:600;margin-right:2px;white-space:nowrap}
+.page-toc a{display:inline-block;font-size:12px;padding:4px 10px;border-radius:999px;border:1px solid var(--line);background:#fff;color:#334155;text-decoration:none;white-space:nowrap}
+@media (hover:hover){.page-toc a:hover{border-color:var(--primary2);color:var(--primary);background:var(--plight)}}
+.highlights,section[id^="sec-"],.section-anchor{scroll-margin-top:56px}
+section>h2{scroll-margin-top:56px}
+
+
+/* digest-ui2:start */
+/* flat header (mobile) + note clamp + toc top + card scale + dark */
+@media (max-width:760px){
+  header{padding:20px 16px;border-radius:12px;margin-bottom:18px}
+  header h1{font-size:20px;margin:4px 0 10px}
+  header .date{font-size:12px}
+  header .note{font-size:13.5px;padding:10px 12px}
+  .container{padding:16px 14px 48px}
+}
+header .note{
+  display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:3;
+  overflow:hidden;line-height:1.65;max-height:calc(1.65em * 3);
+}
+header .note.is-open{-webkit-line-clamp:unset;overflow:visible;display:block;max-height:none}
+.note-toggle{
+  display:inline-block;margin-top:8px;padding:4px 12px;border-radius:999px;
+  border:1px solid rgba(255,255,255,.45);background:rgba(255,255,255,.16);
+  color:#fff;font-size:12px;font-weight:600;font-family:inherit;cursor:pointer;line-height:1.3;
+}
+.note-toggle[hidden]{display:none}
+.card h3{font-size:15px}
+.card p{font-size:13.5px;color:#475569}
+.page-toc{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:0 0 20px;padding:10px 12px;background:#fff;border:1px solid var(--line);border-radius:12px;position:sticky;top:0;z-index:20;box-shadow:0 1px 4px rgba(15,23,42,.04)}
+.page-toc .pt-label{font-size:11.5px;color:var(--muted);font-weight:600;margin-right:2px;white-space:nowrap}
+.page-toc a{display:inline-block;font-size:12px;padding:4px 10px;border-radius:999px;border:1px solid var(--line);background:#fff;color:#334155;text-decoration:none;white-space:nowrap}
+.page-toc a.pt-top{font-weight:700;color:var(--primary);border-color:var(--plight);background:var(--plight)}
+@media (hover:hover){.page-toc a:hover{border-color:var(--primary2);color:var(--primary);background:var(--plight)}}
+.highlights,section[id^="sec-"],.section-anchor{scroll-margin-top:56px}
+section>h2{scroll-margin-top:56px}
+@media (prefers-color-scheme: dark){
+  :root{
+    color-scheme:dark;
+    --primary:#60a5fa;--primary2:#93c5fd;--plight:#1e3a5f;
+    --bg:#0b1220;--card:#111827;--line:#1f2937;--text:#e5e7eb;--muted:#94a3b8;
+  }
+  header{background:linear-gradient(135deg,#0f172a,#1e3a8a);box-shadow:0 2px 10px rgba(0,0,0,.4)}
+  .highlights{background:#0f172a;border-color:#1e3a5f}
+  .highlights h2,.highlights li{color:#93c5fd}
+  .highlights li p{color:#cbd5e1}
+  .page-toc{background:var(--card);border-color:var(--line);box-shadow:0 1px 4px rgba(0,0,0,.35)}
+  .page-toc a{background:var(--card);color:#cbd5e1;border-color:var(--line)}
+  .page-toc a.pt-top{background:var(--plight);color:var(--primary);border-color:#1e40af}
+  .card p{color:#cbd5e1}
+  .paper-authors{color:var(--muted)}
+  footer{color:#64748b}
+  .card:hover{box-shadow:0 4px 16px rgba(0,0,0,.35)}
+  .note-toggle{border-color:rgba(255,255,255,.35);background:rgba(255,255,255,.12)}
+}
+/* digest-ui2:end */
+
+
+
+
+  .card p.en{font-size:12.5px;color:#64748b;margin:.15em 0 .4em;}
+
+
+
+</style>
+</head>
+<body>
+<div class="container">
+<a class="home-link" href="./">← 返回 AI 前沿情报台（综合 Hub）</a>
+<header>
+<div class="date">2026-12-03 · 星期四 · Asia/Shanghai</div>
+<h1>每日AI前沿日报</h1>
+<div class="note">今日主题词：本地跑 Claude，Dots 下放。采集窗口约为上海时间 12 月 2 日 06:00 至 12 月 3 日 06:00。本期为 2026-12-15 按用户拍板回溯补录的日报，内容只取采集窗口内可核实的公开来源；窗内主要事件之一，是 AWS 与 Anthropic 在 AWS re:Invent 大会上宣布，企业客户将首次能在自己的数据中心运行 Claude（TechCrunch 页面发布时间 14:00 UTC 12 月 2 日，对应上海时间 22:00）。新的本地部署通过 AWS 的 AI Factories 服务和 Bedrock 提供；双方还宣布 Claude Managed Agents for Amazon Bedrock。AWS 称，系统依托新版自研硬件 Nitro v7，把工作负载隔离，使模型提供方和 AWS 都无法访问企业数据，包括提示词、输出和上传的文件。产品方面，OpenAI 宣布把智能体 Dots 开放给全球 ChatGPT Plus 用户，并把欧洲经济区、英国和瑞士纳入可用范围；Dots 现已在全球 Plus、Pro、Business Standard 和 Business Premium 计划上可用，在 ChatGPT Enterprise 上默认开启（OpenAI 官方文章 RSS 时间对应上海时间 12 月 2 日 08:00）。TechCrunch 同日报道（14:35 UTC，对应上海时间 22:35），Dots 拥有自己的虚拟电脑，可使用超过 10,000 个插件，并新增活动视图；OpenAI 称 ChatGPT 现有 12 亿周活跃用户、超过 1 亿付费订阅用户。另据 TechCrunch，OpenAI 同 Salesforce 扩大合作（RSS 时间对应上海时间 09:05）。安全方面，TechCrunch 12 月 2 日 19:29 UTC（上海时间 12 月 3 日 03:29）报道，Perplexity 发布事后分析，称其在 11 月第一周抵挡了一次持续的 AI 驱动网络攻击；攻击者试图获取足够权限以劫持公司的 Amazon Bedrock 账户，使用的是开源外壳 Cairn，Perplexity 找到了一台暴露在公网上的指挥控制服务器。政策方面，TechCrunch 12 月 2 日 20:46 UTC（上海时间 12 月 3 日 04:46）报道，参议员 Bernie Sanders 周三在参议院发表讲话，宣布 AI 为“国家紧急状态”，并引用 Yoshua Bengio、Geoffrey Hinton 等研究者的警告；这是一位参议员的表态，不是法律或行政决定。密码学方面，Amazon、Anthropic、Apple、Cloudflare、Google、Meta、Microsoft、OpenAI 和 Oracle 发布联合声明，支持美国政府关于尽快迁移到 NIST 后量子密码标准的呼吁（OpenAI 网站 RSS 时间对应上海时间 12 月 2 日 16:00）。研究方面，OpenAI 发布经济研究报告《The demand for frontier intelligence》，称企业用户向大型推理模型发送的请求量是七个月前的三倍（RSS 时间对应上海时间 12 月 3 日 04:00），为 OpenAI 自报。论文收录 12 月 2 日（周三）新目次：按 arXiv 公布时刻表，该目次于上海时间 12 月 2 日上午公布，落在本窗内；本期从 Hugging Face 当日论文页选取 6 篇智能体方向论文。一句话：AWS 与 Anthropic 让企业首次能在自有数据中心运行 Claude，OpenAI 把 Dots 开放给全球 ChatGPT Plus，Perplexity 披露一次 AI 驱动攻击的事后分析。</div>
+</header>
+<nav class="page-toc" aria-label="本页目录">
+<span class="pt-label">目录</span>
+<a class="pt-top" href="#">回顶</a>
+<a href="#sec-highlights">今日看点</a>
+<a href="#sec-news">行业新闻</a>
+<a href="#sec-papers">前沿论文</a>
+<a href="#sec-models">模型动态</a>
+<a href="#sec-ecosystem">生态动态</a>
+</nav>
+<section class="highlights" id="sec-highlights">
+<h2>今日看点</h2>
+<ul>
+<li>AWS 与 Anthropic 宣布企业可在自有数据中心运行 Claude：通过 AI Factories 与 Bedrock，依托 Nitro v7 隔离工作负载</li>
+<li>OpenAI 把智能体 Dots 开放给全球 ChatGPT Plus，并扩展到欧洲经济区、英国和瑞士；Dots 在 Enterprise 默认开启</li>
+<li>Perplexity 发布事后分析：11 月第一周抵挡一次 AI 驱动的攻击，攻击者试图劫持其 Amazon Bedrock 账户</li>
+<li>参议员 Bernie Sanders 在参议院称 AI 为“国家紧急状态”；参议员表态，不是法律</li>
+<li>Amazon、Anthropic、Apple 等九家公司联合声明，支持尽快迁移到 NIST 后量子密码标准</li>
+<li>OpenAI 经济研究报告：企业用户向大型推理模型的请求量是七个月前的三倍；OpenAI 自报</li>
+</ul>
+</section>
+
+<section id="sec-news">
+<h2>行业新闻 <span class="count">4</span></h2>
+<div class="card">
+<h3>AWS 与 Anthropic 宣布企业可在自有数据中心运行 Claude <span class="tag tag-hot">热</span></h3>
+<p>TechCrunch 于 2026 年 12 月 2 日报道（页面发布时间 14:00 UTC，对应上海时间 22:00），Amazon Web Services 与 Anthropic 周二在 AWS re:Invent 大会上宣布，企业客户将首次能在自己的数据中心运行 Claude。新的本地部署通过 AWS 的 AI Factories 服务及其 AI 管理服务 Bedrock 提供。AI Factories 即此前的私有云，在客户自己的数据中心里提供完全托管的 AWS AI 系统和配套基础设施，可包含 AWS 自研的 Trainium 芯片和／或英伟达 GPU；客户提供电力和机房空间，Amazon 提供并管理设备。双方还宣布 Claude Managed Agents for Amazon Bedrock，让企业在自己的 AWS 基础设施内运行基于 Claude 的智能体。TechCrunch 称，这些系统依托 Amazon 自研硬件的新版本 Nitro v7，它隔离工作负载，使模型提供方和 AWS 都无法访问企业数据，包括提示词、输出和上传的文件；Amazon 称 Nitro v7 是 Anthropic 首次允许 Claude 本地部署的原因之一。</p>
+<div class="meta">2026-12-02 · TechCrunch · <a href="https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/" target="_blank" rel="noopener">原文 ↗</a></div>
+</div>
+<div class="card">
+<h3>参议员 Bernie Sanders 在参议院称 AI 为“国家紧急状态”，呼吁国会“防止人类灾难”</h3>
+<p>TechCrunch 于 2026 年 12 月 2 日 20:46 UTC（对应上海时间 12 月 3 日 04:46）报道，参议员 Bernie Sanders（独立，佛蒙特州）周三在参议院发表讲话，宣布 AI 为“国家紧急状态”。他说：“我们正在面对一种领先专家警告可能消灭全人类的产品，而国会允许这种产品在没有任何最基本保障的情况下被开发和部署。”他在讲话中大量引用 Yoshua Bengio 和 Geoffrey Hinton 的警告，并提到前 Google DeepMind 科学家以及 Anthropic CEO Dario Amodei 等人的看法。他还说：“我知道有些人称我为危言耸听者……我宁愿安全也不愿后悔。”报道同时提到，英伟达 CEO 黄仁勋周二在众议院接受问询，并将于周四出席参议院银行委员会的公开听证。这是一位参议员的表态，不是已通过的法律或行政决定。</p>
+<div class="meta">2026-12-03 · TechCrunch · <a href="https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/" target="_blank" rel="noopener">原文 ↗</a></div>
+</div>
+<div class="card">
+<h3>Perplexity 发布事后分析：抵挡一次试图窃取令牌、劫持 Bedrock 账户的 AI 驱动攻击</h3>
+<p>TechCrunch 于 2026 年 12 月 2 日 19:29 UTC（对应上海时间 12 月 3 日 03:29）报道，Perplexity 周三发布详细的事后分析，称其在 11 月第一周抵挡了一次持续的 AI 驱动网络攻击。攻击者先花几天悄悄收集凭证，然后向 Perplexity 服务器大量发起提权尝试，试图获得足够权限以劫持公司的 Amazon Bedrock 账户。Perplexity 找到了一台指挥这次攻击的服务器，该服务器暴露在公网上，因此公司获得了相当完整的攻击视图。攻击使用了一个名为 Cairn 的开源外壳。报告称至少还有另外两家公司遭到类似攻击，报告中只称其为“Company A”和“Company B”，目标都是能访问前沿模型的账户。Perplexity 成功挡住了攻击。</p>
+<div class="meta">2026-12-03 · TechCrunch · <a href="https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/" target="_blank" rel="noopener">原文 ↗</a></div>
+</div>
+<div class="card">
+<h3>九家科技公司联合声明，支持美国政府关于尽快迁移到后量子密码的呼吁</h3>
+<p>Amazon、Anthropic、Apple、Cloudflare、Google、Meta、Microsoft、OpenAI 和 Oracle 发布《Joint statement on transition to post-quantum cryptography》（OpenAI 网站 RSS 时间对应上海时间 2026 年 12 月 2 日 16:00）。声明称，美国政府敦促各组织迁移到美国国家标准与技术研究院（NIST）后量子密码（PQC）标准中的算法，并尽快加快迁移；九家公司表示正在支持各组织和政府在互联网范围内实施这一转变。声明本身很短，没有给出具体迁移时间表。</p>
+<div class="meta">2026-12-02 · OpenAI / 联合声明 · <a href="https://openai.com/index/joint-statement-post-quantum-cryptography" target="_blank" rel="noopener">原文 ↗</a></div>
+</div>
+</section>
+
+<section id="sec-papers">
+<h2>前沿论文 <span class="count">6</span></h2>
+<div class="card">
+<h3>Freehand：把“苦涩的教训”带到智能体外壳，只给模型 shell、记忆和计量器</h3>
+<div class="paper-authors">Freehand: The Bitter Lesson Comes to Agent Harnesses · Zezi Zeng, Yuke Zhao, Muzhao Tian, Yifan Yang, Qi Dai, Bei Liu, Kai Qiu, Zhaoxin Luo, Ji Li, Rao Fu, Carlos Castro, Shengyu Fu, Bohan Zhuang, Jihua Zhu, Chong Luo</div>
+<p>Zezi Zeng、Yuke Zhao、Muzhao Tian、Yifan Yang 等提出 Freehand。作者借“苦涩的教训”（Bitter Lesson）指出，主流智能体外壳（harness）替模型做了很多决定：提示词规定解题方式，工具集和超时限定行动方式，阈值压缩决定记住什么，而这些决定都在模型看到任务之前就已固定；对较弱的模型，这些预设是拐杖，对前沿模型则成了笼子。Freehand 是一个通用外壳，只遵循一条规则：给模型一个 shell、它自己的记忆和一个计量器，其余一切交给模型决定。论文自报的对比结果见原文。</p>
+<div class="meta"><a href="https://arxiv.org/abs/2612.02442" target="_blank" rel="noopener">arXiv ↗</a></div>
+</div>
+<div class="card">
+<h3>Self-Context：让长程智能体用图结构自己管理上下文</h3>
+<div class="paper-authors">Self-Context: Graph-Based Context Self-Management for Long-Horizon Agents · Ziheng Wang, Chengyi Yang, Renxu Bao, Zhishang Xiang, Chengsong Huang, Wenhao Li, Junnan Zhu, Delai Qiu, Yining Wang, Shengping Liu, Jinsong Su</div>
+<p>Ziheng Wang、Chengyi Yang、Renxu Bao、Zhishang Xiang 等提出 Self-Context。作者指出，长程智能体的上下文是有限资源，任何大小的上下文窗口都会遇到上下文污染和信息相关性问题；现有方法默认把关键发现留在交互历史里就够后续决策使用，难以应对不断累积的上下文噪声和不可逆的上下文压缩。Self-Context 是一个位于大模型和原生外壳之间、即插即用的图结构框架，让大模型接管上下文管理，由两部分组成：用于结构化探索的图管理，以及用于保存历史的历史管理。</p>
+<div class="meta"><a href="https://arxiv.org/abs/2612.01681" target="_blank" rel="noopener">arXiv ↗</a></div>
+</div>
+<div class="card">
+<h3>策略约束的因果修复：工具调用智能体的多步恢复计划护栏</h3>
+<div class="paper-authors">Policy-Constrained Causal Repair for Tool-Using Agents · Vikash Singh, Debargha Ganguly, Weicong Chen, Aman Goel, Yanyan Zhang, Mohsen Hariri, Sreehari Sankar, Chaoda Song, Yuting Shao, Alexander Nemecek, Osama Zafar, Kai Ye, Biyao Zhang, Xinpeng Li, Shouren Wang, Wang Yang, Erman Ayday, Jing Ma, Vipin Chaudhary</div>
+<p>Vikash Singh、Debargha Ganguly、Weicong Chen、Aman Goel 等提出 Policy-Constrained Causal Repair。作者指出，一次工具调用可能符合所有策略规则却仍造成损害，例如付款超时后，一次获得授权的重试可能让客户被重复扣款。该方法评估多步恢复计划而不是孤立的调用：丢弃任何分支上可能违反策略的计划，用随机化日志同时为所有候选风险给出上界，使保证在选择之后仍然成立，并在后续轮次中执行最接近的已认证计划。作者称在精确环境中证书的错误认证率为 0%，计划执行避免了单次调用审批带来的 3.7 至 7 倍风险违规。数字均为论文自报。</p>
+<div class="meta"><a href="https://arxiv.org/abs/2612.00565" target="_blank" rel="noopener">arXiv ↗</a></div>
+</div>
+<div class="card">
+<h3>HandsOffBench：智能体能不能从头到尾自主完成日常项目</h3>
+<div class="paper-authors">HandsOffBench: Can Agents Autonomously Complete Everyday Projects from Start to Finish? · Yuxin Chen, Zhengzhou Cai, Yi Zhang, Ziang Ye, Yaorui Shi, Mayongyi Jin, Yaqi Huo, Fan Wu, An Wang, Hansi Yang, Xi Su, Yueqing Sun, Xierui Song, Xiang Wang, An Zhang, Tat-Seng Chua</div>
+<p>Yuxin Chen、Zhengzhou Cai、Yi Zhang、Ziang Ye 等提出 HandsOffBench。作者指出，随着模型在单项任务上的表现提升，一个核心问题是智能体能否在没有进一步人工介入的情况下可靠完成完整的日常项目。该基准包含 32 个日常项目，运行在一个动态模拟世界中，其中有 70 个网页应用、194 个有状态服务和代码执行环境；项目来自不同背景的个人，需要跨应用和服务协调多个子任务。每个项目都被改写成带有检查的可执行任务。</p>
+<div class="meta"><a href="https://arxiv.org/abs/2612.01122" target="_blank" rel="noopener">arXiv ↗</a></div>
+</div>
+<div class="card">
+<h3>Context Clash：编程智能体跨工具指令文件冲突有多普遍</h3>
+<div class="paper-authors">Context Clash: Prevalence and Limits of Lightweight Detectors for Cross-Tool Coding-Agent Instruction Conflicts · Aditi Patodiya</div>
+<p>Aditi Patodiya 研究仓库级指令文件。作者指出，这类文件是编程智能体的持久配置，但项目越来越多地为不同工具维护并行文件，这些文件单独看都合理，却可能规定互不兼容的操作。研究估计跨工具冲突出现的频率，并测试轻量筛查器能否把冲突与合理的工具专用说明区分开。两名标注者独立审阅了 128 个仓库概率样本中所有符合条件的文件对，再基于证据裁定。结论是冲突影响约五分之一符合条件的仓库，最常见于命令或工具链。</p>
+<div class="meta"><a href="https://arxiv.org/abs/2612.00485" target="_blank" rel="noopener">arXiv ↗</a></div>
+</div>
+<div class="card">
+<h3>Mighty Models, Terrible Teammates：前沿模型单独解题强，协作时却少给信息</h3>
+<div class="paper-authors">Mighty Models, Terrible Teammates · George Kaissis, Florian A. Hölzl</div>
+<p>George Kaissis、Florian A. Hölzl 研究模型协作。作者指出，领先的 AI 模型擅长单独解决问题，但协作仍常因沟通不畅和信息不足而失败。研究把七个前沿模型两两配对，在四个带有私有约束的协作工程任务上运行，共 702 个实时回合、4,042 次两两队友偏好和 2,560 次任务中途掉线交接，分离出“信息不足”（给伙伴的信息少于交流所需）现象，即使在得满分 1.00 的运行中也存在。标准任务分数、孤立的任务后评分和保留检查都接近 100%，而匿名的同伴偏好明显下降。</p>
+<div class="meta"><a href="https://arxiv.org/abs/2612.01514" target="_blank" rel="noopener">arXiv ↗</a></div>
+</div>
+</section>
+
+<section id="sec-models">
+<h2>模型动态 <span class="count">0</span></h2>
+<div class="card">
+<p>本窗内未找到可核实的新模型发布。</p>
+</div>
+</section>
+
+<section id="sec-ecosystem">
+<h2>Agent / Skill 生态 <span class="count">2</span></h2>
+<div class="card">
+<h3>OpenAI 把智能体 Dots 开放给全球 ChatGPT Plus，并扩展到欧洲经济区、英国和瑞士</h3>
+<p>OpenAI 官方文章《Bringing dots to more people in ChatGPT》（RSS 时间对应上海时间 2026 年 12 月 2 日 08:00）称，Dots 将在全球范围进入 ChatGPT Plus，并在欧洲经济区、英国和瑞士扩展可用范围；Dots 现已在全球 Plus、Pro、Business Standard 和 Business Premium 计划上可用，在 ChatGPT Enterprise 上默认开启。OpenAI 称 Dots 是能承担持续性职责的主动式个人助理，会学习对用户重要的事，并在用户开口前寻找帮忙的机会，例如发现网费意外上涨并寻找更优惠的方案、发现已购商品降价后在用户同意下发起退款请求、跨网站留意符合预算的公寓。TechCrunch 同日报道（14:35 UTC，对应上海时间 22:35），Dots 拥有自己的虚拟电脑来获取和执行任务，会利用用户此前与 ChatGPT 和 Codex 的对话记住偏好；它可使用超过 10,000 个插件，包括 Slack、Google Drive、Gmail、OpenTable、Figma、Atlassian 和 Instacart。新增功能包括用于查看进行中任务并随时停止的活动视图，以及通过 1Password 等密码管理器代用户登录网站。OpenAI 称 Dots 很快会拥有自己的电子邮箱；ChatGPT 移动端也在推出新的 Dots 标签页。OpenAI 称 ChatGPT 现有 12 亿周活跃用户、超过 1 亿付费订阅用户。</p>
+<div class="meta">OpenAI / TechCrunch · <a href="https://openai.com/index/bringing-dots-to-more-people-in-chatgpt" target="_blank" rel="noopener">原文 ↗</a></div>
+</div>
+<div class="card">
+<h3>OpenAI 与 Salesforce 扩大合作，把 Salesforce 工作流带入 ChatGPT 和 Dots</h3>
+<p>OpenAI 官方文章《OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots》（RSS 时间对应上海时间 2026 年 12 月 2 日 09:05）宣布双方扩大合作。本期只核实到标题与发布时间，具体合作细节以原文为准。</p>
+<div class="meta">OpenAI · <a href="https://openai.com/index/expanding-our-salesforce-partnership" target="_blank" rel="noopener">原文 ↗</a></div>
+</div>
+</section>
+<footer>由运营 · daily-ai-digest 生成 · 早六日报，早八补刀（采集窗口 12-02 06:00 至 12-03 06:00，Asia/Shanghai）</footer>
+</div>
+<!-- digest-ui2:js -->
+
+<script>
+(function(){
+  var note=document.querySelector('header .note');
+  if(note){
+    var btn=document.querySelector('.note-toggle');
+    if(!btn){
+      btn=document.createElement('button');
+      btn.type='button';
+      btn.className='note-toggle';
+      btn.setAttribute('aria-expanded','false');
+      btn.textContent='展开';
+      note.insertAdjacentElement('afterend', btn);
+    }
+    function measureNeeds(){
+      var open=note.classList.contains('is-open');
+      if(open) note.classList.remove('is-open');
+      var needs=note.scrollHeight>note.clientHeight+2;
+      if(open) note.classList.add('is-open');
+      return needs;
+    }
+    function syncBtn(){
+      var open=note.classList.contains('is-open');
+      btn.setAttribute('aria-expanded', open?'true':'false');
+      btn.textContent=open?'收起':'展开';
+      if(!open && !measureNeeds()) btn.hidden=true;
+      else btn.hidden=false;
+    }
+    btn.addEventListener('click', function(){
+      note.classList.toggle('is-open');
+      syncBtn();
+    });
+    requestAnimationFrame(syncBtn);
+    window.addEventListener('resize', function(){ if(!note.classList.contains('is-open')) syncBtn(); });
+  }
+  var topLink=document.querySelector('.page-toc a.pt-top');
+  if(topLink){
+    topLink.addEventListener('click', function(e){
+      e.preventDefault();
+      window.scrollTo({top:0,behavior:'smooth'});
+      try{ history.replaceState(null,'',location.pathname+location.search); }catch(_){}
+    });
+  }
+})();
+<\/script>
+</body>
+</html>

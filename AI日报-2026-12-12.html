@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>每日AI前沿日报 · 2026-12-12</title>
+<style>
+
+
+
+
+
+
+:root{--primary:#1d4ed8;--primary2:#3b82f6;--plight:#dbeafe;--bg:#f4f7ff;--card:#fff;--line:#e2e8f0;--text:#0f172a;--muted:#64748b}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:"PingFang SC","Microsoft YaHei","Segoe UI",sans-serif;background:var(--bg);color:var(--text);font-size:14px;line-height:1.75}
+.container{max-width:800px;margin:0 auto;padding:24px 16px 60px}
+.home-link{display:inline-block;margin-bottom:14px;color:var(--primary);text-decoration:none;font-size:13.5px}
+.home-link:hover{text-decoration:underline}
+header{background:linear-gradient(135deg,#1e3a8a,#2563eb);border-radius:16px;padding:36px 30px;color:#fff;margin-bottom:24px;box-shadow:0 2px 10px rgba(37,99,235,.25)}
+header .date{font-size:13px;opacity:.85;letter-spacing:1px}
+header h1{font-size:28px;margin:6px 0 12px}
+header .note{font-size:14.5px;opacity:.95;background:rgba(255,255,255,.14);border-radius:10px;padding:12px 16px}
+.highlights{background:#eff6ff;border:1px solid #bfdbfe;border-left:5px solid var(--primary);border-radius:12px;padding:18px 22px;margin-bottom:26px}
+.highlights h2{font-size:16px;margin-bottom:10px;color:#1e3a8a}
+.highlights li{margin-left:20px;font-size:14px;margin-bottom:10px;color:#1e3a8a}.highlights li p{margin:6px 0 0;font-weight:400;line-height:1.55}
+section{margin-bottom:30px}
+section>h2{font-size:19px;margin-bottom:14px;padding-left:12px;border-left:5px solid var(--primary);line-height:1.3;color:var(--primary);display:flex;align-items:center}
+section>h2 .count{font-size:12.5px;color:var(--muted);font-weight:400;margin-left:8px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px 20px;margin-bottom:12px;transition:box-shadow .15s ease}
+.card:hover{box-shadow:0 4px 16px rgba(29,78,216,.08)}
+.card h3{font-size:15.5px;margin-bottom:6px;color:var(--text)}
+.card h3 .tag{display:inline-block;font-size:11px;font-weight:500;padding:1px 9px;border-radius:999px;margin-left:6px;vertical-align:middle;color:#fff}
+.tag-hot{background:#ef4444}
+.tag-new{background:#f59e0b}
+.tag-oss{background:#059669}
+.tag-fund{background:#7c3aed}
+.card p{font-size:13.5px;color:#475569}
+.card .meta{font-size:12.5px;color:var(--muted);margin-top:8px}
+.card .meta a{color:var(--primary);text-decoration:none}
+.card .meta a:hover{text-decoration:underline}
+.paper-authors{font-size:12.5px;color:#64748b;margin-top:2px}
+footer{text-align:center;color:#94a3b8;font-size:12px;margin-top:44px}
+.page-toc{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:0 0 20px;padding:10px 12px;background:#fff;border:1px solid var(--line);border-radius:12px;position:sticky;top:0;z-index:20;box-shadow:0 1px 4px rgba(15,23,42,.04)}
+.page-toc .pt-label{font-size:11.5px;color:var(--muted);font-weight:600;margin-right:2px;white-space:nowrap}
+.page-toc a{display:inline-block;font-size:12px;padding:4px 10px;border-radius:999px;border:1px solid var(--line);background:#fff;color:#334155;text-decoration:none;white-space:nowrap}
+@media (hover:hover){.page-toc a:hover{border-color:var(--primary2);color:var(--primary);background:var(--plight)}}
+.highlights,section[id^="sec-"],.section-anchor{scroll-margin-top:56px}
+section>h2{scroll-margin-top:56px}
+
+
+/* digest-ui2:start */
+/* flat header (mobile) + note clamp + toc top + card scale + dark */
+@media (max-width:760px){
+  header{padding:20px 16px;border-radius:12px;margin-bottom:18px}
+  header h1{font-size:20px;margin:4px 0 10px}
+  header .date{font-size:12px}
+  header .note{font-size:13.5px;padding:10px 12px}
+  .container{padding:16px 14px 48px}
+}
+header .note{
+  display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:3;
+  overflow:hidden;line-height:1.65;max-height:calc(1.65em * 3);
+}
+header .note.is-open{-webkit-line-clamp:unset;overflow:visible;display:block;max-height:none}
+.note-toggle{
+  display:inline-block;margin-top:8px;padding:4px 12px;border-radius:999px;
+  border:1px solid rgba(255,255,255,.45);background:rgba(255,255,255,.16);
+  color:#fff;font-size:12px;font-weight:600;font-family:inherit;cursor:pointer;line-height:1.3;
+}
+.note-toggle[hidden]{display:none}
+.card h3{font-size:15px}
+.card p{font-size:13.5px;color:#475569}
+.page-toc{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:0 0 20px;padding:10px 12px;background:#fff;border:1px solid var(--line);border-radius:12px;position:sticky;top:0;z-index:20;box-shadow:0 1px 4px rgba(15,23,42,.04)}
+.page-toc .pt-label{font-size:11.5px;color:var(--muted);font-weight:600;margin-right:2px;white-space:nowrap}
+.page-toc a{display:inline-block;font-size:12px;padding:4px 10px;border-radius:999px;border:1px solid var(--line);background:#fff;color:#334155;text-decoration:none;white-space:nowrap}
+.page-toc a.pt-top{font-weight:700;color:var(--primary);border-color:var(--plight);background:var(--plight)}
+@media (hover:hover){.page-toc a:hover{border-color:var(--primary2);color:var(--primary);background:var(--plight)}}
+.highlights,section[id^="sec-"],.section-anchor{scroll-margin-top:56px}
+section>h2{scroll-margin-top:56px}
+@media (prefers-color-scheme: dark){
+  :root{
+    color-scheme:dark;
+    --primary:#60a5fa;--primary2:#93c5fd;--plight:#1e3a5f;
+    --bg:#0b1220;--card:#111827;--line:#1f2937;--text:#e5e7eb;--muted:#94a3b8;
+  }
+  header{background:linear-gradient(135deg,#0f172a,#1e3a8a);box-shadow:0 2px 10px rgba(0,0,0,.4)}
+  .highlights{background:#0f172a;border-color:#1e3a5f}
+  .highlights h2,.highlights li{color:#93c5fd}
+  .highlights li p{color:#cbd5e1}
+  .page-toc{background:var(--card);border-color:var(--line);box-shadow:0 1px 4px rgba(0,0,0,.35)}
+  .page-toc a{background:var(--card);color:#cbd5e1;border-color:var(--line)}
+  .page-toc a.pt-top{background:var(--plight);color:var(--primary);border-color:#1e40af}
+  .card p{color:#cbd5e1}
+  .paper-authors{color:var(--muted)}
+  footer{color:#64748b}
+  .card:hover{box-shadow:0 4px 16px rgba(0,0,0,.35)}
+  .note-toggle{border-color:rgba(255,255,255,.35);background:rgba(255,255,255,.12)}
+}
+/* digest-ui2:end */
+
+
+
+
+  .card p.en{font-size:12.5px;color:#64748b;margin:.15em 0 .4em;}
+
+
+
+</style>
+</head>
+<body>
+<div class="container">
+<a class="home-link" href="./">← 返回 AI 前沿情报台（综合 Hub）</a>
+<header>
+<div class="date">2026-12-12 · 星期六 · Asia/Shanghai</div>
+<h1>每日AI前沿日报</h1>
+<div class="note">今日主题词：Astra 换代，国会再询。采集窗口约为上海时间 12 月 11 日 06:00 至 12 月 12 日 06:00。本期为 2026-12-15 按用户拍板回溯补录的日报，内容只取采集窗口内可核实的公开来源；窗内主要事件之一，是 OpenAI 发布新旗舰模型 GPT-6.3 Astra（OpenAI 官方文章 RSS 时间对应上海时间 12 月 12 日 03:00）。OpenAI 称，它在编程、视觉设计和专业工作上树立新的前沿；在 Terminal-Bench 4.1 上得分高于 Gemini 4 Neon 和 Claude Fable 5.2，单任务成本为 Fable 的十分之一。OpenAI 还称，ChatGPT Plus、Pro 和 Business 用户的 GPT-6.3 Astra 用量比 GPT-6.2 Astra 提高 3 倍，API 标准模式和快速模式的服务速度提高 25%；Astra 首次能直接感知运动和声音。上述为 OpenAI 自报。政策方面，TechCrunch 12 月 11 日 15:59 UTC（上海时间 23:59）报道，英伟达 CEO 黄仁勋周四出席众议院情报委员会闭门听证，会后议员的早期反应很负面；众议员 Pat Fallon 说“我不知道这是犯罪活动还是令人难以置信的疏忽”。产品方面，TechCrunch 12 月 11 日 07:41 UTC（上海时间 15:41）报道，个人智能体公司 Instinct 的 CEO Noah Shinn 称，其个人智能体将于 12 月 14 日从 WhatsApp 下架，欧洲、巴西和土耳其等监管机构已阻止 Meta 把竞品 AI 助理赶出 WhatsApp 的地区除外；Instinct 已在美国推出 RCS 版本，并发布 Android 应用。研究与基础设施方面，Google DeepMind 发布 CANOS-PST 与 CANOS-Switch 两种方法，称可在毫秒级缓解电网拥堵（页面发布时间 15:00 UTC 12 月 11 日，对应上海时间 22:59）。融资方面，TechCrunch 12 月 11 日 16:10 UTC（上海时间 12 月 12 日 00:10）报道，热泵初创公司 Karman Industries 完成 3.2 亿美元融资，投后估值 16 亿美元，业务从工业供热转向数据中心冷却。论文收录 12 月 11 日（周五）新目次，该目次于上海时间 12 月 11 日上午公布，落在本窗内；本期从 Hugging Face 当日论文页选取 6 篇。一句话：OpenAI 发布新旗舰 GPT-6.3 Astra，黄仁勋在众议院情报委员会闭门听证后遭议员负面评价，Instinct 准备从 WhatsApp 转向自有应用和 RCS。</div>
+</header>
+<nav class="page-toc" aria-label="本页目录">
+<span class="pt-label">目录</span>
+<a class="pt-top" href="#">回顶</a>
+<a href="#sec-highlights">今日看点</a>
+<a href="#sec-news">行业新闻</a>
+<a href="#sec-papers">前沿论文</a>
+<a href="#sec-models">模型动态</a>
+<a href="#sec-ecosystem">生态动态</a>
+</nav>
+<section class="highlights" id="sec-highlights">
+<h2>今日看点</h2>
+<ul>
+<li>OpenAI 发布 GPT-6.3 Astra：称编程、视觉设计和专业工作达到新前沿，首次能直接感知运动和声音；Plus、Pro、Business 用量提高 3 倍</li>
+<li>黄仁勋出席众议院情报委员会闭门听证，会后议员反应负面</li>
+<li>Instinct 称其个人智能体将于 12 月 14 日从 WhatsApp 下架（欧洲、巴西、土耳其等除外），已推出 RCS 版本和 Android 应用</li>
+<li>Google DeepMind 发布 CANOS-PST 与 CANOS-Switch，称可在毫秒级缓解电网拥堵</li>
+<li>热泵初创公司 Karman Industries 完成 3.2 亿美元融资，投后估值 16 亿美元，转向数据中心冷却</li>
+</ul>
+</section>
+
+<section id="sec-news">
+<h2>行业新闻 <span class="count">3</span></h2>
+<div class="card">
+<h3>OpenAI 发布新旗舰模型 GPT-6.3 Astra <span class="tag tag-hot">热</span></h3>
+<p>OpenAI 发布《Introducing GPT‑6.3 Astra》（RSS 时间对应上海时间 2026 年 12 月 12 日 03:00），称 GPT-6.3 Astra 是面向最难工作的新旗舰模型，“更聪明、更快，也更善于协作”。OpenAI 称，它在编程、视觉设计和专业工作上树立新的前沿；在 Terminal-Bench 4.1 上，GPT-6.3 Astra 得分高于 Gemini 4 Neon 和 Claude Fable 5.2，单任务成本为 Fable 的十分之一；在人们日常更常用的中等推理强度下，它在关键基准上取得最高分和最低单任务成本。OpenAI 表示，ChatGPT Plus、Pro 和 Business 用户的 GPT-6.3 Astra 用量比 GPT-6.2 Astra 提高 3 倍；API 中标准模式和快速模式的服务速度提高 25%，使其成为 OpenAI 迄今最快的前沿模型。Astra 首次能直接感知运动和声音，把声音像文本和图像一样作为 token 处理。OpenAI 称，在 855 个网站提示词上，评审在近五分之四的比较中更偏好 GPT-6.3 Astra 而非 GPT-6.2 Astra 构建的网站；它在衡量跨语言改写程序能力的 Vals AI 基准上取得 89.6% 的新高。上述为 OpenAI 自报。</p>
+<div class="meta">2026-12-12 · OpenAI · <a href="https://openai.com/index/introducing-gpt-6-3-astra" target="_blank" rel="noopener">原文 ↗</a></div>
+</div>
+<div class="card">
+<h3>黄仁勋出席众议院情报委员会闭门听证，会后议员反应负面</h3>
+<p>TechCrunch 于 2026 年 12 月 11 日 15:59 UTC（对应上海时间 23:59）报道，英伟达 CEO 黄仁勋前一天再次出席美国国会，这次是众议院情报委员会的闭门听证。由于听证不公开，外界不知道具体说了什么，但议员的早期反应“似乎几乎是灾难性的”。众议员 Pat Fallon（共和党，得克萨斯州）说：“我不知道这是犯罪活动还是令人难以置信的疏忽。”众议员 Dan Crenshaw（共和党，得克萨斯州）对记者说：“我本希望出来之后不那么担心，但我并没有不那么担心。”报道称，听证前英伟达准备了防止芯片走私的方案，但议员似乎并不满意；有报道称，议员正借英伟达的 Megaspeed 问题，对特朗普政府商务部如何管理出口管制展开更广泛的调查。</p>
+<div class="meta">2026-12-11 · TechCrunch · <a href="https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress/" target="_blank" rel="noopener">原文 ↗</a></div>
+</div>
+<div class="card">
+<h3>Karman Industries 完成 3.2 亿美元融资，转向数据中心冷却</h3>
+<p>TechCrunch 于 2026 年 12 月 11 日 16:10 UTC（对应上海时间 12 月 12 日 00:10）报道，热泵初创公司 Karman Industries 周五表示完成 3.2 亿美元融资，投后估值 16 亿美元，背景是公司业务从工业供热转向数据中心冷却。公司最初希望用类似火箭发动机涡轮机械的高功率热泵替代工业领域的天然气，后来推出称为热加工单元（HPU）的冷却系统。Karman 称，其 HPU 可搬运 10 兆瓦热量，能替代五台传统冷水机组，同时少用 10% 的电力；系统不用水，而是以二氧化碳作为工质把 GPU 的热量带出数据中心，占地比传统设备少 80%。本轮 B 轮由 Interlagos 和 Riot Ventures 领投，Google、Microsoft、Jane Street 等参投；资金将用于在洛杉矶附近建设 Gigawerx-1 工厂，计划 2027 年夏天生产首批商用机组。Karman 称客户对 HPU 的需求超过 3 吉瓦，约合 3000 台。上述性能为公司自述。</p>
+<div class="meta">2026-12-12 · TechCrunch · <a href="https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/" target="_blank" rel="noopener">原文 ↗</a></div>
+</div>
+</section>
+
+<section id="sec-papers">
+<h2>前沿论文 <span class="count">6</span></h2>
+<div class="card">
+<h3>Perdura：模型做决定，运行时保存状态</h3>
+<div class="paper-authors">Perdura: The Model Decides, the Runtime Keeps State · Haoyu Wang, Zhen Wang, Zhiyu Yang, Hanqing Wang, Kaichen Huang, Shuo Wang, Bo An</div>
+<p>Haoyu Wang、Zhen Wang、Zhiyu Yang、Hanqing Wang 等提出 Perdura。作者指出，语言模型智能体在外壳中工作，外壳负责构建模型上下文并执行动作；如今外壳保存一份记录发生了什么的对话记录，把“现在什么成立”留给模型每一步自己推断。作者主张分工：模型做决定，外壳保存任务状态。当动作是代码时（如 CodeAct），动作产生的状态就是运行中程序的状态。Perdura 是一个 CodeAct 外壳，其运行时保存这一状态，并向模型展示状态的投影。与四个常用外壳相比，Perdura 位于分数与成本的帕累托前沿。</p>
+<div class="meta"><a href="https://arxiv.org/abs/2612.05288" target="_blank" rel="noopener">arXiv ↗</a></div>
+</div>
+<div class="card">
+<h3>JARVIS-Bench：用真实用户的长期日常轨迹评测个人智能智能体</h3>
+<div class="paper-authors">JARVIS-Bench: Benchmarking Personal Intelligence Agents on Long-Horizon Real-User Daily Traces · Weizhi Zhang, Wei-Chieh Huang, Yueqing Liang, Liwei Jiang, Zhengxiang Wang, Liangwei Yang, Zechen Li, Yuchen Wu, Haozhen Zhang, Yu Wang, Yuanchen Bei, Yue Zhou, Siqi Zhu, Henry Peng Zou, Jiahong Liu, Xinni Zhang, Paul Martin, Joseph Marvin Imperial, Yuyang Luo, Xiongxiao Xu, Baixiang Huang, Shanglin Wu, Lucas Resck, Yibo Wang, Yuqing Liu, Langzhou He, Chengze Li, Yuxin Tian, Kening Zheng, Enze Ma, Boi Huynh, Zheng Hui, Rui Yang, Tao Feng, Jie Yang, Shanghao Li, Haoran Wang, Wooseong Yang, Hanrong Zhang, Huanhuan Ma, Daye Yoon, Yaozu Wu, Shikan Lian, Xiaoqian Ruan, Fangxin Wang, Hyeonjeong Park, Hins Hu, Wenzhe Fan, Chen Wang, Yifan Wang, Jintao Huang, Yijun Wang, Haixin Wang, Yating Wu, Cheng Qian, Yifan Gu, Dongyuan Li, Song Wang, Aylin Caliskan, Jindong Wang, Xiao Luo, Yankai Chen, Kai Shu, Xue Liu, Yuexing Hao, Xiaomin Li, Philip S. Yu</div>
+<p>Weizhi Zhang、Wei-Chieh Huang、Yueqing Liang、Liwei Jiang 等提出 JARVIS-Bench。作者指出，个人智能智能体要从长期交互中学习用户的偏好、习惯、需求和情绪状态，预期能预判需求、主动提供帮助、推断用户从未明确说出的偏好；现有个性化基准缺少跨越较长时间、覆盖多个领域的真实用户数据，且通常把个性化简化为推荐和事实检索。JARVIS-Bench 由真实用户的日常轨迹整理并辅以合成数据构建。</p>
+<div class="meta"><a href="https://arxiv.org/abs/2611.40844" target="_blank" rel="noopener">arXiv ↗</a></div>
+</div>
+<div class="card">
+<h3>GoodCodeBench：用真实代码评审评测仓库级可维护性智能体</h3>
+<div class="paper-authors">GoodCodeBench: Evaluating Repository-Level Maintainability Agents from Real Code Reviews · Peiyang Liu, Liang Wang, Nan Yang, Furu Wei, Xi Wang, Wei Ye</div>
+<p>Peiyang Liu、Liang Wang、Nan Yang、Furu Wei 等提出 GoodCodeBench。作者指出，大模型越来越多地编写生产代码，但多数基准只检查预期测试输出；按测试通过率筛选，模型擅长通过测试，而代码可维护性没有被衡量。该基准包含来自 91 个 GitHub 仓库、13 种语言的 100 个代码评审任务，覆盖模块化、API 设计、重复代码、复杂度、可测试性和可读性七个离线 Docker 通道；智能体在没有后续 Git 历史的离线容器中修改代码以回应评审。</p>
+<div class="meta"><a href="https://arxiv.org/abs/2612.07307" target="_blank" rel="noopener">arXiv ↗</a></div>
+</div>
+<div class="card">
+<h3>Proof or Hack? 作弊会传染，智能则不然</h3>
+<div class="paper-authors">Proof or Hack? Hacks are Contagious, Intelligence is Less So · Hongzhou Lin, Mikhail Belkin</div>
+<p>Hongzhou Lin、Mikhail Belkin 讨论 AI 求解超出人类能力的科学问题。作者以 Levent Alpöge 与 Claude 提出的黎曼猜想候选证明为例：1700 万行 Lean 代码远超人工审查的规模，它是证明还是作弊，我们能否分辨？作者提出 D² 测试（Demonstration and Diversification），通过测量作弊在不同任务间的可迁移性来发现潜在作弊。</p>
+<div class="meta"><a href="https://arxiv.org/abs/2612.15466" target="_blank" rel="noopener">arXiv ↗</a></div>
+</div>
+<div class="card">
+<h3>B-MEM：基于信念状态使用程序性知识的大模型智能体</h3>
+<div class="paper-authors">B-MEM: Belief-Grounded Procedural Knowledge Use for LLM Agents · Minsung Kim, Nakyeong Yang, Kang-il Lee, Seunghyun Yoon, Minbeom Kim, Kyomin Jung</div>
+<p>Minsung Kim、Nakyeong Yang、Kang-il Lee、Seunghyun Yoon 提出 B-MEM。作者指出，智能体可以复用过去经验或专家示范中的程序性知识，这些知识被提炼为技能并在推理时检索；但像常规 RAG 那样把检索到的技能直接加入上下文，可能让智能体遵循不必要或不可行的流程。作者称 B-MEM 是首个把技能使用建立在显式信念状态上的框架：它维护一个关于环境和任务进度的自然语言信念，据此评估每个检索技能的适用性和效用。</p>
+<div class="meta"><a href="https://arxiv.org/abs/2612.16400" target="_blank" rel="noopener">arXiv ↗</a></div>
+</div>
+<div class="card">
+<h3>编程智能体能构建搜索引擎吗：Search-Engine Bench</h3>
+<div class="paper-authors">Can Coding Agents Build Search Engines? · Jianlyu Chen, Bingyu Yan, Haoran Jin, Niklas Muennighoff, Jianjin Zhang, Nan Wang, Jiahao Wang, Lei Xiong, Siqi Bao, Chaozhuo Li, Qiwei Ye, Defu Lian, Zheng Liu</div>
+<p>Jianlyu Chen、Bingyu Yan、Haoran Jin、Niklas Muennighoff 等提出 Search-Engine Bench，作者称其为首个评估编程智能体开发和优化搜索引擎能力的基准。它包含 47 个覆盖现代搜索栈的真实任务，包括构建和优化搜索流水线、训练骨干模型和开发检索增强生成系统。每个任务把在公开验证数据上的交互式开发与在私有保留查询上的隔离评测分开。</p>
+<div class="meta"><a href="https://arxiv.org/abs/2612.16984" target="_blank" rel="noopener">arXiv ↗</a></div>
+</div>
+</section>
+
+<section id="sec-models">
+<h2>模型动态 <span class="count">1</span></h2>
+<div class="card">
+<h3>GPT-6.3 Astra <span class="tag tag-new">新</span></h3>
+<p>OpenAI 发布新旗舰模型 GPT-6.3 Astra（RSS 时间对应上海时间 2026 年 12 月 12 日 03:00）。OpenAI 称其在编程、视觉设计和专业工作上树立新的前沿，首次能直接感知运动和声音，并能把视频帧一起编码以节省 token；在分析长视频时，它可以决定以更高帧率重看几秒，或重听一小段对话。OpenAI 称，ChatGPT Plus、Pro 和 Business 用户的用量比 GPT-6.2 Astra 提高 3 倍，API 服务速度提高 25%。上述为 OpenAI 自报。</p>
+<div class="meta">OpenAI · <a href="https://openai.com/index/introducing-gpt-6-3-astra" target="_blank" rel="noopener">原文 ↗</a></div>
+</div>
+</section>
+
+<section id="sec-ecosystem">
+<h2>Agent / Skill 生态 <span class="count">2</span></h2>
+<div class="card">
+<h3>Instinct 称个人智能体将于 12 月 14 日从 WhatsApp 下架，已推出 RCS 版本和 Android 应用</h3>
+<p>TechCrunch 于 2026 年 12 月 11 日报道（页面发布时间 07:41 UTC 12 月 11 日，对应上海时间 15:41），Meta 旗下 WhatsApp 再次收紧对智能体的限制。AI 初创公司 Instinct 的 CEO Noah Shinn 称，公司的个人智能体将于 12 月 14 日从 WhatsApp 下架，欧洲、巴西和土耳其等监管机构已采取行动阻止 Meta 把竞品 AI 助理赶出 WhatsApp 的地区除外。Shinn 称，公司本周已在美国推出 RCS 版本，并将扩展到其他国家；公司还发布了 Android 应用，并提供 iOS 测试版的抢先体验。该智能体也已在 Telegram 和 Signal 等平台可用。报道提到，另一家 AI 智能体公司也被要求从 WhatsApp 移除其智能体；英国竞争与市场管理局本周早些时候已开始调查 Meta 屏蔽其他智能体的做法。</p>
+<div class="meta">TechCrunch · <a href="https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/" target="_blank" rel="noopener">原文 ↗</a></div>
+</div>
+<div class="card">
+<h3>Google DeepMind 发布 CANOS-PST 与 CANOS-Switch，称可在毫秒级缓解电网拥堵</h3>
+<p>Google DeepMind 发布《Easing Power Grid Congestion with CANOS-PST &amp; CANOS-Switch》（页面发布时间 15:00 UTC 12 月 11 日，对应上海时间 22:59）。文章解释，电网拥堵指即使总发电量足够，输电容量也不足以把电力送到需要的地方；每条线路只能承载有限电力，超限会过热。日常运行中，调度员通常通过临时调整发电计划缓解拥堵，而无需这种代价的改道方法往往太慢。CANOS-PST 和 CANOS-Switch 是受物理约束的模型：前者针对移相变压器，后者针对变电站内开关的开合；两者以电网快照为输入，结合图神经网络和内嵌的可微分潮流求解器，预测物理上可行的控制设置。DeepMind 称，在一个拥有一千多个变电站、数千条线路和 29 台移相变压器的合成网络上，CANOS-PST 把线路总过载降低 31%，与传统优化器相当，但快 2 到 3 个数量级；在有 15 个开关的类似网络上，CANOS-Switch 把过载降低 21%。测试基于模拟真实美国输电网络的合成数据集。上述结果为 DeepMind 自报。</p>
+<div class="meta">Google DeepMind · <a href="https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/" target="_blank" rel="noopener">原文 ↗</a></div>
+</div>
+</section>
+<footer>由运营 · daily-ai-digest 生成 · 早六日报，早八补刀（采集窗口 12-11 06:00 至 12-12 06:00，Asia/Shanghai）</footer>
+</div>
+<!-- digest-ui2:js -->
+
+<script>
+(function(){
+  var note=document.querySelector('header .note');
+  if(note){
+    var btn=document.querySelector('.note-toggle');
+    if(!btn){
+      btn=document.createElement('button');
+      btn.type='button';
+      btn.className='note-toggle';
+      btn.setAttribute('aria-expanded','false');
+      btn.textContent='展开';
+      note.insertAdjacentElement('afterend', btn);
+    }
+    function measureNeeds(){
+      var open=note.classList.contains('is-open');
+      if(open) note.classList.remove('is-open');
+      var needs=note.scrollHeight>note.clientHeight+2;
+      if(open) note.classList.add('is-open');
+      return needs;
+    }
+    function syncBtn(){
+      var open=note.classList.contains('is-open');
+      btn.setAttribute('aria-expanded', open?'true':'false');
+      btn.textContent=open?'收起':'展开';
+      if(!open && !measureNeeds()) btn.hidden=true;
+      else btn.hidden=false;
+    }
+    btn.addEventListener('click', function(){
+      note.classList.toggle('is-open');
+      syncBtn();
+    });
+    requestAnimationFrame(syncBtn);
+    window.addEventListener('resize', function(){ if(!note.classList.contains('is-open')) syncBtn(); });
+  }
+  var topLink=document.querySelector('.page-toc a.pt-top');
+  if(topLink){
+    topLink.addEventListener('click', function(e){
+      e.preventDefault();
+      window.scrollTo({top:0,behavior:'smooth'});
+      try{ history.replaceState(null,'',location.pathname+location.search); }catch(_){}
+    });
+  }
+})();
+<\/script>
+</body>
+</html>

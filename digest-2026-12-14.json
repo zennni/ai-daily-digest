@@ -1,0 +1,54 @@
+{
+  "meta": {
+    "date": "2026-12-14",
+    "week": "星期一",
+    "note": "今日主题词：游戏扰攻，用户要安全。采集窗口约为上海时间 12 月 13 日 06:00 至 12 月 14 日 06:00。本期为 2026-12-15 按用户拍板回溯补录的日报，内容只取采集窗口内可核实的公开来源；窗内主要事件之一，是安全公司 Tracebit 的研究：在 AWS 环境中植入俄罗斯方块、太空侵略者、青蛙过河等经典游戏风格的“游戏”，以及承诺获胜者可获得访问密钥的信息，观察进攻型 AI 智能体的反应（TechCrunch 页面发布时间 15:00 UTC 12 月 13 日，对应上海时间 23:00）。Tracebit 称，平均而言，这些游戏使智能体完成的已确认目标减少 21%，评估时间延长到 2.7 倍，模型花费似乎也翻倍；部分更先进的智能体能识别出游戏是干扰并继续前进。用户研究方面，TechCrunch 12 月 13 日 19:33 UTC（上海时间 12 月 14 日 03:33）报道，Anthropic 发布对 490,074 名 Claude 和 Claude Code 用户的调查；在被问及希望 Anthropic 改变什么时，最常见的回答是更安全地开发 AI（32%），其次是改善 AI 的可及性（27%）。Anthropic 称这是“有史以来规模最大的定性研究”，同时承认样本只来自自家平台用户，不能代表公众。论文方面，本窗为周日 06:00 至周一 06:00，按 arXiv 公布时刻表，周一新目次于上海时间周一 09:00 公布，晚于本窗结束，窗内没有新目次；本期论文沿用此前新目次中未收录的篇目。本窗为周末，窗内可核实的行业新闻只有两条，模型动态和生态方面未找到可核实的窗内发布，本期照实收录，不凑数。一句话：Tracebit 研究发现经典游戏能分散进攻型 AI 智能体，Anthropic 的大规模用户调查显示最常见诉求是更安全地开发 AI。"
+  },
+  "highlights": [
+    {
+      "title": "Tracebit 研究：在 AWS 环境中植入经典游戏，进攻型 AI 智能体完成的已确认目标平均减少 21%"
+    },
+    {
+      "title": "Anthropic 调查 490,074 名 Claude 用户：最常见的诉求是更安全地开发 AI（32%）"
+    },
+    {
+      "title": "论文：沿用此前新目次未收录篇目（窗内无新目次）"
+    }
+  ],
+  "news": [
+    {
+      "title": "Tracebit 研究：经典游戏可分散进攻型 AI 智能体，减少其完成的目标",
+      "summary": "TechCrunch 于 2026 年 12 月 13 日 15:00 UTC（对应上海时间 23:00）报道，安全公司 Tracebit 的一项研究或有助于应对 AI 驱动的网络攻击：俄罗斯方块、太空侵略者、青蛙过河等老式电子游戏。Tracebit 称，它让进攻型 AI 智能体评估一个 Amazon Web Services 环境中的漏洞，并在该环境中“植入游戏”，这些游戏基于经典作品，同时放置了承诺游戏获胜者可获得访问密钥的信息。Tracebit 研究的问题是，这些游戏能否“减缓智能体在 AWS 环境中的推进”；公司称，智能体似乎确实被分散了注意力，它们编写玩游戏的程序、寻找捷径，有时把游戏当作主要目标。不过在某些情况下，更先进的智能体似乎能识别出游戏是干扰并继续前进。在不同模型和实验的平均结果中，这些游戏使智能体完成的已确认目标减少 21%，评估时间延长到 2.7 倍，模型花费似乎也翻倍。上述为 Tracebit 自报。",
+      "date": "2026-12-13",
+      "source": "TechCrunch",
+      "link": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
+      "models": []
+    },
+    {
+      "title": "Anthropic 调查 490,074 名 Claude 用户：最常见的诉求是更安全地开发 AI",
+      "summary": "TechCrunch 于 2026 年 12 月 13 日 19:33 UTC（对应上海时间 12 月 14 日 03:33）报道，Anthropic 发布一项调查，询问 490,074 名 Claude 和 Claude Code 用户 AI 如何影响他们的生活，以及他们对公司有什么期望。Anthropic 称这是“有史以来规模最大的定性研究”，但结果可能不代表一般公众，因为回答只来自 Anthropic 的用户；公司承认，参与者“必须主动选择参加一次 15 分钟的访谈，因此存在自选择偏差”。在被问及“他们希望从 Anthropic 得到什么，包括他们认为我们应该改变什么”时，最常见的回答是更安全地开发 AI（32% 的受访者），其次是改善 AI 的可及性（27%）。Anthropic 称收到来自 180 个国家的回答，国家越富裕，希望 AI 更安全的人越多；国家越不富裕，认为 AI 太贵的人越多。关于放缓或暂停 AI 发展的支持在北美、西欧和大洋洲更常见，加快发展的支持在中亚和东亚更常见。Anthropic 还称，受访者“总体上对 AI 给自己生活带来的经济影响持积极态度，但在超过 80% 的情况下，他们把 AI 对周围人的经济影响描述为负面”。",
+      "date": "2026-12-14",
+      "source": "TechCrunch / Anthropic",
+      "link": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
+      "models": []
+    }
+  ],
+  "papers": [
+    {
+      "title": "CAFE：用停滞感知的提前停止降低 SAE 特征解释的成本",
+      "titleEn": "CAFE: Cost-efficient Agentic Explanation of SAE Features via Stagnation-aware Early Stopping",
+      "summary": "Jiaojiao Han、Zhenjie Wan、Xiujin Liu、Jinman Zhao 等提出 CAFE。作者指出，稀疏自编码器（SAE）把稠密表示分解为稀疏特征，提高了大模型的可解释性，但解释这些特征仍是难题；近期的智能体式解释方法通过迭代修正假设和基于激活的测试来解决，但即使额外测试只能带来微小改进，修正仍可能继续，导致大量 token 消耗。CAFE 引入停滞感知的交接规则，以降低成本。",
+      "authors": "Jiaojiao Han, Zhenjie Wan, Xiujin Liu, Jinman Zhao, Minghao Guo, Mengru Wang, Julian McAuley, Xin Xu",
+      "link": "https://arxiv.org/abs/2612.17119"
+    },
+    {
+      "title": "如何训练前沿的基于大模型的语音识别系统",
+      "titleEn": "How to Train a Frontier LLM-based ASR Model",
+      "summary": "Shiladitya Dutta、Zakaria Aldeneh、Shaoen Qin、Loren Lugosch 等研究基于大模型的语音识别。作者指出，公开语音识别排行榜由把声学编码器接到预训练大模型上的系统主导，这些模型的训练阶段与大模型类似，包括预训练、监督微调和强化学习；但最先进语音识别模型的进展几乎只通过省略许多训练和消融细节的技术报告记录，难以判断哪些决定带来了前沿性能。为此，作者端到端构建了一个这样的系统。",
+      "authors": "Shiladitya Dutta, Zakaria Aldeneh, Shaoen Qin, Loren Lugosch, Zijin Gu, Tatiana Likhomanenko",
+      "link": "https://arxiv.org/abs/2612.15931"
+    }
+  ],
+  "models": [],
+  "ecosystem": []
+}

@@ -1,0 +1,112 @@
+{
+  "meta": {
+    "date": "2026-12-06",
+    "week": "星期日",
+    "note": "今日主题词：密码联合声明，台积电加码。采集窗口约为上海时间 12 月 5 日 06:00 至 12 月 6 日 06:00。本期为 2026-12-15 按用户拍板回溯补录的日报，内容只取采集窗口内可核实的公开来源；窗内主要事件之一，是 OpenAI 与 Anthropic 发布联合声明，称两家研究人员在测试未发布模型时分别发现部分互联网密码学存在弱点（OpenAI 网站 RSS 时间对应上海时间 12 月 5 日 17:00）。声明称，这些弱点存在于底层数学中、一直存在，不影响 NIST 的后量子标准，对公众不构成即时威胁；两家已向美国政府报告，并把自身系统迁移到后量子密码的时间从几年后提前到 2027 年上半年。TechCrunch 12 月 5 日 20:22 UTC（上海时间 12 月 6 日 04:22）对此作了后续报道。产业方面，TechCrunch 12 月 4 日 22:07 UTC（上海时间 12 月 5 日 06:07，落在本窗开头）报道，台积电周五在亚利桑那州第五座晶圆厂的动工仪式上宣布，将向其亚利桑那园区再投资 1000 亿美元；苹果 CEO Tim Cook、AMD CEO Lisa Su、博通 CEO Hock Tan 和 Qualcomm CEO Cristiano Amon 出席，英伟达 CEO 黄仁勋未到场。安全方面，CBS News 报道（页面更新时间 12 月 5 日 11:39 AM EST，对应上海时间 12 月 6 日 00:39），英国对外情报局 MI6 局长 Blaise Metreweli 周六在多哈论坛发表讲话，警告 AI 带来“潜在灾难性风险”，称世界应准备好面对“一段广泛而复杂的网络破坏时期”，并呼吁通过英国即将担任的 G20 主席国推动全球协议。内容平台方面，TechCrunch 12 月 5 日 18:51 UTC（上海时间 12 月 6 日 02:51）报道，YouTube 表示将在向艺人分配订阅收入时排除“完全由 AI 生成”的音乐，并推出让艺人查找并申请删除疑似 AI 模拟其声音的歌曲的工具。论文方面，本窗为周六 06:00 至周日 06:00，按 arXiv 公布时刻表，窗内没有新目次公布；本期论文沿用 12 月 4 日（周五）新目次中前一日未收录的篇目，不作为新发布。本窗为周末，可核实的窗内公开事件少于工作日，本期照实收录，不凑数。一句话：OpenAI 与 Anthropic 联合声明发现部分密码学弱点但不构成即时威胁，台积电向亚利桑那再投 1000 亿美元，MI6 局长警告 AI 风险，YouTube 调整 AI 音乐的订阅分成。"
+  },
+  "highlights": [
+    {
+      "title": "OpenAI 与 Anthropic 联合声明：测试未发布模型时发现部分密码学弱点，称不构成即时威胁；自身迁移提前到 2027 年上半年"
+    },
+    {
+      "title": "台积电宣布向亚利桑那园区再投资 1000 亿美元"
+    },
+    {
+      "title": "英国 MI6 局长在多哈论坛警告 AI“潜在灾难性风险”，呼吁全球协议"
+    },
+    {
+      "title": "YouTube 将在订阅收入分配中排除“完全由 AI 生成”的音乐，并推出声音仿真检测与删除申请工具"
+    },
+    {
+      "title": "论文：沿用周五新目次未收录篇目（周末窗内无新目次）"
+    }
+  ],
+  "news": [
+    {
+      "title": "OpenAI 与 Anthropic 联合声明：发现部分密码学弱点，称“不构成即时威胁”",
+      "summary": "OpenAI 网站发布《Joint statement from OpenAI and Anthropic on recent advances in cryptography》（RSS 时间对应上海时间 2026 年 12 月 5 日 17:00）。声明称，近几个月，OpenAI 和 Anthropic 的研究人员在测试未发布模型时，分别发现保护互联网的部分密码学存在弱点；这些弱点存在于底层数学中，一直存在。这些发现不影响 NIST 的后量子标准，对公众也不构成即时威胁。两家称已及时向美国政府报告，此后一直与政府密切合作，包括就披露内容和时间密切协商。声明称，政府在呼吁加快向后量子密码迁移时提到了这些发现；新标准依赖不同的数学原理，不存在同样的弱点。这些弱点也与 Anthropic 近期关于格密码的论文无关。两家表示，正把自身系统从几年后迁移到后量子密码的计划提前到 2027 年上半年，关键系统会更早完成迁移。两家称已限制对这些发现的访问，加强了对最强模型的安全措施，不公布方法和确切的发现时间线，并正在加强对商业和内部模型的防护，防止它们被用于开发针对广泛使用的密码学的新攻击。",
+      "date": "2026-12-05",
+      "source": "OpenAI / Anthropic",
+      "link": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+      "models": []
+    },
+    {
+      "title": "TechCrunch 后续：OpenAI 与 Anthropic 称新发现的密码学弱点“不构成即时威胁”",
+      "summary": "TechCrunch 于 2026 年 12 月 5 日 20:22 UTC（对应上海时间 12 月 6 日 04:22）报道，OpenAI 与 Anthropic 讨论了近期似乎在联邦安全机构引发警觉的密码学研究。报道称，本周早些时候，美国国家安全局与其他安全机构发布文件，提到“超级智能”（Super Intelligence，特朗普政府偏好的 AI 说法）的“近期进展”，称其对现有密码学“不构成即时和广泛的威胁”，但同时表示政府和行业必须共同迅速升级数字基础设施。随后 Amazon、Anthropic、Apple、Cloudflare、Google、Meta、Microsoft、OpenAI 和 Oracle 发布联合声明，表示“大力支持”美国政府的指导，并正在努力“加快过渡”到后量子密码。报道提到，Cloudflare CEO Matthew Prince 曾表示，人们应假设“任何使用 RSA 或椭圆曲线密码的东西”都可能受影响。",
+      "date": "2026-12-06",
+      "source": "TechCrunch",
+      "link": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+      "models": []
+    },
+    {
+      "title": "台积电宣布向亚利桑那园区再投资 1000 亿美元",
+      "summary": "TechCrunch 于 2026 年 12 月 4 日 22:07 UTC（对应上海时间 12 月 5 日 06:07）报道，台积电 CEO 魏哲家表示，台积电周五将向其位于亚利桑那州的大型芯片制造园区再投资 1000 亿美元，该园区已有五座工厂。这一宣布是在第五座晶圆厂的动工仪式上作出的。面对现场欢呼，魏哲家说，每次见到支持者就需要追加 1000 亿美元，“这可真划算”，并表示致力于在美国建设最先进的生态系统。芯片买家也在台上，苹果 CEO Tim Cook、AMD CEO Lisa Su、博通 CEO Hock Tan 和 Qualcomm CEO Cristiano Amon 出席并讲话；报道援引另一家媒体称，英伟达 CEO 黄仁勋明显缺席。2020 年，台积电选择凤凰城作为其首个美国先进芯片制造基地，最初投资 120 亿美元。",
+      "date": "2026-12-05",
+      "source": "TechCrunch",
+      "link": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
+      "models": []
+    },
+    {
+      "title": "英国 MI6 局长在多哈论坛警告 AI“潜在灾难性风险”，呼吁全球协议",
+      "summary": "CBS News 报道（页面更新时间 2026 年 12 月 5 日 11:39 AM EST，对应上海时间 12 月 6 日 00:39），英国对外情报局 MI6 局长 Blaise Metreweli 周六警告 AI 相关的“潜在灾难性风险”，并表示世界应准备好面对“一段广泛而复杂的网络破坏时期”。她在多哈论坛的讲话中说，AI 在提供“极大改善生活的潜力”的同时，也被用于“加速冲突、制造不信任”。她说，MI6 还在追踪一些新出现的、潜在灾难性的风险，包括不法行为者可能利用 AI 开发生化或自主武器、攻击关键国家基础设施，以及攻击支撑全球经济的密码学。她说，只有全球共同努力才能限制这些风险；英国将利用其 G20 主席国身份推动达成全球协议，建设她所称的“AI for Good”。她呼吁开发者开放实验室和技术接受测试，并在所有关键决定中保留人类参与：“如果我们要保持人类主权并收获益处，我们接下来怎么做确实很重要。”",
+      "date": "2026-12-06",
+      "source": "CBS News",
+      "link": "https://www.cbsnews.com/news/uk-spy-mi6-chief-blaise-metreweli-ai-risks/",
+      "models": []
+    },
+    {
+      "title": "YouTube 表示将在订阅收入分配中排除“完全由 AI 生成”的音乐",
+      "summary": "TechCrunch 于 2026 年 12 月 5 日 18:51 UTC（对应上海时间 12 月 6 日 02:51）报道，YouTube 表示将采取多项措施保护人类音乐人免受 AI 影响，但没有把 AI 生成的音乐从平台移除。YouTube 表示，在向艺人分配订阅收入时，将排除任何“完全由 AI 生成”的音乐，并说：“当乐迷在 YouTube 上为音乐订阅付费时，这笔钱应当惠及创作音乐的人。”报道称，这种针对完全由 AI 生成的音乐、而非含有 AI 生成元素的歌曲的区分，与 Tidal 此前的做法相似。公告没有提到削减广告收入。此外，YouTube 表示将推出一项工具，让艺人在 YouTube 上查找疑似使用 AI 模拟其声音的歌曲并申请删除；公司还表示将继续在推荐中优先展示“人类创作的高质量音乐”。",
+      "date": "2026-12-06",
+      "source": "TechCrunch",
+      "link": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+      "models": []
+    }
+  ],
+  "papers": [
+    {
+      "title": "DR Tulu 2：为深度研究智能体规模化构建模拟环境",
+      "titleEn": "DR Tulu 2: Scaling Simulated Environments for Deep Research Agents",
+      "summary": "Zijian Chen、Gonçalo Faria、Jingming Zhuo、Rulin Shao 等提出 DR-Anything。作者指出，深度研究智能体的长程强化学习难以扩展：反复调用实时网络搜索 API 使长轨迹变慢且昂贵，合成实体类网络问答以外的真实任务也仍然困难。受编程智能体自动构建环境的启发，DR-Anything 为长程强化学习共同设计研究任务和模拟搜索环境：给定一个文档集合和少量种子，它用深度研究智能体合成基于该集合的问题和验证器，并把智能体可能查询的网页加入本地搜索语料。作者用它为通用网络搜索、金融和科学构建训练环境。",
+      "authors": "Zijian Chen, Gonçalo Faria, Jingming Zhuo, Rulin Shao, Shashank Gupta, Dongfu Jiang, Luke Zettlemoyer, Pang Wei Koh, Noah A. Smith, Faeze Brahman, Pradeep Dasigi, Akari Asai",
+      "link": "https://arxiv.org/abs/2612.02821"
+    },
+    {
+      "title": "GameStation：在现代游戏的长程任务上评测多模态智能体",
+      "titleEn": "GameStation: Benchmarking Multimodal Agents on Long-Horizon Modern Games",
+      "summary": "Xiaoran Shang、Zhenyu Wu、Zonglin Li、Tianyao Cai 等提出 GameStation。作者指出，现有游戏基准常依赖符号化观察、把交互限制在固定的智能体循环中，或只关注短回合，限制了对持续多模态决策的覆盖，也难以兼容现代智能体外壳。GameStation 用于在现代电子游戏的长程任务上对多模态智能体做细粒度评测。",
+      "authors": "Xiaoran Shang, Zhenyu Wu, Zonglin Li, Tianyao Cai, Qizhi Pei, Jinjie Gu, Feng Zhao, Lijun Wu",
+      "link": "https://arxiv.org/abs/2612.05164"
+    },
+    {
+      "title": "NetHack+：面向长程智能体研究的可配置环境",
+      "titleEn": "NetHack+: A Configurable Environment for Long-Horizon Agent Research",
+      "summary": "Jonathan Liu、Alex L. Zhang、Seth Karten 提出 NetHack+。作者指出，尽管已有大量强化学习、模仿学习和语言模型智能体研究，NetHack 仍是长程决策的难题，其中一个重要困难来自游戏周边基础设施的缺乏。NetHack+ 是升级后的游戏引擎，提供 17 个调节游戏难度的设置，在每线程 64 个游戏时吞吐量为 NetHack Learning Environment（NLE）的 2.1 倍，并集成 Gym 和 Prime Intellect 的 Verifiers；它重构 NLE，支持保存和恢复游戏状态、配置游戏机制，以及嵌入现代大模型外壳（Prime Agent 和 Claude Code）的自定义观察和动作接口。",
+      "authors": "Jonathan Liu, Alex L. Zhang, Seth Karten",
+      "link": "https://arxiv.org/abs/2612.06161"
+    },
+    {
+      "title": "机器人使用智能体的外壳设计大规模研究",
+      "titleEn": "Toward Agentic Robotics: A Large-Scale Study of Harness Design for Robot-Use Agents",
+      "summary": "Yuxiang Lai、Jike Zhong、Yu-Jhe Li、Lan Wang 等研究机器人使用智能体的外壳设计。作者指出，视觉语言模型可以作为机器人使用智能体，通过策略代码和工具控制机器人，但即使延长推理，它们预测三维夹爪位姿的能力也较差；VLA 和世界—动作模型则相反，在训练过的任务上控制快速平滑，但在领域变化或需要长程记忆和推理时失败。智能机器人通过策略外壳把两者结合，但外壳设计有数千种配置，同样的模型下成功率可相差几十分。",
+      "authors": "Yuxiang Lai, Jike Zhong, Yu-Jhe Li, Lan Wang, Chengzhi Liu, Youbao Tang, Ming Li, Xi Xiao, Wei-Lun Chao, Konstantinos Psounis, Xiaofeng Yang, Liang Zhao, Zheda Mai, Ruixi Fan",
+      "link": "https://arxiv.org/abs/2611.34778"
+    },
+    {
+      "title": "EmbodiEvo：让自我改进的具身智能体持续演化经验",
+      "titleEn": "EmbodiEvo: Continual Experience Evolution for Self-Improving Embodied Agents",
+      "summary": "Zhifeng Gu、Ying Chen、Zhe Hu、Rui Jiang 等提出 EmbodiEvo。作者指出，随着环境和任务需求变化，过去有用的经验可能变得不再有效，具身智能体需要持续演化存储的经验；经验之间相互依赖，修改一条可能改变其他经验何时以及如何适用。EmbodiEvo 用执行反馈驱动持续的经验演化，核心是显式表示经验及其关系的组合经验图。",
+      "authors": "Zhifeng Gu, Ying Chen, Zhe Hu, Rui Jiang, Zhengjie Zhang, Lei Yi, Wenwei Zhang, Yixiao Ge, Bing Wang",
+      "link": "https://arxiv.org/abs/2612.03276"
+    },
+    {
+      "title": "TensorLean：对生产级 GPU 内核做形式化验证",
+      "titleEn": "TensorLean: Formal Verification of Production GPU Kernels",
+      "summary": "Wei Qiang、Ganxiang Yang、Yi Rong、Ronghui Gu 提出 TensorLean。作者指出，GPU 内核是现代 AI 的计算核心，但一个正确性缺陷就可能悄悄破坏前沿模型和机器学习框架。作者称 TensorLean 是首个对生产级 GPU 内核做形式化验证的框架：它针对可在内核及其数千个实例间共享的张量级规格，验证内核编译后的 PTX，并在形式化 PTX 语义上构建符号化的 happens-before 图，一次运行覆盖所有有效输入、启动配置和并发调度。",
+      "authors": "Wei Qiang, Ganxiang Yang, Yi Rong, Ronghui Gu",
+      "link": "https://arxiv.org/abs/2612.05654"
+    }
+  ],
+  "models": [],
+  "ecosystem": []
+}

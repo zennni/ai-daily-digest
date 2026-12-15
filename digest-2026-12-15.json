@@ -1,0 +1,144 @@
+{
+  "meta": {
+    "date": "2026-12-15",
+    "week": "星期二",
+    "note": "今日主题词：Gemini 主动，Skydive 上手。采集窗口约为上海时间 12 月 14 日 06:00 至 12 月 15 日 06:00。本期为 2026-12-15 按用户拍板回溯补录的日报，内容只取采集窗口内可核实的公开来源；窗内主要事件之一，是 Google 推出新的 Gemini 智能体，把日程管理、邮件提醒和日常杂事放进一个连续对话中处理；新智能体先在美国、加拿大、澳大利亚和韩国的 Gemini 应用中开放，用户可在“Agent”标签页试用（Google 官方博客发布时间对应上海时间 12 月 15 日 01:00）。同一时间，Google 宣布升级 Gemini Live，使其能在用户说话时并行处理多项任务，在用户挂断或锁屏后继续完成，并可根据摄像头或屏幕共享的内容把信息整理进 Google Docs 和 Google Sheets；升级在 Android 和 iOS 上全球推出，支持 70 多种语言，免费使用。产品方面，OpenAI 发布 Skydive，一个把语言转化为操作的电脑界面：用户通过说话或打字说明需求，Skydive 在屏幕上点击、输入和浏览应用（OpenAI 官方文章 RSS 时间对应上海时间 12 月 15 日 02:00）。Skydive 今天起在 macOS 版 ChatGPT 桌面应用中向欧洲经济区、英国和瑞士以外的所有 Pro 用户，以及全球所有 Business Premium 用户推出。同日，OpenAI 对齐负责人 Kai Chen 与 OpenAI 发布《Preserving human understanding in the age of superintelligence》，提出投资保持和增强人类理解的研究方向、通过维持人类问责激励理解，以及让递归自我改进处于人类指导下（RSS 时间对应上海时间 12 月 14 日 20:00）。安全方面，TechCrunch 12 月 14 日 16:38 UTC（上海时间 12 月 15 日 00:38）报道，美国政府网站周末遭到新一轮网络攻击，起因是研究人员披露了微软 Web 服务器软件中的新漏洞 NemesIIS；安全公司检测到至少 80 个政府系统遭到使用 AI 驱动黑客工具 Artex 的攻击。版权方面，The Verge 12 月 14 日 15:27 UTC（上海时间 23:27）报道，针对 Meta 的版权诉讼中披露的内部文件显示，Meta 曾规划名为“Project Vellum”的行动，购买实体书并用工业扫描仪扫描，以训练 AI 模型；文件显示该计划一度包括在数月内购买并扫描多达 2000 万本书。融资方面，TechCrunch 12 月 14 日 20:41 UTC（上海时间 12 月 15 日 04:41）报道，Perplexity CEO Aravind Srinivas 称公司最近完成一轮融资，估值 350 亿美元，并获得“英伟达的大力支持”，未披露融资金额；TechCrunch 19:20 UTC（上海时间 03:20）报道，面向 AI 智能体提供数据库的 ClickHouse 完成 5 亿美元 E 轮融资，估值 250 亿美元，由 Goldman Sachs Alternatives 旗下 Growth Equity 领投。平台方面，TechCrunch 12 月 14 日 19:32 UTC（上海时间 12 月 15 日 03:32）报道，苹果表示音频智能功能 Siri Recap 和 Live Rewind 不会随最新的 27.3 软件更新正式发布，将继续留在开发者和公开测试版中。论文收录 12 月 14 日（周一）新目次，该目次于上海时间 12 月 14 日 09:00 公布，落在本窗内；本期从 Hugging Face 当日论文页选取 6 篇。一句话：Google 推出新的 Gemini 智能体并升级 Gemini Live，OpenAI 发布用语音操作电脑的 Skydive，美国政府网站遭利用 NemesIIS 漏洞的新一轮攻击。"
+  },
+  "highlights": [
+    {
+      "title": "Google 推出新的 Gemini 智能体：先在美国、加拿大、澳大利亚和韩国开放；Gemini Live 升级为可并行处理任务、挂断后继续完成的主动式智能体"
+    },
+    {
+      "title": "OpenAI 发布 Skydive：用语音或文字操作电脑，先在 macOS 版 ChatGPT 桌面应用推出"
+    },
+    {
+      "title": "美国政府网站遭新一轮攻击：利用微软服务器漏洞 NemesIIS，检测到至少 80 个政府系统遭 AI 工具 Artex 攻击"
+    },
+    {
+      "title": "The Verge：诉讼文件显示 Meta 曾规划“Project Vellum”，购买并扫描实体书训练 AI"
+    },
+    {
+      "title": "Perplexity 称完成估值 350 亿美元的融资，获英伟达支持；ClickHouse 完成 5 亿美元 E 轮，估值 250 亿美元"
+    },
+    {
+      "title": "苹果推迟 Siri Recap 和 Live Rewind 的正式发布，两项功能留在测试版"
+    }
+  ],
+  "news": [
+    {
+      "title": "美国政府网站遭新一轮网络攻击，利用微软服务器漏洞 NemesIIS",
+      "summary": "TechCrunch 于 2026 年 12 月 14 日 16:38 UTC（对应上海时间 12 月 15 日 00:38）报道，在安全研究人员披露微软 Web 服务器软件中的一个新漏洞后，美国政府网站周末遭到新一轮网络攻击。该漏洞被称为 NemesIIS，允许黑客在不需要凭证或密码的情况下控制存在漏洞的 Web 服务器。微软于 12 月 8 日发布了紧急安全补丁，但许多受影响网站的所有者来不及安装修复，漏洞披露后数小时内黑客就开始大规模利用。报道称，安全研究人员检测到至少 80 个政府系统遭到使用 AI 驱动黑客工具 Artex 的攻击；由于攻击者把 Artex 系统暴露在互联网上，研究人员得以查看并识别目标。目前不清楚谁是这些攻击的幕后黑手，但两家安全公司都表示，使用 Artex 的黑客用中文写笔记。安全公司没有点名受影响的政府机构；报道称，据对底层数据的审查，美国航天局 NASA、国家公园管理局和能源部在被攻破的政府域名之列，美国专利局确认发生了“非常有限”的入侵。安全研究人员 Anurag Sen 对 TechCrunch 表示，美国联邦 .gov 域名下至少还有 1,800 台存在漏洞的服务器尚未修补。",
+      "date": "2026-12-15",
+      "source": "TechCrunch",
+      "link": "https://techcrunch.com/2026/12/14/a-fresh-wave-of-ai-led-hacks-hit-dozens-of-u-s-government-websites/",
+      "models": []
+    },
+    {
+      "title": "The Verge：诉讼文件显示 Meta 曾规划购买并扫描实体书训练 AI 的“Project Vellum”",
+      "summary": "The Verge 于 2026 年 12 月 14 日 15:27 UTC（对应上海时间 23:27）报道，针对 Meta 的版权诉讼中披露的内部文件显示了一项名为“Project Vellum”的行动：Meta 为避免用 AI 模型训练时的盗版书问题，购买大量实体书并用工业扫描仪扫描，过程中可能销毁这些书。文件显示，该计划一度包括在数月内购买并扫描多达 2000 万本书。出版商和数百名作者起诉 Meta，指控其为训练 Muse Spark 模型使用盗版书籍副本，并在未经许可的情况下扫描实体书。这些是诉讼中披露的文件和原告指控，不是法院认定的事实。",
+      "date": "2026-12-14",
+      "source": "The Verge",
+      "link": "https://www.theverge.com/tech/1055677/meta-project-vellum-book-scanning",
+      "models": []
+    },
+    {
+      "title": "Perplexity 称完成估值 350 亿美元的融资，获英伟达支持",
+      "summary": "TechCrunch 于 2026 年 12 月 14 日 20:41 UTC（对应上海时间 12 月 15 日 04:41）报道，Perplexity CEO Aravind Srinivas 分享了一系列年终公司信息，其中包括融资消息。据 Srinivas 所说，Perplexity 最近完成一轮融资，估值 350 亿美元，并获得“英伟达的大力支持”；他没有透露这一轮的金额。报道称，Perplexity 上一次融资是 2025 年 9 月以 200 亿美元估值融资 2 亿美元。Srinivas 写道：“企业业务占收入的 48%，其中包括 52 家财富 100 强公司。我们今年迄今已处理超过 1 千万亿个 token，其中 74% 是 Computer 或 Teammates 中的智能体任务。”上述经营数据为公司自述。",
+      "date": "2026-12-15",
+      "source": "TechCrunch",
+      "link": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
+      "models": []
+    },
+    {
+      "title": "ClickHouse 完成 5 亿美元 E 轮融资，估值 250 亿美元",
+      "summary": "TechCrunch 于 2026 年 12 月 14 日 19:20 UTC（对应上海时间 12 月 15 日 03:20）报道，为 AI 智能体提供数据库和其他数据基础设施的初创公司 ClickHouse 宣布完成 5 亿美元 E 轮融资，估值 250 亿美元，由 Goldman Sachs Alternatives 旗下 Growth Equity 领投。公司此前在 1 月完成 4 亿美元 D 轮融资，估值 150 亿美元，由 Dragoneer 领投。ClickHouse 提供托管 Postgres 数据库服务，以及可观测性和安全服务；公司称其数据库可存储 PB 级数据，即使被大量并发工作的 AI 智能体访问，也能在毫秒级返回查询结果。上一轮融资后，公司收购了开源大模型可观测性平台 Langfuse。公司称截至 12 月拥有超过 5,000 家客户，包括 Cisco、Lovable、Meta、Ramp、Sierra、Tesla 和 Visa。",
+      "date": "2026-12-15",
+      "source": "TechCrunch",
+      "link": "https://techcrunch.com/2026/12/14/clickhouse-raises-500m-at-25b-valuation-from-goldman-sachs/",
+      "models": []
+    },
+    {
+      "title": "苹果推迟 Siri Recap 和 Live Rewind 的正式发布",
+      "summary": "TechCrunch 于 2026 年 12 月 14 日 19:32 UTC（对应上海时间 12 月 15 日 03:32）报道，苹果最新软件版本为设备带来新的 Siri AI 功能，但不包括音频智能工具 Siri Recap 和 Live Rewind。苹果表示，27.3 软件更新将专注于让 Siri AI 在与应用协作时更强大，并把升级后的 Siri 带到更多地方，包括 HomePod mini 2 和 iPad 的相机应用。苹果在周一的公告中说，这两项音频智能功能将继续在开发者和公开测试版中提供。这两项功能让用户借助 Apple Watch 录制并转录实时音频。苹果在声明中表示：“我们正在推迟 Siri Recap 和 Live Rewind 的公开发布，同时继续完善它们，并回应客户和更广泛社区的反馈。两项功能都将保留在开发者和公开测试版中，我们期待很快把它们带给更多用户。”报道称，27.3 更新将为 Siri AI 新增四种语言：繁体中文、挪威语、土耳其语和越南语。",
+      "date": "2026-12-15",
+      "source": "TechCrunch",
+      "link": "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/",
+      "models": []
+    }
+  ],
+  "papers": [
+    {
+      "title": "LingSante-3.1-flash：开放权重医疗混合专家模型",
+      "titleEn": "LingSante-3.1-flash: Pushing the Frontier of Medical Intelligence",
+      "summary": "LingSante 团队介绍 LingSante-3.1-flash，一个开放权重混合专家模型，总参数 5600 亿、每个 token 激活 250 亿，目标是加强医疗推理和专业判断，同时保留通用能力。训练采用多阶段流程，从知识获取逐步过渡到临床决策执行，包括在医学与通用混合语料上预训练，其中有一份精选的 2.4 万亿 token 医学语料。",
+      "authors": " LingSante Team",
+      "link": "https://arxiv.org/abs/2612.16318"
+    },
+    {
+      "title": "RSI-Compass：评估自主研究、自我改进与递归自我改进的可扩展框架",
+      "titleEn": "RSI-Compass: An Extensible Framework for Evaluating Autonomous Research, Self-Improvement, and Recursive Self-Improvement",
+      "summary": "Lucian Gu、Hugo Liu、Phoenix Yang、Qianjun Pan 等提出 RSI-Compass。作者指出，AI 系统能否从自身研究经验中学习、成为更强的研究者并最终加速自身改进，是该领域的核心开放问题之一；现有评测存在盲点：自主研究基准冻结智能体，只给单个任务结果打分，而智能体自我进化基准依赖简短、简化的任务。",
+      "authors": "Lucian Gu, Hugo Liu, Phoenix Yang, Qianjun Pan, Harold Liu, Daniel Zhao, Tong Li, Bob Ye, Cyrus Lin, Gilfoyle Xu, Yan Qiao, Orleans Ou, Kai Chen",
+      "link": "https://arxiv.org/abs/2612.18769"
+    },
+    {
+      "title": "LatentCommBench：评测并诊断多智能体系统中的潜在通信",
+      "titleEn": "LatentCommBench: Benchmarking and Diagnosing Latent Communication in Multi-Agent LLM Systems",
+      "summary": "Yicheng Tao、Yitian Wang、Haotian Liu、Hongteng Xu 提出 LatentCommBench。作者指出，潜在通信让基于大模型的智能体交换隐藏状态或键值缓存而不是解码后的文本，但它相对单模型推理和文本通信的优势仍不清楚，因为现有评测缺少一致的参照基线、统一的成本核算和对消息内容的因果归因。该基准比较七种代表性的免训练和可学习潜在通信方法。",
+      "authors": "Yicheng Tao, Yitian Wang, Haotian Liu, Hongteng Xu",
+      "link": "https://arxiv.org/abs/2612.03355"
+    },
+    {
+      "title": "前沿语言模型的自我认知：Self-Awareness Index",
+      "titleEn": "Self-Awareness in Frontier Language Models",
+      "summary": "Pengrui Han、Peiyang Song、Xueqiang Xu、Ge Liu 提出 Self-Awareness Index。作者指出，能预测自身行为的模型可以帮助用户决定何时依赖它，也帮助研究者监控其行为；以往工作只在少量单项任务和固定数据集上研究自我预测。作者主张把这种自我认知作为与鲁棒性、泛化并列的顶级评测维度。该框架衡量模型预测与实际行为之间的一致性，不需要参考答案。",
+      "authors": "Pengrui Han, Peiyang Song, Xueqiang Xu, Ge Liu, Jiaxuan You",
+      "link": "https://arxiv.org/abs/2612.18003"
+    },
+    {
+      "title": "EvidenceQuest：确定性评分、可复现的网络智能体基准",
+      "titleEn": "EvidenceQuest: A Woven, Deterministically Graded Benchmark for Reproducible Evaluations of Web Agents",
+      "summary": "Nicholas Kluge Corrêa、Anna Höpfner、Aniket Sen 等提出 EvidenceQuest，一个包含 120 个巴西葡萄牙语网络智能体任务的基准，围绕能力隔离、评测可验证、评分可靠和环境可复现四项要求构建。任务由长期存在的公开来源中的证据链编织而成，并用闭卷探针过滤；数值答案由带类型的确定性评分器打分，不使用大模型评审，在 300 个审核答案上与人工评审一致率为 99.0%；冻结快照离线提供所有工具，使运行可精确重放。",
+      "authors": "Nicholas Kluge Corrêa, Anna Höpfner, Aniket Sen",
+      "link": "https://arxiv.org/abs/2612.16826"
+    },
+    {
+      "title": "通过因果图发现进行智能体技能归因",
+      "titleEn": "Agentic Skill Attribution via Causal Graph Discovery",
+      "summary": "Yuzhu Mao、Liang Zhao 研究智能体技能归因。作者指出，可复用的技能文档是存储程序性知识的模块化方式，但近期基准显示，即使精心编写的技能文档也可能包含降低任务表现的冗余或有害片段。论文提出基于因果发现的技能归因（SACD），恢复“技能—行为—结果”的归因路径。",
+      "authors": "Yuzhu Mao, Liang Zhao",
+      "link": "https://arxiv.org/abs/2612.15898"
+    }
+  ],
+  "models": [],
+  "ecosystem": [
+    {
+      "title": "Google 推出新的 Gemini 智能体，先在美国、加拿大、澳大利亚和韩国开放",
+      "summary": "Google 官方博客发布《Meet the new Gemini agent, built to stay steps ahead》（发布时间对应上海时间 2026 年 12 月 15 日 01:00）。Google 称，新的 Gemini 智能体帮助用户在一个连续对话中处理跨应用和网络的日常任务：它主动提供收件箱中的更新、协调日程，并在后台处理杂事。从今天起，在美国、加拿大、澳大利亚和韩国，用户可以打开 Gemini 应用并选择“Agent”标签页试用；移动端、网页、macOS 和 Windows 均可使用。新的“Agent”标签页把快速提问、进行中的计划和后台杂事放在同一个连续对话中。每天早上，Gemini 会在对话中给出一份定制概览，汇总优先事项、日程冲突以及收件箱和日历中的关键更新；一天中，它只在值得提醒时出声，例如在产生滞纳金前提示未付发票、发现重复预订、提示需要回复的紧急邮件。用户可以随时在 Activity 中查看实时进度、亲自接管屏幕，并通过语音或一键批准确认发送消息、完成购买等重要操作。Google 称后台网页操作在专用的硬件隔离虚拟机中运行。",
+      "source": "Google",
+      "link": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/",
+      "models": []
+    },
+    {
+      "title": "Gemini Live 升级：可并行处理多项任务，挂断后继续完成",
+      "summary": "Google 官方博客发布《The biggest upgrade to Gemini Live yet》（发布时间对应上海时间 2026 年 12 月 15 日 01:00）。Google 称，Gemini Live 现在可以在用户说话时跨应用并行完成多步任务，即使用户挂断或锁屏也会继续；用户可以边说边交代待办事项、共享摄像头或屏幕，让 Gemini 在后台处理工作而不打断对话。例如，用户可以把摄像头对准一堆物品，让 Gemini 在 Google Sheets 中整理成捐赠或库存清单；或在比较航班时共享屏幕，让 Gemini 把最佳选项整理进 Google Doc。任务完成后，Gemini 会发送通知。在发送邮件、编辑共享文档或更新日历邀请之前，Gemini 会先征求用户许可。Google 称，过去六个月每天使用 Gemini Live 的人数翻了一番，语音回复速度提高了 30% 以上。这些新功能今天起在 Android 和 iOS 上的 Gemini 应用中推出，免费使用，支持 70 多种语言和方言。",
+      "source": "Google",
+      "link": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-live-agent/",
+      "models": []
+    },
+    {
+      "title": "OpenAI 发布 Skydive：用语音或文字实时操作电脑",
+      "summary": "OpenAI 发布《Meet Skydive》（RSS 时间对应上海时间 2026 年 12 月 15 日 02:00）。OpenAI 称，Skydive 是一种新的电脑界面，把语言转化为操作：用户通过说话或打字说明需求，就能看到它实时完成。通过 Skydive，用户可以看到屏幕上的内容，并在桌面上的应用中点击、输入和浏览；用户可以观看它的操作、给出反馈，并随时改变方向。Skydive 还可以在屏幕上叠加图形，说明它在做什么、绘制简单图形或标注应用。用户可以在同一次会话中切换文字和语音。OpenAI 称，Skydive 今天起在 macOS 版 ChatGPT 桌面应用中，向欧洲经济区、英国和瑞士以外的所有 Pro 用户，以及全球所有 Business Premium 用户推出；OpenAI 正在努力尽快把它带给这些地区的 Pro 用户以及 Windows。首次使用时，点击 ChatGPT 桌面应用左下角、个人资料右侧的新图标即可。",
+      "source": "OpenAI",
+      "link": "https://openai.com/index/meet-skydive/",
+      "models": []
+    },
+    {
+      "title": "OpenAI 发布《Preserving human understanding in the age of superintelligence》",
+      "summary": "OpenAI 对齐负责人 Kai Chen 与 OpenAI 发布《Preserving human understanding in the age of superintelligence》（RSS 时间对应上海时间 2026 年 12 月 14 日 20:00）。文章提出三点：投资保持和增强人类理解的研究方向；通过维持人类问责来激励理解；让递归自我改进（RSI）处于人类指导下。文章称，随着模型能力增强，把越来越重要的决定交给模型的个人和组织会获得竞争优势，但长期来看，委托可能变成依赖，侵蚀人们保持掌控所需的独立判断能力。文章表示，如果能让人类保持理解世界、塑造世界的能力，应当愿意接受更慢的进展和效率较低的系统。文章也指出，这并不意味着在应用之前必须完全理解，在某些情况下验证就足够，但仍应继续投资于理解。",
+      "source": "OpenAI",
+      "link": "https://openai.com/index/preserving-human-understanding/",
+      "models": []
+    }
+  ]
+}

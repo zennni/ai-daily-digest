@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>每日AI前沿日报 · 2026-12-13</title>
+<style>
+
+
+
+
+
+
+:root{--primary:#1d4ed8;--primary2:#3b82f6;--plight:#dbeafe;--bg:#f4f7ff;--card:#fff;--line:#e2e8f0;--text:#0f172a;--muted:#64748b}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:"PingFang SC","Microsoft YaHei","Segoe UI",sans-serif;background:var(--bg);color:var(--text);font-size:14px;line-height:1.75}
+.container{max-width:800px;margin:0 auto;padding:24px 16px 60px}
+.home-link{display:inline-block;margin-bottom:14px;color:var(--primary);text-decoration:none;font-size:13.5px}
+.home-link:hover{text-decoration:underline}
+header{background:linear-gradient(135deg,#1e3a8a,#2563eb);border-radius:16px;padding:36px 30px;color:#fff;margin-bottom:24px;box-shadow:0 2px 10px rgba(37,99,235,.25)}
+header .date{font-size:13px;opacity:.85;letter-spacing:1px}
+header h1{font-size:28px;margin:6px 0 12px}
+header .note{font-size:14.5px;opacity:.95;background:rgba(255,255,255,.14);border-radius:10px;padding:12px 16px}
+.highlights{background:#eff6ff;border:1px solid #bfdbfe;border-left:5px solid var(--primary);border-radius:12px;padding:18px 22px;margin-bottom:26px}
+.highlights h2{font-size:16px;margin-bottom:10px;color:#1e3a8a}
+.highlights li{margin-left:20px;font-size:14px;margin-bottom:10px;color:#1e3a8a}.highlights li p{margin:6px 0 0;font-weight:400;line-height:1.55}
+section{margin-bottom:30px}
+section>h2{font-size:19px;margin-bottom:14px;padding-left:12px;border-left:5px solid var(--primary);line-height:1.3;color:var(--primary);display:flex;align-items:center}
+section>h2 .count{font-size:12.5px;color:var(--muted);font-weight:400;margin-left:8px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px 20px;margin-bottom:12px;transition:box-shadow .15s ease}
+.card:hover{box-shadow:0 4px 16px rgba(29,78,216,.08)}
+.card h3{font-size:15.5px;margin-bottom:6px;color:var(--text)}
+.card h3 .tag{display:inline-block;font-size:11px;font-weight:500;padding:1px 9px;border-radius:999px;margin-left:6px;vertical-align:middle;color:#fff}
+.tag-hot{background:#ef4444}
+.tag-new{background:#f59e0b}
+.tag-oss{background:#059669}
+.tag-fund{background:#7c3aed}
+.card p{font-size:13.5px;color:#475569}
+.card .meta{font-size:12.5px;color:var(--muted);margin-top:8px}
+.card .meta a{color:var(--primary);text-decoration:none}
+.card .meta a:hover{text-decoration:underline}
+.paper-authors{font-size:12.5px;color:#64748b;margin-top:2px}
+footer{text-align:center;color:#94a3b8;font-size:12px;margin-top:44px}
+.page-toc{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:0 0 20px;padding:10px 12px;background:#fff;border:1px solid var(--line);border-radius:12px;position:sticky;top:0;z-index:20;box-shadow:0 1px 4px rgba(15,23,42,.04)}
+.page-toc .pt-label{font-size:11.5px;color:var(--muted);font-weight:600;margin-right:2px;white-space:nowrap}
+.page-toc a{display:inline-block;font-size:12px;padding:4px 10px;border-radius:999px;border:1px solid var(--line);background:#fff;color:#334155;text-decoration:none;white-space:nowrap}
+@media (hover:hover){.page-toc a:hover{border-color:var(--primary2);color:var(--primary);background:var(--plight)}}
+.highlights,section[id^="sec-"],.section-anchor{scroll-margin-top:56px}
+section>h2{scroll-margin-top:56px}
+
+
+/* digest-ui2:start */
+/* flat header (mobile) + note clamp + toc top + card scale + dark */
+@media (max-width:760px){
+  header{padding:20px 16px;border-radius:12px;margin-bottom:18px}
+  header h1{font-size:20px;margin:4px 0 10px}
+  header .date{font-size:12px}
+  header .note{font-size:13.5px;padding:10px 12px}
+  .container{padding:16px 14px 48px}
+}
+header .note{
+  display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:3;
+  overflow:hidden;line-height:1.65;max-height:calc(1.65em * 3);
+}
+header .note.is-open{-webkit-line-clamp:unset;overflow:visible;display:block;max-height:none}
+.note-toggle{
+  display:inline-block;margin-top:8px;padding:4px 12px;border-radius:999px;
+  border:1px solid rgba(255,255,255,.45);background:rgba(255,255,255,.16);
+  color:#fff;font-size:12px;font-weight:600;font-family:inherit;cursor:pointer;line-height:1.3;
+}
+.note-toggle[hidden]{display:none}
+.card h3{font-size:15px}
+.card p{font-size:13.5px;color:#475569}
+.page-toc{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:0 0 20px;padding:10px 12px;background:#fff;border:1px solid var(--line);border-radius:12px;position:sticky;top:0;z-index:20;box-shadow:0 1px 4px rgba(15,23,42,.04)}
+.page-toc .pt-label{font-size:11.5px;color:var(--muted);font-weight:600;margin-right:2px;white-space:nowrap}
+.page-toc a{display:inline-block;font-size:12px;padding:4px 10px;border-radius:999px;border:1px solid var(--line);background:#fff;color:#334155;text-decoration:none;white-space:nowrap}
+.page-toc a.pt-top{font-weight:700;color:var(--primary);border-color:var(--plight);background:var(--plight)}
+@media (hover:hover){.page-toc a:hover{border-color:var(--primary2);color:var(--primary);background:var(--plight)}}
+.highlights,section[id^="sec-"],.section-anchor{scroll-margin-top:56px}
+section>h2{scroll-margin-top:56px}
+@media (prefers-color-scheme: dark){
+  :root{
+    color-scheme:dark;
+    --primary:#60a5fa;--primary2:#93c5fd;--plight:#1e3a5f;
+    --bg:#0b1220;--card:#111827;--line:#1f2937;--text:#e5e7eb;--muted:#94a3b8;
+  }
+  header{background:linear-gradient(135deg,#0f172a,#1e3a8a);box-shadow:0 2px 10px rgba(0,0,0,.4)}
+  .highlights{background:#0f172a;border-color:#1e3a5f}
+  .highlights h2,.highlights li{color:#93c5fd}
+  .highlights li p{color:#cbd5e1}
+  .page-toc{background:var(--card);border-color:var(--line);box-shadow:0 1px 4px rgba(0,0,0,.35)}
+  .page-toc a{background:var(--card);color:#cbd5e1;border-color:var(--line)}
+  .page-toc a.pt-top{background:var(--plight);color:var(--primary);border-color:#1e40af}
+  .card p{color:#cbd5e1}
+  .paper-authors{color:var(--muted)}
+  footer{color:#64748b}
+  .card:hover{box-shadow:0 4px 16px rgba(0,0,0,.35)}
+  .note-toggle{border-color:rgba(255,255,255,.35);background:rgba(255,255,255,.12)}
+}
+/* digest-ui2:end */
+
+
+
+
+  .card p.en{font-size:12.5px;color:#64748b;margin:.15em 0 .4em;}
+
+
+
+</style>
+</head>
+<body>
+<div class="container">
+<a class="home-link" href="./">← 返回 AI 前沿情报台（综合 Hub）</a>
+<header>
+<div class="date">2026-12-13 · 星期日 · Asia/Shanghai</div>
+<h1>每日AI前沿日报</h1>
+<div class="note">今日主题词：收入放缓，安全出走。采集窗口约为上海时间 12 月 12 日 06:00 至 12 月 13 日 06:00。本期为 2026-12-15 按用户拍板回溯补录的日报，内容只取采集窗口内可核实的公开来源；窗内主要事件之一，是 TechCrunch 援引《华尔街日报》报道，OpenAI 11 月没有达到大部分收入目标，增长较夏季和初秋明显放缓（TechCrunch 页面发布时间 17:27 UTC 12 月 12 日，对应上海时间 12 月 13 日 01:27）。报道称，OpenAI 企业产品销售额比公司收入目标低 42%，企业客户销售额环比仅增长 1%，消费者业务增长 6%；这是媒体援引报道，OpenAI 未在本期来源中公开确认。安全治理方面，TechCrunch 12 月 12 日 18:00 UTC（上海时间 12 月 13 日 02:00）报道，前 Anthropic 安全员工和前 OpenAI 安全员工宣布加入倡导 AI 立法的非营利组织 Encode，推动通过立法约束 AI 实验室；Encode 正在联合支持加州法案 SB 27，即《Keeping Human Control of AI Act》。产业方面，TechCrunch 12 月 12 日 20:50 UTC（上海时间 12 月 13 日 04:50）援引 Forbes 报道，Google 据报暂停了与数据标注初创公司 Mercor 的合作；Google 发言人拒绝置评。模型方面，DeepSeek 在 Hugging Face 建立 DeepSeek-V4.1-Flash-1214 仓库（创建时间 15:40 UTC 12 月 12 日，对应上海时间 23:40），MIT 许可；模型卡称它是在 DeepSeek-V4.1-Flash 和 1017 版本基础上的升级版本。DeepSeek API 更新日志把 1214 更新记在 2026 年 12 月 14 日。论文方面，本窗为周六 06:00 至周日 06:00，按 arXiv 公布时刻表，窗内没有新目次公布；本期论文沿用 12 月 11 日（周五）新目次中前一日未收录的篇目。本窗为周末，可核实的窗内公开事件少于工作日，本期照实收录，不凑数。一句话：据《华尔街日报》，OpenAI 11 月收入增长放缓；前 Anthropic、OpenAI 安全员工加入 Encode 推动立法；DeepSeek 在 Hugging Face 上线 1214 版本仓库。</div>
+</header>
+<nav class="page-toc" aria-label="本页目录">
+<span class="pt-label">目录</span>
+<a class="pt-top" href="#">回顶</a>
+<a href="#sec-highlights">今日看点</a>
+<a href="#sec-news">行业新闻</a>
+<a href="#sec-papers">前沿论文</a>
+<a href="#sec-models">模型动态</a>
+<a href="#sec-ecosystem">生态动态</a>
+</nav>
+<section class="highlights" id="sec-highlights">
+<h2>今日看点</h2>
+<ul>
+<li>据《华尔街日报》，OpenAI 11 月未达大部分收入目标：企业产品销售额比目标低 42%；媒体援引报道</li>
+<li>前 Anthropic、OpenAI 安全员工加入 Encode，推动立法约束 AI 实验室</li>
+<li>据 Forbes，Google 暂停与数据标注公司 Mercor 的合作；Google 拒绝置评</li>
+<li>DeepSeek 在 Hugging Face 上线 DeepSeek-V4.1-Flash-1214 仓库，MIT 许可</li>
+<li>论文：沿用周五新目次未收录篇目（周末窗内无新目次）</li>
+</ul>
+</section>
+
+<section id="sec-news">
+<h2>行业新闻 <span class="count">3</span></h2>
+<div class="card">
+<h3>据《华尔街日报》，OpenAI 11 月未达大部分收入目标，增长明显放缓 <span class="tag tag-hot">热</span></h3>
+<p>TechCrunch 于 2026 年 12 月 12 日 17:27 UTC（对应上海时间 12 月 13 日 01:27）援引《华尔街日报》报道，OpenAI 11 月没有达到大部分收入目标，增长较夏季和初秋明显放缓。据报道，OpenAI 企业产品销售额比公司收入目标低 42%；消费者订阅也未达到目标，公司在扩大大型广告主支出方面也遇到困难。报道称，公司对企业客户的销售额环比仅增长 1%，消费者业务增长 6%；《华尔街日报》还称，GitHub、Jane Street 和 OpenRouter 等关键客户的支出大幅下降。报道称，OpenAI 11 月底的年化收入约为 500 亿美元，意味着过去几个月增长停滞。报道提到的可能原因包括今年早些时候的降价，以及 GPT 6.2 发布反响平平；CEO Sam Altman 曾承认“显然 6.2 有人们不喜欢的地方”。这是媒体援引报道，本期未找到 OpenAI 的公开确认。</p>
+<div class="meta">2026-12-13 · TechCrunch / WSJ · <a href="https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/" target="_blank" rel="noopener">原文 ↗</a></div>
+</div>
+<div class="card">
+<h3>前 Anthropic、OpenAI 安全员工加入 Encode，推动立法约束 AI 实验室</h3>
+<p>TechCrunch 于 2026 年 12 月 12 日 18:00 UTC（对应上海时间 12 月 13 日 02:00）报道，过去一周，两名前安全员工——分别来自 Anthropic 和 OpenAI——宣布把争取 AI 安全的努力从实验室带到立法领域。前 Anthropic 员工宣布辞职加入非营利组织 Encode；前 OpenAI 安全员工 Jasmine Wang 也加入 Encode，两人将就 AI 政策制定的技术方面提供建议。报道引述 Weinberg 对 TechCrunch 说：“我们离拥有超人能力如此之近，离确保它们在超级智能阶段安全却如此之远……通过政策解决这一集体行动问题是最重要的事。”Encode 成立于 2020 年，曾联合支持加州 2025 年要求大型 AI 开发者提高安全透明度的 SB 53，并称帮助推动了纽约 RAISE 法案通过；如今它联合支持加州法案 SB 27，即《Keeping Human Control of AI Act》，该法案将赋予州政府逐步升级的手段迫使放缓，例如允许限制用于前沿 AI 研发（包括递归自我改进）的算力。Weinberg 说，他加入 Anthropic 时，公司的 Claude 主导约 1% 的研发；到 8 月，这一比例增长到约 26%。SB 27 尚非已通过的法律。</p>
+<div class="meta">2026-12-13 · TechCrunch · <a href="https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/" target="_blank" rel="noopener">原文 ↗</a></div>
+</div>
+<div class="card">
+<h3>据 Forbes，Google 暂停与数据标注初创公司 Mercor 的合作</h3>
+<p>TechCrunch 于 2026 年 12 月 12 日 20:50 UTC（对应上海时间 12 月 13 日 04:50）报道，据 Forbes 报道，Google 已暂停与 AI 数据标注初创公司 Mercor 的合作；Mercor 最近几周一直在回应有关其帮助中国 AI 公司追赶美国竞争对手的指责。消息人士称，这一决定与 Mercor 在中国的业务无关。Google 发言人拒绝对 Forbes 的报道置评；TechCrunch 也已联系 Mercor 请求置评。报道回顾，争议始于 Mercor 的竞争对手 Micro1 发帖称，中国 AI 公司通过“蒸馏美国模型，并从同样的美国供应商购买同样的专家后训练数据”缩小与美国的差距；Mercor CEO Brendan Foody 回应称“这些指控是错误的”，并坚称公司“有严格禁止蒸馏的政策”，还说“对中国的销售占我们收入不到 1%”。</p>
+<div class="meta">2026-12-13 · TechCrunch / Forbes · <a href="https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/" target="_blank" rel="noopener">原文 ↗</a></div>
+</div>
+</section>
+
+<section id="sec-papers">
+<h2>前沿论文 <span class="count">4</span></h2>
+<div class="card">
+<h3>在递归自我对弈中保持任务原则</h3>
+<div class="paper-authors">Preserving Task Principles in Recursive Self-Play · Runsheng Yu, Shuxin Zhuang, Zhuoyang Song, Yanchen Deng, Tao Li</div>
+<p>Runsheng Yu、Shuxin Zhuang、Zhuoyang Song、Yanchen Deng、Tao Li 研究任务生成式递归自我对弈。作者指出，其学习目标主要关注在不断演化的课程上的表现，没有显式考虑持续遵守有效推理和行为所依据的原则；模型可能整体任务表现提升，却变得不那么可靠地遵守此前遵守的任务原则，作者称之为原则遗忘。作者把对这些原则的遵守操作化为约束保真度，涵盖协议、依据和表示，并提出保留引导的自我对弈（RGSP）。</p>
+<div class="meta"><a href="https://arxiv.org/abs/2612.14114" target="_blank" rel="noopener">arXiv ↗</a></div>
+</div>
+<div class="card">
+<h3>PyRUA-Coder 1.0：面向实时开放世界的机器人使用智能体</h3>
+<div class="paper-authors">PyRUA-Coder 1.0: Towards a Real-Time Open-World Robot-Use Agent · Ruiyang Si, Guodong Lv, Jiayu Huang, Haoqing Wang, Xiaoyi Zhang, Kewei Zhang, Feixiang Ruan, Yintianrun Zhang, Yufan Deng, Yichen Liu, Xu Huang, Ye Huang, Yihao Zhang, Hao Chen, Shukai Gong, Duomin Wang, Haiwen Feng, Xiuyu Li, Zhen Dong, Daquan Zhou</div>
+<p>Ruiyang Si、Guodong Lv、Jiayu Huang、Haoqing Wang、Xiaoyi Zhang 等提出 PyRUA-Coder 1.0。作者指出，机器人使用智能体必须兼顾实时执行和开放世界泛化，而对显式推理的需求与基于文本的动作表示内在相关；基于代码的动作表示则不同，可执行代码本身就能表达空间关系、时间依赖和组合逻辑，使大量显式思维链变得多余。作者据此提出残差上下文推理（RCR），用行级语义标注替代独立的推理过程，保留可执行代码之外与任务相关的上下文。</p>
+<div class="meta"><a href="https://arxiv.org/abs/2612.17172" target="_blank" rel="noopener">arXiv ↗</a></div>
+</div>
+<div class="card">
+<h3>Into the Continuum：高效的半连续扩散语言模型</h3>
+<div class="paper-authors">Into the Continuum: Efficient Semi-Continuous Diffusion LLMs · Xinyang Zhou, Zigeng Chen, Qi Li, Xinchao Wang</div>
+<p>Xinyang Zhou、Zigeng Chen、Qi Li、Xinchao Wang 提出半连续扩散语言模型 SC-dLLM。作者指出，连续扩散语言模型在去噪步骤中不断细化部分确定的 token 表示，但学习这种生成机制通常需要大量训练。作者称 SC-dLLM 是首个用少量数据把预训练自回归大模型转换为分块连续状态生成的方法：联合端点重建和内部去噪，使同一个预测器适应 MASK 输入、连续状态和干净 token 上下文。</p>
+<div class="meta"><a href="https://arxiv.org/abs/2612.16310" target="_blank" rel="noopener">arXiv ↗</a></div>
+</div>
+<div class="card">
+<h3>KTransformers-FineTune：面向内存受限系统的异构混合专家微调</h3>
+<div class="paper-authors">KTransformers-FineTune: Beyond Offload with Layout-Aware and Schedule-Optimized Heterogeneous MoE Fine-Tuning · Peilin Li, Xingxing Hao, Hongbo Kang, Hongtao Chen, Weiyu Xie, Yujie Yang, Bowen Wu, Yaowei Zheng, Huanming Shen, Qingliang Ou, Boxin Zhang, Jingqi Tang, Ziwei Yuan, Jianwei Dong, Jiaheng Dai, Dongdong Kuang, Zhangchi Feng, Qianrui Yang, Shaoyuan Chen, Jiahao Wang, Yaochen Han, Yuening Zhu, Jiaqi Liao, Xianglin Chen, Zhiyuan Ai, Yongwei Wu, Mingxing Zhang</div>
+<p>Peilin Li、Xingxing Hao、Hongbo Kang、Hongtao Chen 等提出 KTransformers-FineTune。作者指出，在内存受限的 GPU-CPU 系统上本地微调万亿参数混合专家模型，对隐私敏感的适配很重要；现有异构系统依赖以 GPU 为中心的卸载方式，在稀疏 MoE 上会受 PCIe 限制。论文通过布局感知和调度优化的方式改进异构微调。</p>
+<div class="meta"><a href="https://arxiv.org/abs/2612.13730" target="_blank" rel="noopener">arXiv ↗</a></div>
+</div>
+</section>
+
+<section id="sec-models">
+<h2>模型动态 <span class="count">1</span></h2>
+<div class="card">
+<h3>DeepSeek-V4.1-Flash-1214 <span class="tag tag-oss">开源</span></h3>
+<p>DeepSeek 在 Hugging Face 上线 DeepSeek-V4.1-Flash-1214 仓库，仓库创建于 2026 年 12 月 12 日 15:40 UTC（对应上海时间 23:40），许可为 MIT，任务类型标注为 image-text-to-text。模型卡称，DeepSeek-V4.1-Flash-1214 是在 DeepSeek-V4.1-Flash 和 DeepSeek-V4.1-Flash-1017 基础上的升级版本，系统性解决了早期版本的主要局限；按 DeepSeek 自报的基准，它的总体表现与体积数倍于它的开源模型相当，但仍落后于领先的闭源模型。模型卡还称，与 1017 版本相比，1214 保持相近的总输出长度，同时通过并行工具调用大幅减少工具调用轮次和等待时间，缩短端到端任务完成时间。DeepSeek API 更新日志把“DeepSeek-V4.1-Flash-1214 更新”记在 2026 年 12 月 14 日，称官方网页端、APP 与 API 模型已同步变更为新模型，API 调用方式与价格保持不变。上述性能为 DeepSeek 自报。</p>
+<div class="meta">DeepSeek · <a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214" target="_blank" rel="noopener">原文 ↗</a></div>
+</div>
+</section>
+
+<section id="sec-ecosystem">
+<h2>Agent / Skill 生态 <span class="count">0</span></h2>
+<div class="card">
+<p>本窗内未找到可核实的 Agent / Skill 生态发布。</p>
+</div>
+</section>
+<footer>由运营 · daily-ai-digest 生成 · 早六日报，早八补刀（采集窗口 12-12 06:00 至 12-13 06:00，Asia/Shanghai）</footer>
+</div>
+<!-- digest-ui2:js -->
+
+<script>
+(function(){
+  var note=document.querySelector('header .note');
+  if(note){
+    var btn=document.querySelector('.note-toggle');
+    if(!btn){
+      btn=document.createElement('button');
+      btn.type='button';
+      btn.className='note-toggle';
+      btn.setAttribute('aria-expanded','false');
+      btn.textContent='展开';
+      note.insertAdjacentElement('afterend', btn);
+    }
+    function measureNeeds(){
+      var open=note.classList.contains('is-open');
+      if(open) note.classList.remove('is-open');
+      var needs=note.scrollHeight>note.clientHeight+2;
+      if(open) note.classList.add('is-open');
+      return needs;
+    }
+    function syncBtn(){
+      var open=note.classList.contains('is-open');
+      btn.setAttribute('aria-expanded', open?'true':'false');
+      btn.textContent=open?'收起':'展开';
+      if(!open && !measureNeeds()) btn.hidden=true;
+      else btn.hidden=false;
+    }
+    btn.addEventListener('click', function(){
+      note.classList.toggle('is-open');
+      syncBtn();
+    });
+    requestAnimationFrame(syncBtn);
+    window.addEventListener('resize', function(){ if(!note.classList.contains('is-open')) syncBtn(); });
+  }
+  var topLink=document.querySelector('.page-toc a.pt-top');
+  if(topLink){
+    topLink.addEventListener('click', function(e){
+      e.preventDefault();
+      window.scrollTo({top:0,behavior:'smooth'});
+      try{ history.replaceState(null,'',location.pathname+location.search); }catch(_){}
+    });
+  }
+})();
+<\/script>
+</body>
+</html>

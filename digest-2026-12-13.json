@@ -1,0 +1,89 @@
+{
+  "meta": {
+    "date": "2026-12-13",
+    "week": "星期日",
+    "note": "今日主题词：收入放缓，安全出走。采集窗口约为上海时间 12 月 12 日 06:00 至 12 月 13 日 06:00。本期为 2026-12-15 按用户拍板回溯补录的日报，内容只取采集窗口内可核实的公开来源；窗内主要事件之一，是 TechCrunch 援引《华尔街日报》报道，OpenAI 11 月没有达到大部分收入目标，增长较夏季和初秋明显放缓（TechCrunch 页面发布时间 17:27 UTC 12 月 12 日，对应上海时间 12 月 13 日 01:27）。报道称，OpenAI 企业产品销售额比公司收入目标低 42%，企业客户销售额环比仅增长 1%，消费者业务增长 6%；这是媒体援引报道，OpenAI 未在本期来源中公开确认。安全治理方面，TechCrunch 12 月 12 日 18:00 UTC（上海时间 12 月 13 日 02:00）报道，前 Anthropic 安全员工和前 OpenAI 安全员工宣布加入倡导 AI 立法的非营利组织 Encode，推动通过立法约束 AI 实验室；Encode 正在联合支持加州法案 SB 27，即《Keeping Human Control of AI Act》。产业方面，TechCrunch 12 月 12 日 20:50 UTC（上海时间 12 月 13 日 04:50）援引 Forbes 报道，Google 据报暂停了与数据标注初创公司 Mercor 的合作；Google 发言人拒绝置评。模型方面，DeepSeek 在 Hugging Face 建立 DeepSeek-V4.1-Flash-1214 仓库（创建时间 15:40 UTC 12 月 12 日，对应上海时间 23:40），MIT 许可；模型卡称它是在 DeepSeek-V4.1-Flash 和 1017 版本基础上的升级版本。DeepSeek API 更新日志把 1214 更新记在 2026 年 12 月 14 日。论文方面，本窗为周六 06:00 至周日 06:00，按 arXiv 公布时刻表，窗内没有新目次公布；本期论文沿用 12 月 11 日（周五）新目次中前一日未收录的篇目。本窗为周末，可核实的窗内公开事件少于工作日，本期照实收录，不凑数。一句话：据《华尔街日报》，OpenAI 11 月收入增长放缓；前 Anthropic、OpenAI 安全员工加入 Encode 推动立法；DeepSeek 在 Hugging Face 上线 1214 版本仓库。"
+  },
+  "highlights": [
+    {
+      "title": "据《华尔街日报》，OpenAI 11 月未达大部分收入目标：企业产品销售额比目标低 42%；媒体援引报道"
+    },
+    {
+      "title": "前 Anthropic、OpenAI 安全员工加入 Encode，推动立法约束 AI 实验室"
+    },
+    {
+      "title": "据 Forbes，Google 暂停与数据标注公司 Mercor 的合作；Google 拒绝置评"
+    },
+    {
+      "title": "DeepSeek 在 Hugging Face 上线 DeepSeek-V4.1-Flash-1214 仓库，MIT 许可"
+    },
+    {
+      "title": "论文：沿用周五新目次未收录篇目（周末窗内无新目次）"
+    }
+  ],
+  "news": [
+    {
+      "title": "据《华尔街日报》，OpenAI 11 月未达大部分收入目标，增长明显放缓",
+      "summary": "TechCrunch 于 2026 年 12 月 12 日 17:27 UTC（对应上海时间 12 月 13 日 01:27）援引《华尔街日报》报道，OpenAI 11 月没有达到大部分收入目标，增长较夏季和初秋明显放缓。据报道，OpenAI 企业产品销售额比公司收入目标低 42%；消费者订阅也未达到目标，公司在扩大大型广告主支出方面也遇到困难。报道称，公司对企业客户的销售额环比仅增长 1%，消费者业务增长 6%；《华尔街日报》还称，GitHub、Jane Street 和 OpenRouter 等关键客户的支出大幅下降。报道称，OpenAI 11 月底的年化收入约为 500 亿美元，意味着过去几个月增长停滞。报道提到的可能原因包括今年早些时候的降价，以及 GPT 6.2 发布反响平平；CEO Sam Altman 曾承认“显然 6.2 有人们不喜欢的地方”。这是媒体援引报道，本期未找到 OpenAI 的公开确认。",
+      "date": "2026-12-13",
+      "source": "TechCrunch / WSJ",
+      "link": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
+      "models": []
+    },
+    {
+      "title": "前 Anthropic、OpenAI 安全员工加入 Encode，推动立法约束 AI 实验室",
+      "summary": "TechCrunch 于 2026 年 12 月 12 日 18:00 UTC（对应上海时间 12 月 13 日 02:00）报道，过去一周，两名前安全员工——分别来自 Anthropic 和 OpenAI——宣布把争取 AI 安全的努力从实验室带到立法领域。前 Anthropic 员工宣布辞职加入非营利组织 Encode；前 OpenAI 安全员工 Jasmine Wang 也加入 Encode，两人将就 AI 政策制定的技术方面提供建议。报道引述 Weinberg 对 TechCrunch 说：“我们离拥有超人能力如此之近，离确保它们在超级智能阶段安全却如此之远……通过政策解决这一集体行动问题是最重要的事。”Encode 成立于 2020 年，曾联合支持加州 2025 年要求大型 AI 开发者提高安全透明度的 SB 53，并称帮助推动了纽约 RAISE 法案通过；如今它联合支持加州法案 SB 27，即《Keeping Human Control of AI Act》，该法案将赋予州政府逐步升级的手段迫使放缓，例如允许限制用于前沿 AI 研发（包括递归自我改进）的算力。Weinberg 说，他加入 Anthropic 时，公司的 Claude 主导约 1% 的研发；到 8 月，这一比例增长到约 26%。SB 27 尚非已通过的法律。",
+      "date": "2026-12-13",
+      "source": "TechCrunch",
+      "link": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+      "models": []
+    },
+    {
+      "title": "据 Forbes，Google 暂停与数据标注初创公司 Mercor 的合作",
+      "summary": "TechCrunch 于 2026 年 12 月 12 日 20:50 UTC（对应上海时间 12 月 13 日 04:50）报道，据 Forbes 报道，Google 已暂停与 AI 数据标注初创公司 Mercor 的合作；Mercor 最近几周一直在回应有关其帮助中国 AI 公司追赶美国竞争对手的指责。消息人士称，这一决定与 Mercor 在中国的业务无关。Google 发言人拒绝对 Forbes 的报道置评；TechCrunch 也已联系 Mercor 请求置评。报道回顾，争议始于 Mercor 的竞争对手 Micro1 发帖称，中国 AI 公司通过“蒸馏美国模型，并从同样的美国供应商购买同样的专家后训练数据”缩小与美国的差距；Mercor CEO Brendan Foody 回应称“这些指控是错误的”，并坚称公司“有严格禁止蒸馏的政策”，还说“对中国的销售占我们收入不到 1%”。",
+      "date": "2026-12-13",
+      "source": "TechCrunch / Forbes",
+      "link": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
+      "models": []
+    }
+  ],
+  "papers": [
+    {
+      "title": "在递归自我对弈中保持任务原则",
+      "titleEn": "Preserving Task Principles in Recursive Self-Play",
+      "summary": "Runsheng Yu、Shuxin Zhuang、Zhuoyang Song、Yanchen Deng、Tao Li 研究任务生成式递归自我对弈。作者指出，其学习目标主要关注在不断演化的课程上的表现，没有显式考虑持续遵守有效推理和行为所依据的原则；模型可能整体任务表现提升，却变得不那么可靠地遵守此前遵守的任务原则，作者称之为原则遗忘。作者把对这些原则的遵守操作化为约束保真度，涵盖协议、依据和表示，并提出保留引导的自我对弈（RGSP）。",
+      "authors": "Runsheng Yu, Shuxin Zhuang, Zhuoyang Song, Yanchen Deng, Tao Li",
+      "link": "https://arxiv.org/abs/2612.14114"
+    },
+    {
+      "title": "PyRUA-Coder 1.0：面向实时开放世界的机器人使用智能体",
+      "titleEn": "PyRUA-Coder 1.0: Towards a Real-Time Open-World Robot-Use Agent",
+      "summary": "Ruiyang Si、Guodong Lv、Jiayu Huang、Haoqing Wang、Xiaoyi Zhang 等提出 PyRUA-Coder 1.0。作者指出，机器人使用智能体必须兼顾实时执行和开放世界泛化，而对显式推理的需求与基于文本的动作表示内在相关；基于代码的动作表示则不同，可执行代码本身就能表达空间关系、时间依赖和组合逻辑，使大量显式思维链变得多余。作者据此提出残差上下文推理（RCR），用行级语义标注替代独立的推理过程，保留可执行代码之外与任务相关的上下文。",
+      "authors": "Ruiyang Si, Guodong Lv, Jiayu Huang, Haoqing Wang, Xiaoyi Zhang, Kewei Zhang, Feixiang Ruan, Yintianrun Zhang, Yufan Deng, Yichen Liu, Xu Huang, Ye Huang, Yihao Zhang, Hao Chen, Shukai Gong, Duomin Wang, Haiwen Feng, Xiuyu Li, Zhen Dong, Daquan Zhou",
+      "link": "https://arxiv.org/abs/2612.17172"
+    },
+    {
+      "title": "Into the Continuum：高效的半连续扩散语言模型",
+      "titleEn": "Into the Continuum: Efficient Semi-Continuous Diffusion LLMs",
+      "summary": "Xinyang Zhou、Zigeng Chen、Qi Li、Xinchao Wang 提出半连续扩散语言模型 SC-dLLM。作者指出，连续扩散语言模型在去噪步骤中不断细化部分确定的 token 表示，但学习这种生成机制通常需要大量训练。作者称 SC-dLLM 是首个用少量数据把预训练自回归大模型转换为分块连续状态生成的方法：联合端点重建和内部去噪，使同一个预测器适应 MASK 输入、连续状态和干净 token 上下文。",
+      "authors": "Xinyang Zhou, Zigeng Chen, Qi Li, Xinchao Wang",
+      "link": "https://arxiv.org/abs/2612.16310"
+    },
+    {
+      "title": "KTransformers-FineTune：面向内存受限系统的异构混合专家微调",
+      "titleEn": "KTransformers-FineTune: Beyond Offload with Layout-Aware and Schedule-Optimized Heterogeneous MoE Fine-Tuning",
+      "summary": "Peilin Li、Xingxing Hao、Hongbo Kang、Hongtao Chen 等提出 KTransformers-FineTune。作者指出，在内存受限的 GPU-CPU 系统上本地微调万亿参数混合专家模型，对隐私敏感的适配很重要；现有异构系统依赖以 GPU 为中心的卸载方式，在稀疏 MoE 上会受 PCIe 限制。论文通过布局感知和调度优化的方式改进异构微调。",
+      "authors": "Peilin Li, Xingxing Hao, Hongbo Kang, Hongtao Chen, Weiyu Xie, Yujie Yang, Bowen Wu, Yaowei Zheng, Huanming Shen, Qingliang Ou, Boxin Zhang, Jingqi Tang, Ziwei Yuan, Jianwei Dong, Jiaheng Dai, Dongdong Kuang, Zhangchi Feng, Qianrui Yang, Shaoyuan Chen, Jiahao Wang, Yaochen Han, Yuening Zhu, Jiaqi Liao, Xianglin Chen, Zhiyuan Ai, Yongwei Wu, Mingxing Zhang",
+      "link": "https://arxiv.org/abs/2612.13730"
+    }
+  ],
+  "models": [
+    {
+      "name": "DeepSeek-V4.1-Flash-1214",
+      "vendor": "DeepSeek",
+      "highlight": "DeepSeek 在 Hugging Face 上线 DeepSeek-V4.1-Flash-1214 仓库，仓库创建于 2026 年 12 月 12 日 15:40 UTC（对应上海时间 23:40），许可为 MIT，任务类型标注为 image-text-to-text。模型卡称，DeepSeek-V4.1-Flash-1214 是在 DeepSeek-V4.1-Flash 和 DeepSeek-V4.1-Flash-1017 基础上的升级版本，系统性解决了早期版本的主要局限；按 DeepSeek 自报的基准，它的总体表现与体积数倍于它的开源模型相当，但仍落后于领先的闭源模型。模型卡还称，与 1017 版本相比，1214 保持相近的总输出长度，同时通过并行工具调用大幅减少工具调用轮次和等待时间，缩短端到端任务完成时间。DeepSeek API 更新日志把“DeepSeek-V4.1-Flash-1214 更新”记在 2026 年 12 月 14 日，称官方网页端、APP 与 API 模型已同步变更为新模型，API 调用方式与价格保持不变。上述性能为 DeepSeek 自报。",
+      "link": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214"
+    }
+  ],
+  "ecosystem": []
+}

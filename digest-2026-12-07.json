@@ -1,0 +1,71 @@
+{
+  "meta": {
+    "date": "2026-12-07",
+    "week": "星期一",
+    "note": "今日主题词：应用构建器停摆。采集窗口约为上海时间 12 月 6 日 06:00 至 12 月 7 日 06:00。本期为 2026-12-15 按用户拍板回溯补录的日报，内容只取采集窗口内可核实的公开来源；窗内主要事件之一，是旧金山的“氛围编程”（vibe coding）初创公司 Anything 宣布关闭其 AI 应用构建器（TechCrunch 页面发布时间 21:42 UTC 12 月 6 日，对应上海时间 12 月 7 日 05:42）。公司在周末通过邮件通知用户，称将不再是 AI 应用构建器；网站写明 12 月 11 日停用应用编辑器，2027 年 1 月 4 日停止托管服务，用户可在 3 月 4 日前导出项目。公司去年融资 1100 万美元，估值 1 亿美元。模型方面，上海创智学院（Shanghai Innovation Institute）在 Hugging Face 上线开放权重基础模型 Nex N3-266B-Base 及其 Phase3 检查点（仓库创建时间分别为 07:49 UTC 和 12:00 UTC 12 月 6 日，对应上海时间 15:49 和 20:00），Apache 2.0 许可；模型卡称其为混合专家基础模型，总参数 2654 亿、每 token 激活 138 亿，从零训练 15.8 万亿 token，支持 100 万上下文。生态方面，Hugging Face 博客发布《Harness Adapters for All, Now!》（页面 datePublished 为 12 月 7 日 00:00 UTC，对应上海时间 08:00），介绍为特定智能体外壳训练的小型附加权重。论文方面，本窗为周日 06:00 至周一 06:00，按 arXiv 公布时刻表，周一新目次于上海时间周一 09:00 公布，晚于本窗结束，窗内没有新目次；本期论文沿用 12 月 4 日（周五）新目次中此前未收录的篇目。本窗为周末，可核实的窗内公开事件较少，本期照实收录，不凑数。一句话：氛围编程初创公司 Anything 宣布关闭 AI 应用构建器，上海创智学院上线开放权重基础模型 Nex N3-266B-Base。"
+  },
+  "highlights": [
+    {
+      "title": "氛围编程初创公司 Anything 宣布关闭 AI 应用构建器：12 月 11 日停用编辑器，2027 年 1 月 4 日停止托管"
+    },
+    {
+      "title": "上海创智学院上线开放权重基础模型 Nex N3-266B-Base：2654 亿总参／138 亿激活，Apache 2.0"
+    },
+    {
+      "title": "Hugging Face 博客介绍外壳适配器（harness adapters）：为特定智能体外壳训练的小型附加权重"
+    },
+    {
+      "title": "论文：沿用周五新目次未收录篇目（窗内无新目次）"
+    }
+  ],
+  "news": [
+    {
+      "title": "氛围编程初创公司 Anything 宣布关闭 AI 应用构建器",
+      "summary": "TechCrunch 于 2026 年 12 月 6 日 21:42 UTC（对应上海时间 12 月 7 日 05:42）报道，旧金山的氛围编程初创公司 Anything 将在融资达到 1 亿美元估值一年多后，关闭其 AI 应用构建器。公司周末通过邮件通知用户关闭事宜。网站写明，将于 12 月 11 日停用应用编辑器，并于 2027 年 1 月 4 日停止托管服务，届时平台上运行的应用将下线；用户在 3 月 4 日前可导出或迁移项目，之后代码、数据库和其他资产将被永久删除。Anything 建议用户把应用迁移到同类平台 Replit，也可以把代码、数据库、资产和密钥导出为一个 ZIP 文件，并把域名转移到其他注册商。公司由 Dhruv Amin 和 Marcus Lowe 创立，去年从 Footwork、Uncork Capital、Bessemer Venture Partners 和 M13 等投资方融资 1100 万美元，估值 1 亿美元。公司在给用户的邮件中说：“我们做出了艰难的决定，让 Anything 走向新方向。它将不再是 AI 应用构建器。”报道还提到，Anything 8 月推出的智能体平台 Skydive 上周表示将于 1 月 4 日关停现有平台。",
+      "date": "2026-12-07",
+      "source": "TechCrunch",
+      "link": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
+      "models": []
+    }
+  ],
+  "papers": [
+    {
+      "title": "CodeV：用智能体编程生成时空代理，实现细粒度可控的视频生成",
+      "titleEn": "CodeV: Taming Video Generation via Agentic Coding",
+      "summary": "Longbin Ji、Wenxue Li、Kaifei Wang、Yujia Zhang、Jiaqi Xu 等提出 CodeV。作者指出，视频生成正从粗粒度合成转向细粒度的导演式控制，但现有模型仍难以满足复杂的组合约束，尤其是细粒度意图对齐、准确而富有表现力的运动，以及跨镜头和视角的场景状态一致性。CodeV 把代码驱动的时空代理生成与基于扩散的照片级视频合成结合起来；为在复杂约束下构建准确的代理，它采用分层智能体编排来协调约束理解、时空规划、自适应运动建模和代码生成，并用约束感知的自适应修正，基于执行结果做验证和有针对性的迭代修正。",
+      "authors": "Longbin Ji, Wenxue Li, Kaifei Wang, Yujia Zhang, Jiaqi Xu, Songlian Li, Xiaodi Li, Le Wang, Quande Liu, Xi Chen",
+      "link": "https://arxiv.org/abs/2612.07890"
+    },
+    {
+      "title": "Robots Should Not Start Over：把过去的机器人执行经验变成可复用经验",
+      "titleEn": "Robots Should Not Start Over",
+      "summary": "Zeyu Lou、Yanhong Zeng、Shaohan Yu、Yong Wang、Ken Li 等提出 SnowBall。作者指出，新的任务回合不一定是新问题，过去的尝试可能已经握有下一次成功的关键：成功提供可借鉴的策略，失败提供可带走的教训。SnowBall 把过去的机器人执行转化为冻结视觉语言模型可复用的经验：记忆智能体先把执行记录转化为带条件的案例和可复用知识，视觉语言模型据此判断过去经验如何适用于当前场景，并在需要时做新的测量来调整动作。",
+      "authors": "Zeyu Lou, Yanhong Zeng, Shaohan Yu, Yong Wang, Ken Li, Jiazhe Wei, Wende Tan, Yujun Shen, Yukang Cao, Chenyang Si",
+      "link": "https://arxiv.org/abs/2612.05284"
+    },
+    {
+      "title": "Copanion：面向可信自主研究的 AI 研究智能体",
+      "titleEn": "Copanion: Towards a Trustworthy Autonomous Research Agent",
+      "summary": "Xiaohe Bo、Ruifeng Hu、Jianxun Lian、Haotian Li 提出 Copanion。作者指出，当前自主研究系统可能停滞在局部探索中，产生幻觉或验证不足的发现；不断扩展的研究轨迹也让研究者难以评估进度、审查证据并有效介入。作者提出可信自主研究的三项核心原则：自我改进、可审计性和人类主导权，并据此设计 Copanion，把自主探索与有效、间歇性的人类参与结合起来。",
+      "authors": "Xiaohe Bo, Ruifeng Hu, Jianxun Lian, Haotian Li, Ji Zhu, Hao Liao, Xu Chen",
+      "link": "https://arxiv.org/abs/2612.04936"
+    }
+  ],
+  "models": [
+    {
+      "name": "Nex N3-266B-Base",
+      "vendor": "上海创智学院（Shanghai Innovation Institute）",
+      "highlight": "上海创智学院在 Hugging Face 上线开放权重基础模型 Nex N3-266B-Base，仓库创建于 2026 年 12 月 6 日 07:49 UTC（对应上海时间 15:49）；同系列的 Nex N3-266B-Phase3 仓库创建于同日 12:00 UTC（对应上海时间 20:00）。两者许可均为 Apache 2.0。模型卡称，Nex N3-266B-Base 是该系列退火后的基础检查点，为混合专家（MoE）基础模型，总参数 2654 亿、每 token 激活 138 亿，从零训练 15.8 万亿 token，其中包括 4000 亿 token 的 100 万上下文余弦退火阶段，历时两个月。Phase3 是退火前的基础检查点，取自第三阶段结束时，经过 15.4 万亿 token 的恒定学习率预训练（64K 上下文 7.5 万亿、256K 上下文 4.9 万亿、100 万上下文 3.0 万亿）。模型卡同时公开了 5000 亿 token 以上的预训练数据和用于评测的 Tiny-SFT 数据集，并链接技术报告。这是基础模型，不是对话或指令模型。",
+      "link": "https://huggingface.co/nex-agi/Nex-N3-266B-Base"
+    }
+  ],
+  "ecosystem": [
+    {
+      "title": "Hugging Face 博客介绍外壳适配器：为特定智能体外壳训练的小型附加权重",
+      "summary": "Hugging Face 博客发布《Harness Adapters for All, Now!》（页面 datePublished 为 2026 年 12 月 7 日 00:00 UTC，对应上海时间 08:00）。文章称，社区正在训练外壳适配器（harness adapters），让开放权重模型在人们已在使用的工具中表现更好；这类适配器是加到语言模型上的一小组权重，帮助模型使用特定外壳，可提升特定领域的表现，并帮助模型更高效地使用外壳工具。文章介绍了为六个外壳训练 Inkling 2 Mini 适配器的经验、任务选择和评测方法，以及如何用同样的方法为自己的模型和外壳训练适配器。文章举例，在 UltraTerminal Hard 上，使用 Pi 外壳、高推理强度、每次尝试限时一小时的情况下，适配后的模型在 89 个任务中有 70.8% 至少在三次尝试中的一次解决，基础模型为 56.2%。训练时保持基础权重冻结，只训练附加权重；推理时可把适配器与基础模型一起加载，也可以合并权重作为单一模型部署。",
+      "source": "Hugging Face",
+      "link": "https://huggingface.co/blog/harness-adapters-for-all",
+      "models": []
+    }
+  ]
+}

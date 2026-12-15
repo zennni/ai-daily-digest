@@ -1,0 +1,124 @@
+{
+  "meta": {
+    "date": "2026-12-03",
+    "week": "星期四",
+    "note": "今日主题词：本地跑 Claude，Dots 下放。采集窗口约为上海时间 12 月 2 日 06:00 至 12 月 3 日 06:00。本期为 2026-12-15 按用户拍板回溯补录的日报，内容只取采集窗口内可核实的公开来源；窗内主要事件之一，是 AWS 与 Anthropic 在 AWS re:Invent 大会上宣布，企业客户将首次能在自己的数据中心运行 Claude（TechCrunch 页面发布时间 14:00 UTC 12 月 2 日，对应上海时间 22:00）。新的本地部署通过 AWS 的 AI Factories 服务和 Bedrock 提供；双方还宣布 Claude Managed Agents for Amazon Bedrock。AWS 称，系统依托新版自研硬件 Nitro v7，把工作负载隔离，使模型提供方和 AWS 都无法访问企业数据，包括提示词、输出和上传的文件。产品方面，OpenAI 宣布把智能体 Dots 开放给全球 ChatGPT Plus 用户，并把欧洲经济区、英国和瑞士纳入可用范围；Dots 现已在全球 Plus、Pro、Business Standard 和 Business Premium 计划上可用，在 ChatGPT Enterprise 上默认开启（OpenAI 官方文章 RSS 时间对应上海时间 12 月 2 日 08:00）。TechCrunch 同日报道（14:35 UTC，对应上海时间 22:35），Dots 拥有自己的虚拟电脑，可使用超过 10,000 个插件，并新增活动视图；OpenAI 称 ChatGPT 现有 12 亿周活跃用户、超过 1 亿付费订阅用户。另据 TechCrunch，OpenAI 同 Salesforce 扩大合作（RSS 时间对应上海时间 09:05）。安全方面，TechCrunch 12 月 2 日 19:29 UTC（上海时间 12 月 3 日 03:29）报道，Perplexity 发布事后分析，称其在 11 月第一周抵挡了一次持续的 AI 驱动网络攻击；攻击者试图获取足够权限以劫持公司的 Amazon Bedrock 账户，使用的是开源外壳 Cairn，Perplexity 找到了一台暴露在公网上的指挥控制服务器。政策方面，TechCrunch 12 月 2 日 20:46 UTC（上海时间 12 月 3 日 04:46）报道，参议员 Bernie Sanders 周三在参议院发表讲话，宣布 AI 为“国家紧急状态”，并引用 Yoshua Bengio、Geoffrey Hinton 等研究者的警告；这是一位参议员的表态，不是法律或行政决定。密码学方面，Amazon、Anthropic、Apple、Cloudflare、Google、Meta、Microsoft、OpenAI 和 Oracle 发布联合声明，支持美国政府关于尽快迁移到 NIST 后量子密码标准的呼吁（OpenAI 网站 RSS 时间对应上海时间 12 月 2 日 16:00）。研究方面，OpenAI 发布经济研究报告《The demand for frontier intelligence》，称企业用户向大型推理模型发送的请求量是七个月前的三倍（RSS 时间对应上海时间 12 月 3 日 04:00），为 OpenAI 自报。论文收录 12 月 2 日（周三）新目次：按 arXiv 公布时刻表，该目次于上海时间 12 月 2 日上午公布，落在本窗内；本期从 Hugging Face 当日论文页选取 6 篇智能体方向论文。一句话：AWS 与 Anthropic 让企业首次能在自有数据中心运行 Claude，OpenAI 把 Dots 开放给全球 ChatGPT Plus，Perplexity 披露一次 AI 驱动攻击的事后分析。"
+  },
+  "highlights": [
+    {
+      "title": "AWS 与 Anthropic 宣布企业可在自有数据中心运行 Claude：通过 AI Factories 与 Bedrock，依托 Nitro v7 隔离工作负载"
+    },
+    {
+      "title": "OpenAI 把智能体 Dots 开放给全球 ChatGPT Plus，并扩展到欧洲经济区、英国和瑞士；Dots 在 Enterprise 默认开启"
+    },
+    {
+      "title": "Perplexity 发布事后分析：11 月第一周抵挡一次 AI 驱动的攻击，攻击者试图劫持其 Amazon Bedrock 账户"
+    },
+    {
+      "title": "参议员 Bernie Sanders 在参议院称 AI 为“国家紧急状态”；参议员表态，不是法律"
+    },
+    {
+      "title": "Amazon、Anthropic、Apple 等九家公司联合声明，支持尽快迁移到 NIST 后量子密码标准"
+    },
+    {
+      "title": "OpenAI 经济研究报告：企业用户向大型推理模型的请求量是七个月前的三倍；OpenAI 自报"
+    }
+  ],
+  "news": [
+    {
+      "title": "AWS 与 Anthropic 宣布企业可在自有数据中心运行 Claude",
+      "summary": "TechCrunch 于 2026 年 12 月 2 日报道（页面发布时间 14:00 UTC，对应上海时间 22:00），Amazon Web Services 与 Anthropic 周二在 AWS re:Invent 大会上宣布，企业客户将首次能在自己的数据中心运行 Claude。新的本地部署通过 AWS 的 AI Factories 服务及其 AI 管理服务 Bedrock 提供。AI Factories 即此前的私有云，在客户自己的数据中心里提供完全托管的 AWS AI 系统和配套基础设施，可包含 AWS 自研的 Trainium 芯片和／或英伟达 GPU；客户提供电力和机房空间，Amazon 提供并管理设备。双方还宣布 Claude Managed Agents for Amazon Bedrock，让企业在自己的 AWS 基础设施内运行基于 Claude 的智能体。TechCrunch 称，这些系统依托 Amazon 自研硬件的新版本 Nitro v7，它隔离工作负载，使模型提供方和 AWS 都无法访问企业数据，包括提示词、输出和上传的文件；Amazon 称 Nitro v7 是 Anthropic 首次允许 Claude 本地部署的原因之一。",
+      "date": "2026-12-02",
+      "source": "TechCrunch",
+      "link": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
+      "models": [
+        "Claude"
+      ]
+    },
+    {
+      "title": "参议员 Bernie Sanders 在参议院称 AI 为“国家紧急状态”，呼吁国会“防止人类灾难”",
+      "summary": "TechCrunch 于 2026 年 12 月 2 日 20:46 UTC（对应上海时间 12 月 3 日 04:46）报道，参议员 Bernie Sanders（独立，佛蒙特州）周三在参议院发表讲话，宣布 AI 为“国家紧急状态”。他说：“我们正在面对一种领先专家警告可能消灭全人类的产品，而国会允许这种产品在没有任何最基本保障的情况下被开发和部署。”他在讲话中大量引用 Yoshua Bengio 和 Geoffrey Hinton 的警告，并提到前 Google DeepMind 科学家以及 Anthropic CEO Dario Amodei 等人的看法。他还说：“我知道有些人称我为危言耸听者……我宁愿安全也不愿后悔。”报道同时提到，英伟达 CEO 黄仁勋周二在众议院接受问询，并将于周四出席参议院银行委员会的公开听证。这是一位参议员的表态，不是已通过的法律或行政决定。",
+      "date": "2026-12-03",
+      "source": "TechCrunch",
+      "link": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/",
+      "models": []
+    },
+    {
+      "title": "Perplexity 发布事后分析：抵挡一次试图窃取令牌、劫持 Bedrock 账户的 AI 驱动攻击",
+      "summary": "TechCrunch 于 2026 年 12 月 2 日 19:29 UTC（对应上海时间 12 月 3 日 03:29）报道，Perplexity 周三发布详细的事后分析，称其在 11 月第一周抵挡了一次持续的 AI 驱动网络攻击。攻击者先花几天悄悄收集凭证，然后向 Perplexity 服务器大量发起提权尝试，试图获得足够权限以劫持公司的 Amazon Bedrock 账户。Perplexity 找到了一台指挥这次攻击的服务器，该服务器暴露在公网上，因此公司获得了相当完整的攻击视图。攻击使用了一个名为 Cairn 的开源外壳。报告称至少还有另外两家公司遭到类似攻击，报告中只称其为“Company A”和“Company B”，目标都是能访问前沿模型的账户。Perplexity 成功挡住了攻击。",
+      "date": "2026-12-03",
+      "source": "TechCrunch",
+      "link": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/",
+      "models": []
+    },
+    {
+      "title": "九家科技公司联合声明，支持美国政府关于尽快迁移到后量子密码的呼吁",
+      "summary": "Amazon、Anthropic、Apple、Cloudflare、Google、Meta、Microsoft、OpenAI 和 Oracle 发布《Joint statement on transition to post-quantum cryptography》（OpenAI 网站 RSS 时间对应上海时间 2026 年 12 月 2 日 16:00）。声明称，美国政府敦促各组织迁移到美国国家标准与技术研究院（NIST）后量子密码（PQC）标准中的算法，并尽快加快迁移；九家公司表示正在支持各组织和政府在互联网范围内实施这一转变。声明本身很短，没有给出具体迁移时间表。",
+      "date": "2026-12-02",
+      "source": "OpenAI / 联合声明",
+      "link": "https://openai.com/index/joint-statement-post-quantum-cryptography",
+      "models": []
+    }
+  ],
+  "papers": [
+    {
+      "title": "Freehand：把“苦涩的教训”带到智能体外壳，只给模型 shell、记忆和计量器",
+      "titleEn": "Freehand: The Bitter Lesson Comes to Agent Harnesses",
+      "summary": "Zezi Zeng、Yuke Zhao、Muzhao Tian、Yifan Yang 等提出 Freehand。作者借“苦涩的教训”（Bitter Lesson）指出，主流智能体外壳（harness）替模型做了很多决定：提示词规定解题方式，工具集和超时限定行动方式，阈值压缩决定记住什么，而这些决定都在模型看到任务之前就已固定；对较弱的模型，这些预设是拐杖，对前沿模型则成了笼子。Freehand 是一个通用外壳，只遵循一条规则：给模型一个 shell、它自己的记忆和一个计量器，其余一切交给模型决定。论文自报的对比结果见原文。",
+      "authors": "Zezi Zeng, Yuke Zhao, Muzhao Tian, Yifan Yang, Qi Dai, Bei Liu, Kai Qiu, Zhaoxin Luo, Ji Li, Rao Fu, Carlos Castro, Shengyu Fu, Bohan Zhuang, Jihua Zhu, Chong Luo",
+      "link": "https://arxiv.org/abs/2612.02442"
+    },
+    {
+      "title": "Self-Context：让长程智能体用图结构自己管理上下文",
+      "titleEn": "Self-Context: Graph-Based Context Self-Management for Long-Horizon Agents",
+      "summary": "Ziheng Wang、Chengyi Yang、Renxu Bao、Zhishang Xiang 等提出 Self-Context。作者指出，长程智能体的上下文是有限资源，任何大小的上下文窗口都会遇到上下文污染和信息相关性问题；现有方法默认把关键发现留在交互历史里就够后续决策使用，难以应对不断累积的上下文噪声和不可逆的上下文压缩。Self-Context 是一个位于大模型和原生外壳之间、即插即用的图结构框架，让大模型接管上下文管理，由两部分组成：用于结构化探索的图管理，以及用于保存历史的历史管理。",
+      "authors": "Ziheng Wang, Chengyi Yang, Renxu Bao, Zhishang Xiang, Chengsong Huang, Wenhao Li, Junnan Zhu, Delai Qiu, Yining Wang, Shengping Liu, Jinsong Su",
+      "link": "https://arxiv.org/abs/2612.01681"
+    },
+    {
+      "title": "策略约束的因果修复：工具调用智能体的多步恢复计划护栏",
+      "titleEn": "Policy-Constrained Causal Repair for Tool-Using Agents",
+      "summary": "Vikash Singh、Debargha Ganguly、Weicong Chen、Aman Goel 等提出 Policy-Constrained Causal Repair。作者指出，一次工具调用可能符合所有策略规则却仍造成损害，例如付款超时后，一次获得授权的重试可能让客户被重复扣款。该方法评估多步恢复计划而不是孤立的调用：丢弃任何分支上可能违反策略的计划，用随机化日志同时为所有候选风险给出上界，使保证在选择之后仍然成立，并在后续轮次中执行最接近的已认证计划。作者称在精确环境中证书的错误认证率为 0%，计划执行避免了单次调用审批带来的 3.7 至 7 倍风险违规。数字均为论文自报。",
+      "authors": "Vikash Singh, Debargha Ganguly, Weicong Chen, Aman Goel, Yanyan Zhang, Mohsen Hariri, Sreehari Sankar, Chaoda Song, Yuting Shao, Alexander Nemecek, Osama Zafar, Kai Ye, Biyao Zhang, Xinpeng Li, Shouren Wang, Wang Yang, Erman Ayday, Jing Ma, Vipin Chaudhary",
+      "link": "https://arxiv.org/abs/2612.00565"
+    },
+    {
+      "title": "HandsOffBench：智能体能不能从头到尾自主完成日常项目",
+      "titleEn": "HandsOffBench: Can Agents Autonomously Complete Everyday Projects from Start to Finish?",
+      "summary": "Yuxin Chen、Zhengzhou Cai、Yi Zhang、Ziang Ye 等提出 HandsOffBench。作者指出，随着模型在单项任务上的表现提升，一个核心问题是智能体能否在没有进一步人工介入的情况下可靠完成完整的日常项目。该基准包含 32 个日常项目，运行在一个动态模拟世界中，其中有 70 个网页应用、194 个有状态服务和代码执行环境；项目来自不同背景的个人，需要跨应用和服务协调多个子任务。每个项目都被改写成带有检查的可执行任务。",
+      "authors": "Yuxin Chen, Zhengzhou Cai, Yi Zhang, Ziang Ye, Yaorui Shi, Mayongyi Jin, Yaqi Huo, Fan Wu, An Wang, Hansi Yang, Xi Su, Yueqing Sun, Xierui Song, Xiang Wang, An Zhang, Tat-Seng Chua",
+      "link": "https://arxiv.org/abs/2612.01122"
+    },
+    {
+      "title": "Context Clash：编程智能体跨工具指令文件冲突有多普遍",
+      "titleEn": "Context Clash: Prevalence and Limits of Lightweight Detectors for Cross-Tool Coding-Agent Instruction Conflicts",
+      "summary": "Aditi Patodiya 研究仓库级指令文件。作者指出，这类文件是编程智能体的持久配置，但项目越来越多地为不同工具维护并行文件，这些文件单独看都合理，却可能规定互不兼容的操作。研究估计跨工具冲突出现的频率，并测试轻量筛查器能否把冲突与合理的工具专用说明区分开。两名标注者独立审阅了 128 个仓库概率样本中所有符合条件的文件对，再基于证据裁定。结论是冲突影响约五分之一符合条件的仓库，最常见于命令或工具链。",
+      "authors": "Aditi Patodiya",
+      "link": "https://arxiv.org/abs/2612.00485"
+    },
+    {
+      "title": "Mighty Models, Terrible Teammates：前沿模型单独解题强，协作时却少给信息",
+      "titleEn": "Mighty Models, Terrible Teammates",
+      "summary": "George Kaissis、Florian A. Hölzl 研究模型协作。作者指出，领先的 AI 模型擅长单独解决问题，但协作仍常因沟通不畅和信息不足而失败。研究把七个前沿模型两两配对，在四个带有私有约束的协作工程任务上运行，共 702 个实时回合、4,042 次两两队友偏好和 2,560 次任务中途掉线交接，分离出“信息不足”（给伙伴的信息少于交流所需）现象，即使在得满分 1.00 的运行中也存在。标准任务分数、孤立的任务后评分和保留检查都接近 100%，而匿名的同伴偏好明显下降。",
+      "authors": "George Kaissis, Florian A. Hölzl",
+      "link": "https://arxiv.org/abs/2612.01514"
+    }
+  ],
+  "models": [],
+  "ecosystem": [
+    {
+      "title": "OpenAI 把智能体 Dots 开放给全球 ChatGPT Plus，并扩展到欧洲经济区、英国和瑞士",
+      "summary": "OpenAI 官方文章《Bringing dots to more people in ChatGPT》（RSS 时间对应上海时间 2026 年 12 月 2 日 08:00）称，Dots 将在全球范围进入 ChatGPT Plus，并在欧洲经济区、英国和瑞士扩展可用范围；Dots 现已在全球 Plus、Pro、Business Standard 和 Business Premium 计划上可用，在 ChatGPT Enterprise 上默认开启。OpenAI 称 Dots 是能承担持续性职责的主动式个人助理，会学习对用户重要的事，并在用户开口前寻找帮忙的机会，例如发现网费意外上涨并寻找更优惠的方案、发现已购商品降价后在用户同意下发起退款请求、跨网站留意符合预算的公寓。TechCrunch 同日报道（14:35 UTC，对应上海时间 22:35），Dots 拥有自己的虚拟电脑来获取和执行任务，会利用用户此前与 ChatGPT 和 Codex 的对话记住偏好；它可使用超过 10,000 个插件，包括 Slack、Google Drive、Gmail、OpenTable、Figma、Atlassian 和 Instacart。新增功能包括用于查看进行中任务并随时停止的活动视图，以及通过 1Password 等密码管理器代用户登录网站。OpenAI 称 Dots 很快会拥有自己的电子邮箱；ChatGPT 移动端也在推出新的 Dots 标签页。OpenAI 称 ChatGPT 现有 12 亿周活跃用户、超过 1 亿付费订阅用户。",
+      "source": "OpenAI / TechCrunch",
+      "link": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+      "models": []
+    },
+    {
+      "title": "OpenAI 与 Salesforce 扩大合作，把 Salesforce 工作流带入 ChatGPT 和 Dots",
+      "summary": "OpenAI 官方文章《OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots》（RSS 时间对应上海时间 2026 年 12 月 2 日 09:05）宣布双方扩大合作。本期只核实到标题与发布时间，具体合作细节以原文为准。",
+      "source": "OpenAI",
+      "link": "https://openai.com/index/expanding-our-salesforce-partnership",
+      "models": []
+    }
+  ]
+}

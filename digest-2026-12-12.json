@@ -1,0 +1,120 @@
+{
+  "meta": {
+    "date": "2026-12-12",
+    "week": "星期六",
+    "note": "今日主题词：Astra 换代，国会再询。采集窗口约为上海时间 12 月 11 日 06:00 至 12 月 12 日 06:00。本期为 2026-12-15 按用户拍板回溯补录的日报，内容只取采集窗口内可核实的公开来源；窗内主要事件之一，是 OpenAI 发布新旗舰模型 GPT-6.3 Astra（OpenAI 官方文章 RSS 时间对应上海时间 12 月 12 日 03:00）。OpenAI 称，它在编程、视觉设计和专业工作上树立新的前沿；在 Terminal-Bench 4.1 上得分高于 Gemini 4 Neon 和 Claude Fable 5.2，单任务成本为 Fable 的十分之一。OpenAI 还称，ChatGPT Plus、Pro 和 Business 用户的 GPT-6.3 Astra 用量比 GPT-6.2 Astra 提高 3 倍，API 标准模式和快速模式的服务速度提高 25%；Astra 首次能直接感知运动和声音。上述为 OpenAI 自报。政策方面，TechCrunch 12 月 11 日 15:59 UTC（上海时间 23:59）报道，英伟达 CEO 黄仁勋周四出席众议院情报委员会闭门听证，会后议员的早期反应很负面；众议员 Pat Fallon 说“我不知道这是犯罪活动还是令人难以置信的疏忽”。产品方面，TechCrunch 12 月 11 日 07:41 UTC（上海时间 15:41）报道，个人智能体公司 Instinct 的 CEO Noah Shinn 称，其个人智能体将于 12 月 14 日从 WhatsApp 下架，欧洲、巴西和土耳其等监管机构已阻止 Meta 把竞品 AI 助理赶出 WhatsApp 的地区除外；Instinct 已在美国推出 RCS 版本，并发布 Android 应用。研究与基础设施方面，Google DeepMind 发布 CANOS-PST 与 CANOS-Switch 两种方法，称可在毫秒级缓解电网拥堵（页面发布时间 15:00 UTC 12 月 11 日，对应上海时间 22:59）。融资方面，TechCrunch 12 月 11 日 16:10 UTC（上海时间 12 月 12 日 00:10）报道，热泵初创公司 Karman Industries 完成 3.2 亿美元融资，投后估值 16 亿美元，业务从工业供热转向数据中心冷却。论文收录 12 月 11 日（周五）新目次，该目次于上海时间 12 月 11 日上午公布，落在本窗内；本期从 Hugging Face 当日论文页选取 6 篇。一句话：OpenAI 发布新旗舰 GPT-6.3 Astra，黄仁勋在众议院情报委员会闭门听证后遭议员负面评价，Instinct 准备从 WhatsApp 转向自有应用和 RCS。"
+  },
+  "highlights": [
+    {
+      "title": "OpenAI 发布 GPT-6.3 Astra：称编程、视觉设计和专业工作达到新前沿，首次能直接感知运动和声音；Plus、Pro、Business 用量提高 3 倍"
+    },
+    {
+      "title": "黄仁勋出席众议院情报委员会闭门听证，会后议员反应负面"
+    },
+    {
+      "title": "Instinct 称其个人智能体将于 12 月 14 日从 WhatsApp 下架（欧洲、巴西、土耳其等除外），已推出 RCS 版本和 Android 应用"
+    },
+    {
+      "title": "Google DeepMind 发布 CANOS-PST 与 CANOS-Switch，称可在毫秒级缓解电网拥堵"
+    },
+    {
+      "title": "热泵初创公司 Karman Industries 完成 3.2 亿美元融资，投后估值 16 亿美元，转向数据中心冷却"
+    }
+  ],
+  "news": [
+    {
+      "title": "OpenAI 发布新旗舰模型 GPT-6.3 Astra",
+      "summary": "OpenAI 发布《Introducing GPT‑6.3 Astra》（RSS 时间对应上海时间 2026 年 12 月 12 日 03:00），称 GPT-6.3 Astra 是面向最难工作的新旗舰模型，“更聪明、更快，也更善于协作”。OpenAI 称，它在编程、视觉设计和专业工作上树立新的前沿；在 Terminal-Bench 4.1 上，GPT-6.3 Astra 得分高于 Gemini 4 Neon 和 Claude Fable 5.2，单任务成本为 Fable 的十分之一；在人们日常更常用的中等推理强度下，它在关键基准上取得最高分和最低单任务成本。OpenAI 表示，ChatGPT Plus、Pro 和 Business 用户的 GPT-6.3 Astra 用量比 GPT-6.2 Astra 提高 3 倍；API 中标准模式和快速模式的服务速度提高 25%，使其成为 OpenAI 迄今最快的前沿模型。Astra 首次能直接感知运动和声音，把声音像文本和图像一样作为 token 处理。OpenAI 称，在 855 个网站提示词上，评审在近五分之四的比较中更偏好 GPT-6.3 Astra 而非 GPT-6.2 Astra 构建的网站；它在衡量跨语言改写程序能力的 Vals AI 基准上取得 89.6% 的新高。上述为 OpenAI 自报。",
+      "date": "2026-12-12",
+      "source": "OpenAI",
+      "link": "https://openai.com/index/introducing-gpt-6-3-astra",
+      "models": [
+        "GPT-6.3 Astra"
+      ]
+    },
+    {
+      "title": "黄仁勋出席众议院情报委员会闭门听证，会后议员反应负面",
+      "summary": "TechCrunch 于 2026 年 12 月 11 日 15:59 UTC（对应上海时间 23:59）报道，英伟达 CEO 黄仁勋前一天再次出席美国国会，这次是众议院情报委员会的闭门听证。由于听证不公开，外界不知道具体说了什么，但议员的早期反应“似乎几乎是灾难性的”。众议员 Pat Fallon（共和党，得克萨斯州）说：“我不知道这是犯罪活动还是令人难以置信的疏忽。”众议员 Dan Crenshaw（共和党，得克萨斯州）对记者说：“我本希望出来之后不那么担心，但我并没有不那么担心。”报道称，听证前英伟达准备了防止芯片走私的方案，但议员似乎并不满意；有报道称，议员正借英伟达的 Megaspeed 问题，对特朗普政府商务部如何管理出口管制展开更广泛的调查。",
+      "date": "2026-12-11",
+      "source": "TechCrunch",
+      "link": "https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress/",
+      "models": []
+    },
+    {
+      "title": "Karman Industries 完成 3.2 亿美元融资，转向数据中心冷却",
+      "summary": "TechCrunch 于 2026 年 12 月 11 日 16:10 UTC（对应上海时间 12 月 12 日 00:10）报道，热泵初创公司 Karman Industries 周五表示完成 3.2 亿美元融资，投后估值 16 亿美元，背景是公司业务从工业供热转向数据中心冷却。公司最初希望用类似火箭发动机涡轮机械的高功率热泵替代工业领域的天然气，后来推出称为热加工单元（HPU）的冷却系统。Karman 称，其 HPU 可搬运 10 兆瓦热量，能替代五台传统冷水机组，同时少用 10% 的电力；系统不用水，而是以二氧化碳作为工质把 GPU 的热量带出数据中心，占地比传统设备少 80%。本轮 B 轮由 Interlagos 和 Riot Ventures 领投，Google、Microsoft、Jane Street 等参投；资金将用于在洛杉矶附近建设 Gigawerx-1 工厂，计划 2027 年夏天生产首批商用机组。Karman 称客户对 HPU 的需求超过 3 吉瓦，约合 3000 台。上述性能为公司自述。",
+      "date": "2026-12-12",
+      "source": "TechCrunch",
+      "link": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
+      "models": []
+    }
+  ],
+  "papers": [
+    {
+      "title": "Perdura：模型做决定，运行时保存状态",
+      "titleEn": "Perdura: The Model Decides, the Runtime Keeps State",
+      "summary": "Haoyu Wang、Zhen Wang、Zhiyu Yang、Hanqing Wang 等提出 Perdura。作者指出，语言模型智能体在外壳中工作，外壳负责构建模型上下文并执行动作；如今外壳保存一份记录发生了什么的对话记录，把“现在什么成立”留给模型每一步自己推断。作者主张分工：模型做决定，外壳保存任务状态。当动作是代码时（如 CodeAct），动作产生的状态就是运行中程序的状态。Perdura 是一个 CodeAct 外壳，其运行时保存这一状态，并向模型展示状态的投影。与四个常用外壳相比，Perdura 位于分数与成本的帕累托前沿。",
+      "authors": "Haoyu Wang, Zhen Wang, Zhiyu Yang, Hanqing Wang, Kaichen Huang, Shuo Wang, Bo An",
+      "link": "https://arxiv.org/abs/2612.05288"
+    },
+    {
+      "title": "JARVIS-Bench：用真实用户的长期日常轨迹评测个人智能智能体",
+      "titleEn": "JARVIS-Bench: Benchmarking Personal Intelligence Agents on Long-Horizon Real-User Daily Traces",
+      "summary": "Weizhi Zhang、Wei-Chieh Huang、Yueqing Liang、Liwei Jiang 等提出 JARVIS-Bench。作者指出，个人智能智能体要从长期交互中学习用户的偏好、习惯、需求和情绪状态，预期能预判需求、主动提供帮助、推断用户从未明确说出的偏好；现有个性化基准缺少跨越较长时间、覆盖多个领域的真实用户数据，且通常把个性化简化为推荐和事实检索。JARVIS-Bench 由真实用户的日常轨迹整理并辅以合成数据构建。",
+      "authors": "Weizhi Zhang, Wei-Chieh Huang, Yueqing Liang, Liwei Jiang, Zhengxiang Wang, Liangwei Yang, Zechen Li, Yuchen Wu, Haozhen Zhang, Yu Wang, Yuanchen Bei, Yue Zhou, Siqi Zhu, Henry Peng Zou, Jiahong Liu, Xinni Zhang, Paul Martin, Joseph Marvin Imperial, Yuyang Luo, Xiongxiao Xu, Baixiang Huang, Shanglin Wu, Lucas Resck, Yibo Wang, Yuqing Liu, Langzhou He, Chengze Li, Yuxin Tian, Kening Zheng, Enze Ma, Boi Huynh, Zheng Hui, Rui Yang, Tao Feng, Jie Yang, Shanghao Li, Haoran Wang, Wooseong Yang, Hanrong Zhang, Huanhuan Ma, Daye Yoon, Yaozu Wu, Shikan Lian, Xiaoqian Ruan, Fangxin Wang, Hyeonjeong Park, Hins Hu, Wenzhe Fan, Chen Wang, Yifan Wang, Jintao Huang, Yijun Wang, Haixin Wang, Yating Wu, Cheng Qian, Yifan Gu, Dongyuan Li, Song Wang, Aylin Caliskan, Jindong Wang, Xiao Luo, Yankai Chen, Kai Shu, Xue Liu, Yuexing Hao, Xiaomin Li, Philip S. Yu",
+      "link": "https://arxiv.org/abs/2611.40844"
+    },
+    {
+      "title": "GoodCodeBench：用真实代码评审评测仓库级可维护性智能体",
+      "titleEn": "GoodCodeBench: Evaluating Repository-Level Maintainability Agents from Real Code Reviews",
+      "summary": "Peiyang Liu、Liang Wang、Nan Yang、Furu Wei 等提出 GoodCodeBench。作者指出，大模型越来越多地编写生产代码，但多数基准只检查预期测试输出；按测试通过率筛选，模型擅长通过测试，而代码可维护性没有被衡量。该基准包含来自 91 个 GitHub 仓库、13 种语言的 100 个代码评审任务，覆盖模块化、API 设计、重复代码、复杂度、可测试性和可读性七个离线 Docker 通道；智能体在没有后续 Git 历史的离线容器中修改代码以回应评审。",
+      "authors": "Peiyang Liu, Liang Wang, Nan Yang, Furu Wei, Xi Wang, Wei Ye",
+      "link": "https://arxiv.org/abs/2612.07307"
+    },
+    {
+      "title": "Proof or Hack? 作弊会传染，智能则不然",
+      "titleEn": "Proof or Hack? Hacks are Contagious, Intelligence is Less So",
+      "summary": "Hongzhou Lin、Mikhail Belkin 讨论 AI 求解超出人类能力的科学问题。作者以 Levent Alpöge 与 Claude 提出的黎曼猜想候选证明为例：1700 万行 Lean 代码远超人工审查的规模，它是证明还是作弊，我们能否分辨？作者提出 D² 测试（Demonstration and Diversification），通过测量作弊在不同任务间的可迁移性来发现潜在作弊。",
+      "authors": "Hongzhou Lin, Mikhail Belkin",
+      "link": "https://arxiv.org/abs/2612.15466"
+    },
+    {
+      "title": "B-MEM：基于信念状态使用程序性知识的大模型智能体",
+      "titleEn": "B-MEM: Belief-Grounded Procedural Knowledge Use for LLM Agents",
+      "summary": "Minsung Kim、Nakyeong Yang、Kang-il Lee、Seunghyun Yoon 提出 B-MEM。作者指出，智能体可以复用过去经验或专家示范中的程序性知识，这些知识被提炼为技能并在推理时检索；但像常规 RAG 那样把检索到的技能直接加入上下文，可能让智能体遵循不必要或不可行的流程。作者称 B-MEM 是首个把技能使用建立在显式信念状态上的框架：它维护一个关于环境和任务进度的自然语言信念，据此评估每个检索技能的适用性和效用。",
+      "authors": "Minsung Kim, Nakyeong Yang, Kang-il Lee, Seunghyun Yoon, Minbeom Kim, Kyomin Jung",
+      "link": "https://arxiv.org/abs/2612.16400"
+    },
+    {
+      "title": "编程智能体能构建搜索引擎吗：Search-Engine Bench",
+      "titleEn": "Can Coding Agents Build Search Engines?",
+      "summary": "Jianlyu Chen、Bingyu Yan、Haoran Jin、Niklas Muennighoff 等提出 Search-Engine Bench，作者称其为首个评估编程智能体开发和优化搜索引擎能力的基准。它包含 47 个覆盖现代搜索栈的真实任务，包括构建和优化搜索流水线、训练骨干模型和开发检索增强生成系统。每个任务把在公开验证数据上的交互式开发与在私有保留查询上的隔离评测分开。",
+      "authors": "Jianlyu Chen, Bingyu Yan, Haoran Jin, Niklas Muennighoff, Jianjin Zhang, Nan Wang, Jiahao Wang, Lei Xiong, Siqi Bao, Chaozhuo Li, Qiwei Ye, Defu Lian, Zheng Liu",
+      "link": "https://arxiv.org/abs/2612.16984"
+    }
+  ],
+  "models": [
+    {
+      "name": "GPT-6.3 Astra",
+      "vendor": "OpenAI",
+      "highlight": "OpenAI 发布新旗舰模型 GPT-6.3 Astra（RSS 时间对应上海时间 2026 年 12 月 12 日 03:00）。OpenAI 称其在编程、视觉设计和专业工作上树立新的前沿，首次能直接感知运动和声音，并能把视频帧一起编码以节省 token；在分析长视频时，它可以决定以更高帧率重看几秒，或重听一小段对话。OpenAI 称，ChatGPT Plus、Pro 和 Business 用户的用量比 GPT-6.2 Astra 提高 3 倍，API 服务速度提高 25%。上述为 OpenAI 自报。",
+      "link": "https://openai.com/index/introducing-gpt-6-3-astra"
+    }
+  ],
+  "ecosystem": [
+    {
+      "title": "Instinct 称个人智能体将于 12 月 14 日从 WhatsApp 下架，已推出 RCS 版本和 Android 应用",
+      "summary": "TechCrunch 于 2026 年 12 月 11 日报道（页面发布时间 07:41 UTC 12 月 11 日，对应上海时间 15:41），Meta 旗下 WhatsApp 再次收紧对智能体的限制。AI 初创公司 Instinct 的 CEO Noah Shinn 称，公司的个人智能体将于 12 月 14 日从 WhatsApp 下架，欧洲、巴西和土耳其等监管机构已采取行动阻止 Meta 把竞品 AI 助理赶出 WhatsApp 的地区除外。Shinn 称，公司本周已在美国推出 RCS 版本，并将扩展到其他国家；公司还发布了 Android 应用，并提供 iOS 测试版的抢先体验。该智能体也已在 Telegram 和 Signal 等平台可用。报道提到，另一家 AI 智能体公司也被要求从 WhatsApp 移除其智能体；英国竞争与市场管理局本周早些时候已开始调查 Meta 屏蔽其他智能体的做法。",
+      "source": "TechCrunch",
+      "link": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
+      "models": []
+    },
+    {
+      "title": "Google DeepMind 发布 CANOS-PST 与 CANOS-Switch，称可在毫秒级缓解电网拥堵",
+      "summary": "Google DeepMind 发布《Easing Power Grid Congestion with CANOS-PST & CANOS-Switch》（页面发布时间 15:00 UTC 12 月 11 日，对应上海时间 22:59）。文章解释，电网拥堵指即使总发电量足够，输电容量也不足以把电力送到需要的地方；每条线路只能承载有限电力，超限会过热。日常运行中，调度员通常通过临时调整发电计划缓解拥堵，而无需这种代价的改道方法往往太慢。CANOS-PST 和 CANOS-Switch 是受物理约束的模型：前者针对移相变压器，后者针对变电站内开关的开合；两者以电网快照为输入，结合图神经网络和内嵌的可微分潮流求解器，预测物理上可行的控制设置。DeepMind 称，在一个拥有一千多个变电站、数千条线路和 29 台移相变压器的合成网络上，CANOS-PST 把线路总过载降低 31%，与传统优化器相当，但快 2 到 3 个数量级；在有 15 个开关的类似网络上，CANOS-Switch 把过载降低 21%。测试基于模拟真实美国输电网络的合成数据集。上述结果为 DeepMind 自报。",
+      "source": "Google DeepMind",
+      "link": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+      "models": []
+    }
+  ]
+}
