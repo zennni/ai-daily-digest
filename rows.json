@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-15",
+  "date": "2026-12-16",
   "models": [
     {
       "name": "Claude Fable 5.2",
@@ -1014,6 +1014,29 @@
       "rank": 44
     },
     {
+      "name": "DeepSeek V4.1 Flash",
+      "vendor": "DeepSeek",
+      "country": "中国",
+      "tier": "默认",
+      "aa": 41,
+      "aa_dec": 40.6,
+      "pin": 0.298214,
+      "pcache": 0.005964,
+      "pout": 1.192855,
+      "open_": "开放权重",
+      "open": "开放权重",
+      "lic": "MIT",
+      "src": "官方",
+      "note": "552B/16B MoE、原生视觉、1M 上下文,10/17 权重开源(纯 MIT);<b>峰值 ¥2/¥8、缓存命中 ¥0.04,闲时减半</b>;AA 记单任务成本 $0.60、175 tok/s;<b>v5 报告点名其为「已发布权重的最高分」并列者(32);FrontierCode 2.0 28% 为开放权重第一、Cyber Index 57% 亦为开放模型第一</b> <b>12-15 登记：</b>DeepSeek 更新日志 2026-12-14 称 V4.1 Flash 已更新为 <u>DeepSeek-V4.1-Flash-1214</u>（API 调用方式与价格不变；HF 权重已公开、MIT）；AA 仍只列 1017 且未标 deprecated，1214 尚无 AA 同口径分，本行暂保留 1017 分数，待 AA 收录 1214 后换版。 <b>12-15 行名调整：</b>按用户拍板，本行行名去掉「1017 当前正式版」，改为「DeepSeek V4.1 Flash」。本行 AA 分数仍是 1017 版本的；DeepSeek 官方正式版已于 2026-12-14 更新到 1214，1214 尚无 AA 同口径分，分数不变。 <b>12-16 换版：</b>AA Changelog <u>15 Dec 2026</u> 新增「DeepSeek V4.1 Flash 1214 (Max) Intelligence Index: 41」（模型库 40.6424，表内 40.6／整数 41；v5.0.2 同口径），AA 模型库同时移除 DeepSeek V4.1 Flash 1017 的 Max／High／Non-reasoning 三档；1214 目前只有 Max 一档同口径分，High／Non-reasoning 两档在 AA 已无同口径分，按「无独立同口径分不入主榜」下架。本行即 1017 默认档（AA 标 Max）的延续，分数由 1017 的 32.4／32 换为 1214 的 40.6／41。AA 模型页：Default effort high；输出速度约 235 tok/s，单任务成本 $0.86，单任务约 14.7 分钟；MIT 开放权重。价格不变（峰值 ¥2／¥8、缓存 ¥0.04，按 CFETS 6.7066 折美元）。",
+      "cost": 0.5964277499999999,
+      "ability": 63.1,
+      "costscore": 50.08778591129638,
+      "value": 58,
+      "eff": 68.1,
+      "grade": "C",
+      "rank": 45
+    },
+    {
       "name": "GPT-6.2 Sol",
       "vendor": "OpenAI",
       "country": "美国",
@@ -1034,7 +1057,7 @@
       "value": 46,
       "eff": 9.1,
       "grade": "D",
-      "rank": 45
+      "rank": 46
     },
     {
       "name": "Muse Wonder",
@@ -1057,7 +1080,7 @@
       "value": 42,
       "eff": 4.6,
       "grade": "D",
-      "rank": 46
+      "rank": 47
     },
     {
       "name": "Step 5",
@@ -1080,7 +1103,7 @@
       "value": 50,
       "eff": 22.4,
       "grade": "C",
-      "rank": 47
+      "rank": 48
     },
     {
       "name": "MiniMax M4",
@@ -1103,7 +1126,7 @@
       "value": 51,
       "eff": 25.4,
       "grade": "C",
-      "rank": 48
+      "rank": 49
     },
     {
       "name": "MiniMax M4",
@@ -1126,7 +1149,7 @@
       "value": 51,
       "eff": 25.4,
       "grade": "C",
-      "rank": 49
+      "rank": 50
     },
     {
       "name": "GPT-6.1 Terra",
@@ -1149,7 +1172,7 @@
       "value": 47,
       "eff": 16.9,
       "grade": "D",
-      "rank": 50
+      "rank": 51
     },
     {
       "name": "Amazon Ergo",
@@ -1172,7 +1195,7 @@
       "value": 49,
       "eff": 21.7,
       "grade": "D",
-      "rank": 51
+      "rank": 52
     },
     {
       "name": "Claude Haiku 5.5",
@@ -1195,7 +1218,7 @@
       "value": 60,
       "eff": 164.4,
       "grade": "B",
-      "rank": 52
+      "rank": 53
     },
     {
       "name": "GLM-5.4",
@@ -1218,7 +1241,7 @@
       "value": 45,
       "eff": 14.4,
       "grade": "D",
-      "rank": 53
+      "rank": 54
     },
     {
       "name": "Grok 4.7",
@@ -1241,7 +1264,7 @@
       "value": 42,
       "eff": 10.0,
       "grade": "D",
-      "rank": 54
+      "rank": 55
     },
     {
       "name": "Grok 4.7",
@@ -1264,7 +1287,7 @@
       "value": 42,
       "eff": 10.0,
       "grade": "D",
-      "rank": 55
+      "rank": 56
     },
     {
       "name": "Claude Opus 5.5",
@@ -1287,7 +1310,7 @@
       "value": 36,
       "eff": 3.9,
       "grade": "D",
-      "rank": 56
+      "rank": 57
     },
     {
       "name": "Claude Haiku 5.5",
@@ -1310,7 +1333,7 @@
       "value": 58,
       "eff": 155.6,
       "grade": "C",
-      "rank": 57
+      "rank": 58
     },
     {
       "name": "Hy4",
@@ -1333,7 +1356,7 @@
       "value": 51,
       "eff": 44.7,
       "grade": "C",
-      "rank": 58
+      "rank": 59
     },
     {
       "name": "Qwen3.8 Max",
@@ -1356,7 +1379,7 @@
       "value": 41,
       "eff": 9.7,
       "grade": "D",
-      "rank": 59
+      "rank": 60
     },
     {
       "name": "Ling 3.2 Flash",
@@ -1378,29 +1401,6 @@
       "costscore": 52.050792428130606,
       "value": 51,
       "eff": 63.2,
-      "grade": "C",
-      "rank": 60
-    },
-    {
-      "name": "DeepSeek V4.1 Flash",
-      "vendor": "DeepSeek",
-      "country": "中国",
-      "tier": "默认",
-      "aa": 32,
-      "aa_dec": 32.4,
-      "pin": 0.298214,
-      "pcache": 0.005964,
-      "pout": 1.192855,
-      "open_": "开放权重",
-      "open": "开放权重",
-      "lic": "MIT",
-      "src": "官方",
-      "note": "552B/16B MoE、原生视觉、1M 上下文,10/17 权重开源(纯 MIT);<b>峰值 ¥2/¥8、缓存命中 ¥0.04,闲时减半</b>;AA 记单任务成本 $0.60、175 tok/s;<b>v5 报告点名其为「已发布权重的最高分」并列者(32);FrontierCode 2.0 28% 为开放权重第一、Cyber Index 57% 亦为开放模型第一</b> <b>12-15 登记：</b>DeepSeek 更新日志 2026-12-14 称 V4.1 Flash 已更新为 <u>DeepSeek-V4.1-Flash-1214</u>（API 调用方式与价格不变；HF 权重已公开、MIT）；AA 仍只列 1017 且未标 deprecated，1214 尚无 AA 同口径分，本行暂保留 1017 分数，待 AA 收录 1214 后换版。 <b>12-15 行名调整：</b>按用户拍板，本行行名去掉「1017 当前正式版」，改为「DeepSeek V4.1 Flash」。本行 AA 分数仍是 1017 版本的；DeepSeek 官方正式版已于 2026-12-14 更新到 1214，1214 尚无 AA 同口径分，分数不变。",
-      "cost": 0.5964277499999999,
-      "ability": 49.2,
-      "costscore": 50.08778591129638,
-      "value": 50,
-      "eff": 53.7,
       "grade": "C",
       "rank": 61
     },
@@ -1681,29 +1681,6 @@
       "rank": 73
     },
     {
-      "name": "DeepSeek V4.1 Flash",
-      "vendor": "DeepSeek",
-      "country": "中国",
-      "tier": "High",
-      "aa": 29,
-      "aa_dec": 28.7,
-      "pin": 0.298214,
-      "pcache": 0.005964,
-      "pout": 1.192855,
-      "open_": "开放权重",
-      "open": "开放权重",
-      "lic": "MIT",
-      "src": "官方",
-      "note": "<b>入档:AA v5.0 首次给出 High 档独立分 29(介于默认档 32 与 Non-reasoning 档 19 之间)</b>;价格同默认档(峰值 ¥2/¥8、缓存 ¥0.04、闲时减半);<b>High 档速度 203 tok/s,介于默认档 175 与 Non-reasoning 档 1,486 之间</b>——<b>三档至此齐全:32／29／19,可按「质量—吞吐」曲线选档</b> <b>12-15 登记：</b>DeepSeek 更新日志 2026-12-14 称 V4.1 Flash 已更新为 <u>DeepSeek-V4.1-Flash-1214</u>（API 调用方式与价格不变；HF 权重已公开、MIT）；AA 仍只列 1017 且未标 deprecated，1214 尚无 AA 同口径分，本行暂保留 1017 分数，待 AA 收录 1214 后换版。 <b>12-15 行名调整：</b>按用户拍板，本行行名去掉「1017 当前正式版」，改为「DeepSeek V4.1 Flash」。本行 AA 分数仍是 1017 版本的；DeepSeek 官方正式版已于 2026-12-14 更新到 1214，1214 尚无 AA 同口径分，分数不变。",
-      "cost": 0.5964277499999999,
-      "ability": 44.6,
-      "costscore": 50.08778591129638,
-      "value": 47,
-      "eff": 48.6,
-      "grade": "D",
-      "rank": 74
-    },
-    {
       "name": "Qwen3.8-Flash-Next",
       "vendor": "阿里云 Qwen",
       "country": "中国",
@@ -1724,7 +1701,7 @@
       "value": 52,
       "eff": 108.4,
       "grade": "C",
-      "rank": 75
+      "rank": 74
     },
     {
       "name": "GPT-6 Luna",
@@ -1747,7 +1724,7 @@
       "value": 52,
       "eff": 124.4,
       "grade": "C",
-      "rank": 76
+      "rank": 75
     },
     {
       "name": "GLM-5.3-Flash",
@@ -1770,7 +1747,7 @@
       "value": 52,
       "eff": 125.2,
       "grade": "C",
-      "rank": 77
+      "rank": 76
     },
     {
       "name": "Gemini 4 Hydrogen",
@@ -1793,7 +1770,7 @@
       "value": 35,
       "eff": 8.0,
       "grade": "D",
-      "rank": 78
+      "rank": 77
     },
     {
       "name": "MiMo-V2.6-Flash",
@@ -1816,7 +1793,7 @@
       "value": 51,
       "eff": 128.6,
       "grade": "C",
-      "rank": 79
+      "rank": 78
     },
     {
       "name": "Mistral Large 4",
@@ -1839,7 +1816,7 @@
       "value": 40,
       "eff": 21.2,
       "grade": "D",
-      "rank": 80
+      "rank": 79
     },
     {
       "name": "Claude Sonnet 5.5",
@@ -1862,7 +1839,7 @@
       "value": 32,
       "eff": 5.8,
       "grade": "D",
-      "rank": 81
+      "rank": 80
     },
     {
       "name": "Muse Spark Open",
@@ -1885,7 +1862,7 @@
       "value": 35,
       "eff": 10.8,
       "grade": "D",
-      "rank": 82
+      "rank": 81
     },
     {
       "name": "Qwen4 35B A3B",
@@ -1908,7 +1885,7 @@
       "value": 51,
       "eff": 167.7,
       "grade": "C",
-      "rank": 83
+      "rank": 82
     },
     {
       "name": "Claude Haiku 5.5",
@@ -1931,7 +1908,7 @@
       "value": 49,
       "eff": 111.1,
       "grade": "D",
-      "rank": 84
+      "rank": 83
     },
     {
       "name": "Solar Mini 4.5",
@@ -1954,7 +1931,7 @@
       "value": 62,
       "eff": 1200.0,
       "grade": "B",
-      "rank": 85
+      "rank": 84
     },
     {
       "name": "Hy4 Flash",
@@ -1977,7 +1954,7 @@
       "value": 51,
       "eff": 171.1,
       "grade": "C",
-      "rank": 86
+      "rank": 85
     },
     {
       "name": "Agnes 2.5 Pro Theta",
@@ -2000,7 +1977,7 @@
       "value": 49,
       "eff": 137.1,
       "grade": "D",
-      "rank": 87
+      "rank": 86
     },
     {
       "name": "GPT-6 Luna",
@@ -2023,7 +2000,7 @@
       "value": 48,
       "eff": 106.7,
       "grade": "D",
-      "rank": 88
+      "rank": 87
     },
     {
       "name": "Ling-3.2-air",
@@ -2046,7 +2023,7 @@
       "value": 50,
       "eff": 176.3,
       "grade": "C",
-      "rank": 89
+      "rank": 88
     },
     {
       "name": "Quasar 1.2 358B",
@@ -2069,7 +2046,7 @@
       "value": 48,
       "eff": 119.5,
       "grade": "D",
-      "rank": 90
+      "rank": 89
     },
     {
       "name": "Mistral Large 4",
@@ -2092,7 +2069,7 @@
       "value": 37,
       "eff": 18.8,
       "grade": "D",
-      "rank": 91
+      "rank": 90
     },
     {
       "name": "DeepSeek V4 Pro 0813",
@@ -2115,7 +2092,7 @@
       "value": 33,
       "eff": 9.8,
       "grade": "D",
-      "rank": 92
+      "rank": 91
     },
     {
       "name": "Qwen4 35B A3B",
@@ -2138,7 +2115,7 @@
       "value": 49,
       "eff": 154.3,
       "grade": "D",
-      "rank": 93
+      "rank": 92
     },
     {
       "name": "Qwen4 35B A3B",
@@ -2161,7 +2138,7 @@
       "value": 49,
       "eff": 154.3,
       "grade": "D",
-      "rank": 94
+      "rank": 93
     },
     {
       "name": "Gemini 3.8 Flash",
@@ -2184,7 +2161,7 @@
       "value": 35,
       "eff": 13.6,
       "grade": "D",
-      "rank": 95
+      "rank": 94
     },
     {
       "name": "GPT-6 Luna",
@@ -2207,7 +2184,7 @@
       "value": 46,
       "eff": 97.8,
       "grade": "D",
-      "rank": 96
+      "rank": 95
     },
     {
       "name": "DeepSeek V4 Pro 0813",
@@ -2230,7 +2207,7 @@
       "value": 31,
       "eff": 8.9,
       "grade": "D",
-      "rank": 97
+      "rank": 96
     },
     {
       "name": "Nanbeige4.3-33B",
@@ -2253,7 +2230,7 @@
       "value": null,
       "eff": null,
       "grade": "N/A",
-      "rank": 98
+      "rank": 97
     },
     {
       "name": "Inkling 2 Mini",
@@ -2276,7 +2253,7 @@
       "value": 43,
       "eff": 72.7,
       "grade": "D",
-      "rank": 99
+      "rank": 98
     },
     {
       "name": "JT-4.1 Flash 236B A21B",
@@ -2299,7 +2276,7 @@
       "value": null,
       "eff": null,
       "grade": "N/A",
-      "rank": 100
+      "rank": 99
     },
     {
       "name": "Claude Haiku 5.5",
@@ -2322,7 +2299,7 @@
       "value": 43,
       "eff": 84.4,
       "grade": "D",
-      "rank": 101
+      "rank": 100
     },
     {
       "name": "GPT-6 Luna",
@@ -2345,30 +2322,7 @@
       "value": 43,
       "eff": 84.4,
       "grade": "D",
-      "rank": 102
-    },
-    {
-      "name": "DeepSeek V4.1 Flash",
-      "vendor": "DeepSeek",
-      "country": "中国",
-      "tier": "Non-reasoning",
-      "aa": 19,
-      "aa_dec": 18.5,
-      "pin": 0.298214,
-      "pcache": 0.005964,
-      "pout": 1.192855,
-      "open_": "开放权重",
-      "open": "开放权重",
-      "lic": "MIT",
-      "src": "官方",
-      "note": "<b>AA v5.0 Non-reasoning 档 19(较默认档少 13.5 分),但输出速度 1,486 tok/s 为全榜最快</b>;价格同默认档;<b>关推理换来 8.5 倍吞吐,代价是 13.5 分能力</b>;适用批处理抽取、分类、格式转换等「要吞吐不要推理」的任务 <b>12-15 登记：</b>DeepSeek 更新日志 2026-12-14 称 V4.1 Flash 已更新为 <u>DeepSeek-V4.1-Flash-1214</u>（API 调用方式与价格不变；HF 权重已公开、MIT）；AA 仍只列 1017 且未标 deprecated，1214 尚无 AA 同口径分，本行暂保留 1017 分数，待 AA 收录 1214 后换版。 <b>12-15 行名调整：</b>按用户拍板，本行行名去掉「1017 当前正式版」，改为「DeepSeek V4.1 Flash」。本行 AA 分数仍是 1017 版本的；DeepSeek 官方正式版已于 2026-12-14 更新到 1214，1214 尚无 AA 同口径分，分数不变。",
-      "cost": 0.5964277499999999,
-      "ability": 29.2,
-      "costscore": 50.08778591129638,
-      "value": 38,
-      "eff": 31.9,
-      "grade": "D",
-      "rank": 103
+      "rank": 101
     },
     {
       "name": "K2 Horizon 375B-A23B",
@@ -2391,7 +2345,7 @@
       "value": null,
       "eff": null,
       "grade": "N/A",
-      "rank": 104
+      "rank": 102
     },
     {
       "name": "Beam 1.0",
@@ -2414,7 +2368,7 @@
       "value": 36,
       "eff": 25.7,
       "grade": "D",
-      "rank": 105
+      "rank": 103
     },
     {
       "name": "Nanbeige4.3-3B",
@@ -2437,7 +2391,7 @@
       "value": null,
       "eff": null,
       "grade": "N/A",
-      "rank": 106
+      "rank": 104
     },
     {
       "name": "Solar Pro 4",
@@ -2460,7 +2414,7 @@
       "value": 33,
       "eff": 23.3,
       "grade": "D",
-      "rank": 107
+      "rank": 105
     },
     {
       "name": "K2 Horizon 32B",
@@ -2483,7 +2437,7 @@
       "value": null,
       "eff": null,
       "grade": "N/A",
-      "rank": 108
+      "rank": 106
     },
     {
       "name": "K2 Horizon MoVA 36B-A4B",
@@ -2506,7 +2460,7 @@
       "value": null,
       "eff": null,
       "grade": "N/A",
-      "rank": 109
+      "rank": 107
     },
     {
       "name": "Qwen4 35B A3B",
@@ -2529,7 +2483,7 @@
       "value": 41,
       "eff": 93.9,
       "grade": "D",
-      "rank": 110
+      "rank": 108
     },
     {
       "name": "Apodex 1.1",
@@ -2552,7 +2506,7 @@
       "value": 28,
       "eff": 9.3,
       "grade": "D",
-      "rank": 111
+      "rank": 109
     },
     {
       "name": "Nemotron 3.5 Super VL",
@@ -2575,7 +2529,7 @@
       "value": 37,
       "eff": 50.9,
       "grade": "D",
-      "rank": 112
+      "rank": 110
     },
     {
       "name": "Inkling Small",
@@ -2598,7 +2552,7 @@
       "value": 32,
       "eff": 21.7,
       "grade": "D",
-      "rank": 113
+      "rank": 111
     },
     {
       "name": "DeepSeek V4 Pro 0813",
@@ -2621,7 +2575,7 @@
       "value": 24,
       "eff": 5.5,
       "grade": "D",
-      "rank": 114
+      "rank": 112
     },
     {
       "name": "Inkling",
@@ -2644,7 +2598,7 @@
       "value": 25,
       "eff": 6.5,
       "grade": "D",
-      "rank": 115
+      "rank": 113
     },
     {
       "name": "Nemotron 3 Ultra 550B-A55B",
@@ -2667,7 +2621,7 @@
       "value": 27,
       "eff": 9.4,
       "grade": "D",
-      "rank": 116
+      "rank": 114
     },
     {
       "name": "Gemini 3.5 Flash-Lite",
@@ -2690,7 +2644,7 @@
       "value": 29,
       "eff": 13.0,
       "grade": "D",
-      "rank": 117
+      "rank": 115
     },
     {
       "name": "Inkling",
@@ -2713,7 +2667,7 @@
       "value": 23,
       "eff": 5.5,
       "grade": "D",
-      "rank": 118
+      "rank": 116
     },
     {
       "name": "MiniCPM5-15B-A2.5B",
@@ -2736,7 +2690,7 @@
       "value": null,
       "eff": null,
       "grade": "N/A",
-      "rank": 119
+      "rank": 117
     },
     {
       "name": "Mi:dm K 3.0 Pro（Preview）",
@@ -2759,7 +2713,7 @@
       "value": 33,
       "eff": 27.5,
       "grade": "D",
-      "rank": 120
+      "rank": 118
     },
     {
       "name": "K2 Horizon 7B",
@@ -2782,7 +2736,7 @@
       "value": null,
       "eff": null,
       "grade": "N/A",
-      "rank": 121
+      "rank": 119
     },
     {
       "name": "GPT-6 Luna",
@@ -2805,7 +2759,7 @@
       "value": 35,
       "eff": 44.4,
       "grade": "D",
-      "rank": 122
+      "rank": 120
     },
     {
       "name": "Inkling Small",
@@ -2828,7 +2782,7 @@
       "value": 29,
       "eff": 16.7,
       "grade": "D",
-      "rank": 123
+      "rank": 121
     },
     {
       "name": "GPT-6 Luna",
@@ -2851,7 +2805,7 @@
       "value": 34,
       "eff": 40.0,
       "grade": "D",
-      "rank": 124
+      "rank": 122
     },
     {
       "name": "A.X-K2",
@@ -2874,7 +2828,7 @@
       "value": null,
       "eff": null,
       "grade": "N/A",
-      "rank": 125
+      "rank": 123
     },
     {
       "name": "K2 Horizon 3.7B",
@@ -2897,7 +2851,7 @@
       "value": null,
       "eff": null,
       "grade": "N/A",
-      "rank": 126
+      "rank": 124
     },
     {
       "name": "Muse Glimmer",
@@ -2920,7 +2874,7 @@
       "value": null,
       "eff": null,
       "grade": "N/A",
-      "rank": 127
+      "rank": 125
     },
     {
       "name": "Command A+",
@@ -2943,7 +2897,7 @@
       "value": null,
       "eff": null,
       "grade": "N/A",
-      "rank": 128
+      "rank": 126
     },
     {
       "name": "LFM3-1.7B",
@@ -2966,7 +2920,7 @@
       "value": 35,
       "eff": 46.2,
       "grade": "D",
-      "rank": 129
+      "rank": 127
     },
     {
       "name": "Nemotron 3.5 Lightning",
@@ -2989,7 +2943,7 @@
       "value": 35,
       "eff": 54.5,
       "grade": "D",
-      "rank": 130
+      "rank": 128
     },
     {
       "name": "Mistral Small 4",
@@ -3012,7 +2966,7 @@
       "value": 28,
       "eff": 13.3,
       "grade": "D",
-      "rank": 131
+      "rank": 129
     },
     {
       "name": "K2 Horizon 0.9B",
@@ -3035,7 +2989,7 @@
       "value": null,
       "eff": null,
       "grade": "N/A",
-      "rank": 132
+      "rank": 130
     },
     {
       "name": "Nemotron 3 Nano 4B",
@@ -3058,7 +3012,7 @@
       "value": null,
       "eff": null,
       "grade": "N/A",
-      "rank": 133
+      "rank": 131
     },
     {
       "name": "LFM3-VL-2B",
@@ -3081,10 +3035,18 @@
       "value": 28,
       "eff": 8.9,
       "grade": "D",
-      "rank": 134
+      "rank": 132
     }
   ],
   "changes": [
+    {
+      "d": "12-16",
+      "t": "DeepSeek V4.1 Flash 换版为 1214：默认档 AA 32.4→40.6（第 61→45 位），下架 AA 已移除的 High／Non-reasoning 两档；主表 134→132",
+      "m": [
+        "DeepSeek V4.1 Flash"
+      ],
+      "s": "<b>Artificial Analysis Changelog 15 Dec 2026</b>：「New language model evaluation results available — DeepSeek V4.1 Flash 1214 (Max) Intelligence Index: 41」。AA 模型库（leaderboards/models，12-16 06:30 抓取）新增 <u>DeepSeek V4.1 Flash 1214 (Max)</u>，Intelligence Index <b>40.6424</b>（表内 40.6／整数 41，v5.0.2 同口径），同时移除 DeepSeek V4.1 Flash 1017 的 Max（32.4）／High（28.7）／Non-reasoning（18.5）三档；AA 模型库 301→299 条。DeepSeek 官方更新日志 2026-12-14 已将 V4.1 Flash 更新为 DeepSeek-V4.1-Flash-1214（API 调用方式与价格不变），HF <code>deepseek-ai/DeepSeek-V4.1-Flash-1214</code> 许可 MIT。<b>主表调整：</b>「DeepSeek V4.1 Flash」默认档（原 1017 默认／Max 档）分数 32.4／32 → <u>40.6／41</u>，能力分 49.2 → 63.1，成本分不变 50.1，综合分 50 → <b>58</b>，等级 D → <b>C</b>，原始价格效率 53.7 → 68.1，名次第 <b>61 → 45</b> 位（与 GPT-6.2 Sol Low 同为 40.6，按标准任务成本较低者在前）；下架「DeepSeek V4.1 Flash」High（28.7，原第 74 位）与 Non-reasoning（18.5，原第 103 位）两档：AA 对 1214 只给出 Max 一档同口径分，1017 分数已从 AA 模型库移除，按「无独立同口径分不入主榜」。主表 <u>134→132</u>。<b>名次移动：</b>原第 45–60 位各后移 1 位；原第 62–73 位不变；原第 75–102 位各前移 1 位；原第 104 位及以后各前移 2 位。其余行分数、综合分、等级不变；成本锚点仍为 $0.02–$18.00，AA 仍 v5.0.2。<b>本地部署 512GB 档同步：</b>DeepSeek-V4.1-Flash 的 AA 列 32 → 41，并升为该档第 ① 位（原 ③），原 ① Hy4（35）、② Qwen3.8-2.4T-A95B（34）顺延为 ②、③。定价、汇率（CFETS 2026-12-15 9:15 中间价 6.7066，12-16 中间价 06:30 尚未公布）均无变化；Solar Mini 4.5 促销至 2026-12-16T00:00:00Z（上海 08:00），本轮仍按促销价 $0.01／$0.04。"
+    },
     {
       "d": "12-15",
       "t": "下架 Gemini 4 Argon High／Medium 两档：主表 136→134；按用户 12-15 拍板，依据 Google 官方弃用页",
