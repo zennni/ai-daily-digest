@@ -1,0 +1,258 @@
+{
+  "meta": {
+    "date": "2026-12-17",
+    "week": "星期四",
+    "note": "今日主题词：钛盾守网，四州诉停。采集窗口约为上海时间 12 月 16 日 06:00 至 12 月 17 日 06:00。窗内模型侧最集中的是安全与语音：Google DeepMind 于 12 月 16 日发布网络安全专用前沿模型 Gemini Titanium（博客元数据发布时间 16:00 UTC，对应上海时间 12 月 17 日 00:00），只向通过额外审核的合作方开放，入口是 Fairwind 计划新设的 Fairwind Beacon 档；Google 称，Chrome 安全团队用它在 Chromium 代码库中发现的已验证漏洞数量是同类竞品模型的 5 倍，其中包括 140 个此前未知的漏洞。同日 Google DeepMind 发布实时音视频对话模型 Gemini Live 1 与 Gemini Live Duplex 1（20:00 UTC，对应上海时间 12 月 17 日 04:00），后者是其首个可同时看、听、说的全双工模型；Google 称在 Artificial Analysis Speech-to-Speech Index 上 Duplex 1 排第一、Live 1 排第三。国内方面，模思智能发布全双工实时交互系统 MOSS-Live 1.1（量子位 15:33），新增待机模式。政策与诉讼方面，The Verge 于 13:13 UTC（上海时间 21:13）援引《纽约时报》报道，新墨西哥、罗得岛、肯塔基、新罕布什尔四州总检察长在罗得岛联邦地区法院起诉 OpenAI、Anthropic、Google、Meta、SpaceX 等公司（另含 DeepSeek、月之暗面、阿里巴巴），以“超常危险活动”等理由请求全国性初步禁令，暂停最危险模型的进一步开发和测试；Anthropic 发言人回应称赞成立法要求独立评估，但不同意诉状主张。Google 与美国联邦贸易委员会（FTC）达成和解，据路透社，Google 同意支付 10 亿美元，为《儿童在线隐私保护法》（COPPA）下最大和解；Google 官方博客（16:16 UTC，上海时间 12 月 17 日 00:16）称，未来几个月中小学管理员可选择不含 AI Overviews、AI Mode 和 Lens 的搜索版本。资本方面，TechCrunch 报道智能体安全公司 Cyera 融资 10 亿美元、估值 200 亿美元，Devin 母公司 Cognition 收购安全公司 Zellic，可解释性公司 Goodfire 完成 2 亿美元 C 轮（据 Semafor 估值 21 亿美元）；Allstate 在 SEC 文件中称 11 月起的系统中断源于其认为由 AI 驱动的网络攻击。生态方面，Anthropic 宣布与 Arm、HHMI Janelia 推进 Model Hardware Standard（MHS），让 AI 智能体安全操作更多物理设备；GitHub Copilot 应用支持交互式 MCP Apps（公开预览）；NVIDIA 开源 Agent Package Specification，以签名 OCI 包分发智能体技能；JetBrains 宣布转向以智能体为核心的开发模式并推出 JetBrains Focus。论文收录 12 月 16 日（周三）新目次：该目次于美国东部时间 12 月 15 日 20:00（上海时间 12 月 16 日 09:00）公布，落在本窗内。cs.AI 新投稿 128 篇、交叉投稿 170 篇，cs.CL 新投稿 54 篇、交叉投稿 69 篇。本期论文集中在智能体的监督与自我改进：Automated Auditing 提出由 AI 智能体协助独立审计前沿 AI 公司，RSI-Index 汇总 104 个长程任务评测递归自我改进能力，FalseLead 检验智能体能否找出研究记录中的误导性结论；另有思维链依赖与可监控性、离线技能精炼 SkillRefiner，以及多智能体系统的“隐藏信息”陷阱。一句话：Google 发布仅限审核合作方使用的网络安全模型 Gemini Titanium 及全双工语音模型 Gemini Live Duplex 1；美国四州起诉多家 AI 公司要求暂停最危险模型开发；Google 与 FTC 以 10 亿美元和解，学校可关闭搜索中的 AI。"
+  },
+  "highlights": [
+    {
+      "title": "Google DeepMind 发布网络安全前沿模型 Gemini Titanium：仅向 Fairwind Beacon 档审核合作方开放；Google 称在 Chromium 中发现的已验证漏洞是同类竞品的 5 倍，含 140 个此前未知漏洞"
+    },
+    {
+      "title": "美国四州总检察长起诉 OpenAI、Anthropic、Google、Meta、SpaceX 等公司，请求全国性初步禁令，暂停最危险 AI 模型的进一步开发和测试"
+    },
+    {
+      "title": "Google 与 FTC 和解：据路透社支付 10 亿美元，为 COPPA 最大和解；中小学可选择不含 AI Overviews、AI Mode、Lens 的搜索版本"
+    },
+    {
+      "title": "Google DeepMind 发布 Gemini Live 1 与首个全双工模型 Gemini Live Duplex 1：可同时看、听、说，Google AI Studio 可试用"
+    },
+    {
+      "title": "智能体安全融资与并购：Cyera 融资 10 亿美元、估值 200 亿美元；Cognition 收购 Zellic；Goodfire 完成 2 亿美元 C 轮"
+    },
+    {
+      "title": "Anthropic 联合 Arm、HHMI Janelia 推进 Model Hardware Standard，让智能体在各设备安全限制内操作芯片、机器人等硬件；计划开源"
+    },
+    {
+      "title": "GitHub Copilot 应用支持交互式 MCP Apps；NVIDIA 开源 Agent Package Specification，以签名 OCI 包分发智能体技能"
+    },
+    {
+      "title": "论文：Automated Auditing／RSI-Index／FalseLead／CoT 可监控性／SkillRefiner／More Agents, More Echo（收录周三新目次）"
+    }
+  ],
+  "news": [
+    {
+      "title": "美国四州起诉 OpenAI、Anthropic、Google 等 AI 公司，要求暂停最危险模型的开发",
+      "summary": "The Verge 于 2026 年 12 月 16 日 13:13 UTC（对应上海时间 21:13）援引《纽约时报》报道，新墨西哥、罗得岛、肯塔基和新罕布什尔四州总检察长周三在美国罗得岛联邦地区法院提起诉讼，被告包括 OpenAI、Anthropic、Google、Meta 和 SpaceX，诉状还点名中国 AI 公司 DeepSeek、月之暗面（Moonshot AI）和阿里巴巴。诉状把最先进的模型比作核武器，提出其可构成类似处理生物危害废物的“超常危险活动”（ultrahazardous activity），并指控过失、违反联邦儿童隐私法和公共妨害。四州请求法院发布全国性初步禁令，暂停“最危险”模型的进一步开发和测试，并要求企业在部署或测试新模型前接受可独立执行的标准。TechCrunch（20:48 UTC，上海时间 12 月 17 日 04:48）补充称，诉求还包括由法院批准、企业出资的安全评估员，向独立审计方和公众披露安全事故与险情，以及至少 10% 算力用于安全研究。Anthropic 发言人表示赞同 AI 需要强有力的政府监督、独立评估应由法律规定，但不同意诉状中的主张。",
+      "date": "2026-12-16",
+      "source": "The Verge / TechCrunch",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity",
+      "models": []
+    },
+    {
+      "title": "Google 与 FTC 和解：据路透社支付 10 亿美元，中小学可选择不含 AI 功能的搜索",
+      "summary": "Google 官方博客于 12 月 16 日 16:16 UTC（对应上海时间 12 月 17 日 00:16）发文称，根据教育者、家长和政策制定者的反馈，并在与美国联邦贸易委员会（FTC）达成协议后，未来几个月全球中小学（K-12）管理员可以选择不含 AI Overviews、AI Mode 和 Lens 的搜索版本，保留网页、图片、视频、新闻和图书标签；家长也可通过 Family Link 为孩子账号做同样设置，Gemini 对学校默认关闭。TechCrunch（17:39 UTC，上海时间 01:39）援引路透社称，Google 同意支付 10 亿美元了结 FTC 的指控，为《儿童在线隐私保护法》（COPPA）下迄今最大和解，此前纪录为 TikTok 的 4 亿美元；FTC 指控 Google 在未获家长同意的情况下向 13 岁以下用户推出 Gemini。Google 11 月曾称 AI 与搜索“深度整合”、无法单独关闭，此次改变立场。",
+      "date": "2026-12-16",
+      "source": "Google 官方博客 / TechCrunch",
+      "link": "https://blog.google/products-and-platforms/products/education/ai-products-controls/",
+      "models": []
+    },
+    {
+      "title": "智能体安全公司 Cyera 融资 10 亿美元，估值 200 亿美元",
+      "summary": "TechCrunch 于 12 月 16 日 19:13 UTC（对应上海时间 12 月 17 日 03:13）报道，成立于 2021 年的网络安全公司 Cyera 周三宣布融资 10 亿美元，估值达到 200 亿美元，高于今年 6 月公开的 120 亿美元。本轮由以色列网络安全早期基金 Cyberstarts 领投，高盛、Accel、红杉、黑石等参投。Cyera 总部位于纽约，主要产品是企业平台 Omni，用于实时监控和审批智能体行为，判断“智能体是否应被允许对某份数据采取行动”；新功能 Agent Guardian 提供智能体活动可见性和运行时控制。公司称新资金将用于全球市场拓展。",
+      "date": "2026-12-16",
+      "source": "TechCrunch",
+      "link": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/",
+      "models": []
+    },
+    {
+      "title": "Devin 母公司 Cognition 收购安全公司 Zellic，两个月内第二起网络安全收购",
+      "summary": "TechCrunch 于 12 月 16 日 18:00 UTC（对应上海时间 12 月 17 日 02:00）报道，AI 编程智能体 Devin 的开发商 Cognition 周三宣布收购以加密货币安全审计见长的 Zellic，交易还包括此前从 Zellic 分拆的自主应用安全智能体 V12，交易条款未披露。Cognition 在公告中称，未来 6 到 12 个月每家公司面临的最紧迫威胁是网络安全。这距其收购 Corridor Security 不到两个月；Cognition 本月早些时候推出 Devin Red Team，用智能体集群寻找企业基础设施漏洞。",
+      "date": "2026-12-16",
+      "source": "TechCrunch",
+      "link": "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/",
+      "models": []
+    },
+    {
+      "title": "可解释性公司 Goodfire 完成 2 亿美元 C 轮，据 Semafor 估值 21 亿美元",
+      "summary": "TechCrunch 于 12 月 15 日 23:35 UTC（对应上海时间 12 月 16 日 07:35）报道，帮助 AI 实验室“解读”模型行为的安全初创公司 Goodfire 宣布完成 2 亿美元 C 轮融资，由 NEA 领投；据 Semafor，投资方给出的估值为 21 亿美元。Goodfire 成立于 2024 年 6 月，会嵌入实验室内部审计模型构成与行为；11 月它宣布成为 OpenAI 新安全流程聘请的少数审计方之一（OpenAI 同时合作的还有 Apollo Research、METR 和 Transluce）。参投方包括 Zanbato、Battery Ventures、Sound Ventures 以及老股东 Lightspeed、Salesforce 等。",
+      "date": "2026-12-15",
+      "source": "TechCrunch",
+      "link": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
+      "models": []
+    },
+    {
+      "title": "Allstate 在 SEC 文件中承认：11 月起的大规模系统中断源于其认为由 AI 驱动的网络攻击",
+      "summary": "TechCrunch 于 12 月 15 日 23:48 UTC（对应上海时间 12 月 16 日 07:48）报道，美国保险公司 Allstate 周二在提交给 SEC 的新文件中披露，其系统遭到公司现认为由 AI 驱动的网络攻击，导致应用下线、部分系统暂停访问；文件称公司自 2026 年 11 月 18 日起发现技术环境中的可疑活动。Allstate 称仍在调查事件的完整范围和影响，但认为不会对财务状况造成“重大影响”。据 TechCrunch 消息人士，公司内部会议中向代理商提供每人 500 至 15,000 美元、平均约 2,000 美元的补助。",
+      "date": "2026-12-15",
+      "source": "TechCrunch",
+      "link": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
+      "models": []
+    },
+    {
+      "title": "Meta 在 180 亿美元和解后为青少年推出 15 分钟休息提醒等安全功能",
+      "summary": "TechCrunch 于 12 月 16 日 15:34 UTC（对应上海时间 23:34）报道，Meta 在今年 8 月同意支付最高 180 亿美元和解 29 个州总检察长的诉讼后，开始为 13 至 17 岁青少年推出新功能：在 Facebook 或 Instagram 连续使用 15 分钟后提示休息，每日累计 60 和 90 分钟时再提醒；家长可将青少年信息流默认设为按时间排序。明年还将允许家长设定两款应用合计每日两小时的默认时长，并默认在午夜至早 6 点屏蔽青少年访问。",
+      "date": "2026-12-16",
+      "source": "TechCrunch",
+      "link": "https://techcrunch.com/2026/12/16/meta-adds-teen-safety-features-including-15-minute-break-reminders-after-18b-settlement/",
+      "models": []
+    },
+    {
+      "title": "Adobe 允许 Photoshop、Lightroom 用户一键关闭生成式 AI 功能",
+      "summary": "TechCrunch 于 12 月 16 日 14:00 UTC（对应上海时间 22:00）报道，Adobe 在 Creative Cloud 设置中新增“Enable generative AI features”开关，取消勾选即可关闭生成式填充、生成式移除、生成式扩展等功能，需更新至 Photoshop 28.1、Lightroom Classic 16.1 和 Lightroom 10.1；主体选择、蒙版等非生成式 AI 功能仍可使用。此前《纽约时报》要求自由摄影师不要使用带 AI 功能的最新版 Photoshop，引发创作者要求提供开关。Adobe 称 1 月将扩展至 Illustrator 和 InDesign。",
+      "date": "2026-12-16",
+      "source": "TechCrunch",
+      "link": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/",
+      "models": []
+    },
+    {
+      "title": "量子位：SemiAnalysis 公布 OpenAI 自研芯片 Jalapeño 首份 AgentX 成绩，每兆瓦吞吐高于 Vera Rubin NVL72（待核实）",
+      "summary": "量子位于上海时间 12 月 16 日 09:18 报道，SemiAnalysis 公布 OpenAI 与博通合作的首款自研推理芯片 Jalapeño 在其智能体推理基准 AgentX 上的首份成绩：在 Meta 的 8160 亿参数模型 Muse Spark Open 上，两套系统的 P90 端到端延迟相差 0.03 秒，在该延迟下按每兆瓦供电折算，OpenAI 每秒处理 2210 万 token，英伟达 Vera Rubin NVL72 为 129 万，即每瓦性能最高约为后者的 17 倍。AgentX 公开数据集来自 393 段用户自愿提供的 Claude Code 会话。以上数字为量子位转述，本轮未取得 SemiAnalysis 原文核对，待核实。",
+      "date": "2026-12-16",
+      "source": "量子位",
+      "link": "https://www.qbitai.com/2026/12/517511.html",
+      "models": []
+    },
+    {
+      "title": "清程极智联合昇腾发布 950DT 上的 DeepSeek-V4.1-Flash 超高速推理方案，单请求最高 1321 token/s",
+      "summary": "IT之家于上海时间 12 月 16 日 20:22 报道，华为昇腾官方宣布，清程极智联合昇腾发布基于昇腾 950DT 的 DeepSeek 超高速推理方案：在一台 8 卡昇腾 950DT 服务器上部署 DeepSeek-V4.1-Flash，面向单用户单请求，文本生成最高输出速度 1321 token/s，在 AgentX 智能体任务测试中平均 843 token/s。方案使用清程自研“赤兔”推理引擎，把一路 FP8 激活拆成六路带缩放因子的 FP4 分量、权重保留 MXFP4，以减少权重搬运。速度数据为厂商自报。",
+      "date": "2026-12-16",
+      "source": "IT之家",
+      "link": "https://www.ithome.com/1/043/130.htm",
+      "models": []
+    },
+    {
+      "title": "The Verge 专访 OpenAI 核心产品负责人：2027 年要让智能体“更简单”",
+      "summary": "The Verge 于 12 月 16 日 16:33 UTC（对应上海时间 12 月 17 日 00:33）刊发对 OpenAI 核心产品与平台负责人 Thibault Sottiaux 的专访。他称明年的主题是“精简”，要把 ChatGPT 的能力尽量整合进单一界面，最近一步是合并 ChatGPT 与 ChatGPT Work；公司计划在 2027 年进一步深入企业市场。他还提到 GPT-6.3 Astra 发布时用量很大，“考验了算力”，团队周末一直在应对。报道称有消息指 OpenAI 计划于 2027 年初 IPO。",
+      "date": "2026-12-16",
+      "source": "The Verge",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview",
+      "models": []
+    }
+  ],
+  "papers": [
+    {
+      "title": "自动化审计：扩展对前沿 AI 公司的独立监督",
+      "titleEn": "Automated Auditing: Expanding Independent Oversight of Frontier AI Companies",
+      "summary": "前沿 AI 公司越来越多用智能体做研究和训练，人类审计员要面对海量智能体轨迹记录，审计结论也很快过时。作者提出由 AI 智能体在前沿公司基础设施内按约定披露规则检查敏感内部记录、协助独立人类审计员调查，并给出可信度的五项最低要求：完整且防篡改的日志、受保护的证据访问、可靠的 AI 审计员、可复核的结论，以及独立于被审计公司；文章还讨论记录不全、对抗操纵和虚假保证等风险，建议先做有边界的试点。",
+      "authors": "Joshua C. Yang、Catherine Ge-Wang、Addie Foote 等 46 人",
+      "link": "https://arxiv.org/abs/2612.23541"
+    },
+    {
+      "title": "RSI-Index：面向递归自我改进的大规模评测基础设施",
+      "titleEn": "RSI-Index: Large-Scale Evaluation Infrastructure for Recursive Self-Improvement",
+      "summary": "首版 RSI-Index v1.0.0 把来自 13 个基准、五类的 104 个长程研究与工程任务汇总到按难度加权的 0–100 分尺度，在隔离容器中评分。对 7 个前沿模型的 728 次运行显示，Opus 5.5（60.89）与 Sonnet 5.5（60.75）领先，但各基准间相差 30 到 50 分；加大时间和推理预算平均收益有限，却会改变领先者；隔离验证消除了观测到的参考答案泄漏。",
+      "authors": "Kaizhi Xu、Xiaohan Wang、Yuliang Zhang 等 9 人",
+      "link": "https://arxiv.org/abs/2612.23623"
+    },
+    {
+      "title": "FalseLead：审计研究记录，让 AI 自我改进更可靠",
+      "titleEn": "FalseLead: Auditing Research Records for Reliable AI Self-Improvement",
+      "summary": "自我改进系统若依据含错误结论的实验记录决定下一步，可能追错方向。该基准取自一个真实语言模型训练项目的实验记录，共 33 个任务，要求智能体找出误导性结论并给出当时可得的证据。六个系统中，Claude Code 中的 Claude Opus 5.5 得分最高，每次运行平均找出 38.9% 的参考问题，但仍漏掉近三分之二研究团队后来更正的错误。",
+      "authors": "Xingdi Yuan、Chang Su、Zigeng Xu 等 9 人",
+      "link": "https://arxiv.org/abs/2612.23467"
+    },
+    {
+      "title": "依赖思维链并不保证可监控性",
+      "titleEn": "Chain-of-Thought Reliance does not Guarantee Monitorability",
+      "summary": "一种流行假设认为任务越难、模型越依赖思维链，思维链就越可监控。作者首次系统实证考察：在基于提示的可监控性评测中，提高思维链依赖并未改善可监控性，甚至最多降低 30 个百分点，部分与难题下思维链变长有关，简单截断启发式可挽回最多 16 个百分点；在对抗性的秘密附加任务评测中，思维链依赖的帮助更明显。",
+      "authors": "Connor Dilgren、Sarah Wiegreffe",
+      "link": "https://arxiv.org/abs/2612.22997"
+    },
+    {
+      "title": "SkillRefiner：从历史智能体轨迹中离线精炼技能",
+      "titleEn": "SkillRefiner: Offline Skill Refinement from Historical Agent Traces",
+      "summary": "现有技能精炼方法需要用候选技能重新跑环境，环境不可重放或只在部署后才有反馈时代价高。SkillRefiner 汇总长轨迹、聚类常见行为与失败模式，从成功簇强化有效做法、从失败簇生成经证据核对的护栏和流程修正。在表格操作、数学推理和生产环境 PR 审查上，它都优于大模型或人工编写的技能，精炼 token 用量比其他方法少 1.4 到 42 倍。",
+      "authors": "Anirudh Khatry、Calvin Smith、Greg Durrett、Isil Dillig 等 5 人",
+      "link": "https://arxiv.org/abs/2612.22969"
+    },
+    {
+      "title": "智能体越多，回声越大：为何多智能体系统忽视只有一个智能体知道的信息",
+      "titleEn": "More Agents, More Echo: Why LLM Multi-Agent Systems Overlook What Only One Agent Knows",
+      "summary": "当支持正确答案的事实分散在各智能体、而共享事实指向别处时，多智能体系统会跟随共享事实，且智能体越多越糟，即社会心理学中的“隐藏信息陷阱”。作者把原因归为系统自身制造的“回声”，提出让智能体广播 8 字节事实指纹、只转发接收方缺少的信息的反向通道，无需训练；在 Gemma 上准确率从 30.0% 升至 93.8%，在 Qwen3.6-Plus 上从 20.7% 升至 96.6%。",
+      "authors": "Enhao Huang、Nanjun Zhou、Yiming Li 等 7 人",
+      "link": "https://arxiv.org/abs/2612.24280"
+    }
+  ],
+  "models": [
+    {
+      "name": "Gemini Titanium",
+      "vendor": "Google DeepMind",
+      "highlight": "12 月 16 日 16:00 UTC（上海时间 12 月 17 日 00:00）发布的网络安全专用前沿模型，覆盖漏洞发现、利用、渗透测试、补丁、恶意软件逆向、安全运营和 AI 红队七类能力。仅通过 Fairwind 计划新设的 Fairwind Beacon 档向通过额外审核的关键基础设施运营方、盟国政府和授权红队等开放。Google 称 Chrome 安全团队用它在 Chromium 中发现的已验证漏洞是同类竞品模型的 5 倍，含 140 个此前未知漏洞；在 Google SecOps 真实客户告警基准上准确率 85.2%。均为 Google 自报。",
+      "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/"
+    },
+    {
+      "name": "Gemini Live 1 / Gemini Live Duplex 1",
+      "vendor": "Google DeepMind",
+      "highlight": "12 月 16 日 20:00 UTC（上海时间 12 月 17 日 04:00）发布的实时音视频对话模型。Live 1 是面向全球规模语音智能体的生产级模型，支持 70 多种语言、2000 多种音色；Duplex 1 是 Google 首个全双工模型，可同时看、听、说，主要针对英语优化。Google 称在 Artificial Analysis Speech-to-Speech Index 上 Duplex 1 排第一、Live 1 排第三；两者支持隐式上下文缓存，缓存输入 token 享 95% 折扣（即按原价 5% 计）。今日起可在 Google AI Studio 试用，Live 1 已上线 Gemini 应用移动端。",
+      "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/"
+    },
+    {
+      "name": "MOSS-Live 1.1",
+      "vendor": "模思智能",
+      "highlight": "量子位上海时间 12 月 16 日 15:33 报道，模思智能发布全双工实时交互系统 MOSS-Live 1.1，采用前台交互模型加后台推理模型的协同架构。新版本增加 Standby 待机模式（暂停达设定时长后待机、保持会话连接、开口即唤醒），提升视觉主动交互响应速度，优化多人对话中的对象识别，并新增以图搜图和对话记录管理 API。厂商称在 Full-Duplex-Bench 和 τ-Voice 的六项全双工指标上均优于 OpenAI 的 GPT-Live-1。",
+      "link": "https://www.qbitai.com/2026/12/517531.html"
+    },
+    {
+      "name": "Voyage AI ilogs",
+      "vendor": "Voyage AI",
+      "highlight": "IT之家上海时间 12 月 16 日 20:45 报道，Voyage AI 于当地时间 12 月 15 日发布面向智能体日志的无损文本压缩方案 ilogs，用语言模型加算术编码压缩。其模型以 Qwen3-0.6B-Base 为基础削减层数，再用约 59 亿 token 公开文本（以智能体日志为主）微调，得到 13 层的 ilogs-lm 与 20 层的 ilogs-lm-long。团队称压缩速度比 paq8px -8 快 26 倍、压缩率高 1.4 倍。许可与权重开放情况待核实。",
+      "link": "https://www.ithome.com/1/043/137.htm"
+    }
+  ],
+  "ecosystem": [
+    {
+      "title": "Anthropic 联合 Arm 推进 Model Hardware Standard：让 AI 智能体在安全限制内操作更多物理设备",
+      "summary": "Anthropic 于 12 月 16 日宣布，过去一年与 HHMI Janelia 研究园区和 Arm 合作，把 Model Hardware Standard（MHS，研究预览）扩展到从传感器到机器人的更多设备。MHS 让智能体通过统一接口控制不同设备，并为每台设备设定安全限制；Arm 帮助把它从单台设备扩展到整个设备集群，并支持在温度传感器这类低内存、低功耗芯片上运行。英飞凌正让芯片兼容 MHS，Universal Robots 已用它让智能体为协作机械臂编程，AWS 正为开源工具包 Strands Agents 加入 MHS 支持。Anthropic 称正准备与 Arm、HHMI Janelia 一起将标准开源。",
+      "source": "Anthropic",
+      "link": "https://www.anthropic.com/news/model-hardware-standard-arm",
+      "models": []
+    },
+    {
+      "title": "GitHub Copilot 应用支持交互式 MCP Apps（公开预览）",
+      "summary": "GitHub 更新日志于 12 月 16 日 16:50 UTC（上海时间 12 月 17 日 00:50）宣布，Copilot 应用可使用交互式 Model Context Protocol（MCP）Apps：已连接服务器的工具返回 MCP App 时，用户可在对话中直接查看图表、仪表盘或填写表单，也可在侧边栏打开。例如连接 Datadog MCP 服务器查看交互式延迟图，或连接 Excalidraw MCP 服务器打开架构图。",
+      "source": "GitHub",
+      "link": "https://github.blog/changelog/2026-12-16-mcp-apps-in-ghcp-app-public-preview/",
+      "models": []
+    },
+    {
+      "title": "GitHub 代码扫描：AI Scan 支持每周定时扫描，代码扫描告警可经 REST API 批量交给智能体自动修复",
+      "summary": "GitHub 更新日志 12 月 16 日 11:50 UTC（上海时间 19:50）宣布，仓库级 AI Scan 可设定每周在默认分支自动运行（公开预览，面向 GitHub Team 与 Enterprise Cloud），每次扫描消耗 Code Security AI 额度和 Actions 分钟数；19:42 UTC（上海时间 12 月 17 日 03:42）又宣布，可用 REST API 把同一仓库最多 25 条代码扫描告警分配给一个智能体自动修复（agentic autofix）会话。",
+      "source": "GitHub",
+      "link": "https://github.blog/changelog/2026-12-16-code-scanning-automatic-triggers-for-full-repo-ai-scans-public-preview/",
+      "models": []
+    },
+    {
+      "title": "NVIDIA 开源 Agent Package Specification：以签名 OCI 包分发经验证的智能体技能",
+      "summary": "NVIDIA 技术博客于 12 月 16 日 17:00 UTC（上海时间 12 月 17 日 01:00）发文介绍，企业可从 NGC Catalog Registry 以签名 OCI 包获取带版本的智能体技能，再通过内部镜像仓库分发；NVIDIA 在 GitHub 发布的 DOCA、FLARE 等已验证插件附带包签名、插件卡和签名基准报告。NVIDIA 已开源 Agent Package Specification，供其他镜像仓库和智能体框架采用同一安全分发格式；文中演示了获取并校验 cuOpt 数值优化技能后装入编程智能体。",
+      "source": "NVIDIA",
+      "link": "https://developer.nvidia.com/blog/making-agentic-artifact-distribution-more-secure-with-verifiable-oci-packaged-skills/",
+      "models": []
+    },
+    {
+      "title": "JetBrains 宣布转向以 AI 智能体为核心的开发模式，推出 JetBrains Focus 与面向智能体的 IDE CLI",
+      "summary": "IT之家于上海时间 12 月 16 日 20:27 报道，JetBrains 于当地时间 12 月 15 日发布博客，提出“智能体软件开发生命周期”（Agentic SDLC）：开发者把任务交给一个或多个可在本地、远程工作区、云沙盒或 CI/CD 中运行的智能体。JetBrains 计划提供面向智能体的 IDE CLI、统一管理智能体的 JetBrains Air 和新开发环境 JetBrains Focus，并把代码智能引擎开放给 VS Code 和 Grok Build（原 Cursor）等第三方编辑器，目前已支持 C#、Java、Kotlin、Go 和 SQL。",
+      "source": "IT之家",
+      "link": "https://www.ithome.com/1/043/131.htm",
+      "models": []
+    },
+    {
+      "title": "Meta 智能体 Muse 登陆 Meta AI 眼镜（美国 Beta），并在印度上线",
+      "summary": "TechCrunch 于 12 月 16 日 20:38 UTC（上海时间 12 月 17 日 04:38）报道，Muse 开始在美国以 Beta 形式登陆 Meta 眼镜，用户自定的名字即唤醒词，可调用眼镜摄像头和麦克风、在后台执行任务，并共享其他设备上的对话历史和连接器。另据 TechCrunch 03:42 UTC（上海时间 11:42）报道，Muse 已在印度上线，先支持 iOS，接入 Zomato、Swiggy、MakeMyTrip 等本地服务并支持 UPI 支付，Power 档每月 1,599 卢比、Maximum 档 8,999 卢比。",
+      "source": "TechCrunch",
+      "link": "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/",
+      "models": []
+    },
+    {
+      "title": "Hugging Face 发布 tokenizers v1.0.0：最高比 0.23 快 50 倍",
+      "summary": "Hugging Face 博客于 12 月 16 日（00:00 UTC，上海时间 08:00）宣布，在首个候选版发布三个月后推出 tokenizers 1.0.0：最高比 0.23 版快 50 倍，99.99% 的编码产生相同 token id，提供 Python、Rust 和 JavaScript 入门与 0.x 迁移指南。",
+      "source": "Hugging Face",
+      "link": "https://huggingface.co/blog/tokenizers-v1-release",
+      "models": []
+    },
+    {
+      "title": "地平线发布具身智能体框架 HoloAgent-1，支持离线递归自改进与多机协作",
+      "summary": "IT之家于上海时间 12 月 16 日 22:26 报道，地平线机器人实验室发布 HoloAgent-1，把机器人导航、操作、单机执行和异构多机协作整合进统一框架，支持仿真验证与真机部署，并支持通过分析执行记录、优化 Harness 的离线递归自改进。官方称在 R2R-CE Rand100 导航评测中仅优化 Harness 即可把成功率从 80% 提升到 86%；在 RoboDojo 操作评测中不更新 HWM-0 权重即可从 25.5% 提升到 39.5%。数据为厂商自报。",
+      "source": "IT之家",
+      "link": "https://www.ithome.com/1/043/158.htm",
+      "models": []
+    },
+    {
+      "title": "Gemini Notebook 推出沉浸式音频概览（Beta）；Claude Platform OpenTelemetry 导出结束 Beta",
+      "summary": "Google 于 12 月 16 日 17:00 UTC（上海时间 12 月 17 日 01:00）宣布，Gemini Notebook 的音频概览新增沉浸式格式，可自定义音乐、音效、多位讲述者、语言和口音，未来几周在网页和移动端向符合条件的个人、Workspace 和教育账户推出；Google 称用户已创建超过 2.5 亿份音频概览。另据 Claude Platform 发布说明（12 月 16 日条目），OpenTelemetry 导出已结束 Beta，遥测目的地 API 不再需要 beta 请求头。",
+      "source": "Google / Anthropic",
+      "link": "https://blog.google/innovation-and-ai/products/gemini-notebook/immersive-audio-overviews-gemini-notebook/",
+      "models": []
+    }
+  ]
+}

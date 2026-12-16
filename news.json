@@ -1,5 +1,93 @@
 [
   {
+    "t": "美国四州起诉 OpenAI、Anthropic、Google 等 AI 公司，要求暂停最危险模型的开发",
+    "s": "The Verge 于 2026 年 12 月 16 日 13:13 UTC（对应上海时间 21:13）援引《纽约时报》报道，新墨西哥、罗得岛、肯塔基和新罕布什尔四州总检察长周三在美国罗得岛联邦地区法院提起诉讼，被告包括 OpenAI、Anthropic、Google、Meta 和 SpaceX，诉状还点名中国 AI 公司 DeepSeek、月之暗面（Moonshot AI）和阿里巴巴。诉状把最先进的模型比作核武器，提出其可构成类似处理生物危害废物的“超常危险活动”（ultrahazardous activity），并指控过失、违反联邦儿童隐私法和公共妨害。四州请求法院发布全国性初步禁令，暂停“最危险”模型的进一步开发和测试，并要求企业在部署或测试新模型前接受可独立执行的标准。TechCrunch（20:48 UTC，上海时间 12 月 17 日 04:48）补充称，诉求还包括由法院批准、企业出资的安全评估员，向独立审计方和公众披露安全事故与险情，以及至少 10% 算力用于安全研究。Anthropic 发言人表示赞同 AI 需要强有力的政府监督、独立评估应由法律规定，但不同意诉状中的主张。",
+    "d": "2026-12-16",
+    "src": "The Verge / TechCrunch",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity",
+    "m": []
+  },
+  {
+    "t": "Google 与 FTC 和解：据路透社支付 10 亿美元，中小学可选择不含 AI 功能的搜索",
+    "s": "Google 官方博客于 12 月 16 日 16:16 UTC（对应上海时间 12 月 17 日 00:16）发文称，根据教育者、家长和政策制定者的反馈，并在与美国联邦贸易委员会（FTC）达成协议后，未来几个月全球中小学（K-12）管理员可以选择不含 AI Overviews、AI Mode 和 Lens 的搜索版本，保留网页、图片、视频、新闻和图书标签；家长也可通过 Family Link 为孩子账号做同样设置，Gemini 对学校默认关闭。TechCrunch（17:39 UTC，上海时间 01:39）援引路透社称，Google 同意支付 10 亿美元了结 FTC 的指控，为《儿童在线隐私保护法》（COPPA）下迄今最大和解，此前纪录为 TikTok 的 4 亿美元；FTC 指控 Google 在未获家长同意的情况下向 13 岁以下用户推出 Gemini。Google 11 月曾称 AI 与搜索“深度整合”、无法单独关闭，此次改变立场。",
+    "d": "2026-12-16",
+    "src": "Google 官方博客 / TechCrunch",
+    "link": "https://blog.google/products-and-platforms/products/education/ai-products-controls/",
+    "m": []
+  },
+  {
+    "t": "智能体安全公司 Cyera 融资 10 亿美元，估值 200 亿美元",
+    "s": "TechCrunch 于 12 月 16 日 19:13 UTC（对应上海时间 12 月 17 日 03:13）报道，成立于 2021 年的网络安全公司 Cyera 周三宣布融资 10 亿美元，估值达到 200 亿美元，高于今年 6 月公开的 120 亿美元。本轮由以色列网络安全早期基金 Cyberstarts 领投，高盛、Accel、红杉、黑石等参投。Cyera 总部位于纽约，主要产品是企业平台 Omni，用于实时监控和审批智能体行为，判断“智能体是否应被允许对某份数据采取行动”；新功能 Agent Guardian 提供智能体活动可见性和运行时控制。公司称新资金将用于全球市场拓展。",
+    "d": "2026-12-16",
+    "src": "TechCrunch",
+    "link": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/",
+    "m": []
+  },
+  {
+    "t": "Devin 母公司 Cognition 收购安全公司 Zellic，两个月内第二起网络安全收购",
+    "s": "TechCrunch 于 12 月 16 日 18:00 UTC（对应上海时间 12 月 17 日 02:00）报道，AI 编程智能体 Devin 的开发商 Cognition 周三宣布收购以加密货币安全审计见长的 Zellic，交易还包括此前从 Zellic 分拆的自主应用安全智能体 V12，交易条款未披露。Cognition 在公告中称，未来 6 到 12 个月每家公司面临的最紧迫威胁是网络安全。这距其收购 Corridor Security 不到两个月；Cognition 本月早些时候推出 Devin Red Team，用智能体集群寻找企业基础设施漏洞。",
+    "d": "2026-12-16",
+    "src": "TechCrunch",
+    "link": "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/",
+    "m": []
+  },
+  {
+    "t": "可解释性公司 Goodfire 完成 2 亿美元 C 轮，据 Semafor 估值 21 亿美元",
+    "s": "TechCrunch 于 12 月 15 日 23:35 UTC（对应上海时间 12 月 16 日 07:35）报道，帮助 AI 实验室“解读”模型行为的安全初创公司 Goodfire 宣布完成 2 亿美元 C 轮融资，由 NEA 领投；据 Semafor，投资方给出的估值为 21 亿美元。Goodfire 成立于 2024 年 6 月，会嵌入实验室内部审计模型构成与行为；11 月它宣布成为 OpenAI 新安全流程聘请的少数审计方之一（OpenAI 同时合作的还有 Apollo Research、METR 和 Transluce）。参投方包括 Zanbato、Battery Ventures、Sound Ventures 以及老股东 Lightspeed、Salesforce 等。",
+    "d": "2026-12-15",
+    "src": "TechCrunch",
+    "link": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
+    "m": []
+  },
+  {
+    "t": "Allstate 在 SEC 文件中承认：11 月起的大规模系统中断源于其认为由 AI 驱动的网络攻击",
+    "s": "TechCrunch 于 12 月 15 日 23:48 UTC（对应上海时间 12 月 16 日 07:48）报道，美国保险公司 Allstate 周二在提交给 SEC 的新文件中披露，其系统遭到公司现认为由 AI 驱动的网络攻击，导致应用下线、部分系统暂停访问；文件称公司自 2026 年 11 月 18 日起发现技术环境中的可疑活动。Allstate 称仍在调查事件的完整范围和影响，但认为不会对财务状况造成“重大影响”。据 TechCrunch 消息人士，公司内部会议中向代理商提供每人 500 至 15,000 美元、平均约 2,000 美元的补助。",
+    "d": "2026-12-15",
+    "src": "TechCrunch",
+    "link": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
+    "m": []
+  },
+  {
+    "t": "Meta 在 180 亿美元和解后为青少年推出 15 分钟休息提醒等安全功能",
+    "s": "TechCrunch 于 12 月 16 日 15:34 UTC（对应上海时间 23:34）报道，Meta 在今年 8 月同意支付最高 180 亿美元和解 29 个州总检察长的诉讼后，开始为 13 至 17 岁青少年推出新功能：在 Facebook 或 Instagram 连续使用 15 分钟后提示休息，每日累计 60 和 90 分钟时再提醒；家长可将青少年信息流默认设为按时间排序。明年还将允许家长设定两款应用合计每日两小时的默认时长，并默认在午夜至早 6 点屏蔽青少年访问。",
+    "d": "2026-12-16",
+    "src": "TechCrunch",
+    "link": "https://techcrunch.com/2026/12/16/meta-adds-teen-safety-features-including-15-minute-break-reminders-after-18b-settlement/",
+    "m": []
+  },
+  {
+    "t": "Adobe 允许 Photoshop、Lightroom 用户一键关闭生成式 AI 功能",
+    "s": "TechCrunch 于 12 月 16 日 14:00 UTC（对应上海时间 22:00）报道，Adobe 在 Creative Cloud 设置中新增“Enable generative AI features”开关，取消勾选即可关闭生成式填充、生成式移除、生成式扩展等功能，需更新至 Photoshop 28.1、Lightroom Classic 16.1 和 Lightroom 10.1；主体选择、蒙版等非生成式 AI 功能仍可使用。此前《纽约时报》要求自由摄影师不要使用带 AI 功能的最新版 Photoshop，引发创作者要求提供开关。Adobe 称 1 月将扩展至 Illustrator 和 InDesign。",
+    "d": "2026-12-16",
+    "src": "TechCrunch",
+    "link": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/",
+    "m": []
+  },
+  {
+    "t": "量子位：SemiAnalysis 公布 OpenAI 自研芯片 Jalapeño 首份 AgentX 成绩，每兆瓦吞吐高于 Vera Rubin NVL72（待核实）",
+    "s": "量子位于上海时间 12 月 16 日 09:18 报道，SemiAnalysis 公布 OpenAI 与博通合作的首款自研推理芯片 Jalapeño 在其智能体推理基准 AgentX 上的首份成绩：在 Meta 的 8160 亿参数模型 Muse Spark Open 上，两套系统的 P90 端到端延迟相差 0.03 秒，在该延迟下按每兆瓦供电折算，OpenAI 每秒处理 2210 万 token，英伟达 Vera Rubin NVL72 为 129 万，即每瓦性能最高约为后者的 17 倍。AgentX 公开数据集来自 393 段用户自愿提供的 Claude Code 会话。以上数字为量子位转述，本轮未取得 SemiAnalysis 原文核对，待核实。",
+    "d": "2026-12-16",
+    "src": "量子位",
+    "link": "https://www.qbitai.com/2026/12/517511.html",
+    "m": []
+  },
+  {
+    "t": "清程极智联合昇腾发布 950DT 上的 DeepSeek-V4.1-Flash 超高速推理方案，单请求最高 1321 token/s",
+    "s": "IT之家于上海时间 12 月 16 日 20:22 报道，华为昇腾官方宣布，清程极智联合昇腾发布基于昇腾 950DT 的 DeepSeek 超高速推理方案：在一台 8 卡昇腾 950DT 服务器上部署 DeepSeek-V4.1-Flash，面向单用户单请求，文本生成最高输出速度 1321 token/s，在 AgentX 智能体任务测试中平均 843 token/s。方案使用清程自研“赤兔”推理引擎，把一路 FP8 激活拆成六路带缩放因子的 FP4 分量、权重保留 MXFP4，以减少权重搬运。速度数据为厂商自报。",
+    "d": "2026-12-16",
+    "src": "IT之家",
+    "link": "https://www.ithome.com/1/043/130.htm",
+    "m": []
+  },
+  {
+    "t": "The Verge 专访 OpenAI 核心产品负责人：2027 年要让智能体“更简单”",
+    "s": "The Verge 于 12 月 16 日 16:33 UTC（对应上海时间 12 月 17 日 00:33）刊发对 OpenAI 核心产品与平台负责人 Thibault Sottiaux 的专访。他称明年的主题是“精简”，要把 ChatGPT 的能力尽量整合进单一界面，最近一步是合并 ChatGPT 与 ChatGPT Work；公司计划在 2027 年进一步深入企业市场。他还提到 GPT-6.3 Astra 发布时用量很大，“考验了算力”，团队周末一直在应对。报道称有消息指 OpenAI 计划于 2027 年初 IPO。",
+    "d": "2026-12-16",
+    "src": "The Verge",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview",
+    "m": []
+  },
+  {
     "t": "《纽约时报》与 Google 达成多年期 AI 内容授权协议",
     "s": "The Verge 于 2026 年 12 月 15 日 21:09 UTC（对应上海时间 12 月 16 日 05:09）报道，《纽约时报》周二宣布与 Google 达成 AI 内容授权协议。据 TheWrap，根据这项多年期协议，Google 可以用时报的文章训练其 AI 模型，也可以在其 AI 产品中加入时报文章的摘要和摘录。这是时报第二项 AI 授权协议，去年时报曾与亚马逊达成 AI 内容和训练协议。时报仍在与 OpenAI、微软、Perplexity 和 SpaceX 进行版权诉讼，指控这些公司的 AI 模型生成其作品的“逐字”副本。报道还提到，Google 10 月宣布其向出版商付费、授权使用内容开发新 AI 功能的新闻 AI 试点项目已有超过 400 家成员，包括 Axios、CNN、《金融时报》和 Forbes。协议金额未披露。",
     "d": "2026-12-15",

@@ -1,5 +1,22 @@
 [
   {
+    "d": "2026-12-17",
+    "w": "星期四",
+    "pts": [
+      "Google DeepMind 发布网络安全前沿模型 Gemini Titanium：仅向 Fairwind Beacon 档审核合作方开放；Google 称在 Chromium 中发现的已验证漏洞是同类竞品的 5 倍，含 140 个此前未知漏洞",
+      "美国四州总检察长起诉 OpenAI、Anthropic、Google、Meta、SpaceX 等公司，请求全国性初步禁令，暂停最危险 AI 模型的进一步开发和测试",
+      "Google 与 FTC 和解：据路透社支付 10 亿美元，为 COPPA 最大和解；中小学可选择不含 AI Overviews、AI Mode、Lens 的搜索版本",
+      "Google DeepMind 发布 Gemini Live 1 与首个全双工模型 Gemini Live Duplex 1：可同时看、听、说，Google AI Studio 可试用",
+      "智能体安全融资与并购：Cyera 融资 10 亿美元、估值 200 亿美元；Cognition 收购 Zellic；Goodfire 完成 2 亿美元 C 轮",
+      "Anthropic 联合 Arm、HHMI Janelia 推进 Model Hardware Standard，让智能体在各设备安全限制内操作芯片、机器人等硬件；计划开源",
+      "GitHub Copilot 应用支持交互式 MCP Apps；NVIDIA 开源 Agent Package Specification，以签名 OCI 包分发智能体技能",
+      "论文：Automated Auditing／RSI-Index／FalseLead／CoT 可监控性／SkillRefiner／More Agents, More Echo（收录周三新目次）"
+    ],
+    "link": "AI日报-2026-12-17.html",
+    "m": [],
+    "bf": false
+  },
+  {
     "d": "2026-12-16",
     "w": "星期三",
     "pts": [
