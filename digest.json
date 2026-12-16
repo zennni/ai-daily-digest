@@ -2,7 +2,7 @@
   "meta": {
     "date": "2026-12-17",
     "week": "星期四",
-    "note": "今日主题词：钛盾守网，四州诉停。采集窗口约为上海时间 12 月 16 日 06:00 至 12 月 17 日 06:00。窗内模型侧最集中的是安全与语音：Google DeepMind 于 12 月 16 日发布网络安全专用前沿模型 Gemini Titanium（博客元数据发布时间 16:00 UTC，对应上海时间 12 月 17 日 00:00），只向通过额外审核的合作方开放，入口是 Fairwind 计划新设的 Fairwind Beacon 档；Google 称，Chrome 安全团队用它在 Chromium 代码库中发现的已验证漏洞数量是同类竞品模型的 5 倍，其中包括 140 个此前未知的漏洞。同日 Google DeepMind 发布实时音视频对话模型 Gemini Live 1 与 Gemini Live Duplex 1（20:00 UTC，对应上海时间 12 月 17 日 04:00），后者是其首个可同时看、听、说的全双工模型；Google 称在 Artificial Analysis Speech-to-Speech Index 上 Duplex 1 排第一、Live 1 排第三。国内方面，模思智能发布全双工实时交互系统 MOSS-Live 1.1（量子位 15:33），新增待机模式。政策与诉讼方面，The Verge 于 13:13 UTC（上海时间 21:13）援引《纽约时报》报道，新墨西哥、罗得岛、肯塔基、新罕布什尔四州总检察长在罗得岛联邦地区法院起诉 OpenAI、Anthropic、Google、Meta、SpaceX 等公司（另含 DeepSeek、月之暗面、阿里巴巴），以“超常危险活动”等理由请求全国性初步禁令，暂停最危险模型的进一步开发和测试；Anthropic 发言人回应称赞成立法要求独立评估，但不同意诉状主张。Google 与美国联邦贸易委员会（FTC）达成和解，据路透社，Google 同意支付 10 亿美元，为《儿童在线隐私保护法》（COPPA）下最大和解；Google 官方博客（16:16 UTC，上海时间 12 月 17 日 00:16）称，未来几个月中小学管理员可选择不含 AI Overviews、AI Mode 和 Lens 的搜索版本。资本方面，TechCrunch 报道智能体安全公司 Cyera 融资 10 亿美元、估值 200 亿美元，Devin 母公司 Cognition 收购安全公司 Zellic，可解释性公司 Goodfire 完成 2 亿美元 C 轮（据 Semafor 估值 21 亿美元）；Allstate 在 SEC 文件中称 11 月起的系统中断源于其认为由 AI 驱动的网络攻击。生态方面，Anthropic 宣布与 Arm、HHMI Janelia 推进 Model Hardware Standard（MHS），让 AI 智能体安全操作更多物理设备；GitHub Copilot 应用支持交互式 MCP Apps（公开预览）；NVIDIA 开源 Agent Package Specification，以签名 OCI 包分发智能体技能；JetBrains 宣布转向以智能体为核心的开发模式并推出 JetBrains Focus。论文收录 12 月 16 日（周三）新目次：该目次于美国东部时间 12 月 15 日 20:00（上海时间 12 月 16 日 09:00）公布，落在本窗内。cs.AI 新投稿 128 篇、交叉投稿 170 篇，cs.CL 新投稿 54 篇、交叉投稿 69 篇。本期论文集中在智能体的监督与自我改进：Automated Auditing 提出由 AI 智能体协助独立审计前沿 AI 公司，RSI-Index 汇总 104 个长程任务评测递归自我改进能力，FalseLead 检验智能体能否找出研究记录中的误导性结论；另有思维链依赖与可监控性、离线技能精炼 SkillRefiner，以及多智能体系统的“隐藏信息”陷阱。一句话：Google 发布仅限审核合作方使用的网络安全模型 Gemini Titanium 及全双工语音模型 Gemini Live Duplex 1；美国四州起诉多家 AI 公司要求暂停最危险模型开发；Google 与 FTC 以 10 亿美元和解，学校可关闭搜索中的 AI。"
+    "note": "今日主题词：钛盾守网，四州诉停。采集窗口约为上海时间 12 月 16 日 06:00 至 12 月 17 日 06:00。窗内模型侧最集中的是安全与语音：Google DeepMind 于 12 月 16 日发布网络安全专用前沿模型 Gemini Titanium（博客元数据发布时间 16:00 UTC，对应上海时间 12 月 17 日 00:00），只向通过额外审核的合作方开放，入口是 Fairwind 计划新设的 Fairwind Beacon 档；Google 称，Chrome 安全团队用它在 Chromium 代码库中发现的已验证漏洞数量是同类竞品模型的 5 倍，其中包括 140 个此前未知的漏洞。同日 Google DeepMind 发布实时音视频对话模型 Gemini Live 1 与 Gemini Live Duplex 1（20:00 UTC，对应上海时间 12 月 17 日 04:00），后者是其首个可同时看、听、说的全双工模型；Google 称在 Artificial Analysis Speech-to-Speech Index 上 Duplex 1 排第一、Live 1 排第三。国内方面，模思智能发布全双工实时交互系统 MOSS-Live 1.1（量子位 15:33），新增待机模式。政策与诉讼方面，The Verge 于 13:13 UTC（上海时间 21:13）援引《纽约时报》报道，新墨西哥、罗得岛、肯塔基、新罕布什尔四州总检察长在罗得岛联邦地区法院起诉 OpenAI、Anthropic、Google、Meta、SpaceX 等公司（另含 DeepSeek、月之暗面、阿里巴巴），以“超常危险活动”等理由请求全国性初步禁令，暂停最危险模型的进一步开发和测试；Anthropic 发言人回应称赞成立法要求独立评估，但不同意诉状主张。Google 与美国联邦贸易委员会（FTC）达成和解，据路透社，Google 同意支付 10 亿美元，为《儿童在线隐私保护法》（COPPA）下最大和解；Google 官方博客（16:16 UTC，上海时间 12 月 17 日 00:16）称，未来几个月中小学管理员可选择不含 AI Overviews、AI Mode 和 Lens 的搜索版本。资本方面，TechCrunch 报道智能体安全公司 Cyera 融资 10 亿美元、估值 200 亿美元，Devin 母公司 Cognition 收购安全公司 Zellic，可解释性公司 Goodfire 完成 2 亿美元 C 轮（据 Semafor 估值 21 亿美元）；Allstate 在 SEC 文件中称 11 月起的系统中断源于其认为由 AI 驱动的网络攻击。生态方面，Anthropic 宣布与 Arm、HHMI Janelia 推进 Model Hardware Standard（MHS），让 AI 智能体安全操作更多物理设备；GitHub Copilot 应用支持交互式 MCP Apps（公开预览）；NVIDIA 开源 Agent Package Specification，以签名 OCI 包分发智能体技能；JetBrains 宣布转向以智能体为核心的开发模式并推出 JetBrains Focus。论文收录 12 月 16 日（周三）新目次：该目次于美国东部时间 12 月 15 日 20:00（上海时间 12 月 16 日 09:00）公布，落在本窗内。cs.AI 新投稿 128 篇、交叉投稿 170 篇，cs.CL 新投稿 54 篇、交叉投稿 69 篇。本期论文集中在智能体的监督与自我改进：Automated Auditing 提出由 AI 智能体协助独立审计前沿 AI 公司，RSI-Index 汇总 104 个长程任务评测递归自我改进能力，FalseLead 检验智能体能否找出研究记录中的误导性结论；另有思维链依赖与可监控性、离线技能精炼 SkillRefiner，以及多智能体系统的“隐藏信息”陷阱。早八补漏（以下各项均在本采集窗内发布，早六未收）：芯片方面，路透社独家报道（AOL 转载页 21:05 UTC，对应上海时间 12 月 17 日 05:05）援引两名知情人士称，SpaceX 正与博通合作开发一款 AI 芯片，可能降低其对英伟达的依赖；一名知情人士称 SpaceX 计划最早于 2028 年年中生产该芯片，两人均称芯片设计可能要到 2029 年才能准备好交付代工，并称计划把代工交给台积电。融资方面，路透社报道（CNBC TV18 转载页 23:41 IST，对应上海时间 12 月 17 日 02:11）援引两名知情人士称，OpenAI 在计划中的 IPO 前寻求扩大其 3 月获得、到 7 月已增至约 52 亿美元的循环信贷额度，部分银行对此表示担忧，不愿增加对 OpenAI 的风险敞口。另经核实，早六收录的 Voyage AI ilogs 在 GitHub 上采用 Apache-2.0 许可，两个配套模型在 Hugging Face 公开可访问。一句话：Google 发布仅限审核合作方使用的网络安全模型 Gemini Titanium 及全双工语音模型 Gemini Live Duplex 1；美国四州起诉多家 AI 公司要求暂停最危险模型开发；Google 与 FTC 以 10 亿美元和解，学校可关闭搜索中的 AI。"
   },
   "highlights": [
     {
@@ -25,6 +25,12 @@
     },
     {
       "title": "GitHub Copilot 应用支持交互式 MCP Apps；NVIDIA 开源 Agent Package Specification，以签名 OCI 包分发智能体技能"
+    },
+    {
+      "title": "早八补漏：据路透社，SpaceX 正与博通合作开发自研 AI 芯片，计划最早 2028 年年中生产，以降低对英伟达的依赖"
+    },
+    {
+      "title": "早八补漏：据路透社，OpenAI 在 IPO 前寻求扩大约 52 亿美元的循环信贷额度，遭部分银行抵制"
     },
     {
       "title": "论文：Automated Auditing／RSI-Index／FalseLead／CoT 可监控性／SkillRefiner／More Agents, More Echo（收录周三新目次）"
@@ -118,6 +124,22 @@
       "source": "The Verge",
       "link": "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview",
       "models": []
+    },
+    {
+      "title": "据路透社，SpaceX 正与博通合作开发自研 AI 芯片，以降低对英伟达的依赖",
+      "summary": "早八补漏：路透社独家报道（AOL 转载页发布时间 2026 年 12 月 16 日 21:05 UTC，对应上海时间 12 月 17 日 05:05；IT之家上海时间 12 月 17 日 07:09 亦有转述）援引两名了解计划的知情人士称，马斯克旗下的 SpaceX 正与博通合作开发一款 AI 芯片，此举可能降低 SpaceX 对英伟达的依赖。一名知情人士称，SpaceX 计划最早于 2028 年年中生产该芯片；两人均称，SpaceX 和博通可能要到 2029 年才能准备好可供代工的芯片设计。正在开发轨道数据中心的 SpaceX 将在地面数据中心使用这款芯片；一名知情人士称，SpaceX 计划把芯片交由台积电代工，两人均称计划不包括使用特斯拉和 SpaceX 在得克萨斯州建设的芯片工厂 Terafab。知情人士称，该计划仍处于早期阶段，可能有变。SpaceX、博通和英伟达未立即回应置评请求，台积电拒绝置评。报道回顾，马斯克 8 月在财报电话会议上表示 SpaceX 已决定独家采用英伟达芯片；SpaceX 本月与阿波罗全球管理公司关联实体敲定协议，租赁最多 513 亿美元的英伟达 Vera Rubin 芯片及相关硬件。",
+      "date": "2026-12-16",
+      "source": "路透社（AOL 转载） / IT之家",
+      "link": "https://www.aol.com/articles/exclusive-spacex-developing-house-ai-210541000.html",
+      "models": []
+    },
+    {
+      "title": "据路透社，OpenAI 在 IPO 前寻求扩大约 52 亿美元的循环信贷额度，遭部分银行抵制",
+      "summary": "早八补漏：路透社报道（CNBC TV18 转载页发布时间 2026 年 12 月 16 日 23:41:59 IST，对应上海时间 12 月 17 日 02:11；IT之家上海时间 12 月 16 日 23:32 亦有转述）援引两名知情人士称，OpenAI 在计划中的 IPO 前寻求扩大信贷，遭到部分银行抵制。OpenAI 近几周已接洽多家银行，讨论扩大其数十亿美元规模的循环信贷额度；部分贷款方对参与扩大后的贷款安排表示担忧，不愿在投资者对盈利周期漫长的公司更加谨慎之际增加对 OpenAI 的风险敞口。OpenAI 希望扩大的是 3 月获得、至今未使用的循环信贷额度，该额度到 7 月已增至约 52 亿美元，由包括摩根大通、花旗、高盛和摩根士丹利在内的银行团提供。OpenAI、摩根大通和高盛拒绝置评，摩根士丹利和花旗未立即回应；7 月参与扩大该额度的美国银行也拒绝置评。报道称，为争取利润丰厚的 IPO 承销角色，银行常参与此类信贷安排；OpenAI 的竞争对手 Anthropic 在 11 月 IPO 前于 9 月获得了 150 亿美元循环信贷额度，参与银行中有多家担任其承销商。报道还称，据路透社上月报道，OpenAI 11 月以 1.25 万亿美元估值融资约 110 亿美元；据 The Information 本月报道，OpenAI 预计 2026 年消耗 450 亿美元现金，高于此前预计的 250 亿美元，2027 年还将消耗 400 亿美元。",
+      "date": "2026-12-16",
+      "source": "路透社（CNBC TV18 转载） / IT之家",
+      "link": "https://www.cnbctv18.com/technology/openai-faces-resistance-from-banks-in-bid-for-additional-credit-sources-say-20055942.htm",
+      "models": []
     }
   ],
   "papers": [
@@ -186,7 +208,7 @@
     {
       "name": "Voyage AI ilogs",
       "vendor": "Voyage AI",
-      "highlight": "IT之家上海时间 12 月 16 日 20:45 报道，Voyage AI 于当地时间 12 月 15 日发布面向智能体日志的无损文本压缩方案 ilogs，用语言模型加算术编码压缩。其模型以 Qwen3-0.6B-Base 为基础削减层数，再用约 59 亿 token 公开文本（以智能体日志为主）微调，得到 13 层的 ilogs-lm 与 20 层的 ilogs-lm-long。团队称压缩速度比 paq8px -8 快 26 倍、压缩率高 1.4 倍。许可与权重开放情况待核实。",
+      "highlight": "IT之家上海时间 12 月 16 日 20:45 报道，Voyage AI 于当地时间 12 月 15 日发布面向智能体日志的无损文本压缩方案 ilogs，用语言模型加算术编码压缩。其模型以 Qwen3-0.6B-Base 为基础削减层数，再用约 59 亿 token 公开文本（以智能体日志为主）微调，得到 13 层的 ilogs-lm 与 20 层的 ilogs-lm-long。团队称压缩速度比 paq8px -8 快 26 倍、压缩率高 1.4 倍。早八核实：ilogs 的 GitHub 仓库 voyage-ai/ilogs 标注 Apache-2.0 许可（LICENSE 文件为 Apache License 2.0），配套模型 imodels/ilogs-lm 与 imodels/ilogs-lm-long 在 Hugging Face 上公开可访问（非 gated），模型卡标注 license: apache-2.0。",
       "link": "https://www.ithome.com/1/043/137.htm"
     }
   ],
