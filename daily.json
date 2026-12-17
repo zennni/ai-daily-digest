@@ -1,5 +1,23 @@
 [
   {
+    "d": "2026-12-18",
+    "w": "星期五",
+    "pts": [
+      "Mistral 联合英伟达发布开放权重模型 Mistral 5 Flash（422B/24B 激活）与 Mistral 5 Nano（95B/7B 激活）：主打高性价比与网络防御，Nano 可在单张 H100 上运行",
+      "美国商务部长 Lutnick 在参院听证会称拟立法要求芯片商植入定位与远程“变砖”软件以打击对华走私；参院银行委员会要求英伟达董事长及国安委员会明年 1 月公开作证",
+      "四州总检察长诉讼披露前 Anthropic 与 OpenAI 研究员宣誓证词：指控两家实验室在商业竞争压力下放宽发布前安全门槛、压缩外部审计窗口",
+      "语音交互同日混战：Anthropic 推出 Claude 桌面全局听写 Quick Write、语音触发任务与 50 语种实时翻译；Meta 向开发者开放 Muse Realtime Voice API；DeepSeek 上线语音助手功能",
+      "Meta 推出 Muse Video 2 与 Muse Image 2，并据路透社援引 The Information 计划于 2027 年上半年发布 Muse 企业版",
+      "商业化与资本：Anthropic 据彭博社与路透社洽谈约 170 亿美元债务融资采购英伟达芯片；阿里宣布 MaaS ARR 突破 300 亿元、提前 3 个月完成财年目标；AI 硬件商 Pocket 销量破 60 万台、ARR 达 2 亿美元",
+      "Mercor CEO 承认基础设施遭遇安全事件并导致部分客户临时暂停项目，重申本月停止对华销售；The Verge 实测 GPT-6.3 Astra 笔迹还原等隐私风险",
+      "生态与标准：Google 新规要求第三方 AI 智能体自 2027 年 2 月 1 日起须经 MCP 或 Workspace CLI 访问 Gmail/Drive，衍生记忆留存不超 30 天；Agent Plugins 1.1 发布可移植 Hooks；Claude Code v2.1.352 与 GitHub Copilot Xcode 稳定版上线",
+      "论文：AuraWorld／Cosmos-Latent-Policy／RoVeRSI／JevAgent／Apriel Agent Preview／TRIDENT（收录周四新目次）"
+    ],
+    "link": "AI日报-2026-12-18.html",
+    "m": [],
+    "bf": false
+  },
+  {
     "d": "2026-12-17",
     "w": "星期四",
     "pts": [

@@ -1,5 +1,93 @@
 [
   {
+    "t": "美国商务部长 Lutnick 称将要求芯片商植入“变砖”软件，阻断走私入华的 AI GPU",
+    "s": "TechCrunch 于 2026 年 12 月 17 日 11:55 PST（上海时间 12 月 18 日 03:55）报道，美国商务部长 Howard Lutnick 在参议院银行、住房与城市事务委员会听证会上表示，商务部正制定一项新规，拟在未来一个月内要求英伟达、AMD、英特尔等芯片厂商在软件中加入类似 GPS 的物理位置追踪功能，一旦受出口管制的 AI 芯片进入中国即自动“变砖”停机。Lutnick 承认走私仍在发生且商务部执法资源有限，主张把管控责任前置到芯片企业。报道指出，英伟达上月已要求非美新云厂商部署 Fleet Intelligence 硬件追踪软件，但自动停机远比位置审计激进，任何误报都可能带来高昂停机损失，也可能引发海外客户对美国芯片供应链可控性的担忧。",
+    "d": "2026-12-17",
+    "src": "TechCrunch",
+    "link": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
+    "m": []
+  },
+  {
+    "t": "美参院银行委员会要求英伟达董事长与国安委员会成员明年 1 月就芯片走私公开作证",
+    "s": "TechCrunch 于 12 月 17 日 09:42 PST（上海时间 12 月 18 日 01:42）报道，参议院银行委员会共和党籍主席 Tim Scott 与民主党籍首席成员 Elizabeth Warren 联名致信英伟达律师，要求英伟达董事长 Harvey Jones 及董事会新设的国家安全与出口管制监督委员会三名成员（Suzanne Johnson、John Dabiri、Stephen Neal）于明年 1 月出席公开听证会，就先进 AI 芯片走私入华指控接受质询；若拒绝出席，委员会将发出传票强制到场。其余六名董事被要求接受笔录问询，同时被传召的还有英伟达总法律顾问 Tim Teter 及美国商务部副部长 Jeffrey Kessler。",
+    "d": "2026-12-17",
+    "src": "TechCrunch",
+    "link": "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/",
+    "m": []
+  },
+  {
+    "t": "前 Anthropic 与 OpenAI 研究员宣誓证词曝光：指控实验室为抢发而放宽安全标准",
+    "s": "TechCrunch 于 12 月 16 日 16:21 PST（上海时间 12 月 17 日 08:21）报道，美国四州总检察长诉讼案新公开的宣誓证词披露了前 Anthropic 与 OpenAI 安全研究员的内部指控。前 Anthropic 研究员 Mrinank Sharma 称，公司在 2025 年 5 月发布 Claude Opus 4 前八天修改安全政策，将含国家级渗透者在内的高级内部威胁移出防护清单，并引用 CEO Dario Amodei 称安全体系靠“发卡和胶带维系”的内部消息。前 OpenAI 安全项目经理 Jasmine Wang 与 RSI 准备团队研究员 Tomek Korbak 称，发布团队可自行批准安全论证、安全人员被要求为模型失准或低思维链可监控性作正面包装，且高层施压缩短第三方审计机构（如 METR）的发布前审查时间。OpenAI 未在发稿前回应，Anthropic 重申赞成立法监督但反对该诉讼。",
+    "d": "2026-12-16",
+    "src": "TechCrunch",
+    "link": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
+    "m": []
+  },
+  {
+    "t": "据彭博社与路透社，Anthropic 正与高盛、阿波罗、黑石洽谈约 170 亿美元芯片融资",
+    "s": "彭博社 12 月 17 日早报与路透社报道称，Anthropic 正与贷款方洽谈约 170 亿美元的债务融资，用于采购英伟达 AI 芯片；高盛（Goldman Sachs）、阿波罗（Apollo）与黑石（Blackstone）据称正在参与安排这笔交易。报道指出，这将是英伟达今年早些时候宣布的 5,000 亿美元合作框架下落地的首笔大型芯片融资交易。截至发稿，相关机构未公开披露最终条款。",
+    "d": "2026-12-17",
+    "src": "Bloomberg / Reuters",
+    "link": "https://www.bloomberg.com/news/newsletters/2026-12-17/ai-spending-spree-rolls-on",
+    "m": []
+  },
+  {
+    "t": "阿里宣布 MaaS ARR 突破 300 亿元，提前 3 个月完成财年目标；HappyWan 上线 4K HDR",
+    "s": "IT之家于上海时间 12 月 17 日 19:17 援引央广网报道，阿里巴巴宣布在新视频模型 HappyWan 拉动下，其 MaaS ARR（AI 模型与应用服务年化经常性收入）已突破 300 亿元，提前 3 个月完成至 2027 年 3 月底的本财年目标，且视频模型单日收入一周内暴增 250%。此前阿里于今年 5 月首次披露 MaaS ARR 为 80 亿元、8 月增至 160 亿元。阿里称 MaaS 收入绝大部分来自企业付费调用自研模型 API。同日，HappyWan 上线 4K 与 4K HDR 模式，支持单次原生生成最长 45 秒视频、最多输入 70 个参考素材，API 最低每秒 0.3 元。",
+    "d": "2026-12-17",
+    "src": "IT之家 / 央广网",
+    "link": "https://www.ithome.com/1/043/708.htm",
+    "m": []
+  },
+  {
+    "t": "数据标注公司 Mercor 承认发生安全事件致部分客户暂停项目，仍推进本月停止对华销售",
+    "s": "TechCrunch 于 12 月 17 日 12:58 PST（上海时间 12 月 18 日 04:58）报道，AI 数据标注初创公司 Mercor CEO Brendan Foody 在 X 公开承认，近期曝光的安全事件波及基础设施“有限部分”，公司与少数客户协作临时暂停了一小部分项目以完成安全审查，预计最快本周恢复大部分项目。此前《福布斯》报道称 Google、Anthropic 均在 11 月底网络攻击后暂停了与 Mercor 的合作。Foody 称事件在 24 小时内得到控制，公司正与 Palo Alto Networks 和 Mandiant 合作强化安全；尽管此前指控其助中国实验室蒸馏美国模型的匿名账号已公开道歉并撤回说法，Mercor 仍按计划于本月终止对华销售（此前披露占比不足营收 1%）。",
+    "d": "2026-12-17",
+    "src": "TechCrunch",
+    "link": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/",
+    "m": []
+  },
+  {
+    "t": "The Verge 实测 GPT-6.3 Astra 隐私风险：读唇与猜密码表现不一，但可凭笔迹运动逐字还原书写内容",
+    "s": "The Verge 于 12 月 17 日 18:53 UTC（上海时间 12 月 18 日 02:53）报道，OpenAI 发布 GPT-6.3 Astra 数日后，社交平台疯传该模型可读唇语、猜遮挡屏幕密码及 20 分钟复原碎纸文件（其中前 OpenAI 实习生 Thijs Simonian 的碎纸视频在 X 播放量超 5,170 万，但他向 The Verge 补充前期人工摊平扫描耗时约 1.5 小时）。The Verge 记者亲测显示：模型在无声视频读唇和遮挡屏幕猜密码上准确率很低（且最初拒绝猜密码，但记者改口称“非私人密码”后即配合）；但在仅拍摄持笔手部动作、遮挡纸面的视频测试中，开启“high”及以上思考强度后，GPT-6.3 Astra 多次逐字还原出所写短句。OpenAI 未回应置评请求。",
+    "d": "2026-12-17",
+    "src": "The Verge",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine",
+    "m": []
+  },
+  {
+    "t": "欧盟普通法院撤销欧盟委员会对英伟达 7 亿美元收购 Run:ai 的移交受理决定",
+    "s": "2eu.brussels 于 12 月 17 日报道，欧盟普通法院在 T-15/25 案中裁定撤销欧盟委员会于 2024 年 10 月 31 日受理意大利反垄断机构（AGCM）移交审查英伟达收购以色列 GPU 调度软件商 Run:ai 的决定，并判欧盟委员会承担英伟达诉讼费用。法院认定意大利有权依本国法律召回低于营业额门槛的交易，但 AGCM 早于 2024 年 7 月 17 日即掌握充分信息，却拖至 9 月 30 日才提出移交，超过了欧盟并购条例第 22 条规定的 15 个工作日时限。欧盟委员会此前于 2024 年 12 月作出的无条件批准决定仍然有效，英伟达可就交割延误另行索赔。",
+    "d": "2026-12-17",
+    "src": "2eu.brussels",
+    "link": "https://2eu.brussels/en/news/nvidia-wins-eu-court-case-after-italy-missed-deadline-to-refer-run-ai-deal-to-brussels",
+    "m": []
+  },
+  {
+    "t": "AI 笔记硬件商 Pocket 宣布销量破 60 万台、ARR 达 2 亿美元，拟在 CES 推出工作自动化智能体",
+    "s": "TechCrunch 于 12 月 17 日 09:00 PST（上海时间 12 月 18 日 01:00）报道，YC 支持的磁吸卡片式 AI 录音笔记硬件商 Pocket 宣布全球累计销量突破 60 万台（约为今年 6 月披露数据的近 5 倍），年化经常性收入（ARR）从今年早些时候的 1 亿美元翻倍至 2 亿美元，其中软件订阅占营收 30% 至 40%，团队版已服务超 1,000 个团队。CEO Akshay Narisetti 表示，公司计划在下月 CES 发布一款智能体产品，可根据离线会议与对话笔记自动建议并执行写邮件、分拣 Slack 消息、跨渠道同步报告及管理日程等工作流。",
+    "d": "2026-12-17",
+    "src": "TechCrunch",
+    "link": "https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation/",
+    "m": []
+  },
+  {
+    "t": "据路透社援引 The Information，Meta 计划 2027 年上半年推出 Muse AI 助手企业版",
+    "s": "路透社于 12 月 17 日 20:04 UTC（上海时间 12 月 18 日 04:04）援引 The Information 报道称，Meta Platforms 计划在 2027 年上半年推出其 Muse 人工智能助手的企业版本。该消息来自 Meta 首席产品官 Chris Cox 的一份内部备忘录，标志着 Meta 正将今年夏天走红的消费级个人智能体 Muse 向企业办公市场延伸。",
+    "d": "2026-12-17",
+    "src": "Reuters / The Information",
+    "link": "https://www.reuters.com/business/meta-plans-enterprise-version-muse-ai-assistant-first-half-2027-information-2026-12-17/",
+    "m": []
+  },
+  {
+    "t": "DeepSeek 上线“语音助手”功能，提供四种音色并接入 iOS 灵动岛与安卓灵动胶囊",
+    "s": "IT之家于上海时间 12 月 17 日 23:53 报道，DeepSeek 正式上线“语音助手”功能，支持语音陪聊、问答、信息查询、帮写与辅助分析，并内置“智能搜索”开关。经 IT之家实测，该功能提供贝壳（百变活泼）、白浪（明朗坚定）、海星（俏皮甜美）和暗潮（低沉浑厚）四种音色切换，且已适配苹果 iOS 灵动岛与实时活动（支持锁屏挂断与闭麦），以及荣耀灵动胶囊、小米超级岛等安卓系统级交互入口。",
+    "d": "2026-12-17",
+    "src": "IT之家",
+    "link": "https://www.ithome.com/1/043/783.htm",
+    "m": []
+  },
+  {
     "t": "美国四州起诉 OpenAI、Anthropic、Google 等 AI 公司，要求暂停最危险模型的开发",
     "s": "The Verge 于 2026 年 12 月 16 日 13:13 UTC（对应上海时间 21:13）援引《纽约时报》报道，新墨西哥、罗得岛、肯塔基和新罕布什尔四州总检察长周三在美国罗得岛联邦地区法院提起诉讼，被告包括 OpenAI、Anthropic、Google、Meta 和 SpaceX，诉状还点名中国 AI 公司 DeepSeek、月之暗面（Moonshot AI）和阿里巴巴。诉状把最先进的模型比作核武器，提出其可构成类似处理生物危害废物的“超常危险活动”（ultrahazardous activity），并指控过失、违反联邦儿童隐私法和公共妨害。四州请求法院发布全国性初步禁令，暂停“最危险”模型的进一步开发和测试，并要求企业在部署或测试新模型前接受可独立执行的标准。TechCrunch（20:48 UTC，上海时间 12 月 17 日 04:48）补充称，诉求还包括由法院批准、企业出资的安全评估员，向独立审计方和公众披露安全事故与险情，以及至少 10% 算力用于安全研究。Anthropic 发言人表示赞同 AI 需要强有力的政府监督、独立评估应由法律规定，但不同意诉状中的主张。",
     "d": "2026-12-16",

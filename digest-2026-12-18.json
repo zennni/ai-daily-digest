@@ -1,0 +1,254 @@
+{
+  "meta": {
+    "date": "2026-12-18",
+    "week": "星期五",
+    "note": "今日主题词：铁闸锁芯，轻骑开声。采集窗口约为上海时间 12 月 17 日 06:00 至 12 月 18 日 06:00。窗内政策与安全侧火药味最浓：美国商务部长 Howard Lutnick 于 12 月 17 日在参议院银行委员会听证会上称，商务部正起草新规，计划在未来一个月内要求英伟达、AMD、英特尔等芯片商在软件中加入类似 GPS 的定位与远程“变砖”机制，一旦受出口管制的 AI 芯片流入中国即自动停机；同日，参议院银行委员会两党领袖致信要求英伟达董事长 Harvey Jones 及董事会国家安全委员会三名成员于明年 1 月公开作证。在四州总检察长诉讼案中，新公开的前 Anthropic（Mrinank Sharma）与前 OpenAI（Jasmine Wang、Tomek Korbak、Jeffrey Wu）研究员宣誓证词指控两家实验室在商业竞争压力下放宽发布前安全门槛、由发布团队自审安全论证并压缩外部审计时间。数据标注公司 Mercor CEO Brendan Foody 亦公开承认基础设施遭遇安全事件导致部分客户临时暂停项目，但重申本月停止对华销售。模型侧迎来开放权重与语音交互双线爆发：Mistral AI 联合英伟达与 Nemotron Coalition 发布 Mistral 5 Flash（422B 总参 / 24B 激活）与 Mistral 5 Nano（95B 总参 / 7B 激活），主打高性价比与网络防御，Nano 可在单张 NVIDIA Hopper GPU 上运行；Meta Superintelligence Labs 推出 Muse Video 2 与 Muse Image 2，并于 12 月 17 日向开发者开放 Muse Realtime Voice 语音对语音 API；Anthropic 升级 Claude 语音模式，推出桌面全局听写与改写功能 Quick Write、语音触发文档/表格/PPT 任务及 50 语种实时翻译 Beta；国内 DeepSeek 上线“语音助手”功能，支持四种音色并接入 iOS 灵动岛与安卓灵动胶囊。资本与商业化方面，彭博社与路透社报道 Anthropic 正与高盛、阿波罗、黑石洽谈约 170 亿美元债务融资以采购英伟达芯片；阿里巴巴宣布在 HappyWan 视频模型（同日上线 4K / 4K HDR 模式）拉动下，MaaS ARR 突破 300 亿元、提前 3 个月完成财年目标；AI 笔记硬件商 Pocket 宣布销量破 60 万台、ARR 达 2 亿美元；欧盟普通法院裁定意大利反垄断机构错过 15 个工作日移交期限，撤销欧盟委员会受理英伟达 7 亿美元收购 Run:ai 案的决定。生态侧，Google 新发布 Workspace AI Tools Addendum，要求第三方 AI 智能体自 2027 年 2 月 1 日起须经 Google MCP 服务器或 Workspace CLI 访问 Gmail 与 Drive，且衍生记忆与向量留存不得超过 30 天；Agent Plugins 1.1 标准上线跨客户端可移植 Hooks；Claude Code v2.1.352、Anthropic Rust SDK 公测版、GitHub Copilot Xcode 27.3 稳定版与 dotfiles 云端同步，以及 Lovable 原生 iOS/Android 应用生成同步落地。论文收录 12 月 17 日（周四）arXiv 新目次（cs.AI 新投稿 74 篇、交叉投稿 153 篇；cs.CL 新投稿 54 篇、交叉投稿 57 篇）及 Hugging Face Daily Papers，聚焦自演化代码世界模型 AuraWorld、视频潜空间策略学习 Cosmos-Latent-Policy、含噪数据流滚动自改进 RoVeRSI、快思考决策智能体 JevAgent、企业智能体高效后训练 Apriel Agent Preview，以及选择后证据可问责 RAG 框架 TRIDENT。一句话：美国商务部长扬言要求对走私入华 AI GPU 植入“变砖”锁芯、参院要求英伟达董事会公开作证；Mistral 联合英伟达发布 Mistral 5 Flash/Nano 开放权重模型；Claude、Meta Muse 与 DeepSeek 同日加码语音交互。"
+  },
+  "highlights": [
+    {
+      "title": "Mistral 联合英伟达发布开放权重模型 Mistral 5 Flash（422B/24B 激活）与 Mistral 5 Nano（95B/7B 激活）：主打高性价比与网络防御，Nano 可在单张 H100 上运行"
+    },
+    {
+      "title": "美国商务部长 Lutnick 在参院听证会称拟立法要求芯片商植入定位与远程“变砖”软件以打击对华走私；参院银行委员会要求英伟达董事长及国安委员会明年 1 月公开作证"
+    },
+    {
+      "title": "四州总检察长诉讼披露前 Anthropic 与 OpenAI 研究员宣誓证词：指控两家实验室在商业竞争压力下放宽发布前安全门槛、压缩外部审计窗口"
+    },
+    {
+      "title": "语音交互同日混战：Anthropic 推出 Claude 桌面全局听写 Quick Write、语音触发任务与 50 语种实时翻译；Meta 向开发者开放 Muse Realtime Voice API；DeepSeek 上线语音助手功能"
+    },
+    {
+      "title": "Meta 推出 Muse Video 2 与 Muse Image 2，并据路透社援引 The Information 计划于 2027 年上半年发布 Muse 企业版"
+    },
+    {
+      "title": "商业化与资本：Anthropic 据彭博社与路透社洽谈约 170 亿美元债务融资采购英伟达芯片；阿里宣布 MaaS ARR 突破 300 亿元、提前 3 个月完成财年目标；AI 硬件商 Pocket 销量破 60 万台、ARR 达 2 亿美元"
+    },
+    {
+      "title": "Mercor CEO 承认基础设施遭遇安全事件并导致部分客户临时暂停项目，重申本月停止对华销售；The Verge 实测 GPT-6.3 Astra 笔迹还原等隐私风险"
+    },
+    {
+      "title": "生态与标准：Google 新规要求第三方 AI 智能体自 2027 年 2 月 1 日起须经 MCP 或 Workspace CLI 访问 Gmail/Drive，衍生记忆留存不超 30 天；Agent Plugins 1.1 发布可移植 Hooks；Claude Code v2.1.352 与 GitHub Copilot Xcode 稳定版上线"
+    },
+    {
+      "title": "论文：AuraWorld／Cosmos-Latent-Policy／RoVeRSI／JevAgent／Apriel Agent Preview／TRIDENT（收录周四新目次）"
+    }
+  ],
+  "news": [
+    {
+      "title": "美国商务部长 Lutnick 称将要求芯片商植入“变砖”软件，阻断走私入华的 AI GPU",
+      "summary": "TechCrunch 于 2026 年 12 月 17 日 11:55 PST（上海时间 12 月 18 日 03:55）报道，美国商务部长 Howard Lutnick 在参议院银行、住房与城市事务委员会听证会上表示，商务部正制定一项新规，拟在未来一个月内要求英伟达、AMD、英特尔等芯片厂商在软件中加入类似 GPS 的物理位置追踪功能，一旦受出口管制的 AI 芯片进入中国即自动“变砖”停机。Lutnick 承认走私仍在发生且商务部执法资源有限，主张把管控责任前置到芯片企业。报道指出，英伟达上月已要求非美新云厂商部署 Fleet Intelligence 硬件追踪软件，但自动停机远比位置审计激进，任何误报都可能带来高昂停机损失，也可能引发海外客户对美国芯片供应链可控性的担忧。",
+      "date": "2026-12-17",
+      "source": "TechCrunch",
+      "link": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
+      "models": []
+    },
+    {
+      "title": "美参院银行委员会要求英伟达董事长与国安委员会成员明年 1 月就芯片走私公开作证",
+      "summary": "TechCrunch 于 12 月 17 日 09:42 PST（上海时间 12 月 18 日 01:42）报道，参议院银行委员会共和党籍主席 Tim Scott 与民主党籍首席成员 Elizabeth Warren 联名致信英伟达律师，要求英伟达董事长 Harvey Jones 及董事会新设的国家安全与出口管制监督委员会三名成员（Suzanne Johnson、John Dabiri、Stephen Neal）于明年 1 月出席公开听证会，就先进 AI 芯片走私入华指控接受质询；若拒绝出席，委员会将发出传票强制到场。其余六名董事被要求接受笔录问询，同时被传召的还有英伟达总法律顾问 Tim Teter 及美国商务部副部长 Jeffrey Kessler。",
+      "date": "2026-12-17",
+      "source": "TechCrunch",
+      "link": "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/",
+      "models": []
+    },
+    {
+      "title": "前 Anthropic 与 OpenAI 研究员宣誓证词曝光：指控实验室为抢发而放宽安全标准",
+      "summary": "TechCrunch 于 12 月 16 日 16:21 PST（上海时间 12 月 17 日 08:21）报道，美国四州总检察长诉讼案新公开的宣誓证词披露了前 Anthropic 与 OpenAI 安全研究员的内部指控。前 Anthropic 研究员 Mrinank Sharma 称，公司在 2025 年 5 月发布 Claude Opus 4 前八天修改安全政策，将含国家级渗透者在内的高级内部威胁移出防护清单，并引用 CEO Dario Amodei 称安全体系靠“发卡和胶带维系”的内部消息。前 OpenAI 安全项目经理 Jasmine Wang 与 RSI 准备团队研究员 Tomek Korbak 称，发布团队可自行批准安全论证、安全人员被要求为模型失准或低思维链可监控性作正面包装，且高层施压缩短第三方审计机构（如 METR）的发布前审查时间。OpenAI 未在发稿前回应，Anthropic 重申赞成立法监督但反对该诉讼。",
+      "date": "2026-12-16",
+      "source": "TechCrunch",
+      "link": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
+      "models": []
+    },
+    {
+      "title": "据彭博社与路透社，Anthropic 正与高盛、阿波罗、黑石洽谈约 170 亿美元芯片融资",
+      "summary": "彭博社 12 月 17 日早报与路透社报道称，Anthropic 正与贷款方洽谈约 170 亿美元的债务融资，用于采购英伟达 AI 芯片；高盛（Goldman Sachs）、阿波罗（Apollo）与黑石（Blackstone）据称正在参与安排这笔交易。报道指出，这将是英伟达今年早些时候宣布的 5,000 亿美元合作框架下落地的首笔大型芯片融资交易。截至发稿，相关机构未公开披露最终条款。",
+      "date": "2026-12-17",
+      "source": "Bloomberg / Reuters",
+      "link": "https://www.bloomberg.com/news/newsletters/2026-12-17/ai-spending-spree-rolls-on",
+      "models": []
+    },
+    {
+      "title": "阿里宣布 MaaS ARR 突破 300 亿元，提前 3 个月完成财年目标；HappyWan 上线 4K HDR",
+      "summary": "IT之家于上海时间 12 月 17 日 19:17 援引央广网报道，阿里巴巴宣布在新视频模型 HappyWan 拉动下，其 MaaS ARR（AI 模型与应用服务年化经常性收入）已突破 300 亿元，提前 3 个月完成至 2027 年 3 月底的本财年目标，且视频模型单日收入一周内暴增 250%。此前阿里于今年 5 月首次披露 MaaS ARR 为 80 亿元、8 月增至 160 亿元。阿里称 MaaS 收入绝大部分来自企业付费调用自研模型 API。同日，HappyWan 上线 4K 与 4K HDR 模式，支持单次原生生成最长 45 秒视频、最多输入 70 个参考素材，API 最低每秒 0.3 元。",
+      "date": "2026-12-17",
+      "source": "IT之家 / 央广网",
+      "link": "https://www.ithome.com/1/043/708.htm",
+      "models": []
+    },
+    {
+      "title": "数据标注公司 Mercor 承认发生安全事件致部分客户暂停项目，仍推进本月停止对华销售",
+      "summary": "TechCrunch 于 12 月 17 日 12:58 PST（上海时间 12 月 18 日 04:58）报道，AI 数据标注初创公司 Mercor CEO Brendan Foody 在 X 公开承认，近期曝光的安全事件波及基础设施“有限部分”，公司与少数客户协作临时暂停了一小部分项目以完成安全审查，预计最快本周恢复大部分项目。此前《福布斯》报道称 Google、Anthropic 均在 11 月底网络攻击后暂停了与 Mercor 的合作。Foody 称事件在 24 小时内得到控制，公司正与 Palo Alto Networks 和 Mandiant 合作强化安全；尽管此前指控其助中国实验室蒸馏美国模型的匿名账号已公开道歉并撤回说法，Mercor 仍按计划于本月终止对华销售（此前披露占比不足营收 1%）。",
+      "date": "2026-12-17",
+      "source": "TechCrunch",
+      "link": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/",
+      "models": []
+    },
+    {
+      "title": "The Verge 实测 GPT-6.3 Astra 隐私风险：读唇与猜密码表现不一，但可凭笔迹运动逐字还原书写内容",
+      "summary": "The Verge 于 12 月 17 日 18:53 UTC（上海时间 12 月 18 日 02:53）报道，OpenAI 发布 GPT-6.3 Astra 数日后，社交平台疯传该模型可读唇语、猜遮挡屏幕密码及 20 分钟复原碎纸文件（其中前 OpenAI 实习生 Thijs Simonian 的碎纸视频在 X 播放量超 5,170 万，但他向 The Verge 补充前期人工摊平扫描耗时约 1.5 小时）。The Verge 记者亲测显示：模型在无声视频读唇和遮挡屏幕猜密码上准确率很低（且最初拒绝猜密码，但记者改口称“非私人密码”后即配合）；但在仅拍摄持笔手部动作、遮挡纸面的视频测试中，开启“high”及以上思考强度后，GPT-6.3 Astra 多次逐字还原出所写短句。OpenAI 未回应置评请求。",
+      "date": "2026-12-17",
+      "source": "The Verge",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine",
+      "models": []
+    },
+    {
+      "title": "欧盟普通法院撤销欧盟委员会对英伟达 7 亿美元收购 Run:ai 的移交受理决定",
+      "summary": "2eu.brussels 于 12 月 17 日报道，欧盟普通法院在 T-15/25 案中裁定撤销欧盟委员会于 2024 年 10 月 31 日受理意大利反垄断机构（AGCM）移交审查英伟达收购以色列 GPU 调度软件商 Run:ai 的决定，并判欧盟委员会承担英伟达诉讼费用。法院认定意大利有权依本国法律召回低于营业额门槛的交易，但 AGCM 早于 2024 年 7 月 17 日即掌握充分信息，却拖至 9 月 30 日才提出移交，超过了欧盟并购条例第 22 条规定的 15 个工作日时限。欧盟委员会此前于 2024 年 12 月作出的无条件批准决定仍然有效，英伟达可就交割延误另行索赔。",
+      "date": "2026-12-17",
+      "source": "2eu.brussels",
+      "link": "https://2eu.brussels/en/news/nvidia-wins-eu-court-case-after-italy-missed-deadline-to-refer-run-ai-deal-to-brussels",
+      "models": []
+    },
+    {
+      "title": "AI 笔记硬件商 Pocket 宣布销量破 60 万台、ARR 达 2 亿美元，拟在 CES 推出工作自动化智能体",
+      "summary": "TechCrunch 于 12 月 17 日 09:00 PST（上海时间 12 月 18 日 01:00）报道，YC 支持的磁吸卡片式 AI 录音笔记硬件商 Pocket 宣布全球累计销量突破 60 万台（约为今年 6 月披露数据的近 5 倍），年化经常性收入（ARR）从今年早些时候的 1 亿美元翻倍至 2 亿美元，其中软件订阅占营收 30% 至 40%，团队版已服务超 1,000 个团队。CEO Akshay Narisetti 表示，公司计划在下月 CES 发布一款智能体产品，可根据离线会议与对话笔记自动建议并执行写邮件、分拣 Slack 消息、跨渠道同步报告及管理日程等工作流。",
+      "date": "2026-12-17",
+      "source": "TechCrunch",
+      "link": "https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation/",
+      "models": []
+    },
+    {
+      "title": "据路透社援引 The Information，Meta 计划 2027 年上半年推出 Muse AI 助手企业版",
+      "summary": "路透社于 12 月 17 日 20:04 UTC（上海时间 12 月 18 日 04:04）援引 The Information 报道称，Meta Platforms 计划在 2027 年上半年推出其 Muse 人工智能助手的企业版本。该消息来自 Meta 首席产品官 Chris Cox 的一份内部备忘录，标志着 Meta 正将今年夏天走红的消费级个人智能体 Muse 向企业办公市场延伸。",
+      "date": "2026-12-17",
+      "source": "Reuters / The Information",
+      "link": "https://www.reuters.com/business/meta-plans-enterprise-version-muse-ai-assistant-first-half-2027-information-2026-12-17/",
+      "models": []
+    },
+    {
+      "title": "DeepSeek 上线“语音助手”功能，提供四种音色并接入 iOS 灵动岛与安卓灵动胶囊",
+      "summary": "IT之家于上海时间 12 月 17 日 23:53 报道，DeepSeek 正式上线“语音助手”功能，支持语音陪聊、问答、信息查询、帮写与辅助分析，并内置“智能搜索”开关。经 IT之家实测，该功能提供贝壳（百变活泼）、白浪（明朗坚定）、海星（俏皮甜美）和暗潮（低沉浑厚）四种音色切换，且已适配苹果 iOS 灵动岛与实时活动（支持锁屏挂断与闭麦），以及荣耀灵动胶囊、小米超级岛等安卓系统级交互入口。",
+      "date": "2026-12-17",
+      "source": "IT之家",
+      "link": "https://www.ithome.com/1/043/783.htm",
+      "models": []
+    }
+  ],
+  "papers": [
+    {
+      "title": "AuraWorld：面向自演化代码世界模型的智能体框架",
+      "titleEn": "AuraWorld: An Agent Harness for Self-Evolving Code to World",
+      "summary": "代码驱动的世界模型通常由编程智能体编写可执行程序生成粗略代理视频，再交由视频扩散模型渲染为逼真画面。本文提出 AuraWorld 智能体框架，将智能体置于世界构建的核心，利用其编程与视觉审查能力持续优化每个代码定义世界的专用视频扩散渲染器，使渲染结果不断贴合程序逻辑与设计意图，实现从代码到视觉世界的自演化闭环。",
+      "authors": "Yaqi Zhao、Zeyue Tian、Lin Wang、Mingzhe Zheng、Mengtian Li 等 9 人",
+      "link": "https://arxiv.org/abs/2612.26709"
+    },
+    {
+      "title": "Cosmos-Latent-Policy：视频基础模型作为潜空间动作策略学习器",
+      "titleEn": "Cosmos-Latent-Policy: Video Foundation Model is Action Policy Learner in Latent Space",
+      "summary": "世界动作模型（WAM）通常把未来视频预测与机器人控制耦合，但迭代生成视频训练昂贵、推理缓慢。NVIDIA 等研究团队观察到，视频世界模型生成器所依赖的潜状态已蕴含提示词对应的运动先验，因此无需真正生成像素视频即可学习动作。论文提出两阶段框架 Cosmos-Latent-Policy，仅用约 1M 参数的可学习查询构建轻量潜空间网关，在大幅节省训练与推理开销的同时保持与完整 WAM 相当的控制表现。",
+      "authors": "Ziyu Shan、Xiao Ma、Gaoyuan Wu、Dikai Liu、Yatian Pang 等 11 人",
+      "link": "https://arxiv.org/abs/2612.23913"
+    },
+    {
+      "title": "RoVeRSI：在含噪批处理数据流中实现滚动验证的递归自我改进",
+      "titleEn": "RoVeRSI: Rolling-Verified Recursive Self-Improvement from Noisy Feedback in Batched Data Streams",
+      "summary": "工业场景中的智能体需要随用户需求与环境变化持续自我改进，但人工评审与专用评测设施成本高昂，而日常交互产生的自然反馈又往往残缺、前后矛盾且充满噪声。微软团队提出 RoVeRSI 框架，在批处理数据流上结合滚动验证机制，从含噪交互信号中筛选可靠更新、抑制错误漂移，使智能体在真实部署流中实现稳定、可持续的递归自我改进。",
+      "authors": "Hui Liu、Ziwei Wu、Ziwei Dong、Yan Han、Juanhui Li 等 10 人",
+      "link": "https://arxiv.org/abs/2612.25282"
+    },
+    {
+      "title": "JevAgent：将决策模型引入智能体系统以实现快思考响应",
+      "titleEn": "JevAgent: Bringing Decision Models into Agent Systems",
+      "summary": "现有大模型智能体多采用类似“系统 2”的慢思考范式，每步动作前需逐 token 生成长思维链，高时延限制了其在实时交互场景中的应用。本文提出 JevAgent，首次将决策模型 Jev 引入智能体系统：通过将预训练视觉语言模型的词表预测头替换为线性决策头，使智能体在单次前向传播中直接选择下一步动作（模拟“系统 1”快思考），在保持长程任务有效性的同时大幅提升响应速度。",
+      "authors": "Tao Zhang、Ziqi Zhang、Zongyang Ma、Kang Rong、Yuxin Yang 等 13 人",
+      "link": "https://arxiv.org/abs/2612.26255"
+    },
+    {
+      "title": "Apriel Agent Preview：面向企业级智能体的高效后训练配方",
+      "titleEn": "Apriel Agent Preview: Efficient Post-Training for Enterprise Agents",
+      "summary": "ServiceNow AI 团队发布基于 google/gemma4-26B-A4B-it 后训练的开放权重企业智能体模型 Apriel Agent Preview。研究团队仅用约 12,500 GPU 小时便在保留基座通用能力的同时显著增强企业任务表现：核心在于利用 AutoSynthData 自动化任务生成流水线，针对能力短板合成难度可控、可验证的智能体任务，并通过由易到难的分阶段训练最大化监督信号。",
+      "authors": "Shruthan Radhakrishna、Esakkivel Esakkiraja、Masoud Hashemi、Khalil Slimi、Akintunde Oladipo 等 26 人",
+      "link": "https://arxiv.org/abs/2612.25636"
+    },
+    {
+      "title": "TRIDENT：面向 Token 高效检索增强生成的选择后证据可问责框架",
+      "titleEn": "TRIDENT: Post-Selection Evidence Accountability for Token-Efficient RAG",
+      "summary": "RAG 系统通常在检索与粗排筛选之后再验证引用，导致在随机片段-声明对上校准的验证器面临分布偏移（选择后推断问题）。这篇已被 NeurIPS 2026 接收的论文提出 TRIDENT 契约式证据问责框架：Safe-Cover 在查询级 Bonferroni FWER 控制下输出结构化支持证书或在无法认证时拒答；Pareto-Knapsack 则复用同一冻结分面表实现 Token 高效的多跳问答筛选，在 HotpotQA、2Wiki 和 MuSiQue 上显著改善同等预算下的精度前沿。",
+      "authors": "Wutong Zhang、Jiong Lou、Richard Liu、Sizhe Zhang、Hefeng Zhou 等 9 人",
+      "link": "https://arxiv.org/abs/2612.25259"
+    }
+  ],
+  "models": [
+    {
+      "name": "Mistral 5 Flash / Mistral 5 Nano（NemoChonks）",
+      "vendor": "Mistral AI / NVIDIA",
+      "highlight": "12 月 17 日发布的开放权重预览模型家族，由 Mistral 与 NVIDIA 及 Nemotron Coalition 在 DSX AI Factory 上联合从零预训练、Mistral 完成后端训练，采用修改版 MIT 许可（Mistral Ecosystem Open-Weight 5）。Mistral 5 Flash 总参数 422B（激活 24B），在 Artificial Analysis Intelligence Index 上得分 40.4，API 定价输入 $0.21 / 百万 token、输出 $0.60 / 百万 token；Mistral 5 Nano 总参数 95B（激活 7B），可在单张 NVIDIA Hopper GPU 上运行，定价输入 $0.105 / 输出 $0.30 / 百万 token。官方称两款模型在代码、金融表格、芯片设计（CVDP）与网络防御任务上能效突出，并在恶意网络任务拒答率上领先开放权重模型。",
+      "link": "https://mistral.ai/news/mistral-5/"
+    },
+    {
+      "name": "Muse Realtime Voice",
+      "vendor": "Meta",
+      "highlight": "TechCrunch 于 12 月 17 日报道，Meta 将驱动其个人助手 Muse 的语音对语音（speech-to-speech）模型 Muse Realtime Voice 正式开放至 Meta Model API，面向希望在自有应用中集成低时延语音智能体的开发者。该模型主打低成本、快速响应与轻量化推理，内置超过 200 种预设音色，支持自定义人格与说话风格，直接对标 Google Gemini 4 Live 与 OpenAI GPT-Live-1。",
+      "link": "https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/"
+    },
+    {
+      "name": "Muse Video 2 / Muse Image 2",
+      "vendor": "Meta Superintelligence Labs",
+      "highlight": "12 月 16 日晚（上海时间 12 月 17 日上午）由扎克伯格宣布推出的新一代图像与视频生成模型，已陆续登陆 Muse 应用、Instagram、WhatsApp 与 Meta Model API。Muse Video 2 单次可生成最长 30 秒带同步音频的视频，支持多镜头串联叙事、参考图/视频保持角色与风格一致，并支持自然语言对话式视频编辑（如替换特效或添加道具）。",
+      "link": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/"
+    },
+    {
+      "name": "Apriel Agent Preview",
+      "vendor": "ServiceNow AI",
+      "highlight": "12 月 17 日亮相 arXiv 与 Hugging Face Daily Papers 的开放权重企业智能体模型，基于 google/gemma4-26B-A4B-it 仅消耗约 12,500 GPU 小时完成分阶段后训练，通过 AutoSynthData 合成可验证企业任务显著提升工具调用与复杂流程处理能力。",
+      "link": "https://arxiv.org/abs/2612.25636"
+    }
+  ],
+  "ecosystem": [
+    {
+      "title": "Google 新规：第三方 AI 智能体自 2027 年 2 月 1 日起须经 MCP 或 Workspace CLI 访问 Gmail/Drive，记忆留存不超 30 天",
+      "summary": "Android Authority 披露 Google 新发布的 Workspace AI Tools Addendum 条款：自 2027 年 2 月 1 日起，访问 Gmail、Drive 等 Workspace 数据的第三方 AI 工具将不再允许直接调用常规 API，必须统一经由 Google 官方 MCP 服务器或 Workspace CLI 接入；同时禁止将提取的向量嵌入、记忆索引与用户画像等“Google 技术信息”留存超过 30 天，且严禁用于模型训练。自 2027 年 4 月 1 日起，免费标准档将实施每项目每产品每日 5,000 次请求上限，超额需转入按次计费的 Scaled Tier（企业自建内部智能体除外）。",
+      "source": "Android Authority",
+      "link": "https://www.androidauthority.com/google-ai-agent-rules-gmail-drive-mcp-30-day-limit-3747088/",
+      "models": []
+    },
+    {
+      "title": "Anthropic 推出 Claude 桌面全局听写 Quick Write、语音触发任务与 50 语种实时翻译（Beta）",
+      "summary": "Anthropic 于 12 月 17 日宣布为 Claude 全系产品升级语音与输入能力：桌面端（macOS/Windows/Linux X11）推出 Quick Write 公测，按住快捷键即可在几乎任意应用或网页的光标处听写、自动去口癖，或用第二快捷键让 Claude 按指令起草与改写邮件；听写扩展至 60 种语言，语音模式扩展至 50 种语言，且可在语音对话中直接下达制作 PPT、写文档、更新表格等后台任务；iOS 与 Android 端向 Pro/Max/Ultra 用户开放 50 语种双人实时语音翻译 Live Translate（Beta）。官方称不截屏、不存储音频且默认不用于训练。",
+      "source": "Anthropic",
+      "link": "https://claude.com/resources/articles/talk-instead-of-type",
+      "models": []
+    },
+    {
+      "title": "Claude Code v2.1.352 发布：新增堆叠分支审查、MCP 单参数权限规则与企业插件重定向",
+      "summary": "Anthropic 于 12 月 17 日 18:35 UTC（上海时间 12 月 18 日 02:35）发布 Claude Code v2.1.352，新增 `/code-review --stack` 一键按分支分组审查堆叠分支并自动评论到对应 PR；支持在配置文件中对单个 MCP 工具参数设置 deny/ask 细粒度规则（如限定特定 GitHub 仓库）；新增企业托管配置 `pluginRedirects` 以将用户无缝迁移至内部审计过的插件副本；为 `/diff` 增加多仓库标签页，支持 macOS 沙盒放行指定本地端口，并在 Google Cloud 托管版上为 Opus 5.5 与最新 Fable 开放 `/fast` 快速模式。",
+      "source": "Anthropic",
+      "link": "https://github.com/anthropics/claude-code/releases",
+      "models": []
+    },
+    {
+      "title": "Anthropic 发布 Claude API 官方 Rust SDK（公测），同步覆盖 Bedrock、Google Cloud 与 Microsoft Foundry",
+      "summary": "Anthropic 宣布推出 Claude API 官方 Rust SDK 公测版，开发者可通过 `cargo add anthropic` 安装使用。该 SDK 提供强类型请求与响应、流式输出、结构化输出、自动重试、分页及 OpenTelemetry 链路追踪，原生适配 Claude API、Amazon Bedrock、Google Cloud 与 Microsoft Foundry；同步更新的 Claude Code `/claude-api` 技能在 Rust 项目中也将默认调用该官方 SDK。",
+      "source": "Anthropic",
+      "link": "https://claude.com/changelog/rust-sdk-for-claude-api",
+      "models": []
+    },
+    {
+      "title": "Agent Plugins 1.1 发布跨客户端可移植 Hooks，GitHub Copilot CLI、Codex、Grok Build 等首批支持",
+      "summary": "Visual Studio Magazine 于 12 月 17 日报道，由微软、OpenAI、Vercel 等厂商支持的开放标准 Agent Plugins 升级至 1.1 版，在 1.0 统一的 Skills 与 MCP 服务器配置基础上，首次将自动化工作流钩子（Hooks）纳入可移植打包格式（含 `hooks.json` 与统一工具画像如 `file.modify`），可在会话启动、提示接收、命令执行前、文件修改后及任务完成五个节点自动运行检查或拦截危险操作。GitHub Copilot CLI 1.0.128、ChatGPT/Codex、Google Antigravity、Grok Build 与 Kiro 首批支持，Google DeepMind 亦加入技术指导委员会。",
+      "source": "Visual Studio Magazine",
+      "link": "https://visualstudiomagazine.com/articles/2026/12/17/github-copilot-codex-and-others-get-portable-ai-agent-hooks.aspx",
+      "models": []
+    },
+    {
+      "title": "GitHub Copilot 登陆 Xcode 27.3 稳定版 GA，支持 dotfiles 同步云端自定义与 MCP 代码质量检索",
+      "summary": "GitHub Changelog 于 12 月 16–17 日连续发布三项 Copilot 与 MCP 更新：GitHub Copilot 正式在 Xcode 27.3 内置编程助手全面可用（GA），支持全方案原生多文件智能体编程而无需 Beta 版 Xcode；新增通过个人 dotfiles 仓库的 `.copilot` 目录将个人技能、自定义智能体和指令同步到 github.com 与 GitHub Mobile 云端会话；同时 GitHub MCP Server 新增 `list_code_quality_findings` 工具，允许智能体直接列举、筛选并衔接修复仓库中的代码质量问题。",
+      "source": "GitHub Changelog",
+      "link": "https://github.blog/changelog/2026-12-17-sync-your-copilot-customizations-to-the-cloud-with-dotfiles/",
+      "models": []
+    },
+    {
+      "title": "OpenAI Codex 发布 0.180.0-alpha.3 预览版，增强 MCP 异步任务轮询与执行参数控制",
+      "summary": "OpenAI 于 12 月 17 日 21:39 UTC（上海时间 12 月 18 日 05:39）发布 Codex `rust-v0.180.0-alpha.3` 预发布版本（此前 12 月 16–17 日连续迭代 0.179.0-alpha.5.1/5.2 与 0.180.0-alpha.2）。0.180 系列引入 `codex exec` / `codex review` 的 `--effort`、`--verbosity` 与 `--reasoning-summary` 精细参数，并支持返回异步任务的 MCP 工具调用（通过 `tasks/get` 与 `tasks/update` 轮询而非阻塞重放），同时支持在拦截的 CONNECT 隧道内逐条审查 HTTPS 请求。",
+      "source": "OpenAI",
+      "link": "https://github.com/openai/codex/releases",
+      "models": []
+    },
+    {
+      "title": "Lovable 开放原生 iOS 与 Android 应用 vibe-coding，覆盖开发、真机测试到商店提审全流程",
+      "summary": "TechCrunch 于 12 月 17 日 10:09 PST（上海时间 12 月 18 日 02:09）报道，无代码 AI 应用构建平台 Lovable 宣布向全部订阅方案开放原生 iOS 与 Android 移动应用构建功能。用户可通过提示词从零创建或将现有 Web 应用转为基于 Expo 与 React Native 的原生客户端，并一站式完成后端配置、手机真机测试、证书签名、隐私合规申报及 App Store / Google Play 提审，还能直接粘贴审核驳回意见由 AI 自动修复。",
+      "source": "TechCrunch",
+      "link": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/",
+      "models": []
+    }
+  ]
+}
