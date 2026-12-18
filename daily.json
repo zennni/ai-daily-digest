@@ -10,6 +10,9 @@
       "Google 联手英伟达、苹果、英特尔升级 LiteRT 桌面后端：本地运行 Gemma 4 预填充较 llama.cpp 提速 1.6 倍、苹果 M4 Pro 能耗降至 GPU 后端 1/13.2",
       "基建与资本：FERC 5:0 批准 Green Chile 天然气管道，为甲骨文—OpenAI 1,650 亿美元 Project Jupiter 数据中心供电；华尔街研报预测 Anthropic 2031 年营收破万亿美元",
       "生态与实时交互：Thinking Machines Lab 开放 Inkling Interaction 实时多模态交互模型；Perplexity 推出 Perplexity for Engineering 支持导入 MCP/Skills；Codex 0.179.0 与 IBM Granite Switch 4.1.2 落地",
+      "早八补漏：Google DeepMind 发布 Gemini Helium，接替 Gemini 4 Hydrogen 作为轻量档：默认思考档持平 Hydrogen 最高智能分但输出 token 少 40% 以上，AA Intelligence Index v5.1 xhigh 得分 55（Hydrogen 为 50），API 价格不变；同日在 GitHub Copilot 全面可用",
+      "早八补漏：Anthropic 周五收涨 12.78% 报 155.07 美元，市值首次突破 2 万亿美元（约 2.03 万亿美元），升至全球市值第七大上市公司，下周一加入纳斯达克 100 指数",
+      "早八补漏：Claude Code v2.1.353 发布，MCP 服务器提供的 Skills 转为正式可用，并修复 find -prune 与 -delete 并用会删除文件等多项问题",
       "论文：AASIST4／ARC-AGI-3D／ESPA／WorldAtlas／Recurva／AutoCV-Bench（收录周五 arXiv 新目次与 HF Daily Papers）"
     ],
     "link": "AI日报-2026-12-19.html",

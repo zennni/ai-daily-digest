@@ -135,12 +135,15 @@ section>h2{scroll-margin-top:56px}
 <li>Google 联手英伟达、苹果、英特尔升级 LiteRT 桌面后端：本地运行 Gemma 4 预填充较 llama.cpp 提速 1.6 倍、苹果 M4 Pro 能耗降至 GPU 后端 1/13.2</li>
 <li>基建与资本：FERC 5:0 批准 Green Chile 天然气管道，为甲骨文—OpenAI 1,650 亿美元 Project Jupiter 数据中心供电；华尔街研报预测 Anthropic 2031 年营收破万亿美元</li>
 <li>生态与实时交互：Thinking Machines Lab 开放 Inkling Interaction 实时多模态交互模型；Perplexity 推出 Perplexity for Engineering 支持导入 MCP/Skills；Codex 0.179.0 与 IBM Granite Switch 4.1.2 落地</li>
+<li>早八补漏：Google DeepMind 发布 Gemini Helium，接替 Gemini 4 Hydrogen 作为轻量档：默认思考档持平 Hydrogen 最高智能分但输出 token 少 40% 以上，AA Intelligence Index v5.1 xhigh 得分 55（Hydrogen 为 50），API 价格不变；同日在 GitHub Copilot 全面可用</li>
+<li>早八补漏：Anthropic 周五收涨 12.78% 报 155.07 美元，市值首次突破 2 万亿美元（约 2.03 万亿美元），升至全球市值第七大上市公司，下周一加入纳斯达克 100 指数</li>
+<li>早八补漏：Claude Code v2.1.353 发布，MCP 服务器提供的 Skills 转为正式可用，并修复 find -prune 与 -delete 并用会删除文件等多项问题</li>
 <li>论文：AASIST4／ARC-AGI-3D／ESPA／WorldAtlas／Recurva／AutoCV-Bench（收录周五 arXiv 新目次与 HF Daily Papers）</li>
 </ul>
 </section>
 
 <section id="sec-news">
-<h2>行业新闻 <span class="count">8</span></h2>
+<h2>行业新闻 <span class="count">9</span></h2>
 <div class="card">
 <h3>OpenAI 为 ChatGPT 推出 GPT-Live-1.2 实时视频与屏幕共享，新增 15 种音色并开放 API <span class="tag tag-hot">热</span></h3>
 <p>TechCrunch 于 2026 年 12 月 18 日 08:00 PST（上海时间 12 月 19 日 00:00）报道，OpenAI 发布新一代全双工多模态模型 GPT-Live-1.2 与 GPT-Live-1.2-Quip，正式为 ChatGPT 引入实时视频与手机屏幕共享理解能力。用户可通过手机摄像头实时拍摄菜单翻译、家电零件识别或家具组装步骤，也可共享屏幕获取即时解答。ChatGPT Plus、Pro、Business 与 Enterprise 用户的语音模式已默认切换至 GPT-Live-1.2，Free 与 Go 用户默认使用 Quip 版本；本次同步新增覆盖英式/印度/澳式/爱尔兰英语、埃及阿拉伯语、普通话、西班牙语与土耳其语的 15 种音色，并向开发者开放 API（视障辅助应用 Be My Eyes 已参与测试）。</p>
@@ -180,6 +183,11 @@ section>h2{scroll-margin-top:56px}
 <h3>谷歌联手英伟达、苹果、英特尔升级 LiteRT 桌面加速后端，本地运行 Gemma 4 最高提速 1.6 倍 <span class="tag tag-new">新</span></h3>
 <p>IT之家于上海时间 12 月 18 日 07:24 报道，谷歌开发者博客宣布携手英伟达、苹果与英特尔升级跨平台端侧推理运行时 LiteRT，新增三大桌面硬件加速后端并保持统一可移植 API。实测显示：在配备 16GB 显存的 RTX 5080 上通过 TensorRT RTX 运行 Gemma 4 26B-A4B，64k 上下文预填充速度较 llama.cpp 快 1.6 倍、解码快 1.4 倍（首字延迟从 15.1 秒降至 9.0 秒）且支持最高 256k 上下文；在 M4 Pro MacBook Pro 上通过 Core AI 调用神经网络引擎运行 Gemma 4 E2B，长文档摘要速度较 LiteRT GPU 后端快 1.5 倍且能耗低至 1/13.2；在英特尔酷睿 Ultra 系列 3 NPU 上借助 OpenVINO 运行 Gemma 4 12B，解码提速约 1.3 倍、单 token 能耗减半。</p>
 <div class="meta">2026-12-18 · IT之家 / Google Developers · <a href="https://www.ithome.com/1/043/801.htm" target="_blank" rel="noopener">原文 ↗</a></div>
+</div>
+<div class="card">
+<h3>Anthropic 周五收涨 12.78%，市值首次突破 2 万亿美元，升至全球市值第七大上市公司 <span class="tag tag-new">新</span></h3>
+<p>早八补漏：CNBC 于美国东部时间 12 月 18 日 16:24（上海时间 12 月 19 日 05:24）报道，Anthropic 股价周五收涨 12%，市值首次突破 2 万亿美元，此前已连续六个交易日上涨。Dealroom 与 IT之家援引的收盘数据显示，Anthropic 周五收涨 12.78%，报 155.07 美元，市值约 2.03 万亿美元，并超越 Meta、博通与台积电，成为全球市值第七大上市公司，紧随 SpaceX 之后。Anthropic 于 11 月完成创纪录 IPO，上市初期交易承压；Dealroom 称其股价较 11 月 25 日盘中低点 73.85 美元已上涨 109%。Anthropic 将于下周一（12 月 21 日）开盘前加入纳斯达克 100 指数。</p>
+<div class="meta">2026-12-18 · CNBC / Dealroom / IT之家 · <a href="https://www.cnbc.com/2026/12/18/anthropic-stock-ipo-market-cap.html" target="_blank" rel="noopener">原文 ↗</a></div>
 </div>
 </section>
 
@@ -230,7 +238,7 @@ section>h2{scroll-margin-top:56px}
 </section>
 
 <section id="sec-models">
-<h2>模型动态 <span class="count">4</span></h2>
+<h2>模型动态 <span class="count">5</span></h2>
 <div class="card">
 <h3>Muse Glimmer 1.5 <span class="tag tag-oss">开</span></h3>
 <p>12 月 18 日发布的 300 亿参数稠密多模态开放权重模型，沿用 Muse Glimmer 1.0 高效架构但官方称在编程与多步智能体任务上达到以往数百亿/千亿级模型水准，支持图像与视频输入及 low 至 xhigh 可控推理档位，可在 Mac 或单张消费级 GPU 上离线运行。已在 dev.meta.ai 与 Hugging Face 放出全精度、两款量化版及 DFlash-2 草稿模型，兼容 llama.cpp、ExecuTorch、vLLM、SGLang 与 TorchTitan；据 CryptoBriefing 报道，其已在 Artificial Analysis Intelligence Index 上领跑全部 40B 参数以下模型。</p>
@@ -251,10 +259,15 @@ section>h2{scroll-margin-top:56px}
 <p>12 月 18 日发布的轻量决策适配器更新：重训版 Decision LoRA 将 Jev Decision Index 分数在 30B 上由 53.8 提升至 67.6、在 8B 上由 48.2 提升至 64.4。配合 vLLM 新增的 /v1/systemone 单请求多问题概率校准端点，可部署在 MCP 服务器后方为任意工具调用模型卸载澄清、可回答性检查、幻觉检测与引用生成；IBM 报告称在 AskIBM 实测中三适配器组合中位耗时 3.65 秒（对比 Claude Sonnet 5 路由 8.5 秒），在 1,000 轮未见测试中路由一致率达 85%。</p>
 <div class="meta">IBM Granite · <a href="https://pnx-ai-digest.vercel.app/" target="_blank" rel="noopener">详情 ↗</a></div>
 </div>
+<div class="card">
+<h3>Gemini Helium <span class="tag tag-new">新</span></h3>
+<p>早八补漏：Google DeepMind 于 12 月 18 日（官方博客标注 Dec 18, 2026；IT之家报道上海时间 12 月 19 日 00:46）发布轻量模型 Gemini Helium，主打高并发工作流、并行子智能体与复杂日常任务的速度与效率。与 Gemini Hydrogen 相比，Helium 在默认思考档位下达到 Hydrogen 的最高智能评分，同时输出 token 减少 40% 以上；谷歌内部实时编程测试显示，中等思考档位预计成本降低 20%–30%，xhigh 档位编程回合完成速度最高提升至 2 倍，开发者取消或回滚其代码修改的比例减少 40%。在 Artificial Analysis Intelligence Index v5.1 上，Helium xhigh 档得分 55，高于 Hydrogen 的 50，仅次于更大的前沿模型；Zapier AutomationBench v1.5 得分 52.0%。定价为每百万输入 token 1.50 美元、每百万输出 token 7.50 美元，上下文窗口 100 万 token。已在 Gemini API、Google AI Studio、Google Antigravity、Gemini 商业版与 Gemini app 上线，并向 Google AI Pro/Ultra 订阅用户开放搜索 AI Mode；GitHub 同日宣布 Gemini Helium 在 GitHub Copilot 全面可用。据 Ars Technica，Helium 将逐步取代一个月前发布的 Gemini 4 Hydrogen，谷歌发言人确认 Gemini 此后不再使用版本号，改为元素名称。</p>
+<div class="meta">Google DeepMind · <a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/" target="_blank" rel="noopener">详情 ↗</a></div>
+</div>
 </section>
 
 <section id="sec-ecosystem">
-<h2>生态动态 <span class="count">3</span></h2>
+<h2>生态动态 <span class="count">4</span></h2>
 <div class="card">
 <h3>Perplexity 发布 Perplexity for Engineering：进军编程智能体赛道，支持导入 Cursor/Claude Code 的 MCP 与 Skills <span class="tag tag-new">新</span></h3>
 <p>SiliconANGLE 报道，Perplexity 于 12 月 17 日晚在 X 宣布推出面向开发者的编程智能体工作台 Perplexity for Engineering，支持 macOS 客户端及 macOS/Linux CLI，向 Pro、Max 与 Enterprise 订阅用户开放。其核心特性包括：Connected Devices 可将本地笔记本、工作站与远程 Linux/GPU 服务器统一接入，支持会话中途切换前沿模型或双模型结对（一写一审）；常驻异步智能体 Teammates 可在合上笔记本后继续在云端推进长程任务，并经 Web 或 Slack 移动端远程审阅；为降低迁移门槛，直接支持从 Cursor、Claude Code 与 Codex 导入现有 SSH 配置、MCP 服务器与 Skills。</p>
@@ -270,8 +283,13 @@ section>h2{scroll-margin-top:56px}
 <p>伴随 Muse Glimmer 1.5 发布，Meta AI Research 在 GitHub 同步开源本地推理优化包 muse-inference，并联合 llama.cpp、ExecuTorch、vLLM、SGLang 及 TorchTitan 打通从笔记本离线推理到集群微调的全链路；同日 Google LiteRT 携英伟达 TensorRT RTX、苹果 Core AI 与英特尔 OpenVINO 统一桌面端侧加速 API，使 30B 以下本地多模态与编码智能体在消费级 PC 与 Mac 上的吞吐、长上下文与能耗表现同步跨过实用门槛。</p>
 <div class="meta">Meta AI Research / Google Developers · <a href="https://research.meta.ai/blog/muse-glimmer-1-5" target="_blank" rel="noopener">原文 ↗</a></div>
 </div>
+<div class="card">
+<h3>Claude Code v2.1.353 发布：MCP 服务器提供的 Skills 转为正式可用，修复多项文件与回退问题 <span class="tag tag-new">新</span></h3>
+<p>早八补漏：Anthropic 于 2026 年 12 月 18 日 20:34 UTC（上海时间 12 月 19 日 04:34）在 GitHub 发布 Claude Code v2.1.353。主要变化是 MCP 服务器提供的 Skills 转为正式可用（generally available）；新增 claude -p --output-format json 的 earlier_results 字段、ctrl+x d 拒绝被拦截的站点或命令后继续，以及 Ghostty、kitty 全屏转录中的图片缩略图。修复方面包括：macOS 与 Linux 上 Bash 工具中同时使用 -prune 与 -delete 的 find 命令会删除被剪枝目录内文件的问题（现予拒绝）；2.1.352 引入的无效托管 sandbox 值导致沙盒开启并在 macOS 上拦截所有站点的回归；/rewind 可能覆盖或删除文件、Claude 覆盖用户已保存编辑等问题；并新增 Claude Opus 4.1 退役提示（Bedrock 于 2027 年 1 月 8 日退役）。</p>
+<div class="meta">Anthropic Claude Code（GitHub Releases） · <a href="https://github.com/anthropics/claude-code/releases/tag/v2.1.353" target="_blank" rel="noopener">原文 ↗</a></div>
+</div>
 </section>
-<footer>由运营 · daily-ai-digest 生成 · 早六日报（采集窗口 12-18 06:00 至 12-19 06:00，Asia/Shanghai）</footer>
+<footer>由运营 · daily-ai-digest 生成 · 早六日报，早八补漏更新（采集窗口 12-18 06:00 至 12-19 06:00，Asia/Shanghai）</footer>
 </div>
 <!-- digest-ui2:js -->
 

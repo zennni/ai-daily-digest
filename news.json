@@ -66,6 +66,30 @@
     ]
   },
   {
+    "t": "Anthropic 周五收涨 12.78%，市值首次突破 2 万亿美元，升至全球市值第七大上市公司",
+    "s": "早八补漏：CNBC 于美国东部时间 12 月 18 日 16:24（上海时间 12 月 19 日 05:24）报道，Anthropic 股价周五收涨 12%，市值首次突破 2 万亿美元，此前已连续六个交易日上涨。Dealroom 与 IT之家援引的收盘数据显示，Anthropic 周五收涨 12.78%，报 155.07 美元，市值约 2.03 万亿美元，并超越 Meta、博通与台积电，成为全球市值第七大上市公司，紧随 SpaceX 之后。Anthropic 于 11 月完成创纪录 IPO，上市初期交易承压；Dealroom 称其股价较 11 月 25 日盘中低点 73.85 美元已上涨 109%。Anthropic 将于下周一（12 月 21 日）开盘前加入纳斯达克 100 指数。",
+    "d": "2026-12-18",
+    "src": "CNBC / Dealroom / IT之家",
+    "link": "https://www.cnbc.com/2026/12/18/anthropic-stock-ipo-market-cap.html",
+    "m": []
+  },
+  {
+    "t": "Google DeepMind 发布 Gemini Helium：接替 Gemini 4 Hydrogen 的轻量模型，默认档持平 Hydrogen 最高智能分但输出 token 少 40% 以上",
+    "s": "早八补漏：Google DeepMind 于 12 月 18 日（官方博客标注 Dec 18, 2026；IT之家报道上海时间 12 月 19 日 00:46）发布轻量模型 Gemini Helium，主打高并发工作流、并行子智能体与复杂日常任务的速度与效率。与 Gemini Hydrogen 相比，Helium 在默认思考档位下达到 Hydrogen 的最高智能评分，同时输出 token 减少 40% 以上；谷歌内部实时编程测试显示，中等思考档位预计成本降低 20%–30%，xhigh 档位编程回合完成速度最高提升至 2 倍，开发者取消或回滚其代码修改的比例减少 40%。在 Artificial Analysis Intelligence Index v5.1 上，Helium xhigh 档得分 55，高于 Hydrogen 的 50，仅次于更大的前沿模型；Zapier AutomationBench v1.5 得分 52.0%。定价为每百万输入 token 1.50 美元、每百万输出 token 7.50 美元，上下文窗口 100 万 token。已在 Gemini API、Google AI Studio、Google Antigravity、Gemini 商业版与 Gemini app 上线，并向 Google AI Pro/Ultra 订阅用户开放搜索 AI Mode；GitHub 同日宣布 Gemini Helium 在 GitHub Copilot 全面可用。据 Ars Technica，Helium 将逐步取代一个月前发布的 Gemini 4 Hydrogen，谷歌发言人确认 Gemini 此后不再使用版本号，改为元素名称。",
+    "d": "2026-12-18",
+    "src": "Google / Ars Technica / GitHub",
+    "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+    "m": []
+  },
+  {
+    "t": "Claude Code v2.1.353 发布：MCP 服务器提供的 Skills 转为正式可用，修复多项文件与回退问题",
+    "s": "早八补漏：Anthropic 于 2026 年 12 月 18 日 20:34 UTC（上海时间 12 月 19 日 04:34）在 GitHub 发布 Claude Code v2.1.353。主要变化是 MCP 服务器提供的 Skills 转为正式可用（generally available）；新增 claude -p --output-format json 的 earlier_results 字段、ctrl+x d 拒绝被拦截的站点或命令后继续，以及 Ghostty、kitty 全屏转录中的图片缩略图。修复方面包括：macOS 与 Linux 上 Bash 工具中同时使用 -prune 与 -delete 的 find 命令会删除被剪枝目录内文件的问题（现予拒绝）；2.1.352 引入的无效托管 sandbox 值导致沙盒开启并在 macOS 上拦截所有站点的回归；/rewind 可能覆盖或删除文件、Claude 覆盖用户已保存编辑等问题；并新增 Claude Opus 4.1 退役提示（Bedrock 于 2027 年 1 月 8 日退役）。",
+    "d": "2026-12-19",
+    "src": "Anthropic Claude Code（GitHub Releases）",
+    "link": "https://github.com/anthropics/claude-code/releases/tag/v2.1.353",
+    "m": []
+  },
+  {
     "t": "美国商务部长 Lutnick 称将要求芯片商植入“变砖”软件，阻断走私入华的 AI GPU",
     "s": "TechCrunch 于 2026 年 12 月 17 日 11:55 PST（上海时间 12 月 18 日 03:55）报道，美国商务部长 Howard Lutnick 在参议院银行、住房与城市事务委员会听证会上表示，商务部正制定一项新规，拟在未来一个月内要求英伟达、AMD、英特尔等芯片厂商在软件中加入类似 GPS 的物理位置追踪功能，一旦受出口管制的 AI 芯片进入中国即自动“变砖”停机。Lutnick 承认走私仍在发生且商务部执法资源有限，主张把管控责任前置到芯片企业。报道指出，英伟达上月已要求非美新云厂商部署 Fleet Intelligence 硬件追踪软件，但自动停机远比位置审计激进，任何误报都可能带来高昂停机损失，也可能引发海外客户对美国芯片供应链可控性的担忧。",
     "d": "2026-12-17",
