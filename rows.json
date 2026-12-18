@@ -1152,6 +1152,29 @@
       "rank": 50
     },
     {
+      "name": "DeepSeek V4.1 Flash",
+      "vendor": "DeepSeek",
+      "country": "中国",
+      "tier": "High",
+      "aa": 39,
+      "aa_dec": 38.9,
+      "pin": 0.29824,
+      "pcache": 0.005965,
+      "pout": 1.192962,
+      "open_": "开放权重",
+      "open": "开放权重",
+      "lic": "MIT",
+      "src": "官方",
+      "note": "AA Changelog <b>17 Dec 2026</b>「New language model evaluation results available <u>DeepSeek V4.1 Flash 1214 (High)</u> Intelligence Index: 39」（模型库 38.9442，表内 38.9／整数 39；v5.0.2 同口径），<code>deprecated=false</code>、开放权重 MIT。12-16 换版时 1214 仅有 Max 一档同口径分，High 档因 AA 无同口径分下架；本轮 AA 补评 High 档，按「同一基础模型的不同推理档位有独立可比成绩则分别列出」补入。价格同默认档（AA 标 Max，40.6／41）：DeepSeek 官方峰值价 ¥2／¥8、缓存命中 ¥0.04 每百万 tokens（闲时减半），按中国货币网 2026-12-18 9:15 中间价 6.7060 折美元 <u>$0.29824／$1.192962／缓存 $0.005965</u>；AA 模型库该档未列价格与速度。High 档 38.9 低于默认档 40.6 约 1.7 分。",
+      "cost": 0.5964805,
+      "ability": 60.0,
+      "costscore": 59.73370305949076,
+      "value": 60,
+      "eff": 65.4,
+      "grade": "B",
+      "rank": 51
+    },
+    {
       "name": "GPT-6.1 Terra",
       "vendor": "OpenAI",
       "country": "美国",
@@ -1172,7 +1195,7 @@
       "value": 50,
       "eff": 16.9,
       "grade": "C",
-      "rank": 51
+      "rank": 52
     },
     {
       "name": "Amazon Ergo",
@@ -1195,7 +1218,7 @@
       "value": 51,
       "eff": 21.7,
       "grade": "C",
-      "rank": 52
+      "rank": 53
     },
     {
       "name": "Claude Haiku 5.5",
@@ -1218,7 +1241,7 @@
       "value": 65,
       "eff": 164.4,
       "grade": "B",
-      "rank": 53
+      "rank": 54
     },
     {
       "name": "GLM-5.4",
@@ -1241,7 +1264,7 @@
       "value": 47,
       "eff": 14.4,
       "grade": "D",
-      "rank": 54
+      "rank": 55
     },
     {
       "name": "Grok 4.7",
@@ -1264,7 +1287,7 @@
       "value": 44,
       "eff": 10.0,
       "grade": "D",
-      "rank": 55
+      "rank": 56
     },
     {
       "name": "Grok 4.7",
@@ -1287,7 +1310,7 @@
       "value": 44,
       "eff": 10.0,
       "grade": "D",
-      "rank": 56
+      "rank": 57
     },
     {
       "name": "Claude Opus 5.5",
@@ -1310,7 +1333,7 @@
       "value": 37,
       "eff": 3.9,
       "grade": "D",
-      "rank": 57
+      "rank": 58
     },
     {
       "name": "Claude Haiku 5.5",
@@ -1333,7 +1356,7 @@
       "value": 63,
       "eff": 155.6,
       "grade": "B",
-      "rank": 58
+      "rank": 59
     },
     {
       "name": "Hy4",
@@ -1356,7 +1379,7 @@
       "value": 54,
       "eff": 44.7,
       "grade": "C",
-      "rank": 59
+      "rank": 60
     },
     {
       "name": "Qwen3.8 Max",
@@ -1379,7 +1402,7 @@
       "value": 43,
       "eff": 9.7,
       "grade": "D",
-      "rank": 60
+      "rank": 61
     },
     {
       "name": "Ling 3.2 Flash",
@@ -1402,7 +1425,7 @@
       "value": 55,
       "eff": 63.2,
       "grade": "C",
-      "rank": 61
+      "rank": 62
     },
     {
       "name": "文心 5.5 Flash Preview",
@@ -1425,7 +1448,7 @@
       "value": 57,
       "eff": 103.9,
       "grade": "C",
-      "rank": 62
+      "rank": 63
     },
     {
       "name": "Grok 4.7",
@@ -1448,7 +1471,7 @@
       "value": 40,
       "eff": 8.9,
       "grade": "D",
-      "rank": 63
+      "rank": 64
     },
     {
       "name": "GLM-5.4",
@@ -1471,7 +1494,7 @@
       "value": 42,
       "eff": 12.4,
       "grade": "D",
-      "rank": 64
+      "rank": 65
     },
     {
       "name": "Claude Sonnet 5.5",
@@ -1494,7 +1517,7 @@
       "value": 38,
       "eff": 6.9,
       "grade": "D",
-      "rank": 65
+      "rank": 66
     },
     {
       "name": "Inkling 2 Small",
@@ -1517,7 +1540,7 @@
       "value": 53,
       "eff": 56.4,
       "grade": "C",
-      "rank": 66
+      "rank": 67
     },
     {
       "name": "Gemini 3.8 Flash",
@@ -1540,7 +1563,7 @@
       "value": 45,
       "eff": 18.4,
       "grade": "D",
-      "rank": 67
+      "rank": 68
     },
     {
       "name": "GPT-6.1 Terra",
@@ -1563,7 +1586,7 @@
       "value": 43,
       "eff": 13.8,
       "grade": "D",
-      "rank": 68
+      "rank": 69
     },
     {
       "name": "Gemini 3.8 Flash",
@@ -1586,7 +1609,7 @@
       "value": 44,
       "eff": 17.8,
       "grade": "D",
-      "rank": 69
+      "rank": 70
     },
     {
       "name": "Claude Haiku 5.5",
@@ -1609,7 +1632,7 @@
       "value": 58,
       "eff": 133.3,
       "grade": "C",
-      "rank": 70
+      "rank": 71
     },
     {
       "name": "MiMo-V2.6-Pro",
@@ -1632,7 +1655,7 @@
       "value": 51,
       "eff": 46.0,
       "grade": "C",
-      "rank": 71
+      "rank": 72
     },
     {
       "name": "GPT-6.1 Terra",
@@ -1655,7 +1678,7 @@
       "value": 41,
       "eff": 12.9,
       "grade": "D",
-      "rank": 72
+      "rank": 73
     },
     {
       "name": "MiniMax M3.1 Flash",
@@ -1678,7 +1701,7 @@
       "value": 55,
       "eff": 96.7,
       "grade": "C",
-      "rank": 73
+      "rank": 74
     },
     {
       "name": "Qwen3.8-Flash-Next",
@@ -1701,7 +1724,7 @@
       "value": 56,
       "eff": 108.4,
       "grade": "C",
-      "rank": 74
+      "rank": 75
     },
     {
       "name": "GPT-6 Luna",
@@ -1724,7 +1747,7 @@
       "value": 57,
       "eff": 124.4,
       "grade": "C",
-      "rank": 75
+      "rank": 76
     },
     {
       "name": "GLM-5.3-Flash",
@@ -1747,7 +1770,7 @@
       "value": 57,
       "eff": 125.2,
       "grade": "C",
-      "rank": 76
+      "rank": 77
     },
     {
       "name": "Gemini 4 Hydrogen",
@@ -1770,7 +1793,7 @@
       "value": 37,
       "eff": 8.0,
       "grade": "D",
-      "rank": 77
+      "rank": 78
     },
     {
       "name": "MiMo-V2.6-Flash",
@@ -1793,7 +1816,7 @@
       "value": 56,
       "eff": 128.6,
       "grade": "C",
-      "rank": 78
+      "rank": 79
     },
     {
       "name": "Mistral Large 4",
@@ -1816,7 +1839,7 @@
       "value": 43,
       "eff": 21.2,
       "grade": "D",
-      "rank": 79
+      "rank": 80
     },
     {
       "name": "Claude Sonnet 5.5",
@@ -1839,7 +1862,7 @@
       "value": 34,
       "eff": 5.8,
       "grade": "D",
-      "rank": 80
+      "rank": 81
     },
     {
       "name": "Muse Spark Open",
@@ -1862,7 +1885,7 @@
       "value": 37,
       "eff": 10.8,
       "grade": "D",
-      "rank": 81
+      "rank": 82
     },
     {
       "name": "Qwen4 35B A3B",
@@ -1885,7 +1908,7 @@
       "value": 57,
       "eff": 167.7,
       "grade": "C",
-      "rank": 82
+      "rank": 83
     },
     {
       "name": "Claude Haiku 5.5",
@@ -1908,7 +1931,7 @@
       "value": 54,
       "eff": 111.1,
       "grade": "C",
-      "rank": 83
+      "rank": 84
     },
     {
       "name": "Solar Mini 4.5",
@@ -1931,7 +1954,7 @@
       "value": 62,
       "eff": 400.0,
       "grade": "B",
-      "rank": 84
+      "rank": 85
     },
     {
       "name": "Hy4 Flash",
@@ -1954,7 +1977,7 @@
       "value": 56,
       "eff": 171.1,
       "grade": "C",
-      "rank": 85
+      "rank": 86
     },
     {
       "name": "Agnes 2.5 Pro Theta",
@@ -1977,7 +2000,7 @@
       "value": 55,
       "eff": 137.1,
       "grade": "C",
-      "rank": 86
+      "rank": 87
     },
     {
       "name": "GPT-6 Luna",
@@ -2000,7 +2023,7 @@
       "value": 53,
       "eff": 106.7,
       "grade": "C",
-      "rank": 87
+      "rank": 88
     },
     {
       "name": "Ling-3.2-air",
@@ -2023,7 +2046,7 @@
       "value": 56,
       "eff": 176.3,
       "grade": "C",
-      "rank": 88
+      "rank": 89
     },
     {
       "name": "Quasar 1.2 358B",
@@ -2046,7 +2069,7 @@
       "value": 53,
       "eff": 119.5,
       "grade": "C",
-      "rank": 89
+      "rank": 90
     },
     {
       "name": "Mistral Large 4",
@@ -2069,7 +2092,7 @@
       "value": 40,
       "eff": 18.8,
       "grade": "D",
-      "rank": 90
+      "rank": 91
     },
     {
       "name": "DeepSeek V4 Pro 0813",
@@ -2092,7 +2115,7 @@
       "value": 36,
       "eff": 9.8,
       "grade": "D",
-      "rank": 91
+      "rank": 92
     },
     {
       "name": "Qwen4 35B A3B",
@@ -2115,7 +2138,7 @@
       "value": 55,
       "eff": 154.2,
       "grade": "C",
-      "rank": 92
+      "rank": 93
     },
     {
       "name": "Qwen4 35B A3B",
@@ -2138,7 +2161,7 @@
       "value": 55,
       "eff": 154.2,
       "grade": "C",
-      "rank": 93
+      "rank": 94
     },
     {
       "name": "Gemini 3.8 Flash",
@@ -2161,7 +2184,7 @@
       "value": 38,
       "eff": 13.6,
       "grade": "D",
-      "rank": 94
+      "rank": 95
     },
     {
       "name": "GPT-6 Luna",
@@ -2184,7 +2207,7 @@
       "value": 51,
       "eff": 97.8,
       "grade": "C",
-      "rank": 95
+      "rank": 96
     },
     {
       "name": "DeepSeek V4 Pro 0813",
@@ -2207,7 +2230,7 @@
       "value": 34,
       "eff": 8.9,
       "grade": "D",
-      "rank": 96
+      "rank": 97
     },
     {
       "name": "Nanbeige4.3-33B",
@@ -2230,7 +2253,7 @@
       "value": null,
       "eff": null,
       "grade": "N/A",
-      "rank": 97
+      "rank": 98
     },
     {
       "name": "Inkling 2 Mini",
@@ -2253,7 +2276,7 @@
       "value": 48,
       "eff": 72.7,
       "grade": "D",
-      "rank": 98
+      "rank": 99
     },
     {
       "name": "JT-4.1 Flash 236B A21B",
@@ -2276,7 +2299,7 @@
       "value": null,
       "eff": null,
       "grade": "N/A",
-      "rank": 99
+      "rank": 100
     },
     {
       "name": "Claude Haiku 5.5",
@@ -2299,7 +2322,7 @@
       "value": 48,
       "eff": 84.4,
       "grade": "D",
-      "rank": 100
+      "rank": 101
     },
     {
       "name": "GPT-6 Luna",
@@ -2322,7 +2345,7 @@
       "value": 48,
       "eff": 84.4,
       "grade": "D",
-      "rank": 101
+      "rank": 102
     },
     {
       "name": "K2 Horizon 375B-A23B",
@@ -2345,7 +2368,7 @@
       "value": null,
       "eff": null,
       "grade": "N/A",
-      "rank": 102
+      "rank": 103
     },
     {
       "name": "Beam 1.0",
@@ -2368,7 +2391,7 @@
       "value": 39,
       "eff": 25.7,
       "grade": "D",
-      "rank": 103
+      "rank": 104
     },
     {
       "name": "Nanbeige4.3-3B",
@@ -2391,7 +2414,7 @@
       "value": null,
       "eff": null,
       "grade": "N/A",
-      "rank": 104
+      "rank": 105
     },
     {
       "name": "Solar Pro 4",
@@ -2414,7 +2437,7 @@
       "value": 37,
       "eff": 23.3,
       "grade": "D",
-      "rank": 105
+      "rank": 106
     },
     {
       "name": "K2 Horizon 32B",
@@ -2437,7 +2460,7 @@
       "value": null,
       "eff": null,
       "grade": "N/A",
-      "rank": 106
+      "rank": 107
     },
     {
       "name": "K2 Horizon MoVA 36B-A4B",
@@ -2460,7 +2483,7 @@
       "value": null,
       "eff": null,
       "grade": "N/A",
-      "rank": 107
+      "rank": 108
     },
     {
       "name": "Qwen4 35B A3B",
@@ -2483,7 +2506,7 @@
       "value": 47,
       "eff": 93.9,
       "grade": "D",
-      "rank": 108
+      "rank": 109
     },
     {
       "name": "Apodex 1.1",
@@ -2506,7 +2529,7 @@
       "value": 30,
       "eff": 9.3,
       "grade": "D",
-      "rank": 109
+      "rank": 110
     },
     {
       "name": "Nemotron 3.5 Super VL",
@@ -2529,7 +2552,7 @@
       "value": 42,
       "eff": 50.9,
       "grade": "D",
-      "rank": 110
+      "rank": 111
     },
     {
       "name": "Inkling Small",
@@ -2552,7 +2575,7 @@
       "value": 36,
       "eff": 21.7,
       "grade": "D",
-      "rank": 111
+      "rank": 112
     },
     {
       "name": "DeepSeek V4 Pro 0813",
@@ -2575,7 +2598,7 @@
       "value": 26,
       "eff": 5.5,
       "grade": "D",
-      "rank": 112
+      "rank": 113
     },
     {
       "name": "Inkling",
@@ -2598,7 +2621,7 @@
       "value": 27,
       "eff": 6.5,
       "grade": "D",
-      "rank": 113
+      "rank": 114
     },
     {
       "name": "Nemotron 3 Ultra 550B-A55B",
@@ -2621,7 +2644,7 @@
       "value": 30,
       "eff": 9.4,
       "grade": "D",
-      "rank": 114
+      "rank": 115
     },
     {
       "name": "Gemini 3.5 Flash-Lite",
@@ -2644,7 +2667,7 @@
       "value": 32,
       "eff": 13.0,
       "grade": "D",
-      "rank": 115
+      "rank": 116
     },
     {
       "name": "Inkling",
@@ -2667,7 +2690,7 @@
       "value": 26,
       "eff": 5.5,
       "grade": "D",
-      "rank": 116
+      "rank": 117
     },
     {
       "name": "MiniCPM5-15B-A2.5B",
@@ -2690,7 +2713,7 @@
       "value": null,
       "eff": null,
       "grade": "N/A",
-      "rank": 117
+      "rank": 118
     },
     {
       "name": "Mi:dm K 3.0 Pro（Preview）",
@@ -2713,7 +2736,7 @@
       "value": 37,
       "eff": 27.5,
       "grade": "D",
-      "rank": 118
+      "rank": 119
     },
     {
       "name": "K2 Horizon 7B",
@@ -2736,7 +2759,7 @@
       "value": null,
       "eff": null,
       "grade": "N/A",
-      "rank": 119
+      "rank": 120
     },
     {
       "name": "GPT-6 Luna",
@@ -2759,7 +2782,7 @@
       "value": 40,
       "eff": 44.4,
       "grade": "D",
-      "rank": 120
+      "rank": 121
     },
     {
       "name": "Inkling Small",
@@ -2782,7 +2805,7 @@
       "value": 33,
       "eff": 16.7,
       "grade": "D",
-      "rank": 121
+      "rank": 122
     },
     {
       "name": "GPT-6 Luna",
@@ -2805,7 +2828,7 @@
       "value": 39,
       "eff": 40.0,
       "grade": "D",
-      "rank": 122
+      "rank": 123
     },
     {
       "name": "A.X-K2",
@@ -2828,7 +2851,7 @@
       "value": null,
       "eff": null,
       "grade": "N/A",
-      "rank": 123
+      "rank": 124
     },
     {
       "name": "K2 Horizon 3.7B",
@@ -2851,7 +2874,7 @@
       "value": null,
       "eff": null,
       "grade": "N/A",
-      "rank": 124
+      "rank": 125
     },
     {
       "name": "Muse Glimmer",
@@ -2874,7 +2897,7 @@
       "value": null,
       "eff": null,
       "grade": "N/A",
-      "rank": 125
+      "rank": 126
     },
     {
       "name": "Command A+",
@@ -2897,7 +2920,7 @@
       "value": null,
       "eff": null,
       "grade": "N/A",
-      "rank": 126
+      "rank": 127
     },
     {
       "name": "LFM3-1.7B",
@@ -2920,7 +2943,7 @@
       "value": 40,
       "eff": 46.2,
       "grade": "D",
-      "rank": 127
+      "rank": 128
     },
     {
       "name": "Nemotron 3.5 Lightning",
@@ -2943,7 +2966,7 @@
       "value": 41,
       "eff": 54.5,
       "grade": "D",
-      "rank": 128
+      "rank": 129
     },
     {
       "name": "Mistral Small 4",
@@ -2966,7 +2989,7 @@
       "value": 32,
       "eff": 13.3,
       "grade": "D",
-      "rank": 129
+      "rank": 130
     },
     {
       "name": "K2 Horizon 0.9B",
@@ -2989,7 +3012,7 @@
       "value": null,
       "eff": null,
       "grade": "N/A",
-      "rank": 130
+      "rank": 131
     },
     {
       "name": "Nemotron 3 Nano 4B",
@@ -3012,7 +3035,7 @@
       "value": null,
       "eff": null,
       "grade": "N/A",
-      "rank": 131
+      "rank": 132
     },
     {
       "name": "LFM3-VL-2B",
@@ -3035,10 +3058,18 @@
       "value": 33,
       "eff": 8.9,
       "grade": "D",
-      "rank": 132
+      "rank": 133
     }
   ],
   "changes": [
+    {
+      "d": "12-18",
+      "t": "DeepSeek V4.1 Flash 补入 High 档 38.9／39（AA 17 Dec 新评 1214 (High)），入第 51 位；主表 132→133；其后 82 个配置名次顺延 1 位，综合分、等级不变",
+      "m": [
+        "DeepSeek V4.1 Flash"
+      ],
+      "s": "<b>AA 模型库新增两条（302→304）：</b>① <u>DeepSeek V4.1 Flash 1214 (High)</u>，Intelligence Index <b>38.9442</b>（Changelog 标 39，表内 38.9／整数 39；v5.0.2 同口径），deprecated=false、开放权重 MIT；② <u>Kimi K3.1 Pro (High)</u>，<b>intelligenceIndex 为空</b>，尚无同口径分，按「无同口径分不入主榜」仅登记不入表。12-16 换版 1214 时 High 档因 AA 无同口径分下架，本轮 AA 补评后按推理档位拆开规则补入。<b>新行：</b>DeepSeek V4.1 Flash High，价格同默认档 $0.29824／$1.192962／缓存 $0.005965（峰值 ¥2／¥8／¥0.04 按 6.7060 折算），标准任务成本 $0.5964805，能力分 60.0，成本分 59.73，综合分 <b>60（B）</b>，原始价格效率 65.4，名次 <b>第 51 位</b>（介于 MiniMax M4 Low 40.2 与 GPT-6.1 Terra Medium 38.1 之间）。成本锚点仍为 $0.06–$18.00，既有各行综合分、等级不变；插入点之后 82 个配置名次顺延 1 位。汇率仍 6.7060，AA 仍 v5.0.2。主表 132→133。"
+    },
     {
       "d": "12-18",
       "t": "汇率 6.7087→6.7060（调降 27 基点）：人民币定价九组 14 个配置美元价上移约 0.040%",
