@@ -1,5 +1,71 @@
 [
   {
+    "t": "OpenAI 为 ChatGPT 推出 GPT-Live-1.2 实时视频与屏幕共享，新增 15 种音色并开放 API",
+    "s": "TechCrunch 于 2026 年 12 月 18 日 08:00 PST（上海时间 12 月 19 日 00:00）报道，OpenAI 发布新一代全双工多模态模型 GPT-Live-1.2 与 GPT-Live-1.2-Quip，正式为 ChatGPT 引入实时视频与手机屏幕共享理解能力。用户可通过手机摄像头实时拍摄菜单翻译、家电零件识别或家具组装步骤，也可共享屏幕获取即时解答。ChatGPT Plus、Pro、Business 与 Enterprise 用户的语音模式已默认切换至 GPT-Live-1.2，Free 与 Go 用户默认使用 Quip 版本；本次同步新增覆盖英式/印度/澳式/爱尔兰英语、埃及阿拉伯语、普通话、西班牙语与土耳其语的 15 种音色，并向开发者开放 API（视障辅助应用 Be My Eyes 已参与测试）。",
+    "d": "2026-12-18",
+    "src": "TechCrunch",
+    "link": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
+    "m": []
+  },
+  {
+    "t": "OpenAI 内部研究：Codex 科研设计决策量 7 个月暴增 16 倍，研究员对关键决策知情率仅 51%",
+    "s": "OpenAI 于 12 月 18 日发布题为《Staying in the loop》的内部研究报告，通过对 4 月 1 日至 11 月 30 日间 15 万条内部上下文窗口分类统计发现，排除批量任务后，Codex 在研发中作出的实验设计决策数量增长了 16 倍（同期流量增幅为 8 倍），研究员工的对话中有 20% 包含至少一项由智能体主导的设计决策。在针对近期 Codex 会话的随堂多选题测试中，面对研究员本人评定为“最关键不能出错”的决策，人类研究员仅在 51% 的情况下准确答出智能体实际做了什么（随机猜测基线为 33%），且新入职研究员对内部研究系统细节的掌握明显弱于资深同事。OpenAI 借此警示，若不同步强化人类理解与监督工具，科研关键决策存在被事实性外包给 AI 的失控风险。",
+    "d": "2026-12-18",
+    "src": "OpenAI",
+    "link": "https://openai.com/index/human-oversight-of-ai-research/",
+    "m": []
+  },
+  {
+    "t": "美国司法部与 FTC 发布联合政策声明：AI 行业“反向人才收购”须接受 HSR 反垄断审查",
+    "s": "美国司法部（DOJ）与联邦贸易委员会（FTC）于 12 月 17 日晚发布联合政策声明，明确指出以高额技术授权叠加强挖核心团队为特征的“反向人才收购”（reverse acquihires）同样受《克莱顿法》实质竞争标准及《哈特-斯科特-罗迪诺反垄断改进法》（HSR Act）并购前申报程序约束。副总检察长 Stanley E. Woodward, Jr. 强调，反向人才收购虽是商业上收购业务的新手法，但不能借此规避合并前反垄断审查。此前多家科技巨头通过非控股授权+高管挖角方式吸收 AI 初创团队，此项联合声明意味着未来类似交易将面临更严格的监管事前审查与申报义务。",
+    "d": "2026-12-17",
+    "src": "U.S. Department of Justice",
+    "link": "https://www.justice.gov/opa/pr/justice-department-and-federal-trade-commission-issue-joint-statement-hsr-reportability",
+    "m": []
+  },
+  {
+    "t": "FERC 5:0 全票批准 Green Chile 天然气管道，为甲骨文—OpenAI 1,650 亿美元 Project Jupiter 数据中心供电",
+    "s": "据彭博社、路透社与 AI Chat Daily 报道，美国联邦能源管理委员会（FERC）以 5:0 全票批准全长约 17.8 英里、管径 24 英寸的 Green Chile 天然气管道项目，日输气能力最高达 40 万 dekatherms。该管道将为甲骨文在新墨西哥州 Doña Ana 县面向 OpenAI 建设的 Project Jupiter 超大规模数据中心园区内的 Bloom Energy 燃料电池供气——甲骨文称该园区总投资规模最高可达 1,650 亿美元。报道指出，FERC 本次批准未附带排放审查，不过园区燃料电池的空气质量许可预计仍需等待至 2027 年。",
+    "d": "2026-12-18",
+    "src": "AI Chat Daily / FERC",
+    "link": "https://www.aichatdaily.com/ai-business/ferc-approves-green-chile-gas-pipeline-project-jupiter",
+    "m": []
+  },
+  {
+    "t": "华尔街研报看多 Anthropic 2031 年营收破万亿美元，押注算力扩张与自加速路线",
+    "s": "TechCrunch 于 12 月 18 日 12:48 PST（上海时间 12 月 19 日 04:48）报道，本周发布的两份华尔街机构研报首次覆盖 Anthropic 即给出“增持”（overweight）评级，并预测这家 Claude 开发商到 2031 年的年营收有望超过 1 万亿美元。报道分析称，这些乐观预期高度依赖 Anthropic 持续投入数千亿美元采购训练与研发算力，并越来越多地借助 AI 自身加速研发下一代更强模型；这一资本叙事与 Anthropic 公开倡导的“控制前沿节奏”以及近期四州总检察长和前研究员引发的安全争议形成鲜明张力。",
+    "d": "2026-12-18",
+    "src": "TechCrunch",
+    "link": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
+    "m": []
+  },
+  {
+    "t": "OpenAI Dots 常驻智能体登陆 Apple Watch，支持 watchOS 26 收发消息与直接通话",
+    "s": "The Verge 于 12 月 18 日 10:20 UTC（上海时间 18:20）报道，OpenAI 宣布其常驻型 AI 智能体 Dots 正式支持 Apple Watch。用户可在手表端查看 Dot 发来的消息、直接回复，甚至通过 ChatGPT 应用向自己的 Dot 发起语音通话。使用该功能需升级至 watchOS 26 及以上系统、在配对 iPhone 上安装最新版 ChatGPT 应用，并拥有包含 Dots 权限的订阅方案。",
+    "d": "2026-12-18",
+    "src": "The Verge",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1058982/openais-dots-now-work-on-apple-watches",
+    "m": []
+  },
+  {
+    "t": "Meta CTO Andrew Bosworth：AI 智能体是“未来的平台”，Muse 将超越手机应用商店范式",
+    "s": "The Verge 于 12 月 18 日 14:46 UTC（上海时间 22:46）报道，Meta 首席技术官 Andrew Bosworth 在 Instagram 发文称，Muse 智能体是 Meta 今年打造的最重要产品，并断言 AI 智能体让人首次有机会构建“比手机更好”的新一代计算平台。Bosworth 表示，智能体能把用户所有设备串联得更高效，用户第一步只需说出意图，而无需在应用商店里寻找具体 App 或网站，从而形成不依赖传统应用商店的新平台范式。",
+    "d": "2026-12-18",
+    "src": "The Verge",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1059049/meta-cto-andrew-bosworth-says-ai-agents-are-the-platform-of-the-future",
+    "m": []
+  },
+  {
+    "t": "谷歌联手英伟达、苹果、英特尔升级 LiteRT 桌面加速后端，本地运行 Gemma 4 最高提速 1.6 倍",
+    "s": "IT之家于上海时间 12 月 18 日 07:24 报道，谷歌开发者博客宣布携手英伟达、苹果与英特尔升级跨平台端侧推理运行时 LiteRT，新增三大桌面硬件加速后端并保持统一可移植 API。实测显示：在配备 16GB 显存的 RTX 5080 上通过 TensorRT RTX 运行 Gemma 4 26B-A4B，64k 上下文预填充速度较 llama.cpp 快 1.6 倍、解码快 1.4 倍（首字延迟从 15.1 秒降至 9.0 秒）且支持最高 256k 上下文；在 M4 Pro MacBook Pro 上通过 Core AI 调用神经网络引擎运行 Gemma 4 E2B，长文档摘要速度较 LiteRT GPU 后端快 1.5 倍且能耗低至 1/13.2；在英特尔酷睿 Ultra 系列 3 NPU 上借助 OpenVINO 运行 Gemma 4 12B，解码提速约 1.3 倍、单 token 能耗减半。",
+    "d": "2026-12-18",
+    "src": "IT之家 / Google Developers",
+    "link": "https://www.ithome.com/1/043/801.htm",
+    "m": [
+      "Gemma 4 31B"
+    ]
+  },
+  {
     "t": "美国商务部长 Lutnick 称将要求芯片商植入“变砖”软件，阻断走私入华的 AI GPU",
     "s": "TechCrunch 于 2026 年 12 月 17 日 11:55 PST（上海时间 12 月 18 日 03:55）报道，美国商务部长 Howard Lutnick 在参议院银行、住房与城市事务委员会听证会上表示，商务部正制定一项新规，拟在未来一个月内要求英伟达、AMD、英特尔等芯片厂商在软件中加入类似 GPS 的物理位置追踪功能，一旦受出口管制的 AI 芯片进入中国即自动“变砖”停机。Lutnick 承认走私仍在发生且商务部执法资源有限，主张把管控责任前置到芯片企业。报道指出，英伟达上月已要求非美新云厂商部署 Fleet Intelligence 硬件追踪软件，但自动停机远比位置审计激进，任何误报都可能带来高昂停机损失，也可能引发海外客户对美国芯片供应链可控性的担忧。",
     "d": "2026-12-17",
