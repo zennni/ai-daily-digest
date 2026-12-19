@@ -1,0 +1,159 @@
+{
+  "meta": {
+    "date": "2026-12-20",
+    "week": "星期日",
+    "note": "今日主题词：研究设限，出走敲钟。采集窗口约为上海时间 12 月 19 日 06:00 至 12 月 20 日 06:20；适逢周日，arXiv 无新目次、大厂周末公告偏少，故补收 12 月 18 日晚至 12 月 19 日已核验但 12 月 19 日日报未收入的条目，并在条目中标明真实日期。安全与治理成为周末主线：Anthropic 联合创始人兼负责任扩展官 Sam McCandlish 于 12 月 18 日发文《Expanding our safeguards on AI research》，宣布从下一版 Opus 起阻止将 Claude 用于大模型预训练研究，并称自 Claude Fable 5.2 以来已调整公开模型的训练方式，以放慢新模型在大模型研发上的进步速度，目标是不让这些模型在该领域大幅超越 Claude Opus 5.5；TechCrunch 12 月 19 日报道，社交媒体上不少帖子指责此举是反竞争行为。同一时段，《卫报》12 月 18 日独家报道，Google DeepMind 可解释性团队负责人之一、主任研究科学家 Neel Nanda 于周四离职，警告业界发展过快、可能引发“AI Chernobyl”，并表示希望通过公众反对、监管与安全研究为世界争取时间。出口管制方面，CNBC 12 月 18 日援引所见合规文件报道，英伟达要求 AI 云服务商（neoclouds）核查其直接客户下游获取算力的公司，并直接向英伟达报告已知或疑似违反出口管制的行为，两名知情人士预计额外合规检查会延迟部分芯片出货。产品与公共部门方面，The Verge 报道 OpenAI 的 Skydive 语音电脑操控模式登陆 Windows 版 ChatGPT 桌面应用，并在 1 月 2 日前向 Plus 与 Business Standard 用户每周免费开放一小时；EFF 推出浏览器扩展 Just the Links，可关闭 Google 与 Bing 的 AI 摘要；FAA 一名空管人员向国会提交举报，称 SMART 系统仓促上线令管制员困惑。国内方面，世界人工智能合作组织理事会全体会议 12 月 19 日在上海举行，标志着该组织进入实体化运行新阶段。模型方面，NVIDIA 于 12 月 18 日在 Hugging Face 发布开放权重的 Nemotron-Labs Cascade-3-30B-A3B（总参数约 30B、激活约 3B），面向智能体编程。生态方面，Google Cloud 12 月 19 日开源 SpannerCG 代码图索引与 MCP 工具，官方称编码智能体最多可少用 50% token、少做 65% 工具调用；Factory 12 月 18 日介绍 CVE Remediation Workstream；opencode v2.6.5 将 Gemini Helium 设为 Google AI 套餐默认模型；Anthropic 于 12 月 17 日在 GitHub 开源面向 AI 编码与形式化验证的类 Rust 语言 Rattle（此前日报未收）。论文方面，本周末 arXiv 无新目次，从 12 月 18 日（周五）cs.AI 新目次及 Hugging Face Daily Papers 中补收此前未收录的 FEAL、SubtleLens、StereoGraft、SceneCompiler、DirectAct 与 FrontierCutBench。一句话：Anthropic 宣布限制 Claude 协助大模型预训练研究、DeepMind 可解释性负责人离职警示“AI Chernobyl”，英伟达要求云厂商核查下游算力用户；Google 开源 SpannerCG 为编码智能体节省 token。"
+  },
+  "highlights": [
+    "Anthropic 宣布扩大 Claude 用于 AI 研究的防护：从下一版 Opus 起阻止大模型预训练研究，并调整公开模型训练以放慢其在大模型研发上的进步，目标是不让其在该领域大幅超越 Claude Opus 5.5；TechCrunch 报道社交媒体上出现反竞争指控",
+    "补记：Google DeepMind 可解释性团队负责人之一 Neel Nanda 离职，警告业界发展过快、可能引发“AI Chernobyl”（《卫报》12 月 18 日独家）",
+    "补记：CNBC 援引合规文件报道，英伟达要求 AI 云服务商核查下游算力用户并报告疑似出口管制违规，知情人士预计部分芯片出货将延迟",
+    "产品与公共议题：OpenAI Skydive 语音电脑操控登陆 Windows 版 ChatGPT 并对 Plus 用户限时开放；EFF 推出关闭 Google/Bing AI 摘要的扩展；FAA 空管人员举报 SMART 系统仓促上线",
+    "模型：补记 NVIDIA 12 月 18 日发布开放权重 Nemotron-Labs Cascade-3-30B-A3B，面向智能体编程，模型卡报告 Terminal Bench 2.1 得分 85.3",
+    "生态：Google Cloud 开源 SpannerCG 代码图 MCP 工具，官方称编码智能体最多减少 50% token；Factory 介绍 CVE Remediation Workstream；opencode v2.6.5 默认改用 Gemini Helium；补记 Anthropic 开源 Rattle",
+    "治理：世界人工智能合作组织理事会全体会议 12 月 19 日在上海举行，进入实体化运行新阶段",
+    "论文：FEAL／SubtleLens／StereoGraft／SceneCompiler／DirectAct／FrontierCutBench（周末 arXiv 无新目次，补收 12 月 18 日周五新目次与 HF Daily Papers 中未收录篇目）"
+  ],
+  "news": [
+    {
+      "title": "Anthropic 扩大 Claude 用于 AI 研究的防护：下一版 Opus 起将阻止大模型预训练研究",
+      "summary": "Anthropic 联合创始人兼负责任扩展官 Sam McCandlish 于 12 月 18 日发布《Expanding our safeguards on AI research》。文章称，从下一版 Opus 模型开始，Anthropic 将阻止用户用 Claude 开展预训练（构建大模型的第一阶段）研究；自推出 Claude Fable 5.2 以来，公司还对公开发布模型的训练方式做了定向调整，以放慢每个新模型在大模型研发上的进步速度。两项措施旨在防止这些模型在该领域大幅超越 Claude Opus 5.5。McCandlish 表示，针对金融模型、推荐系统或反欺诈工具等非大模型的编程与机器学习工作不在限制范围内，但拦截并不完美，被拦截时用户会看到提示，并可改用较早的 Claude 模型继续。他称内部研究模型不受这些限制，并披露公司已将下一次重大预训练推迟至少六周，主要是为了改进模型权重安全与对齐。TechCrunch 于美国太平洋时间 12 月 19 日 12:05（上海时间 12 月 20 日 04:05）报道，社交媒体上不少帖子指责 Anthropic 存在反竞争行为。",
+      "date": "2026-12-18",
+      "source": "Anthropic / TechCrunch",
+      "link": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+      "models": [
+        "Claude Opus 5.5"
+      ]
+    },
+    {
+      "title": "补记：Google DeepMind 可解释性团队负责人 Neel Nanda 离职，警告业界可能引发“AI Chernobyl”",
+      "summary": "补记（12 月 19 日日报未收）：《卫报》于美国东部时间 12 月 18 日 14:37（上海时间 12 月 19 日 03:37）独家报道，Google DeepMind 机械可解释性团队负责人之一、主任研究科学家 Neel Nanda 已于周四离职，此前他于 2023 年加入谷歌。Nanda 认为 AI 行业发展过快，可能失去监控模型运行方式的能力；他说业界更应担心的是引发某种“AI Chernobyl”，即一次重大事件让公众舆论和监管态度进一步转向对立。他表示自己并非“末日论者”，近期更担心的是 AI 智能体失控、可能针对电网等关键基础设施。他希望通过公众反对、监管与安全研究推动放缓发展，为建立足够的安全机制争取时间。谷歌拒绝对其离职及说法置评。",
+      "date": "2026-12-18",
+      "source": "The Guardian",
+      "link": "https://www.theguardian.com/technology/2026/dec/18/google-ai-researcher-resigns-slowdown",
+      "models": []
+    },
+    {
+      "title": "补记：英伟达要求 AI 云服务商核查下游算力用户并报告疑似出口管制违规",
+      "summary": "补记（12 月 19 日日报未收）：CNBC 于美国东部时间 12 月 18 日 08:21 发布（08:49 更新，对应上海时间 12 月 18 日 21:21 发布、21:49 更新），援引其看到的合规文件报道，英伟达要求被称为 neoclouds 的 AI 算力服务商直接向英伟达报告已知或疑似违反新出口管制的行为，并核查在其直接客户下游获取算力的公司，按要求提供核查记录。这些文件是在美国 11 月 19 日出台限制中国远程访问 AI 芯片的新规之后发给 neoclouds 的。两名知情人士称，neoclouds 预计额外的合规要求会导致部分英伟达芯片出货延迟。",
+      "date": "2026-12-18",
+      "source": "CNBC",
+      "link": "https://www.cnbc.com/2026/12/18/nvidia-ai-cloud-compliance.html",
+      "models": []
+    },
+    {
+      "title": "OpenAI Skydive 语音电脑操控模式登陆 Windows 版 ChatGPT，Plus 用户限时可免费试用",
+      "summary": "The Verge 于 12 月 18 日 23:04 UTC（上海时间 12 月 19 日 07:04）报道，OpenAI 宣布此前本周先在 macOS 推出的 Skydive 语音电脑操控模式现已登陆 Windows 版 ChatGPT 桌面应用。Skydive 最初面向 Pro（每月 100 美元起）与 Business Premium 用户，在 1 月 2 日前，ChatGPT Plus（每月 20 美元）与 Business Standard 订阅用户可每周免费试用一小时。使用时需授予录音与录屏权限，OpenAI 称不会保存屏幕图像或音频。",
+      "date": "2026-12-18",
+      "source": "The Verge",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
+      "models": []
+    },
+    {
+      "title": "EFF 呼吁 Google 允许所有用户关闭搜索中的 AI 功能，并推出去除 AI 摘要的浏览器扩展",
+      "summary": "TechCrunch 于美国太平洋时间 12 月 18 日 14:19（上海时间 12 月 19 日 06:19）报道，在 Google 与美国联邦贸易委员会达成 10 亿美元和解、表示将允许学校在不影响搜索使用的情况下关闭 AI 功能后，电子前哨基金会（EFF）呼吁 Google 让其他用户也能自行决定是否使用 AI。EFF 同时推出浏览器扩展 Just the Links，可关闭 Google 与 Bing 的 AI 摘要，支持 Chrome、Safari、Firefox、Edge 等浏览器，移动端支持 Firefox 与 Safari；EFF 称该扩展不收集或共享用户数据，但也承认这只是权宜之计。",
+      "date": "2026-12-18",
+      "source": "TechCrunch / EFF",
+      "link": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
+      "models": []
+    },
+    {
+      "title": "FAA 空管人员向国会举报：SMART AI 系统仓促上线令管制员“困惑和沮丧”",
+      "summary": "TechCrunch 于美国太平洋时间 12 月 19 日 12:43（上海时间 12 月 20 日 04:43）报道，美国联邦航空管理局（FAA）空中交通管制员 Michael Rejent 在向国会提交的举报中称，名为 SMART 的 AI 工具“仓促整合”令同事们困惑和沮丧。举报描述了今年秋季多起 SMART 建议与当地专家建议相矛盾的事件；其律师称，他并不否认 SMART 可能有益，但认为其仓促实施方式给一线管制员造成更多困惑和额外工作，增加了飞行公众面临的风险。",
+      "date": "2026-12-19",
+      "source": "TechCrunch",
+      "link": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+      "models": []
+    },
+    {
+      "title": "世界人工智能合作组织理事会全体会议在上海举行，进入实体化运行新阶段",
+      "summary": "IT之家于上海时间 12 月 19 日 19:22 援引央视新闻报道，12 月 19 日，世界人工智能合作组织理事会全体会议在上海举行。会议审议通过理事会议事规则、秘书处工作条例等，任命首任秘书长，并围绕 2027 年重点工作进行交流，标志着该组织进入实体化运行的新阶段。报道指出，该组织是独立的政府间国际组织，总部设在中国上海；截至今年 11 月，已有 38 国作为创始成员国加入。",
+      "date": "2026-12-19",
+      "source": "IT之家 / 央视新闻",
+      "link": "https://www.ithome.com/1/044/591.htm",
+      "models": []
+    }
+  ],
+  "papers": [
+    {
+      "title": "FEAL：面向智能体实验室的首次考试",
+      "enTitle": "FEAL: The First Exam for Agentic Laboratories",
+      "authors": "Renxiong Wang, Jingxuan Fan, Xueying Ding 等（共 103 位作者）· Hugging Face Daily Papers（52▲）",
+      "summary": "补收（arXiv 提交于 2026-12-15，此前日报未收）。为评估智能体独立开展实验室实验的可靠性与安全性，论文提出 FEAL，检验智能体能否通过选择有信息量的测量、发现受损数据并安全停止来维持基于证据的实验状态。虚拟实验由实验室提供的实测数据与仪器设置构建；研究测试了 12 个模型，覆盖 9 个领域的 90 个实验族，每个模型 2317 个实例。GPT-6 Astra 仅在 15/90 个任务中通过全部实例，为最高任务通过率；在所有 90 个实验中，50.1% 的已分类模型失败涉及误读测量、把伪影当作信号或依据不足证据下结论；在另一次覆盖 14 个实验、2800 次运行的审计中，6.4% 的运行出现智能体安全违规。",
+      "link": "https://arxiv.org/abs/2612.25628"
+    },
+    {
+      "title": "SubtleLens：面向双人互动中非语言变化的智能体行为感知与框架演化",
+      "enTitle": "Agentic Behavioral Perception with SubtleLens: Evolving Harnesses for Nonverbal Shifts in Dyadic Interaction",
+      "authors": "Junjie Chen, Yanbin Hao, Pengyu Liu, Meng Wang · Hugging Face Daily Papers（42▲）",
+      "summary": "补收（arXiv 提交于 2026-12-17，此前日报未收）。论文提出“智能体行为感知”，把行为观察视为在完整双人互动流上进行的主动、基于上下文的调查，并构建双人视频多模态提取与查询引擎 DyadKit 及用于框架演化的受控测试平台 SubtleLens。研究发现，无引导的智能体彼此之间的一致性远高于与人类的一致性，遗漏了大多数人类可察觉的变化；在受控演化下，编辑器共同演化出简明指南与 Python 工具，提升了发现与归因表现。",
+      "link": "https://arxiv.org/abs/2612.29005"
+    },
+    {
+      "title": "StereoGraft：通过立体分支实现免训练的文本生成立体视频",
+      "enTitle": "StereoGraft: Training-Free Text-To-Stereo Video Generation Via Stereo Branching",
+      "authors": "Israel Ben David, Noam Issachar, Matan Levy, Dani Lischinski · Hugging Face Daily Papers（22▲）",
+      "summary": "补收（arXiv 提交于 2026-12-17，此前日报未收）。StereoGraft 是一种免训练方法，可将冻结的文本生成视频模型转化为可控的立体视频生成器。其关键观察是，从中间视频预测中估计的深度在采样早期、外观细节出现之前就已稳定，因此可通过深度引导的潜空间变形，从左视图正在进行的采样轨迹中分支出右视图；论文还引入“donor chain”机制，周期性刷新以使共享表面与不断演化的左视图保持一致。该方法同样可通过反演把已有视频转为立体视频，并在 Wan 2.1 等模型上进行了实验。",
+      "link": "https://arxiv.org/abs/2612.29130"
+    },
+    {
+      "title": "SceneCompiler：少构建、看得更好——面向视频空间推理的 token 高效方法",
+      "enTitle": "SceneCompiler: Build Less, See Better for Token-Efficient Spatial Reasoning over Videos",
+      "authors": "Yiming Zhang, Yixiang Hu, Peijun Dong 等 · Hugging Face Daily Papers（21▲）",
+      "summary": "补收（arXiv 提交于 2026-12-16，此前日报未收）。SceneCompiler 是一个免训练框架，只构建问题所需的那部分场景：根据问题选取少量包含相关物体及其周围环境的帧，将其编译为简化的可执行 3D 场景，再从能呈现所问空间关系的视角渲染给视觉语言模型。论文称，在 GPT、Gemini 与 Qwen 骨干上，基于 ReVSI 与 MMSI-Video-Bench 测试，SceneCompiler 的准确率高于直接视频问答，端到端推理成本约为后者的三分之一。",
+      "link": "https://arxiv.org/abs/2612.26210"
+    },
+    {
+      "title": "DirectAct：动作专家可以直接预测动作块而无需去噪",
+      "enTitle": "DirectAct: Action Experts Can Just Predict the Action Chunk without Denoising",
+      "authors": "Yuanhao Guo, Junhao Tan, Hejun Zhang 等 · Hugging Face Daily Papers（19▲）",
+      "summary": "补收（arXiv 提交于 2026-12-17，此前日报未收）。世界动作模型与视觉-语言-动作模型中的流匹配动作专家通常通过迭代去噪生成动作块。DirectAct 是一种确定性方法，保留条件骨干与动作专家的架构，将投影后的动作内容嵌入置零，并用机器人示范直接监督完整动作块，只需一次前向传播，无需噪声采样、速度积分或教师蒸馏。论文在 Fast-WAM 与基于 π0.5 的 π 风格 VLA 两种混合 Transformer 模型中进行了比较。",
+      "link": "https://arxiv.org/abs/2612.29037"
+    },
+    {
+      "title": "FrontierCutBench：面向专业视频剪辑与创作的 AI 智能体基准",
+      "enTitle": "FrontierCutBench: Benchmarking AI Agents for Professional Video Editing and Creation",
+      "authors": "Qingle Liu, Chunyu Liu, Wenyi Li 等（共 23 位作者）· arXiv cs.AI（12 月 18 日新目次）",
+      "summary": "补收（arXiv 提交于 2026-12-17，列入 12 月 18 日新目次，此前日报未收）。FrontierCutBench 是一个端到端基准，包含 9 个类别共 225 个真实任务，覆盖短至长音视频素材的日常后期制作，以及前沿的 Code2Video 与程序化创作，要求交付可编辑工程。任务按真值确定性分为三级：程序化对照精确目标评分的确定性任务（L1）、结合参考检查与独立缺陷扣分的参考引导任务（L2），以及通过依据证据、经人类判断校准的评分细则评估的开放式任务（L3）。在 13 个被评估的智能体中，没有系统总分达到 60/100。",
+      "link": "https://arxiv.org/abs/2612.29424"
+    }
+  ],
+  "models": [
+    {
+      "name": "Nemotron-Labs Cascade-3-30B-A3B",
+      "vendor": "NVIDIA",
+      "highlight": "补记（12 月 19 日日报未收）：NVIDIA 于 12 月 18 日在 Hugging Face 发布开放权重模型 Nemotron-Labs Cascade-3（仓库创建时间 05:31 UTC，对应上海时间 13:31），并在 NVIDIA Nemotron 页面介绍。模型卡称其为开放的 30B 混合专家（MoE）模型，激活参数约 3B，面向智能体编程；团队为此构建了近 100 万个环境与任务，覆盖软件工程、终端使用、前端编码、网络安全与 3D 创作，采用 Cascade RL 与多领域在策略蒸馏（MOPD）训练，基于 NVIDIA-Nemotron-3-Nano-30B-A3B-Base-BF16 后训练，以 OpenMDW 1.1 许可发布。NVIDIA 模型卡报告其 Terminal Bench 2.1 得分 85.3、SWE Verified 75.7、CyberGym 74.5；模型卡列出的支持编程框架包括 mini-swe-agent、Claude Code、OpenCode 与 OpenHands。以上为开发者自报成绩。",
+      "link": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B"
+    }
+  ],
+  "ecosystem": [
+    {
+      "title": "Google Cloud 开源 SpannerCG：代码图索引与 MCP 工具，官方称编码智能体最多减少 50% token 消耗",
+      "summary": "Google Cloud 博客于 12 月 19 日发布，介绍开源的代码图索引器与 MCP 工具 Spanner code graph（SpannerCG）。SpannerCG 在 Spanner 上构建代码仓库的代码图，让 AI 编码智能体通过确定性搜索与图遍历进行精确的代码导航与影响分析，而不必反复读取整个文件或使用 grep。官方称，基于大型多文件仓库的基准测试，使用 SpannerCG 的编码智能体最多可减少 50% 的 token 消耗和 65% 的工具调用；它可通过 MCP 原生连接 Claude Code、Google Antigravity 与 OpenAI Codex，源文件保留在用户环境中，图元数据存储在用户私有的 Spanner 实例中。",
+      "source": "Google Cloud Blog",
+      "link": "https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner",
+      "models": []
+    },
+    {
+      "title": "补记：Factory 介绍 CVE Remediation Workstream，以云端智能体集群完成漏洞调查、修复与验证",
+      "summary": "补记（12 月 19 日日报未收）：Factory 于 12 月 18 日发布文章，介绍其 Cyber Defense Factory 中的 CVE Remediation Workstream。该产品基于 Factory 的 Workstreams 构建，由编排器带领云端智能体集群调查发现、准备并实施修复并验证结果，工程师负责批准修复方案并决定合并内容。Factory 称，部署以来已评估超过 32,000 个发现，其中约 46% 被判定为误报或在相关环境中不可达，约 12,000 个发现已在发布代码中验证修复；对确认的漏洞，从检测到验证修复的中位时间为 32 小时，P90 为 7 天。",
+      "source": "Factory",
+      "link": "https://factory.com/news/cve-remediation-workstream",
+      "models": []
+    },
+    {
+      "title": "opencode v2.6.5 发布：Google AI 套餐默认模型改为 Gemini Helium，新增可配置提示快捷键",
+      "summary": "opencode 于 2026 年 12 月 19 日 21:22 UTC（上海时间 12 月 20 日 05:22）在 GitHub 发布 v2.6.5。新版本将 Gemini Helium 设为新的 Google AI 套餐会话与原生 TUI 登录的默认模型（高推理强度），同时保留 Hydrogen 等其他受支持模型；新增可在设置中重新绑定的五个发送与换行提示快捷键、项目侧栏的悬停与右键批量操作，以及文件预览的全宽按钮；并修复同域 OAuth 请求未发送已配置 MCP 请求头等问题。",
+      "source": "opencode（GitHub Releases）",
+      "link": "https://github.com/anomalyco/opencode/releases/tag/v2.6.5",
+      "models": []
+    },
+    {
+      "title": "补记：Anthropic 在 GitHub 开源面向 AI 编码与形式化验证的类 Rust 依赖类型语言 Rattle",
+      "summary": "补记（此前日报未收）：GitHub API 显示 anthropics/rattle 仓库创建于 2026 年 12 月 17 日 15:10 UTC（上海时间 23:10），采用 Apache-2.0 许可。IT之家于上海时间 12 月 19 日 22:50 报道，Anthropic 于当地时间 12 月 17 日开源 Rattle，目前仍处于预览状态。据项目介绍，Rattle 是一门类似 Rust 的依赖类型语言，面向高性能系统编程与形式化验证，假定编写代码和完成证明的主要工作由 AI 模型承担，目标是让 AI 写出的代码可通过证明检验，直至 x86-64 Linux 可执行文件层面。仓库还包含名为 AnTT 的依赖类型理论与证明助手，以及用 Lean 和 AnTT 构建的 x86 处理器与 Linux 进程形式化模型。",
+      "source": "Anthropic（GitHub）/ IT之家",
+      "link": "https://github.com/anthropics/rattle",
+      "models": []
+    }
+  ]
+}

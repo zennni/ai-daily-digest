@@ -1,5 +1,63 @@
 [
   {
+    "t": "Anthropic 扩大 Claude 用于 AI 研究的防护：下一版 Opus 起将阻止大模型预训练研究",
+    "s": "Anthropic 联合创始人兼负责任扩展官 Sam McCandlish 于 12 月 18 日发布《Expanding our safeguards on AI research》。文章称，从下一版 Opus 模型开始，Anthropic 将阻止用户用 Claude 开展预训练（构建大模型的第一阶段）研究；自推出 Claude Fable 5.2 以来，公司还对公开发布模型的训练方式做了定向调整，以放慢每个新模型在大模型研发上的进步速度。两项措施旨在防止这些模型在该领域大幅超越 Claude Opus 5.5。McCandlish 表示，针对金融模型、推荐系统或反欺诈工具等非大模型的编程与机器学习工作不在限制范围内，但拦截并不完美，被拦截时用户会看到提示，并可改用较早的 Claude 模型继续。他称内部研究模型不受这些限制，并披露公司已将下一次重大预训练推迟至少六周，主要是为了改进模型权重安全与对齐。TechCrunch 于美国太平洋时间 12 月 19 日 12:05（上海时间 12 月 20 日 04:05）报道，社交媒体上不少帖子指责 Anthropic 存在反竞争行为。",
+    "d": "2026-12-18",
+    "src": "Anthropic / TechCrunch",
+    "link": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+    "m": [
+      "Claude Opus 5.5"
+    ]
+  },
+  {
+    "t": "补记：Google DeepMind 可解释性团队负责人 Neel Nanda 离职，警告业界可能引发“AI Chernobyl”",
+    "s": "补记（12 月 19 日日报未收）：《卫报》于美国东部时间 12 月 18 日 14:37（上海时间 12 月 19 日 03:37）独家报道，Google DeepMind 机械可解释性团队负责人之一、主任研究科学家 Neel Nanda 已于周四离职，此前他于 2023 年加入谷歌。Nanda 认为 AI 行业发展过快，可能失去监控模型运行方式的能力；他说业界更应担心的是引发某种“AI Chernobyl”，即一次重大事件让公众舆论和监管态度进一步转向对立。他表示自己并非“末日论者”，近期更担心的是 AI 智能体失控、可能针对电网等关键基础设施。他希望通过公众反对、监管与安全研究推动放缓发展，为建立足够的安全机制争取时间。谷歌拒绝对其离职及说法置评。",
+    "d": "2026-12-18",
+    "src": "The Guardian",
+    "link": "https://www.theguardian.com/technology/2026/dec/18/google-ai-researcher-resigns-slowdown",
+    "m": []
+  },
+  {
+    "t": "补记：英伟达要求 AI 云服务商核查下游算力用户并报告疑似出口管制违规",
+    "s": "补记（12 月 19 日日报未收）：CNBC 于美国东部时间 12 月 18 日 08:21 发布（08:49 更新，对应上海时间 12 月 18 日 21:21 发布、21:49 更新），援引其看到的合规文件报道，英伟达要求被称为 neoclouds 的 AI 算力服务商直接向英伟达报告已知或疑似违反新出口管制的行为，并核查在其直接客户下游获取算力的公司，按要求提供核查记录。这些文件是在美国 11 月 19 日出台限制中国远程访问 AI 芯片的新规之后发给 neoclouds 的。两名知情人士称，neoclouds 预计额外的合规要求会导致部分英伟达芯片出货延迟。",
+    "d": "2026-12-18",
+    "src": "CNBC",
+    "link": "https://www.cnbc.com/2026/12/18/nvidia-ai-cloud-compliance.html",
+    "m": []
+  },
+  {
+    "t": "OpenAI Skydive 语音电脑操控模式登陆 Windows 版 ChatGPT，Plus 用户限时可免费试用",
+    "s": "The Verge 于 12 月 18 日 23:04 UTC（上海时间 12 月 19 日 07:04）报道，OpenAI 宣布此前本周先在 macOS 推出的 Skydive 语音电脑操控模式现已登陆 Windows 版 ChatGPT 桌面应用。Skydive 最初面向 Pro（每月 100 美元起）与 Business Premium 用户，在 1 月 2 日前，ChatGPT Plus（每月 20 美元）与 Business Standard 订阅用户可每周免费试用一小时。使用时需授予录音与录屏权限，OpenAI 称不会保存屏幕图像或音频。",
+    "d": "2026-12-18",
+    "src": "The Verge",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
+    "m": []
+  },
+  {
+    "t": "EFF 呼吁 Google 允许所有用户关闭搜索中的 AI 功能，并推出去除 AI 摘要的浏览器扩展",
+    "s": "TechCrunch 于美国太平洋时间 12 月 18 日 14:19（上海时间 12 月 19 日 06:19）报道，在 Google 与美国联邦贸易委员会达成 10 亿美元和解、表示将允许学校在不影响搜索使用的情况下关闭 AI 功能后，电子前哨基金会（EFF）呼吁 Google 让其他用户也能自行决定是否使用 AI。EFF 同时推出浏览器扩展 Just the Links，可关闭 Google 与 Bing 的 AI 摘要，支持 Chrome、Safari、Firefox、Edge 等浏览器，移动端支持 Firefox 与 Safari；EFF 称该扩展不收集或共享用户数据，但也承认这只是权宜之计。",
+    "d": "2026-12-18",
+    "src": "TechCrunch / EFF",
+    "link": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
+    "m": []
+  },
+  {
+    "t": "FAA 空管人员向国会举报：SMART AI 系统仓促上线令管制员“困惑和沮丧”",
+    "s": "TechCrunch 于美国太平洋时间 12 月 19 日 12:43（上海时间 12 月 20 日 04:43）报道，美国联邦航空管理局（FAA）空中交通管制员 Michael Rejent 在向国会提交的举报中称，名为 SMART 的 AI 工具“仓促整合”令同事们困惑和沮丧。举报描述了今年秋季多起 SMART 建议与当地专家建议相矛盾的事件；其律师称，他并不否认 SMART 可能有益，但认为其仓促实施方式给一线管制员造成更多困惑和额外工作，增加了飞行公众面临的风险。",
+    "d": "2026-12-19",
+    "src": "TechCrunch",
+    "link": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+    "m": []
+  },
+  {
+    "t": "世界人工智能合作组织理事会全体会议在上海举行，进入实体化运行新阶段",
+    "s": "IT之家于上海时间 12 月 19 日 19:22 援引央视新闻报道，12 月 19 日，世界人工智能合作组织理事会全体会议在上海举行。会议审议通过理事会议事规则、秘书处工作条例等，任命首任秘书长，并围绕 2027 年重点工作进行交流，标志着该组织进入实体化运行的新阶段。报道指出，该组织是独立的政府间国际组织，总部设在中国上海；截至今年 11 月，已有 38 国作为创始成员国加入。",
+    "d": "2026-12-19",
+    "src": "IT之家 / 央视新闻",
+    "link": "https://www.ithome.com/1/044/591.htm",
+    "m": []
+  },
+  {
     "t": "OpenAI 为 ChatGPT 推出 GPT-Live-1.2 实时视频与屏幕共享，新增 15 种音色并开放 API",
     "s": "TechCrunch 于 2026 年 12 月 18 日 08:00 PST（上海时间 12 月 19 日 00:00）报道，OpenAI 发布新一代全双工多模态模型 GPT-Live-1.2 与 GPT-Live-1.2-Quip，正式为 ChatGPT 引入实时视频与手机屏幕共享理解能力。用户可通过手机摄像头实时拍摄菜单翻译、家电零件识别或家具组装步骤，也可共享屏幕获取即时解答。ChatGPT Plus、Pro、Business 与 Enterprise 用户的语音模式已默认切换至 GPT-Live-1.2，Free 与 Go 用户默认使用 Quip 版本；本次同步新增覆盖英式/印度/澳式/爱尔兰英语、埃及阿拉伯语、普通话、西班牙语与土耳其语的 15 种音色，并向开发者开放 API（视障辅助应用 Be My Eyes 已参与测试）。",
     "d": "2026-12-18",

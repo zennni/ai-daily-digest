@@ -1,5 +1,24 @@
 [
   {
+    "d": "2026-12-20",
+    "w": "星期日",
+    "pts": [
+      "Anthropic 宣布扩大 Claude 用于 AI 研究的防护：从下一版 Opus 起阻止大模型预训练研究，并调整公开模型训练以放慢其在大模型研发上的进步，目标是不让其在该领域大幅超越 Claude Opus 5.5；TechCrunch 报道社交媒体上出现反竞争指控",
+      "补记：Google DeepMind 可解释性团队负责人之一 Neel Nanda 离职，警告业界发展过快、可能引发“AI Chernobyl”（《卫报》12 月 18 日独家）",
+      "补记：CNBC 援引合规文件报道，英伟达要求 AI 云服务商核查下游算力用户并报告疑似出口管制违规，知情人士预计部分芯片出货将延迟",
+      "产品与公共议题：OpenAI Skydive 语音电脑操控登陆 Windows 版 ChatGPT 并对 Plus 用户限时开放；EFF 推出关闭 Google/Bing AI 摘要的扩展；FAA 空管人员举报 SMART 系统仓促上线",
+      "模型：补记 NVIDIA 12 月 18 日发布开放权重 Nemotron-Labs Cascade-3-30B-A3B，面向智能体编程，模型卡报告 Terminal Bench 2.1 得分 85.3",
+      "生态：Google Cloud 开源 SpannerCG 代码图 MCP 工具，官方称编码智能体最多减少 50% token；Factory 介绍 CVE Remediation Workstream；opencode v2.6.5 默认改用 Gemini Helium；补记 Anthropic 开源 Rattle",
+      "治理：世界人工智能合作组织理事会全体会议 12 月 19 日在上海举行，进入实体化运行新阶段",
+      "论文：FEAL／SubtleLens／StereoGraft／SceneCompiler／DirectAct／FrontierCutBench（周末 arXiv 无新目次，补收 12 月 18 日周五新目次与 HF Daily Papers 中未收录篇目）"
+    ],
+    "link": "AI日报-2026-12-20.html",
+    "m": [
+      "Claude Opus 5.5"
+    ],
+    "bf": false
+  },
+  {
     "d": "2026-12-19",
     "w": "星期六",
     "pts": [
