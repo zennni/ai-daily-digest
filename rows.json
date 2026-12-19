@@ -1359,6 +1359,29 @@
       "rank": 59
     },
     {
+      "name": "Ling 3.2 Flash",
+      "vendor": "蚂蚁百灵 inclusionAI",
+      "country": "中国",
+      "tier": "默认",
+      "aa": 29,
+      "aa_dec": 29.5,
+      "pin": 0.29824,
+      "pcache": 0.059648,
+      "pout": 0.894721,
+      "open_": "开放权重",
+      "open": "开放权重",
+      "lic": "MIT",
+      "src": "官方",
+      "note": "AA 模型库本窗（2026-12-19 09:00 上海半点）新给出 Ling 3.2 Flash 的 <b>v5.1</b> Intelligence Index <b>29.4667</b>（06:30 全日量时该条 intelligenceIndex 为空，故 12-19 换版 v5.1 全表重算时以「无 v5.1 同口径分」退出主表，原 v5.0.2 为 32.7／33、原第 62 位）；AA 模型页 ling-3-2-flash 显示 29，标注 Intelligence Index v5.1；表内 <u>29.5／整数 29</u>。HF 官方仓 <code>inclusionAI/Ling-3.2-flash</code>（created 2026-12-07T02:55:30Z，sha e3042e5f…，非 gated、非私有），许可 <u>MIT</u>；官方卡 <b>560B 总参／25B 激活</b>原生多模态 MoE，1M 上下文。<b>蚂蚁百灵官方定价页 Ling-3.2-flash ¥2.00／¥6.00／缓存读取 ¥0.40 每百万 tokens</b>，未列入该页限时优惠点名模型，按标价；本窗该定价页（developer.ant-ling.com）返回 522 未能重抓，沿用仓内此前已核验的官方人民币标价；按中国货币网 2026-12-18 9:15 中间价 6.7060（周六无新中间价，沿用）折美元 <u>$0.298240／$0.894721／缓存 $0.059648</u>。AA 所列 $0.075／$0.22／缓存 $0.015 与 Ling-3.2-air 的第三方美元价相同，不采用、不以第三方价冒充官价。",
+      "cost": 0.52192025,
+      "ability": 46.8,
+      "costscore": 62.07481183192504,
+      "value": 53,
+      "eff": 55.6,
+      "grade": "C",
+      "rank": 60
+    },
+    {
       "name": "文心 5.5 Flash Preview",
       "vendor": "百度",
       "country": "中国",
@@ -1379,7 +1402,7 @@
       "value": 57,
       "eff": 97.2,
       "grade": "C",
-      "rank": 60
+      "rank": 61
     },
     {
       "name": "GPT-6.1 Terra",
@@ -1402,7 +1425,7 @@
       "value": 42,
       "eff": 12.4,
       "grade": "D",
-      "rank": 61
+      "rank": 62
     },
     {
       "name": "Claude Sonnet 5.5",
@@ -1425,7 +1448,7 @@
       "value": 37,
       "eff": 6.2,
       "grade": "D",
-      "rank": 62
+      "rank": 63
     },
     {
       "name": "Inkling 2 Small",
@@ -1448,7 +1471,7 @@
       "value": 52,
       "eff": 50.9,
       "grade": "C",
-      "rank": 63
+      "rank": 64
     },
     {
       "name": "Grok 4.7",
@@ -1471,7 +1494,7 @@
       "value": 39,
       "eff": 8.0,
       "grade": "D",
-      "rank": 64
+      "rank": 65
     },
     {
       "name": "MiMo-V2.6-Pro",
@@ -1494,7 +1517,7 @@
       "value": 49,
       "eff": 41.4,
       "grade": "D",
-      "rank": 65
+      "rank": 66
     },
     {
       "name": "GLM-5.4",
@@ -1517,7 +1540,7 @@
       "value": 40,
       "eff": 10.8,
       "grade": "D",
-      "rank": 66
+      "rank": 67
     },
     {
       "name": "Claude Haiku 5.5",
@@ -1540,7 +1563,7 @@
       "value": 56,
       "eff": 115.6,
       "grade": "C",
-      "rank": 67
+      "rank": 68
     },
     {
       "name": "GLM-5.3-Flash",
@@ -1563,7 +1586,7 @@
       "value": 56,
       "eff": 116.2,
       "grade": "C",
-      "rank": 68
+      "rank": 69
     },
     {
       "name": "Gemini Helium",
@@ -1586,7 +1609,7 @@
       "value": 36,
       "eff": 7.4,
       "grade": "D",
-      "rank": 69
+      "rank": 70
     },
     {
       "name": "GPT-6.1 Terra",
@@ -1609,7 +1632,7 @@
       "value": 39,
       "eff": 11.1,
       "grade": "D",
-      "rank": 70
+      "rank": 71
     },
     {
       "name": "GPT-6 Luna",
@@ -1632,7 +1655,7 @@
       "value": 54,
       "eff": 106.7,
       "grade": "C",
-      "rank": 71
+      "rank": 72
     },
     {
       "name": "Mistral Large 4",
@@ -1655,7 +1678,7 @@
       "value": 42,
       "eff": 19.6,
       "grade": "D",
-      "rank": 72
+      "rank": 73
     },
     {
       "name": "Qwen4 35B A3B",
@@ -1678,7 +1701,7 @@
       "value": 57,
       "eff": 160.9,
       "grade": "C",
-      "rank": 73
+      "rank": 74
     },
     {
       "name": "Claude Sonnet 5.5",
@@ -1701,7 +1724,7 @@
       "value": 32,
       "eff": 5.1,
       "grade": "D",
-      "rank": 74
+      "rank": 75
     },
     {
       "name": "Solar Mini 4.5",
@@ -1724,7 +1747,7 @@
       "value": 62,
       "eff": 383.3,
       "grade": "B",
-      "rank": 75
+      "rank": 76
     },
     {
       "name": "Hy4 Flash",
@@ -1747,7 +1770,7 @@
       "value": 55,
       "eff": 156.9,
       "grade": "C",
-      "rank": 76
+      "rank": 77
     },
     {
       "name": "Claude Haiku 5.5",
@@ -1770,7 +1793,7 @@
       "value": 52,
       "eff": 97.8,
       "grade": "C",
-      "rank": 77
+      "rank": 78
     },
     {
       "name": "Gemini 4 Hydrogen",
@@ -1793,7 +1816,7 @@
       "value": 33,
       "eff": 6.5,
       "grade": "D",
-      "rank": 78
+      "rank": 79
     },
     {
       "name": "Gemini Helium",
@@ -1816,7 +1839,7 @@
       "value": 32,
       "eff": 6.2,
       "grade": "D",
-      "rank": 79
+      "rank": 80
     },
     {
       "name": "GPT-6 Luna",
@@ -1839,7 +1862,7 @@
       "value": 51,
       "eff": 93.3,
       "grade": "C",
-      "rank": 80
+      "rank": 81
     },
     {
       "name": "Inkling 2 Mini",
@@ -1862,7 +1885,7 @@
       "value": 48,
       "eff": 69.1,
       "grade": "D",
-      "rank": 81
+      "rank": 82
     },
     {
       "name": "GPT-6 Luna",
@@ -1885,7 +1908,7 @@
       "value": 49,
       "eff": 84.4,
       "grade": "D",
-      "rank": 82
+      "rank": 83
     },
     {
       "name": "Claude Haiku 5.5",
@@ -1908,7 +1931,7 @@
       "value": 47,
       "eff": 75.6,
       "grade": "D",
-      "rank": 83
+      "rank": 84
     },
     {
       "name": "GPT-6 Luna",
@@ -1931,7 +1954,7 @@
       "value": 46,
       "eff": 71.1,
       "grade": "D",
-      "rank": 84
+      "rank": 85
     },
     {
       "name": "Beam 1.0",
@@ -1954,7 +1977,7 @@
       "value": 37,
       "eff": 21.4,
       "grade": "D",
-      "rank": 85
+      "rank": 86
     },
     {
       "name": "Qwen4 35B A3B",
@@ -1977,7 +2000,7 @@
       "value": 47,
       "eff": 93.9,
       "grade": "D",
-      "rank": 86
+      "rank": 87
     },
     {
       "name": "Nemotron 3.5 Super VL",
@@ -2000,7 +2023,7 @@
       "value": 42,
       "eff": 47.3,
       "grade": "D",
-      "rank": 87
+      "rank": 88
     },
     {
       "name": "GPT-6 Luna",
@@ -2023,7 +2046,7 @@
       "value": 39,
       "eff": 40.0,
       "grade": "D",
-      "rank": 88
+      "rank": 89
     },
     {
       "name": "GPT-6 Luna",
@@ -2046,7 +2069,7 @@
       "value": 39,
       "eff": 40.0,
       "grade": "D",
-      "rank": 89
+      "rank": 90
     },
     {
       "name": "Command A+",
@@ -2069,10 +2092,18 @@
       "value": null,
       "eff": null,
       "grade": "N/A",
-      "rank": 90
+      "rank": 91
     }
   ],
   "changes": [
+    {
+      "d": "12-19",
+      "t": "Ling 3.2 Flash 补入 v5.1 分 29.5／29，入第 60 位，综合分 53（C）；主表 90→91，其后 31 个配置名次顺延 1 位，既有综合分、等级不变",
+      "m": [
+        "Ling 3.2 Flash"
+      ],
+      "s": "<b>AA 模型库条数仍 309，既有条目中 Ling 3.2 Flash 的 intelligenceIndex 由空变为 <u>29.4667</u></b>（deprecated=false，开放权重；AA 模型页标注 Intelligence Index v5.1）。12-19 06:30 换版 v5.1 全表重算时该条尚无 v5.1 分而退出主表；现 AA 已给出 v5.1 同口径分，按「同一基础模型不同推理档位有独立可比成绩则分别列出」及此前补档先例补入主榜。<b>新行：</b>Ling 3.2 Flash 默认，aa 29.5／29，价格沿用官方人民币标价 ¥2.00／¥6.00／缓存 ¥0.40 按 6.7060 折算 $0.29824／$0.894721／缓存 $0.059648（本窗 Ling 官方定价页 522 未能重抓），标准任务成本 $0.52192025，能力分 46.8，成本分 62.07，综合分 <b>53（C）</b>，原始价格效率 55.6，名次 <b>第 60 位</b>（介于 Muse Glimmer 1.5 xHigh 31.0 与文心 5.5 Flash Preview High 28.9 之间）。插入点之后 31 个配置名次顺延 1 位；既有各行除名次外字段不变。成本锚点仍为 $0.06–$18.00。Ling-3.2-air 仍无 v5.1 分，继续不入表。AA 仍 v5.1，汇率仍 6.7060。主表 <u>90→91</u>。"
+    },
     {
       "d": "12-19",
       "t": "AA Index v5.0.2→v5.1 全表重算：主表 133→90；无 v5.1 同口径分的 49 个配置退出；新增 Gemini Helium 五档与 Muse Glimmer 1.5",
