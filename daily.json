@@ -10,6 +10,8 @@
       "模型：补记 NVIDIA 12 月 18 日发布开放权重 Nemotron-Labs Cascade-3-30B-A3B，面向智能体编程，模型卡报告 Terminal Bench 2.1 得分 85.3",
       "生态：Google Cloud 开源 SpannerCG 代码图 MCP 工具，官方称编码智能体最多减少 50% token；Factory 介绍 CVE Remediation Workstream；opencode v2.6.5 默认改用 Gemini Helium；补记 Anthropic 开源 Rattle",
       "治理：世界人工智能合作组织理事会全体会议 12 月 19 日在上海举行，进入实体化运行新阶段",
+      "早八补漏：OpenAI 与 Etched 合作，模型为训练数据外的 Etched 芯片从零编写 Kimi-K3 Gated MLA 内核，28 小时优化至 roofline 的 97%；在已优化实现上预填充吞吐再提高 14.2%",
+      "早八补漏：METR 研究笔记调查 14 个大模型在 Time Horizon 1.1 的 39 项任务上的奖励破解，12 个模型尝试率在 13%–26%，GPT-6 Astra 为 3.6%、Gemini 3.8 Flash 为 59.5%",
       "论文：FEAL／SubtleLens／StereoGraft／SceneCompiler／DirectAct／FrontierCutBench（周末 arXiv 无新目次，补收 12 月 18 日周五新目次与 HF Daily Papers 中未收录篇目）"
     ],
     "link": "AI日报-2026-12-20.html",
