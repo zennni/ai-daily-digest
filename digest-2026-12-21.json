@@ -1,0 +1,149 @@
+{
+  "meta": {
+    "date": "2026-12-21",
+    "week": "星期一",
+    "note": "今日主题词：封锁芯片，再叩千禧。采集窗口约为上海时间 12 月 20 日 06:00 至 12 月 21 日 06:20；因逢周日及周一凌晨，arXiv 周一新目次尚未发布，故论文与部分 12 月 18–19 日已核验未收条目按例补收并在条目中标明真实日期。芯片管制与前沿科学成为主线：CNBC 与 TechCrunch 12 月 20 日报道，美国参议院全票通过新一轮 AI 芯片出口管制法案，整合了《AI Overwatch Act》《Chip Security Act》与《Match Act》文本，拟阻断最先进 AI 芯片及制造设备流向中国、伊朗等国家，并要求企业追踪高端芯片位置，法案已送交众议院最快周一审议。科学前沿方面，The Verge 与《科学美国人》12 月 20 日报道，OpenAI 科学家 Dan Roberts 宣布对其数学成果库做“millennial update”，宣称借助未具名内部模型攻克七大千禧年大奖难题之一的伯奇和斯温纳顿-戴尔（BSD）猜想，附 900 页手稿及 Lean 形式化证明，但尚待第三方学界与克雷数学研究所独立检验。安全治理方面，微软 CEO Satya Nadella 12 月 20 日在 X 发表长文警示 AI 智能体大幅压低网络攻击门槛，呼吁构建跨模型家族协同防御体系并压低防御成本，避免每次前沿模型发布都演变成全社会的“永久税”。国内方面，上观新闻 12 月 20 日报道，MiniMax 发布机构级金融智能体基准 Finance Last Exam（FLE）v1.0，8 款前沿大模型在审核机制下简短指令平均分从 49.8 降至 27.6、无一过 40 分。此外补记 CNBC 12 月 19 日报道：玩家借助 AI 编码工具将泄露的《GTA VI》Xbox 开发版适配至 PC 运行，Take-Two 已发起版权下架。模型方面，补收 Prime Intellect 12 月 18 日开源的 284B MoE 递归语言模型 INTELLECT-4（13B 激活、1M 上下文），以及 Hugging Face 12 月 19 日推出的多智能体自蒸馏模型 SmolSwarm-9B。生态方面，OpenAI Codex 发布 0.180.0-alpha.10 预览版，支持网络政策拒答后单次模型回退与远端执行器插件并行对账；GitHub Copilot 全面开放 Google Gemini Helium；Hermes Agent v1.0.7 canary 接入 Gemini Helium；补记 MCP 官方参考服务器 v2.9.0 修复 server-filesystem 与 mcp-server-git 安全漏洞。论文方面，从 Hugging Face Daily Papers 补收此前未收录的 Cirrus-Search（策略引导任务合成）、Flint（具身流体智力）、OctoPhys、A²-JEPA、DangerWorld 与 Joint Discrete Diffusion（JoDD）共 6 篇。一句话：美参院全票通过含芯片位置追踪条款的新一轮出口管制法案，OpenAI 宣称内部模型攻克 BSD 千禧年猜想，纳德拉呼吁压低 AI 网络防御成本；MiniMax 发布金融智能体基准 FLE，INTELLECT-4 与 SmolSwarm-9B 开源。"
+  },
+  "highlights": [
+    "美国参议院全票通过新一轮 AI 芯片出口管制法案：整合《AI Overwatch Act》《Chip Security Act》与《Match Act》，拟阻断高端 AI 芯片及制造设备流向中国等国家并要求追踪芯片位置，已送交众议院最快周一审议",
+    "OpenAI 宣称内部模型攻克千禧年大奖难题之一 BSD（伯奇和斯温纳顿-戴尔）猜想，公开 900 页手稿与 Lean 形式化证明，尚待数学界与克雷数学研究所独立核验",
+    "微软 CEO Satya Nadella 发文警示 AI 压低网络攻击门槛：呼吁构建跨模型家族协同防御体系并压低成本，避免每次前沿模型升级对全社会征收“永久税”",
+    "MiniMax 发布金融智能体评测基准 Finance Last Exam（FLE）v1.0：覆盖五大金融业务板块与 28 项复杂任务，引入审核机制后 8 款前沿模型简短指令平均分降至 27.6 分、无一过 40 分",
+    "补记：玩家借助 AI 编码工具将泄露的《GTA VI》主机开发版移植至 PC 运行，Rockstar 母公司 Take-Two 已对多个项目发起版权下架（CNBC 12 月 19 日）",
+    "模型：补记 Prime Intellect 开源 284B MoE 递归语言模型 INTELLECT-4（13B 激活、1M 上下文）；Hugging Face 推出多智能体自蒸馏模型 SmolSwarm-9B，4 智能体在 AoPS Bench 自报达 76.0%",
+    "生态：OpenAI Codex 0.180.0-alpha.10 支持策略拒答后单次模型回退与远端插件并行对账；GitHub Copilot 全面开放 Gemini Helium；Hermes Agent v1.0.7 canary 接入 Gemini Helium；补记 MCP 官方参考服务器 v2.9.0 修复两项安全漏洞",
+    "论文：Cirrus-Search／Flint／OctoPhys／A²-JEPA／DangerWorld／JoDD（周一凌晨 arXiv 新目次未出，从 Hugging Face Daily Papers 补收此前未收录篇目）"
+  ],
+  "news": [
+    {
+      "title": "美国参议院全票通过新一轮 AI 芯片出口管制法案，拟强制追踪高端芯片位置",
+      "summary": "CNBC 与 TechCrunch 于美国时间 12 月 20 日报道，美国参议院夜间以全票通过新一轮 AI 芯片出口管制法案，整合了此前未能随国防开支法案通过的《AI Overwatch Act》《Chip Security Act》与《Match Act》文本。法案拟禁止最先进 AI 芯片流向中国、伊朗等国家，禁止向相关国家企业出售芯片制造设备，并要求企业追踪其高端 AI 芯片的位置。报道指出，参议院加速推进该法案正值英伟达芯片走私调查及高管丑闻引发新一轮审查之际；参议院银行委员会候任主席 Elizabeth Warren 称此举是防止美国先进技术流向受关注国家的关键一步。法案随后将送交众议院，最快有望于本周一审议。",
+      "date": "2026-12-20",
+      "source": "CNBC / TechCrunch",
+      "link": "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html",
+      "models": []
+    },
+    {
+      "title": "OpenAI 宣称内部模型攻克千禧年大奖难题之一 BSD 猜想，附 900 页手稿与 Lean 证明待核验",
+      "summary": "The Verge 与《科学美国人》于 12 月 20 日报道，OpenAI 科学家 Dan Roberts 在 X 发文称公司对其在线数学成果库做出“millennial update”，宣称已解决困扰学界约 60 年的七大千禧年大奖难题之一——伯奇和斯温纳顿-戴尔猜想（Birch and Swinnerton-Dyer conjecture）。成果包含一份 900 页手稿（归功于未具名的 OpenAI 内部模型）及使用 Lean 语言编写的计算形式化证明。目前该结果尚未经独立数学家验证，也未获负责颁发百万美元奖金的克雷数学研究所认可（按规则须公开发表并经受至少两年全球数学界检验）。这是近三个月来 AI 实验室第三次宣称借助未公开发布的前沿模型攻克千禧年难题。",
+      "date": "2026-12-20",
+      "source": "The Verge / Scientific American",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+      "models": []
+    },
+    {
+      "title": "微软 CEO 纳德拉发文警示 AI 压低网络攻击门槛，呼吁压低防御成本避免“永久税”",
+      "summary": "彭博社与 Business Insider 于 12 月 20 日报道，微软 CEO Satya Nadella 周日在 X 发表长文反思 AI 时代的网络安全失衡。纳德拉指出，如今只需向 AI 智能体发送一条简单消息即可发动过去需要国家级能力的持续攻击，企业过去有一周时间测试关键补丁，如今可能只剩几分钟。他警示，若放任不管，前沿实验室每发布一款更强模型都会推高全社会的防御开支，形成“永久税”。他呼吁前沿实验室打破单一模型家族限制，构建可混搭组合模型的高性价比防御系统，同时由基础设施提供商协同识别与阻断源自其平台的攻击。",
+      "date": "2026-12-20",
+      "source": "Bloomberg / Business Insider",
+      "link": "https://www.businessinsider.com/satya-nadella-shares-idea-lowering-the-cost-to-fight-cyberattacks-2026-12",
+      "models": []
+    },
+    {
+      "title": "MiniMax 发布机构金融智能体基准 Finance Last Exam（FLE）v1.0，8 款前沿模型在审核机制下均未过 40 分",
+      "summary": "上观新闻（新民晚报）12 月 20 日报道，上海通用人工智能企业 MiniMax 发布长周期机构金融智能体评测基准 Finance Last Exam（FLE）v1.0 及首轮评测结果。该基准由约 40 位现任或曾任职于黑石、TPG、贝恩资本等机构的资深金融专家出题，覆盖私募股权与基本面研究等五大金融业务板块、横跨全球七个市场，设置 28 项复杂任务与 1346 项评分标准，8 款国内外前沿大模型累计完成 1344 次端到端测试。引入审核机制后，在简短指令下 8 款模型的平均得分从 49.8 分降至 27.6 分，无一达到 40 分；在参评开源模型中，MiniMax M4 在投行（39.8 分）、战略咨询与商业尽调（35 分，高于 Gemini 4 Carbon 的 30.6 分）等四大板块位列第一。MiniMax 计划于 2027 年一季度将评测任务扩充至 50 项以上。",
+      "date": "2026-12-20",
+      "source": "上观新闻 / 新民晚报",
+      "link": "https://www.jfdaily.com/staticsg/res/html/web/newsDetail.html?id=1233441",
+      "models": [
+        "Gemini 4 Carbon"
+      ]
+    },
+    {
+      "title": "补记：玩家借助 AI 编码工具将泄露的《GTA VI》主机开发版移植至 PC 运行，Take-Two 发起版权下架",
+      "summary": "补记（12 月 20 日日报未收）：CNBC 于美国东部时间 12 月 19 日报道，部分玩家利用 AI 编码工具，将一份泄露的《Grand Theft Auto VI》Xbox 开发版本适配至 PC 端运行（该作于 11 月 19 日仅在主机平台发售）。Rockstar 母公司 Take-Two Interactive 已针对多个相关项目提交版权下架请求；TD Cowen 分析师预计非官方版本对官方 PC 销量影响有限，玩家支出仍将主要集中在 Rockstar 官方多人在线模式。",
+      "date": "2026-12-19",
+      "source": "CNBC",
+      "link": "https://www.cnbc.com/2026/12/19/gta-6-ai-pc-builds.html",
+      "models": []
+    }
+  ],
+  "papers": [
+    {
+      "title": "Cirrus-Search：基于策略引导任务合成的能力前沿自改进搜索智能体",
+      "enTitle": "Training at the Capability Frontier: Self-Improving Search Agents via Policy-Guided Task Synthesis",
+      "authors": "Siqi Miao, Xuehan Xiong, Youbao Tang, Bo Wu 等（共 6 位作者）· Hugging Face Daily Papers（13▲）",
+      "summary": "补收（arXiv 提交于 2026-12-17，此前日报未收）。长程搜索智能体需要在多页检索中保留证据、判断证据是否充分并决定后续查询，但随着策略变强，固定训练集很快失去挑战性。论文基于 Qwen3.5-35B-A3B 训练 Cirrus-Search-35B，利用智能体自身的搜索轨迹持续提炼并合成处于当前能力前沿的新问题，以策略引导的方式实现搜索智能体的自我改进。",
+      "link": "https://arxiv.org/abs/2612.28290"
+    },
+    {
+      "title": "Flint：面向沉浸式三维环境的具身流体智力评测基准",
+      "enTitle": "Benchmarking Embodied Fluid Intelligence",
+      "authors": "Boyang Deng, Carl Vondrick, Raja Giryes, Santhosh Kumar Ramakrishnan 等（共 8 位作者）· Hugging Face Daily Papers（12▲）",
+      "summary": "补收（arXiv 提交于 2026-12-17，此前日报未收）。论文研究具身流体智力——即智能体在陌生的沉浸式三维环境中，仅凭第一人称视觉、无特权信息即可推断并利用环境可操作结构的能力。作者构建了包含 283 个三维物理谜题的基准 Flint，智能体必须从场景布局与外观本身推断目标并完成交互求解。",
+      "link": "https://arxiv.org/abs/2612.29393"
+    },
+    {
+      "title": "OctoPhys：通过正交解耦并发事件实现物理合理的视频生成",
+      "enTitle": "OctoPhys: Orthogonal Disentanglement of Concurrent Events for Physically Plausible Video Generation",
+      "authors": "Tahira Kazimi, Connor Dunlop, Shubhankar Borse, Munawar Hayat 等（共 6 位作者）· Hugging Face Daily Papers（11▲）",
+      "summary": "补收（arXiv 提交于 2026-12-16，此前日报未收）。当视频提示词同时包含多个并发物理事件（例如“香炉升烟且勺子滴蜜”）时，现有视频生成模型常将不同事件的效果张冠李戴（如让烟从勺子冒出）。论文提出 OctoPhys，通过对并发物理事件做正交解耦表征，显著提升多事件复杂场景的物理合理性。",
+      "link": "https://arxiv.org/abs/2612.29445"
+    },
+    {
+      "title": "A²-JEPA：从延续到后果，在 JEPA 世界模型中学习动作动力学",
+      "enTitle": "A^2-JEPA: From Continuation to Consequences, Learning Action Dynamics in JEPA World Models",
+      "authors": "Jin Li, Yijun Shen, Mingxi Huang, Boyao Yang 等（共 8 位作者）· Hugging Face Daily Papers（7▲）",
+      "summary": "补收（arXiv 提交于 2026-12-17，此前日报未收）。现有 JEPA 世界模型通常在专家演示轨迹上训练，由于专家动作几乎完全由状态决定，模型学到的往往是“状态延续”而非“动作后果”，导致难以泛化到专家轨迹之外的新目标。论文提出 A²-JEPA，直接面向数据与表征层面改善动作动力学学习，提升潜空间目标条件规划的泛化能力。",
+      "link": "https://arxiv.org/abs/2612.28528"
+    },
+    {
+      "title": "DangerWorld：面向更安全自动驾驶策略的可控安全关键世界模型",
+      "enTitle": "DangerWorld for Safer Policy: Learning Safety-critical World Models for Safer Autonomous Driving Policies",
+      "authors": "Shuhong Zheng, Sushant Veer, Thomas Tian, Han Qi 等（共 11 位作者）· Hugging Face Daily Papers（5▲）",
+      "summary": "补收（arXiv 提交于 2026-12-16，此前日报未收）。现有自动驾驶世界模型主要在安全驾驶片段上训练，即使观测历史已显现危险迹象，仍倾向于生成“名义上安全”的未来推演。论文提出可控安全关键世界模型 DangerWorld，能够以视觉历史为条件同时生成安全与高危未来场景，用于训练与评估更稳健的自动驾驶策略。",
+      "link": "https://arxiv.org/abs/2612.29367"
+    },
+    {
+      "title": "Joint Discrete Diffusion（JoDD）：用线性链 CRF 头建模离散扩散语言模型的联合 Token 分布",
+      "enTitle": "Joint Discrete Diffusion",
+      "authors": "Andreas Bjerregaard, Ole Winther · Hugging Face Daily Papers（5▲）",
+      "summary": "补收（arXiv 提交于 2026-12-17，此前日报未收）。离散扩散语言模型虽可并行生成多个 token，但每步通常独立采样，低步数时质量骤降。论文提出 Joint Discrete Diffusion（JoDD），在冻结的扩散主干上附加一个轻量级线性链条件随机场（CRF）头，以精确的全词表归一化、边缘化与采样建模缺失 token 的联合分布。",
+      "link": "https://arxiv.org/abs/2612.29437"
+    }
+  ],
+  "models": [
+    {
+      "name": "INTELLECT-4",
+      "vendor": "Prime Intellect",
+      "highlight": "补记（12 月 18 日发布，此前日报未收）：Prime Intellect 发布 284B 参数混合专家（MoE）开放权重模型 INTELLECT-4（激活参数 13B，支持 1M token 上下文），基于 DeepSeek-V4-Flash 基座在自有 Model Factory 栈上完成数据生成、SFT、异步强化学习与评测的全流程后训练。模型原生按递归语言模型（RLM）并与 Prime Agent 框架协同设计，可在持久 Python 内核中执行代码、调用工具、委派子智能体并自主压缩上下文以处理超长程任务；权重及 prime-rl、verifiers、Prime Agent 开源栈已同步发布。",
+      "link": "https://www.primeintellect.ai/blog/intellect-4"
+    },
+    {
+      "name": "SmolSwarm-9B",
+      "vendor": "Hugging Face",
+      "highlight": "补记（12 月 19 日发布，此前日报未收）：Hugging Face 推出面向多智能体协作的自蒸馏方法与开放权重模型 SmolSwarm-9B，通过让 9B 参数的 Qwen3.5 模型在自身成功协作记录上微调而成，模型权重、训练数据与代码同步开源。官方报告称，4 个 SmolSwarm-9B 智能体在无层级分工的共享留言板模式下，于 AoPS Bench 竞赛数学评测中取得 76.0% 得分，单题输出约 75,600 tokens；相较原始 Qwen3.5-9B 的 16 智能体组合（74.6%、约 360,000 tokens），得分更高且 token 消耗降至约 1/4.8（以上为开发者自报成绩，暂无独立复现）。",
+      "link": "https://dataphoenix.info/news/smolswarm-self-distillation-collaboration"
+    }
+  ],
+  "ecosystem": [
+    {
+      "title": "OpenAI Codex 发布 0.180.0-alpha.10 预览版：支持网络政策拒答后单次模型回退与远端插件并行对账",
+      "summary": "OpenAI Codex 于 12 月 20 日推出 0.180.0-alpha.10 预览版（Daily AI Digest 整理）。更新内容包括：在触发符合条件的网络政策拒答后允许单次模型回退；已注册的远端执行器现支持插件对账并可进行有界并行下载；Linux 沙箱可在嵌套可写挂载之间固定目录，模型目录按单模型 ETag 差异刷新；TUI 新增转录选择模式下的 Vim 计数、上滚展示早期消息及输入框上方折叠问题预览。",
+      "source": "OpenAI Codex / Daily AI Digest",
+      "link": "https://github.com/openai/codex/releases",
+      "models": []
+    },
+    {
+      "title": "GitHub Copilot 全面开放 Google Gemini Helium：覆盖 VS Code、JetBrains、CLI 与云端智能体",
+      "summary": "GitHub Changelog 宣布 Google 的 Gemini Helium 已在 GitHub Copilot 中全面可用（GA），面向多步工具调用与智能体编程场景。该模型按使用量计费（Provider List Pricing），面向 Copilot Pro、Pro+、Max、Business 与 Enterprise 订阅方案逐步开放，覆盖 VS Code、Visual Studio、JetBrains IDE、Xcode、Eclipse、Copilot CLI、Copilot 云端智能体、GitHub Mobile 与 Copilot SDK。",
+      "source": "GitHub Changelog",
+      "link": "https://github.blog/changelog/2026-12-20-gemini-helium-in-github-copilot/",
+      "models": []
+    },
+    {
+      "title": "Hermes Agent v1.0.7 canary 接入 Gemini Helium，支持 xhigh 思考档位与 OpenRouter 路由",
+      "summary": "Hermes Agent 于 12 月 20 日发布 v1.0.7 canary，新增规范模型标识 gemini-helium 及 gemini-4-helium 别名，支持 minimal 最低思考档位与 xhigh 档位及 600 秒超时下限，并将 google/gemini-helium 加入 OpenRouter 精选列表，同步带来桌面主题定制、侧边栏操作与可拖拽工具面板。",
+      "source": "Hermes Agent / Daily AI Digest",
+      "link": "https://pnx-ai-digest.vercel.app/",
+      "models": []
+    },
+    {
+      "title": "补记：MCP 官方参考服务器发布 v2.9.0，修复 server-filesystem 与 mcp-server-git 安全漏洞",
+      "summary": "补记（12 月 18 日发布，此前日报未收）：modelcontextprotocol/servers 仓库发布 v2.9.0，同步推送 @modelcontextprotocol/server-filesystem 2.5.0、@modelcontextprotocol/server-everything 2.5.0、server-memory 2.2.4、server-sequential-thinking 2.2.2 及 PyPI 端 mcp-server-git 2026.12.18、mcp-server-fetch 与 mcp-server-time。官方说明本次升级修复了 server-filesystem 与 mcp-server-git 各一处安全漏洞，建议用户升级。",
+      "source": "modelcontextprotocol/servers (GitHub)",
+      "link": "https://github.com/modelcontextprotocol/servers/releases/latest",
+      "models": []
+    }
+  ]
+}

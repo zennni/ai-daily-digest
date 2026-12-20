@@ -1,5 +1,24 @@
 [
   {
+    "d": "2026-12-21",
+    "w": "星期一",
+    "pts": [
+      "美国参议院全票通过新一轮 AI 芯片出口管制法案：整合《AI Overwatch Act》《Chip Security Act》与《Match Act》，拟阻断高端 AI 芯片及制造设备流向中国等国家并要求追踪芯片位置，已送交众议院最快周一审议",
+      "OpenAI 宣称内部模型攻克千禧年大奖难题之一 BSD（伯奇和斯温纳顿-戴尔）猜想，公开 900 页手稿与 Lean 形式化证明，尚待数学界与克雷数学研究所独立核验",
+      "微软 CEO Satya Nadella 发文警示 AI 压低网络攻击门槛：呼吁构建跨模型家族协同防御体系并压低成本，避免每次前沿模型升级对全社会征收“永久税”",
+      "MiniMax 发布金融智能体评测基准 Finance Last Exam（FLE）v1.0：覆盖五大金融业务板块与 28 项复杂任务，引入审核机制后 8 款前沿模型简短指令平均分降至 27.6 分、无一过 40 分",
+      "补记：玩家借助 AI 编码工具将泄露的《GTA VI》主机开发版移植至 PC 运行，Rockstar 母公司 Take-Two 已对多个项目发起版权下架（CNBC 12 月 19 日）",
+      "模型：补记 Prime Intellect 开源 284B MoE 递归语言模型 INTELLECT-4（13B 激活、1M 上下文）；Hugging Face 推出多智能体自蒸馏模型 SmolSwarm-9B，4 智能体在 AoPS Bench 自报达 76.0%",
+      "生态：OpenAI Codex 0.180.0-alpha.10 支持策略拒答后单次模型回退与远端插件并行对账；GitHub Copilot 全面开放 Gemini Helium；Hermes Agent v1.0.7 canary 接入 Gemini Helium；补记 MCP 官方参考服务器 v2.9.0 修复两项安全漏洞",
+      "论文：Cirrus-Search／Flint／OctoPhys／A²-JEPA／DangerWorld／JoDD（周一凌晨 arXiv 新目次未出，从 Hugging Face Daily Papers 补收此前未收录篇目）"
+    ],
+    "link": "AI日报-2026-12-21.html",
+    "m": [
+      "Gemini 4 Carbon"
+    ],
+    "bf": false
+  },
+  {
     "d": "2026-12-20",
     "w": "星期日",
     "pts": [

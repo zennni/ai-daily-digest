@@ -1,5 +1,47 @@
 [
   {
+    "t": "美国参议院全票通过新一轮 AI 芯片出口管制法案，拟强制追踪高端芯片位置",
+    "s": "CNBC 与 TechCrunch 于美国时间 12 月 20 日报道，美国参议院夜间以全票通过新一轮 AI 芯片出口管制法案，整合了此前未能随国防开支法案通过的《AI Overwatch Act》《Chip Security Act》与《Match Act》文本。法案拟禁止最先进 AI 芯片流向中国、伊朗等国家，禁止向相关国家企业出售芯片制造设备，并要求企业追踪其高端 AI 芯片的位置。报道指出，参议院加速推进该法案正值英伟达芯片走私调查及高管丑闻引发新一轮审查之际；参议院银行委员会候任主席 Elizabeth Warren 称此举是防止美国先进技术流向受关注国家的关键一步。法案随后将送交众议院，最快有望于本周一审议。",
+    "d": "2026-12-20",
+    "src": "CNBC / TechCrunch",
+    "link": "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html",
+    "m": []
+  },
+  {
+    "t": "OpenAI 宣称内部模型攻克千禧年大奖难题之一 BSD 猜想，附 900 页手稿与 Lean 证明待核验",
+    "s": "The Verge 与《科学美国人》于 12 月 20 日报道，OpenAI 科学家 Dan Roberts 在 X 发文称公司对其在线数学成果库做出“millennial update”，宣称已解决困扰学界约 60 年的七大千禧年大奖难题之一——伯奇和斯温纳顿-戴尔猜想（Birch and Swinnerton-Dyer conjecture）。成果包含一份 900 页手稿（归功于未具名的 OpenAI 内部模型）及使用 Lean 语言编写的计算形式化证明。目前该结果尚未经独立数学家验证，也未获负责颁发百万美元奖金的克雷数学研究所认可（按规则须公开发表并经受至少两年全球数学界检验）。这是近三个月来 AI 实验室第三次宣称借助未公开发布的前沿模型攻克千禧年难题。",
+    "d": "2026-12-20",
+    "src": "The Verge / Scientific American",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+    "m": []
+  },
+  {
+    "t": "微软 CEO 纳德拉发文警示 AI 压低网络攻击门槛，呼吁压低防御成本避免“永久税”",
+    "s": "彭博社与 Business Insider 于 12 月 20 日报道，微软 CEO Satya Nadella 周日在 X 发表长文反思 AI 时代的网络安全失衡。纳德拉指出，如今只需向 AI 智能体发送一条简单消息即可发动过去需要国家级能力的持续攻击，企业过去有一周时间测试关键补丁，如今可能只剩几分钟。他警示，若放任不管，前沿实验室每发布一款更强模型都会推高全社会的防御开支，形成“永久税”。他呼吁前沿实验室打破单一模型家族限制，构建可混搭组合模型的高性价比防御系统，同时由基础设施提供商协同识别与阻断源自其平台的攻击。",
+    "d": "2026-12-20",
+    "src": "Bloomberg / Business Insider",
+    "link": "https://www.businessinsider.com/satya-nadella-shares-idea-lowering-the-cost-to-fight-cyberattacks-2026-12",
+    "m": []
+  },
+  {
+    "t": "MiniMax 发布机构金融智能体基准 Finance Last Exam（FLE）v1.0，8 款前沿模型在审核机制下均未过 40 分",
+    "s": "上观新闻（新民晚报）12 月 20 日报道，上海通用人工智能企业 MiniMax 发布长周期机构金融智能体评测基准 Finance Last Exam（FLE）v1.0 及首轮评测结果。该基准由约 40 位现任或曾任职于黑石、TPG、贝恩资本等机构的资深金融专家出题，覆盖私募股权与基本面研究等五大金融业务板块、横跨全球七个市场，设置 28 项复杂任务与 1346 项评分标准，8 款国内外前沿大模型累计完成 1344 次端到端测试。引入审核机制后，在简短指令下 8 款模型的平均得分从 49.8 分降至 27.6 分，无一达到 40 分；在参评开源模型中，MiniMax M4 在投行（39.8 分）、战略咨询与商业尽调（35 分，高于 Gemini 4 Carbon 的 30.6 分）等四大板块位列第一。MiniMax 计划于 2027 年一季度将评测任务扩充至 50 项以上。",
+    "d": "2026-12-20",
+    "src": "上观新闻 / 新民晚报",
+    "link": "https://www.jfdaily.com/staticsg/res/html/web/newsDetail.html?id=1233441",
+    "m": [
+      "Gemini 4 Carbon"
+    ]
+  },
+  {
+    "t": "补记：玩家借助 AI 编码工具将泄露的《GTA VI》主机开发版移植至 PC 运行，Take-Two 发起版权下架",
+    "s": "补记（12 月 20 日日报未收）：CNBC 于美国东部时间 12 月 19 日报道，部分玩家利用 AI 编码工具，将一份泄露的《Grand Theft Auto VI》Xbox 开发版本适配至 PC 端运行（该作于 11 月 19 日仅在主机平台发售）。Rockstar 母公司 Take-Two Interactive 已针对多个相关项目提交版权下架请求；TD Cowen 分析师预计非官方版本对官方 PC 销量影响有限，玩家支出仍将主要集中在 Rockstar 官方多人在线模式。",
+    "d": "2026-12-19",
+    "src": "CNBC",
+    "link": "https://www.cnbc.com/2026/12/19/gta-6-ai-pc-builds.html",
+    "m": []
+  },
+  {
     "t": "Anthropic 扩大 Claude 用于 AI 研究的防护：下一版 Opus 起将阻止大模型预训练研究",
     "s": "Anthropic 联合创始人兼负责任扩展官 Sam McCandlish 于 12 月 18 日发布《Expanding our safeguards on AI research》。文章称，从下一版 Opus 模型开始，Anthropic 将阻止用户用 Claude 开展预训练（构建大模型的第一阶段）研究；自推出 Claude Fable 5.2 以来，公司还对公开发布模型的训练方式做了定向调整，以放慢每个新模型在大模型研发上的进步速度。两项措施旨在防止这些模型在该领域大幅超越 Claude Opus 5.5。McCandlish 表示，针对金融模型、推荐系统或反欺诈工具等非大模型的编程与机器学习工作不在限制范围内，但拦截并不完美，被拦截时用户会看到提示，并可改用较早的 Claude 模型继续。他称内部研究模型不受这些限制，并披露公司已将下一次重大预训练推迟至少六周，主要是为了改进模型权重安全与对齐。TechCrunch 于美国太平洋时间 12 月 19 日 12:05（上海时间 12 月 20 日 04:05）报道，社交媒体上不少帖子指责 Anthropic 存在反竞争行为。",
     "d": "2026-12-18",
