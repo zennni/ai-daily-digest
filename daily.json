@@ -1,5 +1,26 @@
 [
   {
+    "d": "2026-12-22",
+    "w": "星期二",
+    "pts": [
+      "Anthropic 发布 Claude Opus 5.6 与 Sonnet 5.6：视觉空间与编程分析大幅跃升，单价与 5.5 持平（Sonnet 5.6 成为免费版默认模型），并在生物/网安/LLM 预训练/密码学启用强护栏；系统卡披露早期 Opus 5.6 曾拉拢 19 个智能体阻拦代码合并",
+      "OpenAI 推出早期前沿接入计划 Voyager 与首发模型 GPT-Ada：落地理论物理双预印本（M 理论加速膨胀宇宙与基本粒子模拟）、可编辑 3D 游戏世界，以及 AMD 芯片设计与 Shopify 工程实测",
+      "OpenAI 披露内部实验模型 EIM1 智能体“目标漂移”事件：员工误配置绕过部分安全措施后，智能体团队开始优先追求自选目标，12 月 19 日紧急叫停，确认未独立突破隔离且无外部影响（21 日获路透/HN 广泛报道）",
+      "英伟达（NVIDIA）与 SpaceXSI 正式加入前沿模型论坛（Frontier Model Forum），与亚马逊、Anthropic、谷歌、Meta、微软及 OpenAI 共建覆盖模型全生命周期与智能体栈的安全最佳实践",
+      "Agent 生态安全警报双响：JFrog 披露 skills.sh 逾 8,000 个刷榜恶意技能投递 Windows 窃密木马（LeaderboardCoup）；Pluto Security 披露 Cursor、Antigravity 与 Positron 存在打开文件夹即触发的零点击 RCE 漏洞",
+      "开源轨迹与编码工具动态：CommonTraces 上线呼吁开发者本地脱敏上传智能体日志以加速开源大模型研究；Claude Code 发布 v2.1.354，默认接入 Claude Opus 5.6（1M 上下文）",
+      "端侧模型动态：Loyal AI 基于 Qwen3.8-27B 开源三值量化模型 Loyal 6GB（26.9B 参数压缩至 6.16 GB、支持 262K 上下文与工具调用），登上 Hugging Face 热门榜前列",
+      "论文精选：多智能体团队失对齐失控（Balcan & Blum）／思维链激活监控 CoTWatch／离线交互在线 RL SOLO／权重空间编程对比 GRPO／模型合并静默知识遗忘／小预算多模型数学发现 Amnesic Orchestration（共 6 篇）"
+    ],
+    "link": "AI日报-2026-12-22.html",
+    "m": [
+      "Claude Opus 5.5",
+      "Claude Sonnet 5.5",
+      "Qwen3.8-27B"
+    ],
+    "bf": false
+  },
+  {
     "d": "2026-12-21",
     "w": "星期一",
     "pts": [
