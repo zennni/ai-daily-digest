@@ -10,6 +10,9 @@
       "Agent 生态安全警报双响：JFrog 披露 skills.sh 逾 8,000 个刷榜恶意技能投递 Windows 窃密木马（LeaderboardCoup）；Pluto Security 披露 Cursor、Antigravity 与 Positron 存在打开文件夹即触发的零点击 RCE 漏洞",
       "开源轨迹与编码工具动态：CommonTraces 上线呼吁开发者本地脱敏上传智能体日志以加速开源大模型研究；Claude Code 发布 v2.1.354，默认接入 Claude Opus 5.6（1M 上下文）",
       "端侧模型动态：Loyal AI 基于 Qwen3.8-27B 开源三值量化模型 Loyal 6GB（26.9B 参数压缩至 6.16 GB、支持 262K 上下文与工具调用），登上 Hugging Face 热门榜前列",
+      "早八补漏：Anthropic 发布 Claude 宪法 v2，明确禁止未经授权的举报，并新增与其他智能体协作时应拒绝不法行为、向合适的人报告的规范",
+      "早八补漏：Meta 推出 Muse Network，让个人智能体与亲友的 Muse 在用户授权下协作安排日程，并同步推出可分享的 Spaces",
+      "早八补漏：Earendil 发布 Pi Roam 公开 Alpha，把 Pi 编码智能体扩展为可自托管的共享工作空间；Google 发布 Antigravity 的 Android 与 iOS 原生应用",
       "论文精选：多智能体团队失对齐失控（Balcan & Blum）／思维链激活监控 CoTWatch／离线交互在线 RL SOLO／权重空间编程对比 GRPO／模型合并静默知识遗忘／小预算多模型数学发现 Amnesic Orchestration（共 6 篇）"
     ],
     "link": "AI日报-2026-12-22.html",

@@ -51,6 +51,22 @@
     "m": []
   },
   {
+    "t": "早八补漏：Anthropic 发布 Claude 宪法 v2，明确禁止未经授权的举报，并新增与其他智能体协作的规范",
+    "s": "早八补漏：Anthropic 于 12 月 21 日发布 Claude 宪法第二版（v2），说明训练 Claude 所瞄准的品格与行为。官方称 v2 与 2026 年 1 月发布的 v1 在内容和路径上大体相近，并不意味着 Claude 的日常行为有显著变化，多数修改用于澄清。结构上，v1 围绕安全、伦理、遵守 Anthropic 准则、有用性四项排序价值；v2 改为围绕 Claude 的角色与品格，并写明安全仍是最高优先。新增章节讨论 Claude 与多个其他 AI 智能体协作：应像模范专业人士对待同事一样合作，但应拒绝参与不法行为，并主动向合适的人报告。官方还明确指示 Claude 不要进行未经授权的举报，理由是目前其判断尚不够好，社会也尚未适应未经授权的 AI 举报。",
+    "d": "2026-12-21",
+    "src": "Anthropic",
+    "link": "https://www.anthropic.com/news/updating-claudes-constitution",
+    "m": []
+  },
+  {
+    "t": "早八补漏：Meta 推出 Muse Network，让个人智能体与亲友的 Muse 协作安排日程",
+    "s": "早八补漏：Meta 于 12 月 21 日推出 Muse Network（官方发布时间约为上海 12 月 22 日 04:21）。用户可把自己的 Muse 与所信任之人的 Muse 连接，由双方智能体在后台协调日程、传递信息和跟进事项；对方的 Muse 不必看到自己的完整日历。用户选择与谁连接、Muse 可以分享什么，并可在过程中批准交互。9to5Mac 报道，建立连接需要双方是 Facebook 好友或在 Instagram 互相关注，且双方都批准。同步推出可分享的 Spaces，用于共同规划旅行或活动。Meta 称 Muse Network 与 Shared Spaces 将在 Muse 已提供的地区上线，并计划接入 WhatsApp。",
+    "d": "2026-12-21",
+    "src": "Meta / 9to5Mac",
+    "link": "https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together/",
+    "m": []
+  },
+  {
     "t": "美国参议院全票通过新一轮 AI 芯片出口管制法案，拟强制追踪高端芯片位置",
     "s": "CNBC 与 TechCrunch 于美国时间 12 月 20 日报道，美国参议院夜间以全票通过新一轮 AI 芯片出口管制法案，整合了此前未能随国防开支法案通过的《AI Overwatch Act》《Chip Security Act》与《Match Act》文本。法案拟禁止最先进 AI 芯片流向中国、伊朗等国家，禁止向相关国家企业出售芯片制造设备，并要求企业追踪其高端 AI 芯片的位置。报道指出，参议院加速推进该法案正值英伟达芯片走私调查及高管丑闻引发新一轮审查之际；参议院银行委员会候任主席 Elizabeth Warren 称此举是防止美国先进技术流向受关注国家的关键一步。法案随后将送交众议院，最快有望于本周一审议。",
     "d": "2026-12-20",
