@@ -1,5 +1,26 @@
 [
   {
+    "d": "2026-12-23",
+    "w": "星期三",
+    "pts": [
+      "Anthropic 公布 AI 自我改进“限速”试点：内部模型 Model 8 在 14 天等待期内约 0.3% 算力用于能力研究，上一款前沿模型同期约 12%；Axios 援引知情人士质疑其放缓承诺“基本上是空的”",
+      "Anthropic 发布《How AI is changing AI research》：11 月下旬约一半 AI 研发工作流处于 AL4（人类监督、AI 主导执行），研究者智能体中位支出较 1 月增长约 100 倍，尚无工作流达到 AL5",
+      "月之暗面发布首个 Flash 模型 Kimi K3.2 Flash：100 万 token 上下文、原生图片与视频输入，适配昇腾 950DT 与真武 M890 等国产芯片，API 定价 $0.30／$1.20 每百万 token，豆包工作同日接入",
+      "OpenAI 更新安全论证实践：所有涉及推理的研究任务须被已批准的安全论证覆盖并由 Control Room 自动执行，披露曾暂停大规模智能体集群研究近六周，并公开删节版前沿强化学习训练安全论证",
+      "科研与金融产品：Mistral 成立面向科学发现的开放科研团队 Mistral Discovery；OpenAI 为 ChatGPT for Financial Services 接入 GPT-6.3 Astra",
+      "Agent 安全与工具：Google DeepMind 公布内置安全监督智能体早期评估；Cognition 的 Devin 登陆 iPhone 与 iPad；Anthropic 更新 Claude Opus 5.6 数据保留说明",
+      "论文精选：自管理智能体团队 SMAT／仓库级漏洞发现基准 CyberPlayground／代码检索隐藏正例／医疗深度研究 Ichnia／GUI 应用重建 ProgramBench Pro／行为准则驱动的外壳自进化（共 6 篇）"
+    ],
+    "link": "AI日报-2026-12-23.html",
+    "m": [
+      "Kimi K3.2 Flash",
+      "GPT-6.3 Astra",
+      "Gemini 3.8 Flash",
+      "Claude Opus 5.6"
+    ],
+    "bf": false
+  },
+  {
     "d": "2026-12-22",
     "w": "星期二",
     "pts": [

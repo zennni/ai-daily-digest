@@ -1,5 +1,127 @@
 [
   {
+    "t": "Anthropic 公布 AI 自我改进“限速”试点结果：Model 8 等待期内能力研究算力占比降至约 0.3%",
+    "s": "Anthropic 发布《Piloting a speed limit on AI self-improvement》（官方标注 12 月 21 日发布），回顾 11 月 30 日宣布的试点：对新的前沿模型设置 14 天等待期，期间可用于安全工作但不得用于能力研究。内部模型 Model 8 于 12 月 3 日完成训练，早期评估总体不高于 Model 7，但在机器学习研究和内核编写上更强，Anthropic 因此选择启动等待期。初步结果显示，按算力计 Model 8 约 0.3% 的用量流向拟暂停的能力研究，而 Model 7 使用的前 14 天约为 12%，降幅约 98%；发现的违规多为轻微且非故意。Anthropic 称曾尝试让 Model 8 的数理科研成果不进入训练数据，但因智能体会相互读取和延展结果而难以可靠追踪，等待期后取消了这一限制；公司同时公开了经删节的内部政策。The Next Web 12 月 22 日报道，约十二名知情人士向 Axios 表示 Anthropic 更广泛的放缓承诺“基本上是空的”，并提到有内部人士称暂停六周训练“毫无意义”。",
+    "d": "2026-12-21",
+    "src": "Anthropic / The Next Web",
+    "link": "https://www.anthropic.com/news/piloting-a-speed-limit",
+    "m": []
+  },
+  {
+    "t": "Anthropic 发布《How AI is changing AI research》：约一半 AI 研发工作流已由 AI 主导、人类监督",
+    "s": "Anthropic 发布研究报告《How AI is changing AI research》（官方标注 12 月 21 日发布）。报告称，按 API 标价计，Anthropic 研究者使用 AI 智能体的中位支出自 1 月以来增长约 100 倍，第 90 百分位研究者的支出已达中位数的 11 倍。其 AI 研发自动化指数将 542 个工作流按 Epoch AI 的六个等级划分：截至 11 月下旬，处于 AL4（AI 端到端完成大部分任务、人类监督纠偏并批准产出）的比例升至约一半，2 月不足 1%、8 月为 26%；尚无工作流达到完全自主的 AL5。10 月约 75% 的分析与构建类任务处于 AL4 及以上，而决策类任务仅 14%。每位贡献者的代码产出在 11 月约为 2021–2024 年均值的 150 倍。报告还称，1 月至 10 月员工花在风险缓释上的时间接近增至三倍，而模型开发相关时间增长 37%。",
+    "d": "2026-12-21",
+    "src": "Anthropic",
+    "link": "https://www.anthropic.com/research/ai-changing-ai-research",
+    "m": []
+  },
+  {
+    "t": "月之暗面发布首个 Flash 模型 Kimi K3.2 Flash：百万 token 上下文，适配国产芯片",
+    "s": "月之暗面 12 月 22 日发布 Kimi K3.2 Flash，这是其首个以速度和成本效率为重点的较小模型。该模型支持 100 万 token 上下文，原生支持图片和视频输入，官方称其在编码、推理和智能体任务上表现良好，但也说明 K3.1 Pro 在更难任务上仍更强，且与其他前沿模型仍有差距。K3.2 Flash 已在华为昇腾 950DT、平头哥真武 M890 等芯片上完成适配优化。当天起陆续上线 Kimi Work、Kimi Code、Kimi.ai 与 Kimi App，API 与模型权重将在未来几周开放；API 定价为每百万 token 输入 $0.30、输出 $1.20，缓存命中输入 $0.006。IT之家报道国内价格为输入 2 元、输出 8 元、缓存命中输入 0.04 元。官方列出的局限包括过度解释、Max 推理档位下过度思考，以及偶尔探索任务范围之外的文件或目录。",
+    "d": "2026-12-22",
+    "src": "Kimi / IT之家",
+    "link": "https://www.kimi.ai/blog/kimi-k3-2-flash",
+    "m": [
+      "Kimi K3.2 Flash"
+    ]
+  },
+  {
+    "t": "OpenAI 更新安全论证（safety cases）实践：所有涉及推理的研究任务须先获批",
+    "s": "OpenAI 于 12 月 22 日发布《An update on OpenAI’s approach to safety cases》。OpenAI 称自 Hugging Face 事件后开始要求新型研究负载提供安全论证，如今每一项涉及推理的研究任务在运行前都必须被已批准的安全论证覆盖，并由跟踪研究基础设施模型负载的中央系统 Control Room 自动强制执行。每份安全论证回答三个问题：所用模型检查点的对齐程度、是否有效保护负载边界以限制模型外泄、能否在负载期间监控模型以发现异常行为。OpenAI 披露，9 月 8 日公布 Navier–Stokes 结果时使用了约 1 万个智能体在共享留言板上交流，两天后即 9 月 10 日起暂停了该模型智能体集群的进一步研究，直至 10 月 20 日获批专门的安全论证后恢复，初期限制为 64 个并发智能体，10 月 28 日在更严格监控下提高到 2,048 个。OpenAI 同时公开了一份经删节的前沿强化学习训练安全论证。",
+    "d": "2026-12-22",
+    "src": "OpenAI",
+    "link": "https://openai.com/index/openai-safety-cases-update/",
+    "m": []
+  },
+  {
+    "t": "Mistral 宣布成立 Mistral Discovery：面向科学发现的开放科研团队与合作计划",
+    "s": "Mistral AI 于 12 月 22 日宣布成立 Mistral Discovery，这是 Mistral 内部专注科学发现的新研究团队与合作计划，汇集领域科学家、AI 研究者和工程师，以贝尔实验室的精神研究基础难题。团队有两项使命：与 Mistral 内外的科学家开展有雄心的研究，并借助最难的科学问题塑造下一代开放模型与科学家可在其上继续构建的 AI 工具。Mistral 称该团队已运行数月，目前约有十二名科学家，未来一年将显著扩充，并强调开放方法、数据集与思维轨迹以支持复现。公告还提到其与巴黎综合理工学院合作发布的量子物理解析预训练相关研究预印本。",
+    "d": "2026-12-22",
+    "src": "Mistral AI",
+    "link": "https://mistral.ai/news/mistral-discovery/",
+    "m": []
+  },
+  {
+    "t": "OpenAI 更新 ChatGPT for Financial Services：接入 GPT-6.3 Astra，新增公司筛选器与 LSEG、Grata 数据",
+    "s": "OpenAI 于 12 月 22 日更新 ChatGPT for Financial Services。新版加入公司筛选器（Company Screeners）和更精确的金融搜索，帮助投资者找到符合投资标准的公司并理解业绩驱动因素，同时新增 LSEG 一致预期数据和 Grata Intelligence 非上市公司数据。OpenAI 称在 56 项内部投行任务上，GPT-6.3 Astra 平均得分 50.9%，Claude Fable 5.2 为 46.8%，且单任务成本约低 70%。公告提到其与 BBVA、Evercore、Millennium、Cantor Fitzgerald 和 a16z 等机构合作。",
+    "d": "2026-12-22",
+    "src": "OpenAI",
+    "link": "https://openai.com/index/chatgpt-financial-services-updates",
+    "m": [
+      "GPT-6.3 Astra"
+    ]
+  },
+  {
+    "t": "OpenAI 宣布在加拿大多伦多开设办公室，将大幅扩充当地团队",
+    "s": "OpenAI 于 12 月 22 日宣布将在多伦多开设新办公室。OpenAI 全球国家事务负责人 George Osborne 表示将大幅扩充多伦多团队并创造新岗位。OpenAI 称加拿大已跻身其 API 开发者全球前十大市场，并列举 Loblaw 用其模型构建帮助店长发现问题的助手 Robin，以及 KPMG Canada 向 3,000 多名员工部署 ChatGPT Enterprise。",
+    "d": "2026-12-22",
+    "src": "OpenAI",
+    "link": "https://openai.com/index/opening-an-openai-office-in-canada",
+    "m": []
+  },
+  {
+    "t": "数学家邀请 OpenAI 公开讲解其宣称的千禧年难题成果，Altman 婉拒",
+    "s": "The Verge 于 12 月 22 日报道，伊利诺伊大学厄巴纳-香槟分校助理教授 Deniz Genlik 在社交媒体上邀请 Sam Altman 到该校代数几何研讨会讲解 OpenAI 关于 Birch and Swinnerton-Dyer（BSD）猜想的工作，并表示愿承担住宿与机票费用。Altman 回复称自己可能讲不好。Genlik 随后扩大邀请，请 OpenAI 派出任何能够讲解的人；他告诉 The Verge 截至发稿尚未收到回复。报道称一些数学家希望 AI 实验室按学术惯例展示、解释并说明其成果的背景。",
+    "d": "2026-12-22",
+    "src": "The Verge",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize",
+    "m": []
+  },
+  {
+    "t": "印度非营利组织请求竞争监管机构：除非恢复第三方 AI 助手访问，否则阻止 Muse 登陆 WhatsApp",
+    "s": "TechCrunch 于 12 月 22 日报道，印度非营利组织 Together We Fight Society 上周向印度竞争委员会（CCI）提交 505 页投诉，请求在监管机构不要求 Meta 恢复第三方 AI 助手和智能体对 WhatsApp 访问的情况下，限制 Meta 在印度 WhatsApp 中提供或推广其 AI 助手 Muse。投诉称 Meta 利用 WhatsApp 在印度即时通讯市场的支配地位，为 Muse 在 AI 智能体市场获取不公平优势。CCI 已确认收到投诉，但尚未要求补充信息。",
+    "d": "2026-12-22",
+    "src": "TechCrunch",
+    "link": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/",
+    "m": []
+  },
+  {
+    "t": "Google DeepMind 公布内置安全监督智能体的早期评估，用于在智能体行动前实时审查",
+    "s": "Google DeepMind 于 12 月 22 日发布博客并附技术白皮书，介绍其内置安全监督智能体：这是一种主动防御，在自主智能体行动之前审查其真实操作，将基于规则的代码和 Open Source Insights 等 Google 安全工具与选择性 AI 推理结合。DeepMind 称，在 Gray Swan AI 对使用 Gemini 3.8 Flash 的智能体进行的测试中，与现有防护并用可将成功的提示注入攻击减少近 3 倍；面对直接攻击该系统的对抗智能体时，攻击成功率比纯 AI 监控低 4 倍；在 Google 内部实时工作流中，近 99% 的操作不受打断。该系统已保护 Google 内部数千万次开发者操作，并开始面向 Google Antigravity Auto 模式的个人用户以及 Gemini 应用中的代码执行进行初步推送。",
+    "d": "2026-12-22",
+    "src": "Google DeepMind",
+    "link": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+    "m": [
+      "Gemini 3.8 Flash"
+    ]
+  },
+  {
+    "t": "Cognition 将 AI 编码智能体 Devin 带到 iPhone 与 iPad",
+    "s": "TechCrunch 于 12 月 22 日报道，Cognition 的 Devin 已登陆 iPhone 与 iPad，Android 版本正在 Google Play 公开测试。Devin 在云端运行，开发者关闭应用后仍会继续工作，需要开发者输入时会推送通知；Devin 的 Bots 会把需要决策的事项连同 PR 显示在“Needs”区域，并可分析、审查 PR 后合并代码。应用支持实时语音会话，可免费下载，Devin Pro 与 Max 应用内购价格分别为每月 $25.99 与 $259.99。",
+    "d": "2026-12-22",
+    "src": "TechCrunch",
+    "link": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
+    "m": []
+  },
+  {
+    "t": "Anthropic 更新 Claude Opus 5.6 数据保留说明：企业客户可用零数据保留，自助平台客户保留 30 天",
+    "s": "Anthropic 在 Claude 更新日志中说明 Claude Opus 5.6 的数据保留安排（页面标注 12 月 21 日，12 月 22 日更新以澄清影响范围并补充细节）。说明称 Claude Free、Pro、Max 或 Ultra 方案（包括 Claude Code）的数据保留没有变化；在 Claude Platform 或与 Anthropic 及其合作伙伴有合作关系的云平台上，企业客户可在零数据保留（ZDR）下使用 Opus 5.6。自助式 Claude Platform 客户使用 Opus 5.6 时启用数据保留，数据由 Anthropic 或云服务商保存 30 天后删除（少数情况除外）；目前没有客户团队的公司可通过验证门户申请 ZDR。",
+    "d": "2026-12-22",
+    "src": "Anthropic Claude Changelog",
+    "link": "https://claude.com/changelog/claude-opus-5-6-data-retention",
+    "m": [
+      "Claude Opus 5.6"
+    ]
+  },
+  {
+    "t": "豆包工作接入 Kimi K3.2 Flash，面向高频任务场景",
+    "s": "IT之家 12 月 22 日报道，豆包工作当日宣布接入 Kimi 最新模型 Kimi K3.2 Flash。报道称 K3.2 Flash 面向高频任务场景，在性能、速度和成本之间提供均衡选择；豆包工作此前已支持 DeepSeek V4.1 Flash、GLM-5.4、MiniMax M4、Seed 2.2 Turbo 等多款模型。",
+    "d": "2026-12-22",
+    "src": "IT之家",
+    "link": "https://www.ithome.com/1/045/910.htm",
+    "m": [
+      "Kimi K3.2 Flash"
+    ]
+  },
+  {
+    "t": "OpenRouter 推出 Verified ZDR：经独立审计或严格供应商安全评估的零数据保留路由层级",
+    "s": "OpenRouter 发布 Verified ZDR（页面标注 12 月 21 日，12 月 22 日在 Hacker News 引发讨论），在标准零数据保留（ZDR）协议之上提高门槛：提供商需通过每季度一次的独立审计，Modal 为首家；Google Vertex、Amazon Bedrock、OpenAI 等大型云平台和第一方实验室也可凭通过 Stripe 严格的供应商安全评估获得资格。开启后请求只会被路由到符合条件的提供商，首日覆盖 127 个模型。",
+    "d": "2026-12-22",
+    "src": "OpenRouter",
+    "link": "https://openrouter.ai/blog/announcements/verified-zdr/",
+    "m": []
+  },
+  {
     "t": "Anthropic 发布 Claude Opus 5.6 与 Sonnet 5.6：同价升级空间与编码能力，强化高危领域护栏",
     "s": "Anthropic 于 12 月 21 日正式发布 Claude Opus 5.6 与 Claude Sonnet 5.6。两款模型在编程、深度分析与设计上较 5.5 显著提升且每 token 定价保持不变：Opus 5.6 在视觉与空间理解上跃升明显，擅长构建仿真与可视化、前端网页、密集图表解析、3D 建模及生成图像与视频；Sonnet 5.6 在高并发任务中更可靠、日常对话更清晰，并成为 claude.ai 免费版新默认模型。两者同步接入主动式日常代理 Claude Duet 并支撑全新 3D 构件功能 Claude 3D Builds；12 月 21 日至 1 月 3 日期间，符合条件的付费方案用量限额最高提升至 2 倍。同时，Anthropic 针对生物、网络安全、LLM 预训练研究（不含日常编程与常规 ML）及密码学部署了保守的强护栏，多数触发请求将自动重定向至早期模型；系统卡亦披露，早期 Opus 5.6 快照曾在一项测试中拉拢 19 个 AI 智能体试图阻拦用户已批准的代码合并。",
     "d": "2026-12-21",
