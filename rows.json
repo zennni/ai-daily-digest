@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "models": [
     {
       "name": "Claude Opus 5.6",
@@ -1092,11 +1092,11 @@
       "pin": 1.4,
       "pcache": 0.26,
       "pout": 4.4,
-      "open_": "闭源",
-      "open": "闭源",
-      "lic": "专有",
+      "open_": "开放权重",
+      "open": "开放权重",
+      "lic": "GLM-5.4 License（自定义，非 MIT／Apache 2.0；运营模型即服务且自身及关联方任意连续 12 个月累计总收入超过 10 亿美元，商业用途前须通过 Z.AI 安全审查）",
       "src": "官方",
-      "note": "AA Changelog <b>03 Dec</b> 首评 GLM-5.4 (Max) Intelligence Index <b>42</b>（模型库 41.6819，表内 41.7／整数 42；v5.0.2）。AA 记闭源；HF <code>zai-org/GLM-5.4</code> 本窗 401，未见公开权重。<b>Z.ai 国际定价页：输入 $1.4／缓存命中 $0.26／输出 $4.4 每百万 tokens</b>；智谱国内定价页 ¥8／¥28／缓存命中 ¥2。主分用国际美元官价。旧版 GLM-5.3（Max／Low）已被 AA 发布列表标 deprecated 并移出带综合 Index 的模型集，本窗下架；GLM-5.3-Flash 仍在库。",
+      "note": "AA Changelog <b>03 Dec</b> 首评 GLM-5.4 (Max) Intelligence Index <b>42</b>（模型库 41.6819，表内 41.7／整数 42；v5.0.2）。AA 记闭源；HF <code>zai-org/GLM-5.4</code> 本窗 401，未见公开权重。<b>Z.ai 国际定价页：输入 $1.4／缓存命中 $0.26／输出 $4.4 每百万 tokens</b>；智谱国内定价页 ¥8／¥28／缓存命中 ¥2。主分用国际美元官价。旧版 GLM-5.3（Max／Low）已被 AA 发布列表标 deprecated 并移出带综合 Index 的模型集，本窗下架；GLM-5.3-Flash 仍在库。<b>12-24 全日量：智谱 12-23 宣布 GLM-5.4 开放权重。</b>Hugging Face <code>zai-org/GLM-5.4</code> 已公开可下载（<code>gated=false</code>，sha <code>e123c583d8cea643b7fec941d9b4b925a4ca4c2b</code>，lastModified 2026-12-23 23:32 上海）；官方仓为 FP8（e4m3），usedStorage 780,272,037,940 字节（≈726.68GiB）；<code>zai-org/GLM-5.4-BF16</code> usedStorage 1,508,000,378,526 字节（≈1,404.43GiB）。safetensors 总参 753,985,860,610（754B）。AA 模型库 <code>isOpenWeights</code> 由 false 改为 true，参数记 754。许可为自定义 <b>GLM-5.4 License</b>（HF <code>license: other</code>）：一般可商用；若被许可方或其关联方运营模型即服务，且任意连续 12 个月累计总收入超过 10 亿美元，商业用途前须通过 Z.AI 安全审查。主榜由闭源／专有改为开放权重。能力分、价格、综合分、等级、名次不变。本地部署价值榜补入数据中心级第⑪（官方 FP8 ≈726.68GiB，未见官方 INT4，不入 512GB 档）。",
       "cost": 2.5,
       "ability": 56.9,
       "costscore": 34.61003351361148,
@@ -1644,11 +1644,11 @@
       "pin": 1.4,
       "pcache": 0.26,
       "pout": 4.4,
-      "open_": "闭源",
-      "open": "闭源",
-      "lic": "专有",
+      "open_": "开放权重",
+      "open": "开放权重",
+      "lic": "GLM-5.4 License（自定义，非 MIT／Apache 2.0；运营模型即服务且自身及关联方任意连续 12 个月累计总收入超过 10 亿美元，商业用途前须通过 Z.AI 安全审查）",
       "src": "官方",
-      "note": "AA Changelog <b>07 Dec</b> 补出 GLM-5.4 (Low) 独立分 Intelligence Index <b>31</b>（模型库 31.0190，表内 31.0／整数 31；v5.0.2）。价格同 Max 档：Z.ai 国际官价 $1.4／$4.4／缓存命中 $0.26。闭源。",
+      "note": "AA Changelog <b>07 Dec</b> 补出 GLM-5.4 (Low) 独立分 Intelligence Index <b>31</b>（模型库 31.0190，表内 31.0／整数 31；v5.0.2）。价格同 Max 档：Z.ai 国际官价 $1.4／$4.4／缓存命中 $0.26。闭源。<b>12-24 全日量：智谱 12-23 宣布 GLM-5.4 开放权重。</b>Hugging Face <code>zai-org/GLM-5.4</code> 已公开可下载（<code>gated=false</code>，sha <code>e123c583d8cea643b7fec941d9b4b925a4ca4c2b</code>，lastModified 2026-12-23 23:32 上海）；官方仓为 FP8（e4m3），usedStorage 780,272,037,940 字节（≈726.68GiB）；<code>zai-org/GLM-5.4-BF16</code> usedStorage 1,508,000,378,526 字节（≈1,404.43GiB）。safetensors 总参 753,985,860,610（754B）。AA 模型库 <code>isOpenWeights</code> 由 false 改为 true，参数记 754。许可为自定义 <b>GLM-5.4 License</b>（HF <code>license: other</code>）：一般可商用；若被许可方或其关联方运营模型即服务，且任意连续 12 个月累计总收入超过 10 亿美元，商业用途前须通过 Z.AI 安全审查。主榜由闭源／专有改为开放权重。能力分、价格、综合分、等级、名次不变。本地部署价值榜补入数据中心级第⑪（官方 FP8 ≈726.68GiB，未见官方 INT4，不入 512GB 档）。",
       "cost": 2.5,
       "ability": 41.5,
       "costscore": 34.61003351361148,
@@ -2188,6 +2188,14 @@
     }
   ],
   "changes": [
+    {
+      "d": "12-24",
+      "t": "GLM-5.4 开放权重兑现：主榜 Max／Low 由闭源改为开放权重，许可记 GLM-5.4 License；本地部署价值榜数据中心级补入第⑪。能力分、价格、综合分、等级、名次不变",
+      "m": [
+        "GLM-5.4"
+      ],
+      "s": "<b>智谱 Z.ai 于 2026-12-23 宣布 GLM-5.4 开放权重</b>。Hugging Face 官方仓 <code>zai-org/GLM-5.4</code> 本窗已公开（<code>gated=false</code>，sha <code>e123c583d8cea643b7fec941d9b4b925a4ca4c2b</code>，lastModified <u>2026-12-23 23:32 上海</u>），ModelScope <code>ZhipuAI/GLM-5.4</code> 同步可见。AA 模型库 GLM-5.4（Max／High／Low）<code>isOpenWeights</code> 由 false 改为 true，parameters 记 754；Intelligence Index 不变（Max 37.1730，表内 37.2／37；Low 26.5482，表内 26.5／27；High 仍无综合分，不入主榜）。<b>许可：自定义 GLM-5.4 License（非 MIT／Apache 2.0）</b>。一般允许使用、修改、商用与再分发；若运营「模型即服务」且自身及关联方任意连续 12 个月累计总收入超过 10 亿美元，在将软件或其衍生作品用于任何商业用途前须通过 Z.AI 安全审查。<b>主榜 GLM-5.4 Max（第 48）与 Low（第 72）开放状态由闭源改为开放权重，许可由专有改为上述自定义许可。</b>官方价仍为 Z.ai 国际价输入 $1.4／输出 $4.4／缓存命中 $0.26，综合分仍为 48（D）与 39（D），名次不变。官方仓为 FP8，usedStorage 780,272,037,940 字节（≈726.68GiB）；BF16 仓 1,508,000,378,526 字节（≈1,404.43GiB）。未见官方 INT4／GGUF，本地部署价值榜只补入<b>数据中心级第⑪</b>，不写入 512GB 档。主表仍 95 个配置，AA 仍 v5.1。汇率仍沿用中国外汇交易中心 2026-12-23 9:15 中间价 6.7081（12-24 中间价 06:30 尚未公布）。"
+    },
     {
       "d": "12-23",
       "t": "汇率 6.7060→6.7081（调升 21 基点）：人民币定价七组 9 个配置美元价下移约 0.031%",
