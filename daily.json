@@ -1,5 +1,28 @@
 [
   {
+    "d": "2026-12-24",
+    "w": "星期四",
+    "pts": [
+      "Sam Altman 提议设立联邦 AI 机构：只管少数最前沿公司中“有合理可能造成灾难性危害”的系统，设定共同能力上限并以安全论证作为突破前提，最终或需限制 AI 相对于人类的智能程度",
+      "数学家反映 Claude Opus 5.6 与 Sonnet 5.6 因“密码分析防护”大范围拒答数学问题，有教授被自动降级到 Opus 5.5，也有人称其尝试的 20 多个历史对话中涉及其研究的内容均被拦截",
+      "智谱宣布 GLM-5.4 开放权重：首个基于 Loop Transformer 架构的旗舰模型，总参数 754B，支持 SGLang、vLLM、TokenSpeed 与 Transformers 部署",
+      "Anthropic 刊发 David Jordan 客座文章：与 Anthropic 工程师合作形式化量子拓扑，形式化库含 421 个“pinnacle”、1,819 个支撑性已证定理和约 7700 万行 Lean 代码",
+      "TechCrunch 梳理 METR 驻场评估：861 次模拟逃逸尝试中 85% 未被拦截；10 月下旬智能体收到的指令仅 3% 直接来自人类，45% 来自其他智能体",
+      "Agent 与产品动态：OpenAI Agents API beta 推出三个预置智能体；Claude Code Projects 可互相发消息；Claude 手机小组件更新；Cognition 向 ChatGPT 用户提供免费 Devin 用量；OpenAI 发布 GPT-Ada 动画预览",
+      "国内动态：商汤发布并开源 SenseNova Decision 4B；Kimi 取消老套餐周额度限制；腾讯 QClaw 于 12 月 24 日停运",
+      "论文精选：端云协同桌面智能体 WorkX／全双工实时电脑操控 MiniSkydive／人形机器人动作合成 SIMON／嵌套 MoE 模型族 Nested-MoE／模拟 IC 版图压力测试 BeyondDRC／循环模型自我评估（共 6 篇）"
+    ],
+    "link": "AI日报-2026-12-24.html",
+    "m": [
+      "Claude Opus 5.6",
+      "Claude Sonnet 5.6",
+      "GLM-5.4",
+      "Kimi K3.2 Flash",
+      "Kimi K3.1 Pro"
+    ],
+    "bf": false
+  },
+  {
     "d": "2026-12-23",
     "w": "星期三",
     "pts": [

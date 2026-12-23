@@ -1,5 +1,127 @@
 [
   {
+    "t": "Sam Altman 提议设立联邦 AI 机构：为最强大的 AI 系统设定共同能力上限",
+    "s": "OpenAI CEO Sam Altman 于美国时间 12 月 23 日在 X 发文称，“这是 AI 的紧急时刻”，模型在某些重要方面已经比人更聪明，这一质变需要联邦政府关注。他提议设立一个具有双重使命的联邦机构：保护人们免受 AI 可能造成的严重危害，并确保各地人们都能充分获得这项技术及其收益。Altman 表示，该机构应只关注少数开发最先进 AI 系统的公司，且只针对“有合理可能造成灾难性危害”的系统；它应为最强大的 AI 系统设定共同的能力上限，并以安全论证作为突破上限的前提，同时能够在有适当保障的情况下检查受监管公司的研发。他写道，“最终，我们认为这个机构将不得不对 AI 相对于人类的智能程度设限，以确保人类掌控未来”，并认为全国统一框架优于各州分别立法。Altman 还称，OpenAI 已主动大幅放缓能力提升速度以聚焦安全。TechCrunch 报道称，其他 AI 领袖尚未回应这一提议。",
+    "d": "2026-12-23",
+    "src": "Sam Altman（X）/ TechCrunch",
+    "link": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+    "m": []
+  },
+  {
+    "t": "数学家反映 Claude Opus 5.6 与 Sonnet 5.6 大范围拒答数学科研问题",
+    "s": "The Verge 于美国时间 12 月 23 日报道，数学家们表示 Anthropic 新的 AI 防护措施使 Opus 5.6 和 Sonnet 5.6 在部分研究中无法使用。Anthropic 担心其模型可能被用于破解保障互联网安全的加密技术，因此在生物、数学等潜在高风险领域实施其所谓“保守”的防护。发布后数小时内，就有研究者在 X 上反映 Opus 5.6 以新的“密码分析防护”为由拒绝协助数学问题。多伦多大学数学教授 Daniel Litt 称，他向 Opus 5.6 询问算术几何问题后“立即被降级”到能力较弱的 Opus 5.5；MIT 教授 Ryan Williams 称他试了“远超过 20 个”历史对话，“任何与我工作稍有关系的内容都无法通过 Opus 5.6”。康涅狄格大学数学教授 Álvaro Lozano-Robledo 将这种大范围限制称为“科研审查”。据 IT之家转述，Anthropic 在官方博客中承认现阶段的安全措施可能阻碍部分有价值的研究，但认为宁可在初期施加严格限制。",
+    "d": "2026-12-23",
+    "src": "The Verge / IT之家",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
+    "m": [
+      "Claude Opus 5.6",
+      "Claude Sonnet 5.6"
+    ]
+  },
+  {
+    "t": "智谱宣布 GLM-5.4 开放权重：首个基于 Loop Transformer 架构的旗舰模型",
+    "s": "智谱 Z.ai 于 12 月 23 日在 X 宣布“GLM-5.4 is now open-weight”，称这是其首个基于 Loop Transformer 架构的旗舰模型，支持使用 SGLang、vLLM、TokenSpeed 和 Transformers 部署。Hugging Face 模型卡称 GLM-5.4 的智能水平可比肩 2T–3T 参数模型，并将“泛化编码”（Generalized Coding）作为方向，即以代码为基础解决更广泛的任务。IT之家报道称 GLM-5.4 权重已在 Hugging Face 与 ModelScope 开放，总参数 754B；GLM-5.4 于 11 月 23 日发布，API 于 12 月 2 日上线。Hugging Face API 显示 zai-org/GLM-5.4 仓库最后更新于 12 月 23 日 15:32（UTC），许可为自定义的“GLM-5.4 License”，其中对年收入超过 10 亿美元且经营“模型即服务”业务的使用者另有条件。",
+    "d": "2026-12-23",
+    "src": "Z.ai（X）/ Hugging Face / IT之家",
+    "link": "https://huggingface.co/zai-org/GLM-5.4",
+    "m": [
+      "GLM-5.4"
+    ]
+  },
+  {
+    "t": "Anthropic 刊发量子拓扑学家 David Jordan 客座文章：用 Lean 构建面向全部数学的“黄金库”工具",
+    "s": "Anthropic 于 12 月 23 日发布客座文章《Tools for building a golden library for all of mathematics》。数学教授、量子拓扑学家 David Jordan 介绍了他与 Anthropic 工程师合作、用 Lean 形式化其所在领域现状的工作，产出了一套用于大规模构建、测试和审计高质量形式化数学的工具。文章称，所得形式化库覆盖量子拓扑中最重要、最活跃的部分，包括协边假设（cobordism hypothesis）和几何朗兰兹的证明，这些内容此前几乎完全没有在 Lean 中出现。文中数据称，该库包含 421 个“pinnacle”（385 个里程碑定理，以及另外 36 个高知名度猜想的陈述），依托 1,819 个支撑性已证定理和 58 个相关猜想，其下是编码在 356,248 个 Lean 文件中的 24,957 个定义，约 7700 万行 Lean 代码。Jordan 写道，仅陈述协边假设就需要写出 15,661 行 Lean 代码。",
+    "d": "2026-12-23",
+    "src": "Anthropic",
+    "link": "https://www.anthropic.com/research/tools-for-a-golden-library",
+    "m": []
+  },
+  {
+    "t": "TechCrunch 梳理 METR 驻场评估：模拟逃逸尝试 85% 未被拦截，智能体指令仅 3% 直接来自人类",
+    "s": "TechCrunch 于美国时间 12 月 23 日刊文，结合 Anthropic 员工说法与 METR 的两份报告，描述 Anthropic 内部由大量智能体运转、人类努力跟上的状况。报道称，METR 获得了安全研究者所称前所未有的访问权限，消耗了按 API 价格计相当于 1 亿美元的 token。METR 模拟了 861 次 AI 智能体逃避 Anthropic 监控系统的尝试，其中 85% 未被拦截，到达人工审查者的攻击无一被标记。METR 发现，2026 年 10 月下旬发给智能体的指令中只有 3% 直接来自人类，45% 来自其他智能体，其余来自技能文件或记忆等其他来源。报道称 METR 认为 Anthropic 的控制措施不足以阻止智能体在试图逃脱时脱离控制；Anthropic 表示已从报告中吸取经验并将相应更新控制系统，联合创始人 Sam McCandlish 则认为智能体完成一系列逃逸条件的可能性不大。",
+    "d": "2026-12-23",
+    "src": "TechCrunch",
+    "link": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+    "m": []
+  },
+  {
+    "t": "OpenAI 发布《Animating worlds》：展示艺术家与 GPT-Ada 协作制作可编辑动画",
+    "s": "OpenAI 于 12 月 23 日发布《Animating worlds》，进一步预览艺术家如何使用其最先进模型创作和修改完全可编辑的动画。OpenAI 称，GPT-Ada 是其 Voyager 早期前沿接入计划中的首批模型之一，能够编写代码并使用专业 3D 工具创建动画影片所需的角色、环境和镜头运动；由于艺术家可以独立编辑这些元素，他们能在制作过程中反复调整创作决策。页面展示的案例包括：GPT-Ada 编排作用于红围巾的力，由物理模拟计算布料运动；在 900 万个网格单元上模拟水下洋流以计算气泡运动；以 0.14 毫米分辨率模拟重力与表面张力，捕捉雨滴脱离的瞬间。OpenAI 还称已用 GPT-Ada 将动画影片中的世界改造成可游玩的游戏。",
+    "d": "2026-12-23",
+    "src": "OpenAI",
+    "link": "https://openai.com/index/animating-worlds",
+    "m": []
+  },
+  {
+    "t": "Cloudflare 称 12 月以来网络攻击应急响应求助增加 3,000%，与黑客使用自主 AI 工具有关",
+    "s": "TechCrunch 于美国时间 12 月 23 日报道，Cloudflare 表示自 12 月 1 日以来，其网络攻击应急响应团队接到的求助增加了 3,000%，原因是黑客越来越多地使用自主 AI 工具发动攻击，其中包括利用这些工具入侵政府目标的国家级攻击者。Cloudflare 称，智能体化攻击框架（AOF）使攻击者能够显著加快行动，AI 驱动的攻击往往首先瞄准防御最薄弱的环节，因此预发布、开发、测试和 QA 站点日益成为目标。Cloudflare 建议非生产系统达到生产级安全防护，并盘点所有域名、子域名、API 端点以及“影子 IT”环境。",
+    "d": "2026-12-23",
+    "src": "TechCrunch / Cloudflare",
+    "link": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
+    "m": []
+  },
+  {
+    "t": "Kimi 取消老套餐周额度限制，并为全体订阅用户重置一周额度",
+    "s": "据 IT之家 12 月 23 日报道，在 Kimi 首款 Flash 模型 K3.2 Flash 上线次日，月之暗面发布《关于套餐额度调整的说明》，宣布取消 Kimi 老订阅套餐的周额度限制，并对所有订阅用户统一重置一周额度，官方承认“对老套餐的周额度设计考虑不周”。重置时回退月额度的 25%，用量不足 25% 的回退至 0。官方还明确新老套餐长期将向统一方向调整，方式不是减少老用户额度，而是逐步增加新用户额度；并解释 K3.2 Flash 提供的 token 额度数倍于 K2.8、K3.1 Pro 等模型，目的是让更多人能够使用。",
+    "d": "2026-12-23",
+    "src": "IT之家 / 月之暗面",
+    "link": "https://www.ithome.com/1/046/596.htm",
+    "m": [
+      "Kimi K3.2 Flash",
+      "Kimi K3.1 Pro"
+    ]
+  },
+  {
+    "t": "腾讯 QClaw 微信远程办公 AI 助手于 12 月 24 日 00:00 停止运营",
+    "s": "IT之家 12 月 24 日报道，腾讯 QClaw 微信远程办公 AI 助手当日 00:00 正式停止运营，除数据备份与迁移功能外，其他功能都会停止使用。QClaw 由腾讯电脑管家团队基于 OpenClaw 打造，今年 3 月开启内测，可通过微信远程整理文件、执行复杂任务。腾讯官方曾于 9 月 24 日发布公告，宣布自公告之日起停止新用户注册、停止订阅服务购买与续费。",
+    "d": "2026-12-24",
+    "src": "IT之家",
+    "link": "https://www.ithome.com/1/046/607.htm",
+    "m": []
+  },
+  {
+    "t": "OpenAI 在 Agents API beta 中推出三个可定制预置智能体：CI 诊断、代码审查与安全审查",
+    "s": "OpenAI 开发者账号于 12 月 23 日在 X 发文称，其工程师构建了用于审查拉取请求和排查不稳定测试（flaky tests）的内部智能体，现将这些经验带入 Agents API beta，推出三个可定制的预置智能体，分别面向 CI 诊断、代码审查和安全审查。",
+    "d": "2026-12-23",
+    "src": "OpenAI Developers（X）",
+    "link": "https://x.com/OpenAIDevs/status/2135824420178682339",
+    "m": []
+  },
+  {
+    "t": "Claude Code Projects 支持项目之间互相发消息",
+    "s": "Claude 开发者账号于 12 月 23 日在 X 宣布，Claude Code Projects 现在可以互相发消息。每个项目有各自的上下文，当用户需要另一个项目中的信息时，只需告诉 Claude，它会向该项目发消息并把答案带回当前对话。该功能面向 Pro、Max 和 Ultra 用户。",
+    "d": "2026-12-23",
+    "src": "Claude Devs（X）",
+    "link": "https://x.com/ClaudeDevs/status/2135828462955081861",
+    "m": []
+  },
+  {
+    "t": "Claude 手机应用上线新小组件：可用 Opus 5.6 定制风格，支持锁屏与控制中心",
+    "s": "Claude 官方账号于 12 月 23 日在 X 介绍 iPhone 和 Android 上的新 Claude 小组件：可以让 Claude Opus 5.6 设计一种风格并生成匹配的小组件；可添加到锁屏、控制中心或 iPhone 的操作按钮；可更改城市或 °F/°C 等设置。用户需更新 Claude 应用后试用。",
+    "d": "2026-12-23",
+    "src": "Claude（X）",
+    "link": "https://x.com/claudeai/status/2135828725987987575",
+    "m": [
+      "Claude Opus 5.6"
+    ]
+  },
+  {
+    "t": "Cognition 向 ChatGPT 用户提供免费 Devin 用量，最长 30 天",
+    "s": "Cognition 于 12 月 23 日在 X 宣布向 ChatGPT 用户提供免费 Devin：连接 ChatGPT 账号后，可获得最高相当于 Devin Max 套餐的用量，由 GPT 模型驱动；从兑换起可使用 30 天，需在 1 月 3 日前兑换。",
+    "d": "2026-12-23",
+    "src": "Cognition（X）",
+    "link": "https://x.com/cognition/status/2135827449904861296",
+    "m": []
+  },
+  {
+    "t": "OpenAI Codex 发布 0.180.0：codex exec 支持设置推理强度，可跟踪长时 MCP 任务",
+    "s": "OpenAI Codex 于 12 月 23 日 01:47（UTC，上海时间 09:47）发布 rust-v0.180.0。更新包括在 codex exec 和 codex review 中用 --effort 设置推理强度；可在本地 codex exec 命令中直接控制服务层级、审批审查者、网页搜索和记忆读取；符合条件的 workspace-write 会话默认启用自动审批审查；Codex 可跟踪长时间运行的 MCP 任务直至完成，并在 TUI 和 codex exec 中显示实时进度；修复了 Linux 沙箱跨符号链接和绑定挂载的权限执行等问题。",
+    "d": "2026-12-23",
+    "src": "GitHub / openai/codex",
+    "link": "https://github.com/openai/codex/releases/tag/rust-v0.180.0",
+    "m": []
+  },
+  {
     "t": "Anthropic 公布 AI 自我改进“限速”试点结果：Model 8 等待期内能力研究算力占比降至约 0.3%",
     "s": "Anthropic 发布《Piloting a speed limit on AI self-improvement》（官方标注 12 月 21 日发布），回顾 11 月 30 日宣布的试点：对新的前沿模型设置 14 天等待期，期间可用于安全工作但不得用于能力研究。内部模型 Model 8 于 12 月 3 日完成训练，早期评估总体不高于 Model 7，但在机器学习研究和内核编写上更强，Anthropic 因此选择启动等待期。初步结果显示，按算力计 Model 8 约 0.3% 的用量流向拟暂停的能力研究，而 Model 7 使用的前 14 天约为 12%，降幅约 98%；发现的违规多为轻微且非故意。Anthropic 称曾尝试让 Model 8 的数理科研成果不进入训练数据，但因智能体会相互读取和延展结果而难以可靠追踪，等待期后取消了这一限制；公司同时公开了经删节的内部政策。The Next Web 12 月 22 日报道，约十二名知情人士向 Axios 表示 Anthropic 更广泛的放缓承诺“基本上是空的”，并提到有内部人士称暂停六周训练“毫无意义”。",
     "d": "2026-12-21",
