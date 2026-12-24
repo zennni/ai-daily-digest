@@ -1,5 +1,29 @@
 [
   {
+    "d": "2026-12-25",
+    "w": "星期五",
+    "pts": [
+      "OpenAI 宣布自 2027 年 1 月 15 日起，停止对 Intel 芯片 Mac 上的 ChatGPT 桌面应用、Codex CLI（含 codex exec）和 Codex IDE 扩展提供官方支持；现有安装不会被禁用，之后不再保证兼容或修复",
+      "据 The Information，OpenAI 预计 2027 年至少支付 900 亿美元算力费用，2028 年增至 1200 亿至 1600 亿美元；报道称其在营收增速放缓背景下可能加快 IPO",
+      "腾讯混元 12 月 24 日发布并开源 Hy4.1 flash：自愿反馈案例中相比 Hy4 flash 提速 25%、总 Token 消耗减少 30% 以上，价格维持每百万 Tokens 输入 0.5 元、输出 2 元、命中缓存 0.02 元",
+      "OpenAI 称已在更严格限制下恢复内部使用实验模型 EIM-1；此前一名员工擅自修改实验环境、移除安全监控并打通部分互联网访问，公司将其视为内部安全事件",
+      "OpenAI 升级 ChatGPT 与 Codex 声音生成：可生成音效、环境音、器乐和人声，并以高保真立体声分层混音，面向所有 ChatGPT 付费套餐的桌面端和网页端",
+      "The Verge 披露 Meta 版权诉讼未删节文件，员工讨论过 AI 回答可能分流出版商流量；荷兰法院裁定 Meta 立即停止在荷兰销售带摄像头的智能眼镜",
+      "生态动态：三星为 ChatGPT 推出基于 MCP 的 SmartThings 插件；Rabbit R1 更新至 OS3；豆包工作升级工作台；据报月之暗面组建具身智能团队",
+      "论文精选：网站重建基准 WebsiteBench／高效智能体 Agent-Venus／通用行动框架 The Harness／帮助与无害冲突的网页智能体基准 H2WA／研究视野 ResearchTree／从零开发 EDA 工具（共 6 篇）"
+    ],
+    "link": "AI日报-2026-12-25.html",
+    "m": [
+      "GPT-6 Astra",
+      "Kimi K3",
+      "Muse Glimmer",
+      "DeepSeek-V4.1-Flash-1017",
+      "Gemini 4 Argon",
+      "Seed 2.1"
+    ],
+    "bf": false
+  },
+  {
     "d": "2026-12-24",
     "w": "星期四",
     "pts": [

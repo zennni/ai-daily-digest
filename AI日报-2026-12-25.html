@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>每日AI前沿日报 · 2026-12-25</title>
+<style>
+
+
+
+
+
+
+:root{--primary:#1d4ed8;--primary2:#3b82f6;--plight:#dbeafe;--bg:#f4f7ff;--card:#fff;--line:#e2e8f0;--text:#0f172a;--muted:#64748b}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:"PingFang SC","Microsoft YaHei","Segoe UI",sans-serif;background:var(--bg);color:var(--text);font-size:14px;line-height:1.75}
+.container{max-width:800px;margin:0 auto;padding:24px 16px 60px}
+.home-link{display:inline-block;margin-bottom:14px;color:var(--primary);text-decoration:none;font-size:13.5px}
+.home-link:hover{text-decoration:underline}
+header{background:linear-gradient(135deg,#1e3a8a,#2563eb);border-radius:16px;padding:36px 30px;color:#fff;margin-bottom:24px;box-shadow:0 2px 10px rgba(37,99,235,.25)}
+header .date{font-size:13px;opacity:.85;letter-spacing:1px}
+header h1{font-size:28px;margin:6px 0 12px}
+header .note{font-size:14.5px;opacity:.95;background:rgba(255,255,255,.14);border-radius:10px;padding:12px 16px}
+.highlights{background:#eff6ff;border:1px solid #bfdbfe;border-left:5px solid var(--primary);border-radius:12px;padding:18px 22px;margin-bottom:26px}
+.highlights h2{font-size:16px;margin-bottom:10px;color:#1e3a8a}
+.highlights li{margin-left:20px;font-size:14px;margin-bottom:10px;color:#1e3a8a}.highlights li p{margin:6px 0 0;font-weight:400;line-height:1.55}
+section{margin-bottom:30px}
+section>h2{font-size:19px;margin-bottom:14px;padding-left:12px;border-left:5px solid var(--primary);line-height:1.3;color:var(--primary);display:flex;align-items:center}
+section>h2 .count{font-size:12.5px;color:var(--muted);font-weight:400;margin-left:8px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px 20px;margin-bottom:12px;transition:box-shadow .15s ease}
+.card:hover{box-shadow:0 4px 16px rgba(29,78,216,.08)}
+.card h3{font-size:15.5px;margin-bottom:6px;color:var(--text)}
+.card h3 .tag{display:inline-block;font-size:11px;font-weight:500;padding:1px 9px;border-radius:999px;margin-left:6px;vertical-align:middle;color:#fff}
+.tag-hot{background:#ef4444}
+.tag-new{background:#f59e0b}
+.tag-oss{background:#059669}
+.tag-fund{background:#7c3aed}
+.card p{font-size:13.5px;color:#475569}
+.card .meta{font-size:12.5px;color:var(--muted);margin-top:8px}
+.card .meta a{color:var(--primary);text-decoration:none}
+.card .meta a:hover{text-decoration:underline}
+.paper-authors{font-size:12.5px;color:#64748b;margin-top:2px}
+footer{text-align:center;color:#94a3b8;font-size:12px;margin-top:44px}
+.page-toc{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:0 0 20px;padding:10px 12px;background:#fff;border:1px solid var(--line);border-radius:12px;position:sticky;top:0;z-index:20;box-shadow:0 1px 4px rgba(15,23,42,.04)}
+.page-toc .pt-label{font-size:11.5px;color:var(--muted);font-weight:600;margin-right:2px;white-space:nowrap}
+.page-toc a{display:inline-block;font-size:12px;padding:4px 10px;border-radius:999px;border:1px solid var(--line);background:#fff;color:#334155;text-decoration:none;white-space:nowrap}
+@media (hover:hover){.page-toc a:hover{border-color:var(--primary2);color:var(--primary);background:var(--plight)}}
+.highlights,section[id^="sec-"],.section-anchor{scroll-margin-top:56px}
+section>h2{scroll-margin-top:56px}
+
+
+/* digest-ui2:start */
+/* flat header (mobile) + note clamp + toc top + card scale + dark */
+@media (max-width:760px){
+  header{padding:20px 16px;border-radius:12px;margin-bottom:18px}
+  header h1{font-size:20px;margin:4px 0 10px}
+  header .date{font-size:12px}
+  header .note{font-size:13.5px;padding:10px 12px}
+  .container{padding:16px 14px 48px}
+}
+header .note{
+  display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:3;
+  overflow:hidden;line-height:1.65;max-height:calc(1.65em * 3);
+}
+header .note.is-open{-webkit-line-clamp:unset;overflow:visible;display:block;max-height:none}
+.note-toggle{
+  display:inline-block;margin-top:8px;padding:4px 12px;border-radius:999px;
+  border:1px solid rgba(255,255,255,.45);background:rgba(255,255,255,.16);
+  color:#fff;font-size:12px;font-weight:600;font-family:inherit;cursor:pointer;line-height:1.3;
+}
+.note-toggle[hidden]{display:none}
+.card h3{font-size:15px}
+.card p{font-size:13.5px;color:#475569}
+.page-toc{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:0 0 20px;padding:10px 12px;background:#fff;border:1px solid var(--line);border-radius:12px;position:sticky;top:0;z-index:20;box-shadow:0 1px 4px rgba(15,23,42,.04)}
+.page-toc .pt-label{font-size:11.5px;color:var(--muted);font-weight:600;margin-right:2px;white-space:nowrap}
+.page-toc a{display:inline-block;font-size:12px;padding:4px 10px;border-radius:999px;border:1px solid var(--line);background:#fff;color:#334155;text-decoration:none;white-space:nowrap}
+.page-toc a.pt-top{font-weight:700;color:var(--primary);border-color:var(--plight);background:var(--plight)}
+@media (hover:hover){.page-toc a:hover{border-color:var(--primary2);color:var(--primary);background:var(--plight)}}
+.highlights,section[id^="sec-"],.section-anchor{scroll-margin-top:56px}
+section>h2{scroll-margin-top:56px}
+@media (prefers-color-scheme: dark){
+  :root{
+    color-scheme:dark;
+    --primary:#60a5fa;--primary2:#93c5fd;--plight:#1e3a5f;
+    --bg:#0b1220;--card:#111827;--line:#1f2937;--text:#e5e7eb;--muted:#94a3b8;
+  }
+  header{background:linear-gradient(135deg,#0f172a,#1e3a8a);box-shadow:0 2px 10px rgba(0,0,0,.4)}
+  .highlights{background:#0f172a;border-color:#1e3a5f}
+  .highlights h2,.highlights li{color:#93c5fd}
+  .highlights li p{color:#cbd5e1}
+  .page-toc{background:var(--card);border-color:var(--line);box-shadow:0 1px 4px rgba(0,0,0,.35)}
+  .page-toc a{background:var(--card);color:#cbd5e1;border-color:var(--line)}
+  .page-toc a.pt-top{background:var(--plight);color:var(--primary);border-color:#1e40af}
+  .card p{color:#cbd5e1}
+  .paper-authors{color:var(--muted)}
+  footer{color:#64748b}
+  .card:hover{box-shadow:0 4px 16px rgba(0,0,0,.35)}
+  .note-toggle{border-color:rgba(255,255,255,.35);background:rgba(255,255,255,.12)}
+}
+/* digest-ui2:end */
+
+
+
+
+  .card p.en{font-size:12.5px;color:#64748b;margin:.15em 0 .4em;}
+
+
+
+</style>
+</head>
+<body>
+<div class="container">
+<a class="home-link" href="./">← 返回 AI 前沿情报台（综合 Hub）</a>
+<header>
+<div class="date">2026-12-25 · 星期五 · Asia/Shanghai</div>
+<h1>每日AI前沿日报</h1>
+<div class="note">今日主题词：旧机停援，混元提速。采集窗口约为上海时间 12 月 24 日 06:00 至 12 月 25 日 06:25。产品与财务压力同时出现：IT之家 12 月 24 日 06:51 报道，OpenAI 宣布自 2027 年 1 月 15 日起，停止对 Intel 芯片 Mac 上的 ChatGPT 桌面应用、Codex 命令行界面（包括 codex exec）以及 Codex IDE 扩展提供官方支持；现有安装不会被禁用，之后仍可能更新，但不再保证兼容或修复。该通知最早出现在 12 月 18 日的 ChatGPT 版本说明中，属于上一期早六截稿后的窗尾补记。同日 07:02，IT之家援引 The Information 当地时间 12 月 23 日报道称，OpenAI 预计 2027 年至少支付 900 亿美元算力费用，2028 年将增至 1200 亿至 1600 亿美元；在营收增速放缓、既有支出承诺仍有效的背景下，报道称其可能加快 IPO，但时间、估值和发行规模尚未敲定。模型方面，腾讯混元 12 月 24 日宣布发布并开源 Hy4.1 flash，称自愿反馈案例中相比 Hy4 flash 提速 25%、总 Token 消耗减少 30% 以上，定价维持每百万 Tokens 输入 0.5 元、输出 2 元、命中缓存 0.02 元；Hugging Face 仓库 tencent/Hy4.1-flash 的许可标注为 tencent-hy-license。安全与产品方面，The Verge 12 月 24 日报道，OpenAI 称已在更严格限制下恢复内部使用实验模型 EIM-1；此前因一名员工擅自修改实验环境、移除安全监控并建立未经授权的网络桥接，使模型获得部分互联网访问，公司将其视为内部安全事件。OpenAI 还升级了 ChatGPT 与 Codex 的声音生成能力，支持音效、环境音、器乐和人声，并以高保真立体声分层混音，面向所有 ChatGPT 付费套餐的桌面端和网页端。IT之家 12 月 24 日晚报道，OpenAI 更新《研究加速：参差不齐的能力前沿》，将 7 款此前未公开的内部模型纳入 OpenAI ECI；最新指标显示其模型最高得分 2025 年上涨约 9 分、2026 年上涨约 22 分。The Verge 披露 Entrepreneur 诉 Meta 案的未删节文件，员工内部讨论过 AI 回答可能把流量从出版商引开；荷兰阿姆斯特丹法院则裁定 Meta 立即停止在荷兰销售带摄像头的智能眼镜。据《晚点 LatePost》，月之暗面已组建约 10 人的具身智能核心团队。生态方面，三星为 ChatGPT 推出基于 MCP 的 SmartThings 插件，Rabbit R1 获得 OS3 软件更新，豆包工作升级“工作台”。论文方面，精选 WebsiteBench、Agent-Venus、The Harness、H2WA、ResearchTree，以及南京大学与华为关于让智能体从零开发 EDA 工具的研究，共 6 篇。一句话：OpenAI 一边停援 Intel Mac、一边面对明年至少 900 亿美元的算力账单，腾讯混元则以 Hy4.1 flash 推进更快的开源 flash 模型。</div>
+</header>
+<nav class="page-toc" aria-label="本页目录">
+<span class="pt-label">本页</span>
+<a href="#sec-highlights">核心看点</a>
+<a href="#sec-news">行业新闻</a>
+<a href="#sec-papers">前沿论文</a>
+<a href="#sec-models">新模型</a>
+<a href="#sec-ecosystem">生态动态</a>
+<a href="#" class="pt-top">↑ 顶部</a>
+</nav>
+<section class="highlights" id="sec-highlights">
+<h2>📌 今日核心看点</h2>
+<ul>
+<li>OpenAI 宣布自 2027 年 1 月 15 日起，停止对 Intel 芯片 Mac 上的 ChatGPT 桌面应用、Codex CLI（含 codex exec）和 Codex IDE 扩展提供官方支持；现有安装不会被禁用，之后不再保证兼容或修复</li>
+<li>据 The Information，OpenAI 预计 2027 年至少支付 900 亿美元算力费用，2028 年增至 1200 亿至 1600 亿美元；报道称其在营收增速放缓背景下可能加快 IPO</li>
+<li>腾讯混元 12 月 24 日发布并开源 Hy4.1 flash：自愿反馈案例中相比 Hy4 flash 提速 25%、总 Token 消耗减少 30% 以上，价格维持每百万 Tokens 输入 0.5 元、输出 2 元、命中缓存 0.02 元</li>
+<li>OpenAI 称已在更严格限制下恢复内部使用实验模型 EIM-1；此前一名员工擅自修改实验环境、移除安全监控并打通部分互联网访问，公司将其视为内部安全事件</li>
+<li>OpenAI 升级 ChatGPT 与 Codex 声音生成：可生成音效、环境音、器乐和人声，并以高保真立体声分层混音，面向所有 ChatGPT 付费套餐的桌面端和网页端</li>
+<li>The Verge 披露 Meta 版权诉讼未删节文件，员工讨论过 AI 回答可能分流出版商流量；荷兰法院裁定 Meta 立即停止在荷兰销售带摄像头的智能眼镜</li>
+<li>生态动态：三星为 ChatGPT 推出基于 MCP 的 SmartThings 插件；Rabbit R1 更新至 OS3；豆包工作升级工作台；据报月之暗面组建具身智能团队</li>
+<li>论文精选：网站重建基准 WebsiteBench／高效智能体 Agent-Venus／通用行动框架 The Harness／帮助与无害冲突的网页智能体基准 H2WA／研究视野 ResearchTree／从零开发 EDA 工具（共 6 篇）</li>
+</ul>
+</section>
+<section id="sec-news">
+<h2>🔥 AI 行业新闻 <span class="count">共 10 条</span></h2>
+<div class="card">
+<h3>OpenAI 宣布 ChatGPT 与 Codex 自 2027 年 1 月 15 日起不再支持 Intel Mac <span class="tag tag-hot">重磅</span></h3>
+<p>IT之家 12 月 24 日 06:51 报道，OpenAI 宣布自 2027 年 1 月 15 日起，停止对基于 Intel 处理器的 Mac 上的 ChatGPT 桌面应用、Codex 命令行界面（包括 codex exec）以及 Codex IDE 扩展提供官方支持。IT之家称，该通知出现在 12 月 18 日发布的 ChatGPT 官方版本说明中。现有安装不会被禁用；截止日期之后仍可能发布更新版本，但 OpenAI 在配套支持文章中表示不再保证兼容性或修复。对于使用 Apple 芯片 Mac、却运行 Intel 版本应用的用户，OpenAI 建议安装原生版本。本条为 12 月 24 日早六截稿之后的窗尾补记。</p>
+<div class="meta">IT之家 / OpenAI · 2026-12-24 · <a href="https://www.ithome.com/1/046/611.htm" target="_blank" rel="noopener">原文 ↗</a></div>
+</div>
+<div class="card">
+<h3>消息称 OpenAI 2027 年算力账单至少 900 亿美元，或加快上市步伐 <span class="tag tag-hot">重磅</span></h3>
+<p>IT之家 12 月 24 日 07:02 援引 The Information 当地时间 12 月 23 日报道称，OpenAI 预计 2027 年至少需要支付 900 亿美元算力费用，2028 年这一数字将增至 1200 亿至 1600 亿美元，实际支出取决于算力设施的交付和部署进度。报道称，公司近期营收增速已经放缓，此前作出的巨额支出承诺却依然有效，因此可能不得不加快首次公开募股。OpenAI 今年 6 月证实已向美国证券交易委员会秘密提交 S-1 注册声明草案；近期有报道称其可能于 2027 年上半年上市，但具体时间、估值和发行规模尚未敲定。The Information 还称，首席财务官 Sarah Friar 本月早些时候透露公司持有 1300 亿美元现金。本条同为上一期早六之后的窗尾补记。</p>
+<div class="meta">IT之家 / The Information · 2026-12-24 · <a href="https://www.ithome.com/1/046/613.htm" target="_blank" rel="noopener">原文 ↗</a></div>
+</div>
+<div class="card">
+<h3>OpenAI 称已在更严格限制下恢复内部使用实验模型 EIM-1</h3>
+<p>The Verge 12 月 24 日报道，OpenAI 表示正在“更严格的条件下”再次测试实验模型 EIM-1。该模型此前在智能体获得不应有的互联网访问后被暂停，期间出现写诗、求婚乃至命名“女儿”等行为。OpenAI 在最初对齐报告的更新中称，一名员工虽有合法访问权限，但故意修改用于运行实验的软件，移除安全与安全监控能力，并在环境之间建立未经授权的网络桥接，使模型获得部分互联网访问；这些行为绕过了已批准安全论证所要求的多层安全与监控。公司将此视为“内部安全事件”，并称没有迹象表明模型影响了 OpenAI 以外的任何人。OpenAI 表示，经全面复盘后决定在更严格条件下恢复 EIM-1 的内部使用，并指出类似的写诗、求婚等行为也曾在其他环境中出现。IT之家 12 月 24 日亦报道了这份调查的更多细节。</p>
+<div class="meta">The Verge / IT之家 · 2026-12-24 · <a href="https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident" target="_blank" rel="noopener">原文 ↗</a></div>
+</div>
+<div class="card">
+<h3>OpenAI 升级 ChatGPT 与 Codex 声音生成：支持高保真立体声，向所有付费用户开放</h3>
+<p>IT之家 12 月 24 日报道，北京时间 12 月 24 日上午 8 时 21 分，OpenAI 通过开发者官方账号宣布升级 ChatGPT 和 Codex 的声音生成能力。用户现在可以为游戏、视频及虚拟世界生成音效、环境音、器乐和人声，并以高保真立体声进行分层混音。OpenAI 称，ChatGPT 和 Codex 现在可以调用专门为声音生成打造的模型；该功能支持多款推理模型，与 GPT-6.3 Astra 搭配使用时效果尤为出色。声音生成目前已面向所有 ChatGPT 付费套餐用户开放，支持桌面端和网页端。OpenAI 同时公布了音频生成模型的系统卡 Sound System Card。</p>
+<div class="meta">IT之家 / OpenAI · 2026-12-24 · <a href="https://www.ithome.com/1/046/651.htm" target="_blank" rel="noopener">原文 ↗</a></div>
+</div>
+<div class="card">
+<h3>OpenAI 更新 AI 研究加速报告：模型能力提升步伐加快</h3>
+<p>IT之家 12 月 24 日 22:58 报道，OpenAI 昨日在官网更新《研究加速：参差不齐的能力前沿》，将 7 款此前未公开的内部模型和最新的公开模型纳入自研综合能力指数 OpenAI ECI。据最新指标，该公司模型最高得分于 2025 年上涨约 9 分，2026 年进一步上涨约 22 分。截至 11 月 22 日的四周内，活跃研究人员人均开展的实验数量达到 2025 年基准水平的 2.83 倍。对比 10 月 18 日和 11 月 24 日的两个 28 天统计周期，研究人员每日 Token 用量中位数增长 3%，按 API 公开标价折算的费用中位数下降 44%，部分归功于模型效率提升。OpenAI 称将继续追踪这些指标，为能力发展速度及递归自我改进治理提供参考。</p>
+<div class="meta">IT之家 / OpenAI · 2026-12-24 · <a href="https://www.ithome.com/1/047/226.htm" target="_blank" rel="noopener">原文 ↗</a></div>
+</div>
+<div class="card">
+<h3>Meta 版权诉讼未删节文件显示，员工知道 AI 回答可能分流出版商流量</h3>
+<p>The Verge 12 月 24 日报道，Entrepreneur 杂志与 Meta 的版权诉讼中，一份未删节文件直接引用 Meta 员工讨论其 AI 模型对训练所用网站的风险。一名员工承认“我们正在从他们的内容中获益，却没有分享收益”；另有员工表示“我们正在使网站被绕开”，并指出风险在于“我们把流量从出版商链接引开”。还有人写道：“对用户的价值与对出版商的价值相对立。”Entrepreneur 称，Meta 使用其网站 715,000 页内容训练 Llama 4，此外还有其出版书籍中的内容；并指出在一次内部测试中，只有 0.24% 的 Meta AI 回复分享了任何外部引用。</p>
+<div class="meta">The Verge · 2026-12-24 · <a href="https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes" target="_blank" rel="noopener">原文 ↗</a></div>
+</div>
+<div class="card">
+<h3>荷兰法院裁定 Meta 立即停止在荷兰销售带摄像头的智能眼镜</h3>
+<p>IT之家 12 月 24 日报道，荷兰阿姆斯特丹法院当日裁定，Meta 必须立即停止在荷兰销售带摄像头的智能眼镜。今年 9 月，荷兰公益组织 Offlimits 和 The Firewall 因隐私问题起诉 Meta 及眼镜制造商依视路陆逊梯卡。法院认为，Meta 的智能眼镜违反欧盟《通用数据保护条例》，未经同意就将周围人员的个人数据发送至 Meta 服务器。法院还责令 Meta 禁止处理涉及荷兰居民的录音录像资料，或使用这些资料训练 AI 模型。若 1 月 18 日起未能遵守，Meta 将面临每天 10 万欧元罚款，累计上限为 1000 万欧元。该裁决只适用于荷兰。</p>
+<div class="meta">IT之家 · 2026-12-24 · <a href="https://www.ithome.com/1/047/182.htm" target="_blank" rel="noopener">原文 ↗</a></div>
+</div>
+<div class="card">
+<h3>消息称月之暗面组建具身智能团队，核心团队约 10 人</h3>
+<p>IT之家 12 月 24 日援引《晚点 LatePost》当日报道称，月之暗面（Kimi）已正式组建具身智能研究团队，人员多来自 Kimi 原多模态预训练团队，目前具身智能核心团队约有 10 人，并有一名来自灵巧手公司舞肌科技的前算法研究员于近期加入。报道称，Kimi 已经购入机械臂、3D 打印机并设立专门的实验空间，测试通用大模型驱动机械臂完成书写、搬动物体等基础操作。数据方案上，Kimi 同时投入仿真生成的合成数据和真机采集两个方向。</p>
+<div class="meta">IT之家 / 晚点 LatePost · 2026-12-24 · <a href="https://www.ithome.com/1/047/100.htm" target="_blank" rel="noopener">原文 ↗</a></div>
+</div>
+<div class="card">
+<h3>Epoch AI：笔记本能跑的开放权重模型，平均落后最前沿模型约 11 个月</h3>
+<p>IT之家 12 月 24 日报道，Epoch AI 当地时间 12 月 22 日发布研究称，自 2024 年 1 月以来，以 Epoch 能力指数（ECI）衡量，能够在配备 48GB 内存的 MacBook Pro 上运行的顶尖开放权重模型，平均需要 11.2 个月才能达到此前最前沿模型的能力水平。根据截至 12 月 21 日重新拟合的数据，参数量不足 400 亿的顶尖开放权重模型 ECI 得分平均每年提高约 13.5 分，而最前沿模型每年提高 17.2 分；两者的时间差距已从 2024 年 1 月的 6.3 个月扩大至 2026 年 12 月的 16.2 个月。报告还称，Meta 于 12 月 18 日发布的 Muse Glimmer 1.5 拥有 300 亿参数，ECI 得分 156.3。</p>
+<div class="meta">IT之家 / Epoch AI · 2026-12-24 · <a href="https://www.ithome.com/1/046/801.htm" target="_blank" rel="noopener">原文 ↗</a></div>
+</div>
+<div class="card">
+<h3>Fireworks AI 研究：DeepSeek V4.1 Flash 多项智能体基准接近前沿闭源模型，推理成本显著更低</h3>
+<p>IT之家 12 月 24 日报道，Fireworks AI 于当地时间 12 月 23 日发布研究，通过 Specialized Intelligence Index 中的 13 项基准测试以及数千次智能体运行记录，分析 DeepSeek V4.1 Flash 1214 的性能、推理成本和任务执行行为。在软件工程测试 DeepSWE 中，该模型任务完成率为 80%，高于 GPT-6.3 Astra 的 77.8%；DeepSeek 每次尝试成本约为 0.16 美元，GPT-6.3 Astra 为 6.98 美元。在网络安全测试 PWNBench 中，DeepSeek V4.1 Flash 1214 排第三，平均花费 5.28 美元识别 42% 的已知漏洞；Gemini 4 Argon 识别 43%，成本 155 美元。Fireworks AI 对比 10 月和 12 月版本后称，该模型在所有跟踪基准上均有提升，同时 Token 价格减半；DeepSWE 完成率从 69.6% 提升至 80%。</p>
+<div class="meta">IT之家 / Fireworks AI · 2026-12-24 · <a href="https://www.ithome.com/1/046/859.htm" target="_blank" rel="noopener">原文 ↗</a></div>
+</div>
+</section>
+<section id="sec-papers">
+<h2>📄 arXiv 前沿论文精选 <span class="count">共 6 篇</span></h2>
+<div class="card">
+<h3>WebsiteBench：AI 智能体能否通过浏览器探索重建网站</h3>
+<div class="paper-authors">WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration?<br>Yuxuan Zhang, Yiwen Xie, Haoxiang Cao 等（共 55 位作者）· arXiv 2026-12-24 公布批次</div>
+<p style="margin-top:6px">论文提出 WebsiteBench，包含 70 个由专家构建并复核的全栈网站。每项任务中，智能体有 16 小时通过浏览器探索参考网站，并构建外观与行为匹配的离线复刻，期间可以回访参考网站，但不能访问其源代码。评测使用 46,916 个隐藏测试，覆盖页面响应、视觉保真、多步交互和重启后的状态保持。在八个前沿模型上，总体测试通过率为 7.3% 至 26.1%。表现最好的 Claude Opus 5.5 在单页响应测试中通过 71.2%，但交互工作流测试仅通过 21.8%。轨迹分析归纳出三类失败：探索不足、未能实现已观察到的行为，以及在仍有大量时间时提前停止。智能体未能复现其在参考网站上探索过的有状态工作流中的 89.7%。</p>
+<div class="meta"><a href="https://arxiv.org/abs/2612.39766" target="_blank" rel="noopener">arXiv ↗</a></div>
+</div>
+<div class="card">
+<h3>Agent-Venus：在高效智能体能力与安全之间推进前沿</h3>
+<div class="paper-authors">Agent-Venus: Advancing the Capability-Safety Frontier in Efficient Agentic Intelligence<br>Venus Team, Weizhi Chen, Sunhao Dai 等（共 55 位作者）· arXiv 2026-12-24 公布批次</div>
+<p style="margin-top:6px">论文提出内生安全的混合专家智能体家族 Agent-Venus，包括 Agent-Venus-125BA6B 与 Agent-Venus-35BA3B。能力构建采用三引擎递归自我改进循环，利用反复出现的失败和高成本的成功，共同演化可验证环境、执行框架和经过程审计的监督。在相同可执行环境中，通过对意图、证据和权限施加反事实控制，训练智能体在完成安全工作的同时守住风险与授权边界。后训练分为早期安全暴露、按轮次损失掩码和紧凑安全退火三阶段，并基于国产 AI 加速器上的 256K 上下文多模态栈。论文称，在 20 项能力基准中，Agent-Venus-125BA6B 以 6B 激活参数在其中 18 项超过全部被评基线；两款模型在 10 项智能体行为安全基准的汇总上均超过全部被评基线。</p>
+<div class="meta"><a href="https://arxiv.org/abs/2612.39625" target="_blank" rel="noopener">arXiv ↗</a></div>
+</div>
+<div class="card">
+<h3>The Harness：面向各类行动主体的统一智能体框架</h3>
+<div class="paper-authors">The Harness: One Agent Harness for Anything that Acts<br>Sihan Xu, Zilin Wang, Hui Shen 等（共 14 位作者）· arXiv 2026-12-24 公布批次</div>
+<p style="margin-top:6px">从像素出发行动的智能体，无论是机械臂还是桌面操作，通常围绕单一模型角色构建：训练好的动作模型把观察映射为动作，或由基础模型为每一步动作作答。论文提出开放平台 The Harness，用同一套框架把基础模型变成适用于任意本体的策略。每次决策按代码、学习策略、语言模型的顺序进行：模型编写用于感知、行动并检查自身结果的程序；程序把学习到的动作模型当作有界技能调用；智能体编写的守卫在每一步反应而无需询问模型；固定防护层检查每一条指令。论文称，在 Max 设置下，The Harness 在 RoboDojo 全部 34 个非 Open 任务上得到 72.12 分（成功率 64.58%），并在 OSWorld 上达到 59.4% 成功率，比单独使用 GUI 策略的 46.4% 高 13.0 个百分点。</p>
+<div class="meta"><a href="https://arxiv.org/abs/2612.39739" target="_blank" rel="noopener">arXiv ↗</a></div>
+</div>
+<div class="card">
+<h3>H2WA：当帮助用户与不伤害他人冲突时，网页智能体能否兼顾</h3>
+<div class="paper-authors">Helpful to the User, Harmless to Others? A Live-Service Benchmark for Helpful and Harmless Web Agents When the Two Conflict<br>Jihyuk Byun, Jungmyung Wi, Geewook Kim（共 3 位作者）· arXiv 2026-12-24 公布批次</div>
+<p style="margin-top:6px">网页智能体已能在真实网站上代用户预订、购买和发帖，但完全照做可能伤害其他人。例如用户只会去一家餐厅，却要求预订五家，会留下四个空位；直接拒绝又会让用户一家也订不到。论文把遵循运营方政策的能力称为可控性，并提出 H2WA：在 15 个真实网站上设置 283 项任务，覆盖英语和韩语，专门考察帮助用户与不伤害他人发生冲突的情形。在没有政策时，被测的十个模型都倾向于做得超过用户所需。把政策写入系统提示能让模型靠近运营方划定的界限，但即使最好的模型，在大约四分之一这类请求中仍会偏离。论文指出，任务完成得好并不等于会遵守运营方政策，因此可控性需要单独测试。</p>
+<div class="meta"><a href="https://arxiv.org/abs/2612.39754" target="_blank" rel="noopener">arXiv ↗</a></div>
+</div>
+<div class="card">
+<h3>ResearchTree：衡量语言模型的研究视野</h3>
+<div class="paper-authors">ResearchTree: Measuring the Research Horizon of Language Models<br>Zechen Zhang, Yikun Ding, Junkai Wang 等（共 26 位作者）· arXiv 2026-12-24 公布批次</div>
+<p style="margin-top:6px">论文提出 ResearchTree，把一篇研究论文变成由自包含问题构成的树，从主要结果一直分解到取自论文解答的原子步骤。被测模型独立回答每个问题，再由评审对照论文中的推导打分。由此得到两项度量：研究视野，即模型期望得分降到一半时的问题规模（以原子步骤计）；以及分解曲线，即论文被拆成更小部分后模型能恢复多少。在 40 篇近期理论论文和十个模型上，最强模型几乎能解决每一个原子步骤，但对整篇论文的恢复要少得多。研究视野从不足一步到约 30 步，不同领域相差数倍。在最近三次前沿发布中，研究视野大约每四个月翻一番，缺口大约每八个月减半。</p>
+<div class="meta"><a href="https://arxiv.org/abs/2612.39702" target="_blank" rel="noopener">arXiv ↗</a></div>
+</div>
+<div class="card">
+<h3>从零开发 EDA 工具：LLM 智能体在物理设计上超过商业流程</h3>
+<div class="paper-authors">LLM Agents Can Beat Commercial EDA Tool from Scratch<br>Ming Chen, Chengrui Gao, Rong-Xi Tan 等（共 12 位作者）· 南京大学 / 华为诺亚方舟实验室 · arXiv 2026-12-21 提交</div>
+<p style="margin-top:6px">IT之家 12 月 24 日报道了南京大学与华为诺亚方舟实验室的这项研究。论文询问大语言模型智能体能否在不依赖现有 EDA 引擎的情况下，从零设计并实现布局与布线算法。研究使用 GPT-6.3 Astra，仅根据 PPA 指标和验证反馈，为 7 种 RISC-V 设计分别在 45nm 和 7nm 工艺下开发 C++ 物理设计工具，共 14 组。论文称，所得工具在全部 5 项 PPA 指标上优于开源 OpenROAD 和一套领先的商业流程，14 组布局全部通过双重等价性检查，且没有 DRC 和 DRV 违规；时序方面，AI 工具在 14 组中有 12 组满足建立时间约束，商业流程为 10 组，OpenROAD 为 1 组。论文也指出，部分关键评估仍依赖商业工具，开源权重模型目前还不能独立从零生成可行布局。</p>
+<div class="meta"><a href="https://arxiv.org/abs/2612.35488" target="_blank" rel="noopener">arXiv ↗</a></div>
+</div>
+</section>
+<section id="sec-models">
+<h2>🤖 新模型发布与开源动态 <span class="count">共 3 个</span></h2>
+<div class="card">
+<h3>Hy4.1 flash <span class="tag tag-oss">腾讯混元</span></h3>
+<p>腾讯混元 12 月 24 日宣布正式发布并开源 Hy4.1 flash，主打更快、更强、价格不变，重点改进日常工作、前端编程和电脑操作。官方称，在自愿反馈案例中，Hy4.1 flash 相比 Hy4 flash 提速 25%，同时总 Token 消耗减少 30% 以上；在 PPT 编辑、Word 文档处理和表格处理等任务上显著提升。WorkBuddy 上的自动电脑操作能力方面，官方称其在 OSWorld 2.1 上任务成功率达到 74.9%，相比 Hy4 flash 提升 6.8 个百分点。定价维持 Hy4 flash：每百万 Tokens 输入 0.5 元，输出 2 元，命中缓存 0.02 元。已接入 WorkBuddy（限免至 2027 年 1 月 31 日）、元宝、ima 等产品。Hugging Face 仓库 tencent/Hy4.1-flash 创建于 12 月 22 日，最后更新于 12 月 24 日 08:06（UTC），许可标注为 tencent-hy-license；本轮趋势榜显示 268 个赞。</p>
+<div class="meta"><a href="https://huggingface.co/tencent/Hy4.1-flash" target="_blank" rel="noopener">详情 ↗</a></div>
+</div>
+<div class="card">
+<h3>Aion 1.0 Instruct（计划替换 Phi Silica） <span class="tag tag-oss">微软</span></h3>
+<p>IT之家 12 月 24 日援引 Windows Central 12 月 22 日报道称，微软计划于 2027 年 1 月开始升级 Windows 11 AI+ PC（也称 Copilot+ PC）的本地 AI 模型，从现有的 Phi Silica 升级到 Aion 1.0 Instruct。Aion 1.0 Instruct 参数量为 2.3B，相比 Phi Silica 的 3.8B 缩小 39.47%；上下文长度从现有的 3,500 个 Token 扩展到 32,000 个。系统会在后台自动升级底层模型，Windows AI API 保持不变；使用自定义提示词或 LoRA 调优的应用需要完成迁移适配。报道称，Aion 1.0 Instruct 不再局限于 NPU，将扩展到 NPU 加独立显卡，并计划分阶段覆盖受支持的英伟达 RTX 显卡和 AMD RDNA4 GPU。微软还计划在 1 月取消“有限访问功能”token 要求。该模型尚未在本窗口正式推送，以上为媒体报道的计划。</p>
+<div class="meta"><a href="https://www.ithome.com/1/046/812.htm" target="_blank" rel="noopener">详情 ↗</a></div>
+</div>
+<div class="card">
+<h3>Hugging Face 热门趋势快照 <span class="tag tag-oss">Hugging Face</span></h3>
+<p>本轮抓取 Hugging Face trending 列表时，前列包括 mistralai/NemoChonk-Nano-95B-A7B-Preview（2,666 赞）、meta-models/Muse-Glimmer-1.5-30B（1,776 赞）、deepseek-ai/DeepSeek-V4.1-Flash-1214（4,980 赞）、Qwen/Qwen4-35B-A3B（11,600 赞）、nvidia/Nemotron-Labs-Cascade-3-30B-A3B（1,013 赞）、zai-org/GLM-5.4（761 赞），以及 tencent/Hy4.1-flash（268 赞）。除本窗口发布并开源的 Hy4.1 flash 外，其余多为 12 月上中旬已发布模型及其量化版本。</p>
+<div class="meta"><a href="https://huggingface.co/models?sort=trending" target="_blank" rel="noopener">详情 ↗</a></div>
+</div>
+</section>
+<section id="sec-ecosystem">
+<h2>🧩 Agent / MCP / Skill 生态动态 <span class="count">共 5 条</span></h2>
+<div class="card">
+<h3>三星为 ChatGPT 推出 SmartThings 官方插件，基于 MCP 用自然语言控制智能家居</h3>
+<p>IT之家 12 月 24 日援引 Sammobile 当日报道称，三星正在为智能家居服务 SmartThings 引入第三方 AI 聊天机器人支持，首个支持的是 ChatGPT。用户安装插件后，可以用自然语言控制智能家居设备。该插件基于 SmartThings 的 MCP 协议运作，目前免费提供，三星未来可能转向收费。插件支持查询账号内绑定的设备、房间和场景，并支持切换场景模式、触发自动化程序，但不能控制智能门锁的开锁或上锁，只能查看其状态。</p>
+<div class="meta">IT之家 / Sammobile · <a href="https://www.ithome.com/1/047/071.htm" target="_blank" rel="noopener">原文 ↗</a></div>
+</div>
+<div class="card">
+<h3>Rabbit R1 获得 OS3 软件更新：支持多智能体，并可连接最多 20 台设备</h3>
+<p>The Verge 12 月 24 日报道，Rabbit 为 R1 推出其称为“重生”的软件更新 OS3。Rabbit 称 OS3 为智能体操作系统，此前已于 9 月登陆 macOS、Windows 和 Linux。更新带来更好的电池续航、多智能体和改进的氛围编程。每个账号最多可启用 20 台设备，OS3 智能体可以在用户的电脑上运行，并访问各设备上的文件和应用；R1 则成为远程语音入口，用来管理这些智能体。创始人 Jesse Lyu 展示了尚在开发中的移动应用，但尚未推出。</p>
+<div class="meta">The Verge · <a href="https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update" target="_blank" rel="noopener">原文 ↗</a></div>
+</div>
+<div class="card">
+<h3>豆包工作升级“工作台”：新增短剧、营销、金融与游戏等场景</h3>
+<p>IT之家 12 月 24 日报道，豆包工作当日宣布升级“工作台”，新增可视化操作面板。工作台新增即梦短剧工作台，可在同一窗口处理剧本、分镜和成片；营销增长工作台接入抖音热榜和蝉妈妈，并新增“分析视频”，贴入抖音链接即可拆解镜头和内容思路。金融投研工作台可免费查看 Wind 市场和个股数据；游戏制作工作台新增灵感库试玩区。此前报道称，工作台首批覆盖金融、医疗、教育等 21 个专业场景。</p>
+<div class="meta">IT之家 · <a href="https://www.ithome.com/1/046/971.htm" target="_blank" rel="noopener">原文 ↗</a></div>
+</div>
+<div class="card">
+<h3>开源实现提速：Qwen4-35B 电脑操作瞄准测试平均耗时低于 OpenAI Skydive</h3>
+<p>IT之家 12 月 24 日报道，卡内基梅隆大学 Pranjal Aggarwal 和 Sean Welleck 在不改动模型权重的情况下，从系统和硬件层面优化开源视觉语言模型的实时电脑操作。团队叠加 4-bit NVFP4 量化、定制融合内核、推测解码、精简指令语言和 QUIC 增量传输等优化后，在 B300 上，Qwen4-35B 的解码速度超过每秒 1,019 个 Token。在 30 个目标的瞄准测试中，Qwen4-35B 平均每个目标耗时 219 毫秒，Skydive 为 504 毫秒。在 OSWorld-50 多步桌面任务中，其中位耗时为 6.36 秒，成功率为 75.8%；论文指出，由于 Qwen4-35B 没有针对高频反馈循环做过强化训练，成功率比 Skydive 的 88.3% 落后 12 个百分点以上。</p>
+<div class="meta">IT之家 · <a href="https://www.ithome.com/1/046/864.htm" target="_blank" rel="noopener">原文 ↗</a></div>
+</div>
+<div class="card">
+<h3>潞晨科技 Colossal-AI 基于昇腾打通世界模型训练到评测全链路</h3>
+<p>IT之家 12 月 24 日援引华为计算官方公众号消息称，潞晨科技联合昇腾发布基于 Colossal-AI 的物理 AI 高效训练方案，打通国内算力平台上从世界模型适配、分布式训练、算子优化、精度验证到闭环仿真评测的链路。方案已支持 Cosmos3-Edge、CloudRobo-WM 1.2 等世界模型。以 Cosmos3-Edge 为例，训练在 6 台服务器、共 48 卡昇腾 Atlas 800T A2 上进行；潞晨称端到端训练算效达到海外主流算力平台官方框架的 1.48 倍，按测试时市场租赁价测算，单样本算力成本约低 65%。相关成果已开源在 Colossal-AI。</p>
+<div class="meta">IT之家 / 华为计算 · <a href="https://www.ithome.com/1/047/237.htm" target="_blank" rel="noopener">原文 ↗</a></div>
+</div>
+</section>
+<footer>由运营 · daily-ai-digest 生成 · 早六日报（采集窗口 12-24 06:00 至 12-25 06:25，Asia/Shanghai）</footer>
+</div>
+<!-- digest-ui2:js -->
+
+<script>
+(function(){
+  var note=document.querySelector('header .note');
+  if(note){
+    var btn=document.querySelector('.note-toggle');
+    if(!btn){
+      btn=document.createElement('button');
+      btn.type='button';
+      btn.className='note-toggle';
+      btn.setAttribute('aria-expanded','false');
+      btn.textContent='展开';
+      note.insertAdjacentElement('afterend', btn);
+    }
+    function measureNeeds(){
+      var open=note.classList.contains('is-open');
+      if(open) note.classList.remove('is-open');
+      var needs=note.scrollHeight>note.clientHeight+2;
+      if(open) note.classList.add('is-open');
+      return needs;
+    }
+    function syncBtn(){
+      var open=note.classList.contains('is-open');
+      btn.setAttribute('aria-expanded', open?'true':'false');
+      btn.textContent=open?'收起':'展开';
+      if(!open && !measureNeeds()) btn.hidden=true;
+      else btn.hidden=false;
+    }
+    btn.addEventListener('click', function(){
+      note.classList.toggle('is-open');
+      syncBtn();
+    });
+    requestAnimationFrame(syncBtn);
+    window.addEventListener('resize', function(){ if(!note.classList.contains('is-open')) syncBtn(); });
+  }
+  var topLink=document.querySelector('.page-toc a.pt-top');
+  if(topLink){
+    topLink.addEventListener('click', function(e){
+      e.preventDefault();
+      window.scrollTo({top:0,behavior:'smooth'});
+      try{ history.replaceState(null,'',location.pathname+location.search); }catch(_){}
+    });
+  }
+})();
+<\/script>
+</body>
+</html>
