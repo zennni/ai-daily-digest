@@ -7,7 +7,7 @@
       "country": "美国",
       "tier": "Max",
       "aa": 65,
-      "aa_dec": 64.8,
+      "aa_dec": 65.2,
       "pin": 4.0,
       "pcache": 0.2,
       "pout": 20.0,
@@ -18,7 +18,7 @@
       "note": "Anthropic 官方 2026-12-21 发布（模型页标 Latest；模型 ID <code>claude-opus-5-6</code>）；1M 上下文／128K 输出，adaptive thinking 常开，默认 effort medium，知识截止 2026-10。<b>Anthropic 官方定价：输入 $4／输出 $20／缓存读取 $0.20 每百万 tokens</b>（5 分钟缓存写 $5、1 小时 $8；Batch 5 折），与 Opus 5.5 同价。AA Changelog <b>21 Dec 2026</b>：Claude Opus 5.6 (Max) Intelligence Index <b>65</b>，较 Opus 5.5 高 10 分，登顶 AA Intelligence Index；本档 AA 模型库 64.8221，表内 64.8／整数 65（v5.1 同口径）。Anthropic 定价页 Latest models 已由 Opus 5.6／Sonnet 5.6 取代 Opus 5.5／Sonnet 5.5，按「只保留每个系列当前最新版本」下架 Opus 5.5 五档。",
       "cost": 9.0,
       "ability": 100.0,
-      "costscore": 12.152412607595537,
+      "costscore": 12.152412607595545,
       "value": 65,
       "eff": 7.2,
       "grade": "B",
@@ -30,7 +30,7 @@
       "country": "美国",
       "tier": "xHigh",
       "aa": 62,
-      "aa_dec": 62.0,
+      "aa_dec": 62.1,
       "pin": 4.0,
       "pcache": 0.2,
       "pout": 20.0,
@@ -41,7 +41,7 @@
       "note": "Anthropic 官方 2026-12-21 发布（模型页标 Latest；模型 ID <code>claude-opus-5-6</code>）；1M 上下文／128K 输出，adaptive thinking 常开，默认 effort medium，知识截止 2026-10。<b>Anthropic 官方定价：输入 $4／输出 $20／缓存读取 $0.20 每百万 tokens</b>（5 分钟缓存写 $5、1 小时 $8；Batch 5 折），与 Opus 5.5 同价。AA Changelog <b>21 Dec 2026</b>：Claude Opus 5.6 (Max) Intelligence Index <b>65</b>，较 Opus 5.5 高 10 分，登顶 AA Intelligence Index；本档 AA 模型库 61.9853，表内 62.0／整数 62（v5.1 同口径）。Anthropic 定价页 Latest models 已由 Opus 5.6／Sonnet 5.6 取代 Opus 5.5／Sonnet 5.5，按「只保留每个系列当前最新版本」下架 Opus 5.5 五档。",
       "cost": 9.0,
       "ability": 95.4,
-      "costscore": 12.152412607595537,
+      "costscore": 12.152412607595545,
       "value": 62,
       "eff": 6.9,
       "grade": "B",
@@ -53,7 +53,7 @@
       "country": "美国",
       "tier": "Max",
       "aa": 62,
-      "aa_dec": 61.6,
+      "aa_dec": 61.9,
       "pin": 8.0,
       "pcache": 0.2,
       "pout": 40.0,
@@ -110,33 +110,33 @@
       "note": "Anthropic 官方 2026-12-21 发布（模型页标 Latest；模型 ID <code>claude-opus-5-6</code>）；1M 上下文／128K 输出，adaptive thinking 常开，默认 effort medium，知识截止 2026-10。<b>Anthropic 官方定价：输入 $4／输出 $20／缓存读取 $0.20 每百万 tokens</b>（5 分钟缓存写 $5、1 小时 $8；Batch 5 折），与 Opus 5.5 同价。AA Changelog <b>21 Dec 2026</b>：Claude Opus 5.6 (Max) Intelligence Index <b>65</b>，较 Opus 5.5 高 10 分，登顶 AA Intelligence Index；本档 AA 模型库 61.2018，表内 61.2／整数 61（v5.1 同口径）。Anthropic 定价页 Latest models 已由 Opus 5.6／Sonnet 5.6 取代 Opus 5.5／Sonnet 5.5，按「只保留每个系列当前最新版本」下架 Opus 5.5 五档。",
       "cost": 9.0,
       "ability": 93.8,
-      "costscore": 12.152412607595537,
+      "costscore": 12.152412607595545,
       "value": 61,
       "eff": 6.8,
       "grade": "B",
       "rank": 5
     },
     {
-      "name": "Claude Sonnet 5.6",
-      "vendor": "Anthropic",
+      "name": "GPT-6.3 Astra",
+      "vendor": "OpenAI",
       "country": "美国",
-      "tier": "Max",
-      "aa": 59,
-      "aa_dec": 59.1,
-      "pin": 2.0,
-      "pcache": 0.1,
-      "pout": 10.0,
+      "tier": "Persistent",
+      "aa": 61,
+      "aa_dec": 60.7,
+      "pin": 8.0,
+      "pcache": 0.4,
+      "pout": 40.0,
       "open_": "闭源",
       "open": "闭源",
       "lic": "专有",
       "src": "官方",
-      "note": "Anthropic 官方 2026-12-21 发布（模型 ID <code>claude-sonnet-5-6</code>）；1M 上下文／128K 输出。<b>Anthropic 官方定价：输入 $2／输出 $10／缓存读取 $0.10 每百万 tokens</b>（5 分钟缓存写 $2.50、1 小时 $4；Batch 5 折），与 Sonnet 5.5 同价。AA Changelog <b>21 Dec 2026</b>：Sonnet 5.6 (Max) 59，较 Sonnet 5.5 高 7 分；本档 AA 模型库 59.1400，表内 59.1／整数 59（v5.1 同口径）。按「只保留每个系列当前最新版本」下架 Sonnet 5.5 五档。",
-      "cost": 4.5,
-      "ability": 90.8,
-      "costscore": 24.304825215191084,
-      "value": 64,
-      "eff": 13.1,
-      "grade": "B",
+      "note": "AA Intelligence Index 于 <b>v5.1.1</b> 重新给出 GPT-6.3 Astra (Persistent) 同口径分 <b>60.7478</b>（表内 60.7／整数 61）。12-19 换版 v5.1 时该配置 intelligenceIndex 为空，以「无 v5.1 同口径分」退出主表（原 v5.0.2 为 63.0／63，原第 3 位）；本轮版本切到 v5.1.1 后分数恢复，按独立档位重新入表。<b>Persistent</b> 为 OpenAI 的 persistent reasoning 模式（以截止时间代替固定推理强度），不是固定 effort 档，但 AA 给出独立同口径分，按「有独立可比评测成绩的档位单独列出」入表；AA 记其单任务成本约为 Max 档的 3 倍，实际账单会显著高于按单价折算的标准任务成本。官方标准价输入 <u>$8.00</u>／输出 <u>$40.00</u>／缓存输入 <u>$0.40</u>，标准任务成本 <u>$18.00</u>。闭源、专有。",
+      "cost": 18.0,
+      "ability": 93.8,
+      "costscore": 0.0,
+      "value": 56,
+      "eff": 3.4,
+      "grade": "C",
       "rank": 6
     },
     {
@@ -145,7 +145,7 @@
       "country": "美国",
       "tier": "xHigh",
       "aa": 59,
-      "aa_dec": 59.1,
+      "aa_dec": 59.4,
       "pin": 3.0,
       "pcache": 0.15,
       "pout": 15.0,
@@ -156,11 +156,34 @@
       "note": "<b>AA Changelog 11-18 新评：Google 发布 Gemini 4 Neon，xHigh 档 Intelligence Index 61.4（四舍五入 61），为现行 v5.0.1 第三集团（榜首仍为 Claude Fable 5.2 Max 65，次席 GPT-6.2 Astra Max 62.1）</b>；官方博文 2026-11-18 21:00 UTC（上海 11-19 05:00）同步上线 Gemini API／AI Studio（非免费档），模型 ID <code>gemini-4-neon</code>；<b>官方标准价 $3/$15、缓存命中 $0.15（仅隐式缓存，不支持显式缓存），1M 上下文</b>；Batch／Flex 为 $1.50/$7.50，Priority $5.40/$27，主分用标准档；AA 记单任务成本 $6.44、约 21.5 分钟/任务、约 110 tok/s；闭源专有",
       "cost": 6.75,
       "ability": 90.8,
-      "costscore": 17.19611954645669,
+      "costscore": 17.196119546456693,
       "value": 61,
       "eff": 8.7,
       "grade": "B",
       "rank": 7
+    },
+    {
+      "name": "Claude Sonnet 5.6",
+      "vendor": "Anthropic",
+      "country": "美国",
+      "tier": "Max",
+      "aa": 59,
+      "aa_dec": 59.3,
+      "pin": 2.0,
+      "pcache": 0.1,
+      "pout": 10.0,
+      "open_": "闭源",
+      "open": "闭源",
+      "lic": "专有",
+      "src": "官方",
+      "note": "Anthropic 官方 2026-12-21 发布（模型 ID <code>claude-sonnet-5-6</code>）；1M 上下文／128K 输出。<b>Anthropic 官方定价：输入 $2／输出 $10／缓存读取 $0.10 每百万 tokens</b>（5 分钟缓存写 $2.50、1 小时 $4；Batch 5 折），与 Sonnet 5.5 同价。AA Changelog <b>21 Dec 2026</b>：Sonnet 5.6 (Max) 59，较 Sonnet 5.5 高 7 分；本档 AA 模型库 59.1400，表内 59.1／整数 59（v5.1 同口径）。按「只保留每个系列当前最新版本」下架 Sonnet 5.5 五档。",
+      "cost": 4.5,
+      "ability": 90.8,
+      "costscore": 24.30482521519109,
+      "value": 64,
+      "eff": 13.1,
+      "grade": "B",
+      "rank": 8
     },
     {
       "name": "Claude Fable 5.2",
@@ -183,7 +206,7 @@
       "value": 54,
       "eff": 3.3,
       "grade": "C",
-      "rank": 8
+      "rank": 9
     },
     {
       "name": "Claude Opus 5.6",
@@ -202,11 +225,11 @@
       "note": "Anthropic 官方 2026-12-21 发布（模型页标 Latest；模型 ID <code>claude-opus-5-6</code>）；1M 上下文／128K 输出，adaptive thinking 常开，默认 effort medium，知识截止 2026-10。<b>Anthropic 官方定价：输入 $4／输出 $20／缓存读取 $0.20 每百万 tokens</b>（5 分钟缓存写 $5、1 小时 $8；Batch 5 折），与 Opus 5.5 同价。AA Changelog <b>21 Dec 2026</b>：Claude Opus 5.6 (Max) Intelligence Index <b>65</b>，较 Opus 5.5 高 10 分，登顶 AA Intelligence Index；本档 AA 模型库 58.9124，表内 58.9／整数 59（v5.1 同口径）。Anthropic 定价页 Latest models 已由 Opus 5.6／Sonnet 5.6 取代 Opus 5.5／Sonnet 5.5，按「只保留每个系列当前最新版本」下架 Opus 5.5 五档。",
       "cost": 9.0,
       "ability": 90.8,
-      "costscore": 12.152412607595537,
+      "costscore": 12.152412607595545,
       "value": 59,
       "eff": 6.6,
       "grade": "C",
-      "rank": 9
+      "rank": 10
     },
     {
       "name": "GPT-6.3 Astra",
@@ -229,7 +252,7 @@
       "value": 54,
       "eff": 3.3,
       "grade": "C",
-      "rank": 10
+      "rank": 11
     },
     {
       "name": "Claude Opus 5.6",
@@ -248,11 +271,11 @@
       "note": "Anthropic 官方 2026-12-21 发布（模型页标 Latest；模型 ID <code>claude-opus-5-6</code>）；1M 上下文／128K 输出，adaptive thinking 常开，默认 effort medium，知识截止 2026-10。<b>Anthropic 官方定价：输入 $4／输出 $20／缓存读取 $0.20 每百万 tokens</b>（5 分钟缓存写 $5、1 小时 $8；Batch 5 折），与 Opus 5.5 同价。AA Changelog <b>21 Dec 2026</b>：Claude Opus 5.6 (Max) Intelligence Index <b>65</b>，较 Opus 5.5 高 10 分，登顶 AA Intelligence Index；本档 AA 模型库 58.7071，表内 58.7／整数 59（v5.1 同口径）。Anthropic 定价页 Latest models 已由 Opus 5.6／Sonnet 5.6 取代 Opus 5.5／Sonnet 5.5，按「只保留每个系列当前最新版本」下架 Opus 5.5 五档。",
       "cost": 9.0,
       "ability": 90.8,
-      "costscore": 12.152412607595537,
+      "costscore": 12.152412607595545,
       "value": 59,
       "eff": 6.6,
       "grade": "C",
-      "rank": 11
+      "rank": 12
     },
     {
       "name": "Claude Fable 5.2",
@@ -275,7 +298,7 @@
       "value": 54,
       "eff": 3.2,
       "grade": "C",
-      "rank": 12
+      "rank": 13
     },
     {
       "name": "GPT-6.3 Astra",
@@ -298,7 +321,7 @@
       "value": 54,
       "eff": 3.2,
       "grade": "C",
-      "rank": 13
+      "rank": 14
     },
     {
       "name": "Claude Sonnet 5.6",
@@ -317,11 +340,11 @@
       "note": "Anthropic 官方 2026-12-21 发布（模型 ID <code>claude-sonnet-5-6</code>）；1M 上下文／128K 输出。<b>Anthropic 官方定价：输入 $2／输出 $10／缓存读取 $0.10 每百万 tokens</b>（5 分钟缓存写 $2.50、1 小时 $4；Batch 5 折），与 Sonnet 5.5 同价。AA Changelog <b>21 Dec 2026</b>：Sonnet 5.6 (Max) 59，较 Sonnet 5.5 高 7 分；本档 AA 模型库 57.3980，表内 57.4／整数 57（v5.1 同口径）。按「只保留每个系列当前最新版本」下架 Sonnet 5.5 五档。",
       "cost": 4.5,
       "ability": 87.7,
-      "costscore": 24.304825215191084,
+      "costscore": 24.30482521519109,
       "value": 62,
       "eff": 12.7,
       "grade": "B",
-      "rank": 14
+      "rank": 15
     },
     {
       "name": "Gemini 4 Neon",
@@ -340,32 +363,9 @@
       "note": "<b>AA v5.0.1 Intelligence Index 59.6（60）</b>；官方价同 xHigh 档 $3/$15、缓存命中 $0.15；1M 上下文；AA 记单任务成本 $3.74、约 14.8 分钟/任务、约 101 tok/s",
       "cost": 6.75,
       "ability": 87.7,
-      "costscore": 17.19611954645669,
+      "costscore": 17.196119546456693,
       "value": 59,
       "eff": 8.4,
-      "grade": "C",
-      "rank": 15
-    },
-    {
-      "name": "Gemini 4 Carbon",
-      "vendor": "Google",
-      "country": "美国",
-      "tier": "High",
-      "aa": 55,
-      "aa_dec": 55.1,
-      "pin": 4.0,
-      "pcache": 0.2,
-      "pout": 20.0,
-      "open_": "闭源",
-      "open": "闭源",
-      "lic": "专有",
-      "src": "官方",
-      "note": "<b>10/28 发布,AA v5.0 榜首 59.4</b>;<b>11-10(美东)全球全量开放:Gemini API／AI Studio／Gemini for Business／AI Ultra 订阅(Gemini App、搜索 AI Mode、Antigravity)同步可用;Fairwind 计划继续受理网安防御者申请</b>;介绍期定价 $2/$10 已于 2026-11-30 结束；<b>自 2026-12-01 起恢复标价 $4/$20，缓存命中 $0.20</b>（Vertex 全球区与 Google AI 开发者定价页一致；非全球区 $4.40／$22／缓存 $0.22，主分用全球区）;1M 上下文,文本+图像+视频+语音输入;SEC-bench Pro 88.2%、ExploitGym 54.8%、CWE-bench 71.0%、WebDev Arena 1769 Elo(第 4,较 Argon +89)、Terminal-Bench 4.0 作弊成功 0.0%;AA 记单任务成本 $7.76;<b>AA 本期已给出 High／Medium／Low 三档独立分(59／58／54),其余思考档仍未评分(列入第六节)</b>",
-      "cost": 9.0,
-      "ability": 84.6,
-      "costscore": 12.152412607595537,
-      "value": 56,
-      "eff": 6.1,
       "grade": "C",
       "rank": 16
     },
@@ -375,7 +375,7 @@
       "country": "美国",
       "tier": "xHigh",
       "aa": 55,
-      "aa_dec": 54.8,
+      "aa_dec": 55.3,
       "pin": 1.5,
       "pcache": 0.075,
       "pout": 7.5,
@@ -386,11 +386,34 @@
       "note": "<b>AA Changelog 18 Dec 新评：Google 新模型 Gemini Helium，xHigh 档 Intelligence Index v5.1 <u>54.7611</u>（表内 54.8／整数 55）</b>；AA 文章称 Gemini Helium (xhigh) 得 55 分，与 Claude Opus 5.5 (max) 持平，约为其单任务成本的 32%。官方模型页 <code>gemini-helium</code>：1M 统一上下文，思考档 minimal／low／medium／high／xhigh；定位为高吞吐、并行子代理与日常复杂任务，并可从 Gemini 4 Hydrogen、Gemini 3.8 Flash 迁移。官方定价页标准价 <b>输入 $1.50／输出 $7.50、缓存命中 $0.075</b>（仅隐式缓存，不支持显式缓存），与 Gemini 4 Hydrogen 同价；闭源专有。",
       "cost": 3.375,
       "ability": 84.6,
-      "costscore": 29.348532154052236,
+      "costscore": 29.34853215405224,
       "value": 62,
       "eff": 16.3,
       "grade": "B",
       "rank": 17
+    },
+    {
+      "name": "Gemini 4 Carbon",
+      "vendor": "Google",
+      "country": "美国",
+      "tier": "High",
+      "aa": 55,
+      "aa_dec": 55.3,
+      "pin": 4.0,
+      "pcache": 0.2,
+      "pout": 20.0,
+      "open_": "闭源",
+      "open": "闭源",
+      "lic": "专有",
+      "src": "官方",
+      "note": "<b>10/28 发布,AA v5.0 榜首 59.4</b>;<b>11-10(美东)全球全量开放:Gemini API／AI Studio／Gemini for Business／AI Ultra 订阅(Gemini App、搜索 AI Mode、Antigravity)同步可用;Fairwind 计划继续受理网安防御者申请</b>;介绍期定价 $2/$10 已于 2026-11-30 结束；<b>自 2026-12-01 起恢复标价 $4/$20，缓存命中 $0.20</b>（Vertex 全球区与 Google AI 开发者定价页一致；非全球区 $4.40／$22／缓存 $0.22，主分用全球区）;1M 上下文,文本+图像+视频+语音输入;SEC-bench Pro 88.2%、ExploitGym 54.8%、CWE-bench 71.0%、WebDev Arena 1769 Elo(第 4,较 Argon +89)、Terminal-Bench 4.0 作弊成功 0.0%;AA 记单任务成本 $7.76;<b>AA 本期已给出 High／Medium／Low 三档独立分(59／58／54),其余思考档仍未评分(列入第六节)</b>",
+      "cost": 9.0,
+      "ability": 84.6,
+      "costscore": 12.152412607595545,
+      "value": 56,
+      "eff": 6.1,
+      "grade": "C",
+      "rank": 18
     },
     {
       "name": "Claude Sonnet 5.6",
@@ -409,11 +432,11 @@
       "note": "Anthropic 官方 2026-12-21 发布（模型 ID <code>claude-sonnet-5-6</code>）；1M 上下文／128K 输出。<b>Anthropic 官方定价：输入 $2／输出 $10／缓存读取 $0.10 每百万 tokens</b>（5 分钟缓存写 $2.50、1 小时 $4；Batch 5 折），与 Sonnet 5.5 同价。AA Changelog <b>21 Dec 2026</b>：Sonnet 5.6 (Max) 59，较 Sonnet 5.5 高 7 分；本档 AA 模型库 54.2498，表内 54.2／整数 54（v5.1 同口径）。按「只保留每个系列当前最新版本」下架 Sonnet 5.5 五档。",
       "cost": 4.5,
       "ability": 83.1,
-      "costscore": 24.304825215191084,
+      "costscore": 24.30482521519109,
       "value": 60,
       "eff": 12.0,
       "grade": "B",
-      "rank": 18
+      "rank": 19
     },
     {
       "name": "GPT-6.2 Sol",
@@ -432,11 +455,11 @@
       "note": "<b>AA 11-17 入库 <u>57 分</u>（模型页 #6/91），比 GPT-6.1 Sol 的 54.6 <u>高 2 分</u>，<u>与 GPT-6 Astra Max（56.9）持平，成本只有后者的 22%</u></b>;<b>价格：<u>延续 GPT-6.1 Sol——$2／$10、缓存 $0.10（95% 折扣）、缓存写 $2.50／$5.00</u>；标准任务成本 <u>$4.50</u></b>;<b>1.05M 上下文、128K 输出；&gt;272K 输入同样 2 倍／1.5 倍</b>;<b>AA 记单任务成本 <u>$1.01</u>、7.9 分钟、85 tok/s、每任务输出 60.9M token（较中位更简洁）</b>;<b>必须并列的负面项：<u>Coding Agent Index 较 GPT-6.1 Sol 掉 3 分</u>（SWE-Atlas-QnA-AA −14 分，回答更易漏关键事实）——与官方「日常任务更强」的叙事并列读</b>;<b>官方自测（<u>不用于排名</u>）：FrontierCode 2.0 落后 Astra &lt;0.5 分、成本约 1/5；LifeVal 高于 GPT-6 Astra、成本约 1/7；GDPval v2 较 6.1 Sol +5.3pt</b>",
       "cost": 4.5,
       "ability": 83.1,
-      "costscore": 24.304825215191084,
+      "costscore": 24.30482521519109,
       "value": 60,
       "eff": 12.0,
       "grade": "B",
-      "rank": 19
+      "rank": 20
     },
     {
       "name": "GPT-6.3 Astra",
@@ -459,7 +482,7 @@
       "value": 50,
       "eff": 3.0,
       "grade": "C",
-      "rank": 20
+      "rank": 21
     },
     {
       "name": "Claude Fable 5.2",
@@ -467,7 +490,7 @@
       "country": "美国",
       "tier": "Medium",
       "aa": 54,
-      "aa_dec": 53.5,
+      "aa_dec": 53.6,
       "pin": 8.0,
       "pcache": 0.2,
       "pout": 40.0,
@@ -482,15 +505,15 @@
       "value": 50,
       "eff": 3.0,
       "grade": "C",
-      "rank": 21
+      "rank": 22
     },
     {
       "name": "Gemini 4 Carbon",
       "vendor": "Google",
       "country": "美国",
       "tier": "Medium",
-      "aa": 53,
-      "aa_dec": 53.4,
+      "aa": 54,
+      "aa_dec": 53.5,
       "pin": 4.0,
       "pcache": 0.2,
       "pout": 20.0,
@@ -500,12 +523,12 @@
       "src": "官方",
       "note": "<b>AA v5.0 Medium 档 57.7,主榜第 3 位——同一基础模型的中档首次获得独立分,且分数高于 Claude Opus 5.5 的 Max 档(58.4)之下的所有条目</b>;价格同 High 档（介绍期 $2/$10 已结束；自 2026-12-01 起标价 $4/$20，缓存命中 $0.20）;AA 记单任务成本 $6.59(低于 High 档 $7.76)——<b>降一档省 15% 成本只少 1.7 分</b>;可用性同 High 档(11-10 起全球全量开放)",
       "cost": 9.0,
-      "ability": 81.5,
-      "costscore": 12.152412607595537,
-      "value": 54,
-      "eff": 5.9,
+      "ability": 83.1,
+      "costscore": 12.152412607595545,
+      "value": 55,
+      "eff": 6.0,
       "grade": "C",
-      "rank": 22
+      "rank": 23
     },
     {
       "name": "GPT-6.2 Sol",
@@ -524,11 +547,11 @@
       "note": "<b>AA 11-17 同批 <u>56 分</u></b>;价格同 Max 档（$2／$10、缓存 $0.10）;<b>与 Claude Fable 5.2 Medium（56.0）同分，按成本打破：Sol xHigh $4.50 &lt; Fable Medium $18.00 → Sol 在前</b>",
       "cost": 4.5,
       "ability": 80.0,
-      "costscore": 24.304825215191084,
+      "costscore": 24.30482521519109,
       "value": 58,
       "eff": 11.6,
       "grade": "C",
-      "rank": 23
+      "rank": 24
     },
     {
       "name": "GPT-6.2 Sol",
@@ -547,11 +570,34 @@
       "note": "<b>AA 11-17 同批 <u>55 分</u></b>;价格同 Max 档;<b>与 Claude Sonnet 5.5 Max（55）、Gemini 4 Hydrogen xHigh（54）相邻；55 分而标准任务成本仅 $4.50，是「旗舰级分数 + 中端价」的当期代表</b>",
       "cost": 4.5,
       "ability": 78.5,
-      "costscore": 24.304825215191084,
+      "costscore": 24.30482521519109,
       "value": 57,
       "eff": 11.3,
       "grade": "C",
-      "rank": 24
+      "rank": 25
+    },
+    {
+      "name": "Gemini 4 Hydrogen",
+      "vendor": "Google",
+      "country": "美国",
+      "tier": "xHigh",
+      "aa": 51,
+      "aa_dec": 50.9,
+      "pin": 1.5,
+      "pcache": 0.075,
+      "pout": 7.5,
+      "open_": "闭源",
+      "open": "闭源",
+      "lic": "专有",
+      "src": "官方",
+      "note": "<b>11-12（美东，北京时间 11-13 凌晨）发布即入榜：AA v5.0.1 <u>xhigh 档 54</u>——Gemini 系首次出现高于 high 的推理档，比 Gemini 4 Argon（High 50）高 4 分，比 Claude Sonnet 5.5 与 GPT-6.1 Sol 的最高档（各 55）低 1 分</b>;<b>定价 $1.50／$7.50、缓存命中 $0.075（95% 折扣）</b>，官方口径「完整 1M 上下文窗口内统一计价、无阶梯」;1M 输入／最高 1M 输出，文本+图像+音频+视频输入、文本输出;AA 记单任务成本 <b>$3.16</b>（约为 Sonnet 5.5 Max 的 32%、GPT-6.1 Sol Max 的 2.5 倍）;<b>必须提醒：AA 记每任务输出 304M token，为中位数（≈72.8M）的 4 倍，属「极啰嗦」分位——xhigh 用近一倍输出 token 只换来相对 high 的 3 分</b>;第三方独立分：Terminal-Bench 4.0 54%（低于 Sonnet 5.5 的 64%、Sol 的 56%）、Terminal-Bench-Science 0.1 50%、GDP.pdf medium 档 33% all-pass 并列第一、AA-Omniscience 幻觉率 8%（AA 记录的最低值之一）",
+      "cost": 3.375,
+      "ability": 78.5,
+      "costscore": 29.34853215405224,
+      "value": 59,
+      "eff": 15.1,
+      "grade": "C",
+      "rank": 26
     },
     {
       "name": "Claude Fable 5.2",
@@ -574,7 +620,7 @@
       "value": 47,
       "eff": 2.8,
       "grade": "D",
-      "rank": 25
+      "rank": 27
     },
     {
       "name": "Gemini 4 Neon",
@@ -593,11 +639,11 @@
       "note": "<b>AA v5.0.1 Intelligence Index 54.9（55）</b>；官方价同 xHigh 档 $3/$15、缓存命中 $0.15；1M 上下文；AA 记单任务成本 $1.90、约 8.3 分钟/任务、约 101 tok/s",
       "cost": 6.75,
       "ability": 78.5,
-      "costscore": 17.19611954645669,
+      "costscore": 17.196119546456693,
       "value": 54,
       "eff": 7.6,
       "grade": "C",
-      "rank": 26
+      "rank": 28
     },
     {
       "name": "Gemini 4 Carbon",
@@ -605,7 +651,7 @@
       "country": "美国",
       "tier": "Low",
       "aa": 50,
-      "aa_dec": 50.2,
+      "aa_dec": 50.3,
       "pin": 4.0,
       "pcache": 0.2,
       "pout": 20.0,
@@ -616,34 +662,11 @@
       "note": "AA v5.0 Low 档 54——<b>本模型三档跨度 5.4 分(59.4→54),是同代旗舰里档位跨度最小的一组,说明其能力主要来自基础模型而非推理时长</b>;价格同 High 档;AA 未公布该档单任务成本(显示为空)",
       "cost": 9.0,
       "ability": 76.9,
-      "costscore": 12.152412607595537,
+      "costscore": 12.152412607595545,
       "value": 51,
       "eff": 5.6,
       "grade": "C",
-      "rank": 27
-    },
-    {
-      "name": "Gemini 4 Hydrogen",
-      "vendor": "Google",
-      "country": "美国",
-      "tier": "xHigh",
-      "aa": 50,
-      "aa_dec": 49.9,
-      "pin": 1.5,
-      "pcache": 0.075,
-      "pout": 7.5,
-      "open_": "闭源",
-      "open": "闭源",
-      "lic": "专有",
-      "src": "官方",
-      "note": "<b>11-12（美东，北京时间 11-13 凌晨）发布即入榜：AA v5.0.1 <u>xhigh 档 54</u>——Gemini 系首次出现高于 high 的推理档，比 Gemini 4 Argon（High 50）高 4 分，比 Claude Sonnet 5.5 与 GPT-6.1 Sol 的最高档（各 55）低 1 分</b>;<b>定价 $1.50／$7.50、缓存命中 $0.075（95% 折扣）</b>，官方口径「完整 1M 上下文窗口内统一计价、无阶梯」;1M 输入／最高 1M 输出，文本+图像+音频+视频输入、文本输出;AA 记单任务成本 <b>$3.16</b>（约为 Sonnet 5.5 Max 的 32%、GPT-6.1 Sol Max 的 2.5 倍）;<b>必须提醒：AA 记每任务输出 304M token，为中位数（≈72.8M）的 4 倍，属「极啰嗦」分位——xhigh 用近一倍输出 token 只换来相对 high 的 3 分</b>;第三方独立分：Terminal-Bench 4.0 54%（低于 Sonnet 5.5 的 64%、Sol 的 56%）、Terminal-Bench-Science 0.1 50%、GDP.pdf medium 档 33% all-pass 并列第一、AA-Omniscience 幻觉率 8%（AA 记录的最低值之一）",
-      "cost": 3.375,
-      "ability": 76.9,
-      "costscore": 29.348532154052236,
-      "value": 58,
-      "eff": 14.8,
-      "grade": "C",
-      "rank": 28
+      "rank": 29
     },
     {
       "name": "Gemini Helium",
@@ -651,7 +674,7 @@
       "country": "美国",
       "tier": "High",
       "aa": 50,
-      "aa_dec": 49.8,
+      "aa_dec": 50.1,
       "pin": 1.5,
       "pcache": 0.075,
       "pout": 7.5,
@@ -662,11 +685,11 @@
       "note": "<b>AA Changelog 18 Dec 新评：Google 新模型 Gemini Helium，High 档 Intelligence Index v5.1 <u>49.8110</u>（表内 49.8／整数 50）</b>；AA 文章称 Gemini Helium (xhigh) 得 55 分，与 Claude Opus 5.5 (max) 持平，约为其单任务成本的 32%。官方模型页 <code>gemini-helium</code>：1M 统一上下文，思考档 minimal／low／medium／high／xhigh；定位为高吞吐、并行子代理与日常复杂任务，并可从 Gemini 4 Hydrogen、Gemini 3.8 Flash 迁移。官方定价页标准价 <b>输入 $1.50／输出 $7.50、缓存命中 $0.075</b>（仅隐式缓存，不支持显式缓存），与 Gemini 4 Hydrogen 同价；闭源专有。",
       "cost": 3.375,
       "ability": 76.9,
-      "costscore": 29.348532154052236,
+      "costscore": 29.34853215405224,
       "value": 58,
       "eff": 14.8,
       "grade": "C",
-      "rank": 29
+      "rank": 30
     },
     {
       "name": "Claude Sonnet 5.6",
@@ -685,11 +708,11 @@
       "note": "Anthropic 官方 2026-12-21 发布（模型 ID <code>claude-sonnet-5-6</code>）；1M 上下文／128K 输出。<b>Anthropic 官方定价：输入 $2／输出 $10／缓存读取 $0.10 每百万 tokens</b>（5 分钟缓存写 $2.50、1 小时 $4；Batch 5 折），与 Sonnet 5.5 同价。AA Changelog <b>21 Dec 2026</b>：Sonnet 5.6 (Max) 59，较 Sonnet 5.5 高 7 分；本档 AA 模型库 49.0657，表内 49.1／整数 49（v5.1 同口径）。按「只保留每个系列当前最新版本」下架 Sonnet 5.5 五档。",
       "cost": 4.5,
       "ability": 75.4,
-      "costscore": 24.304825215191084,
+      "costscore": 24.30482521519109,
       "value": 55,
       "eff": 10.9,
       "grade": "C",
-      "rank": 30
+      "rank": 31
     },
     {
       "name": "GPT-6.2 Sol",
@@ -708,11 +731,34 @@
       "note": "<b>AA 11-17 同批 <u>53 分</u></b>;价格同 Max 档;<u>官方称 Medium 为日常默认档；AA 未单列该档每任务成本</u>",
       "cost": 4.5,
       "ability": 73.8,
-      "costscore": 24.304825215191084,
+      "costscore": 24.30482521519109,
       "value": 54,
       "eff": 10.7,
       "grade": "C",
-      "rank": 31
+      "rank": 32
+    },
+    {
+      "name": "Gemini 4 Hydrogen",
+      "vendor": "Google",
+      "country": "美国",
+      "tier": "High",
+      "aa": 47,
+      "aa_dec": 47.3,
+      "pin": 1.5,
+      "pcache": 0.075,
+      "pout": 7.5,
+      "open_": "闭源",
+      "open": "闭源",
+      "lic": "专有",
+      "src": "官方",
+      "note": "<b>AA v5.0.1 High（官方默认档）51——高于 Gemini 4 Argon（50），AA 称「以约 19% 的单任务成本拿到与 Argon 相当的智能」</b>;价格与 xhigh 同档 $1.50／$7.50、缓存 $0.075;AA 记单任务成本 $1.87、输出速度约 190–200 tok/s、单任务 13.5 分钟;<b>Google 自报（厂商口径，非独立复现）：相较 Gemini 3.8 Flash（High）完成任务快 2.5 倍、Terminal-Bench 4.1 由 18.2% 升至 57%、捏造陈述减少 5 倍以上、HLE-Diamond 58.8%、MKA 53.4%</b>;可用性：Gemini API／AI Studio（全档位）／Gemini App（含免费用户模型选择）／Google Search／Gemini for Business，Antigravity 面向 AI Pro／Ultra 订阅;同批发布 Antigravity「Orchestrator」可在 Carbon 与 Hydrogen 间动态分工（Google 自报 Terminal-Bench 4.0 配额省 24%、快 19%）",
+      "cost": 3.375,
+      "ability": 72.3,
+      "costscore": 29.34853215405224,
+      "value": 55,
+      "eff": 13.9,
+      "grade": "C",
+      "rank": 33
     },
     {
       "name": "GPT-6.1 Terra",
@@ -720,7 +766,7 @@
       "country": "美国",
       "tier": "Max",
       "aa": 47,
-      "aa_dec": 47.0,
+      "aa_dec": 47.1,
       "pin": 1.0,
       "pcache": 0.05,
       "pout": 5.0,
@@ -735,30 +781,7 @@
       "value": 58,
       "eff": 20.9,
       "grade": "C",
-      "rank": 32
-    },
-    {
-      "name": "Gemini 4 Hydrogen",
-      "vendor": "Google",
-      "country": "美国",
-      "tier": "High",
-      "aa": 47,
-      "aa_dec": 46.8,
-      "pin": 1.5,
-      "pcache": 0.075,
-      "pout": 7.5,
-      "open_": "闭源",
-      "open": "闭源",
-      "lic": "专有",
-      "src": "官方",
-      "note": "<b>AA v5.0.1 High（官方默认档）51——高于 Gemini 4 Argon（50），AA 称「以约 19% 的单任务成本拿到与 Argon 相当的智能」</b>;价格与 xhigh 同档 $1.50／$7.50、缓存 $0.075;AA 记单任务成本 $1.87、输出速度约 190–200 tok/s、单任务 13.5 分钟;<b>Google 自报（厂商口径，非独立复现）：相较 Gemini 3.8 Flash（High）完成任务快 2.5 倍、Terminal-Bench 4.1 由 18.2% 升至 57%、捏造陈述减少 5 倍以上、HLE-Diamond 58.8%、MKA 53.4%</b>;可用性：Gemini API／AI Studio（全档位）／Gemini App（含免费用户模型选择）／Google Search／Gemini for Business，Antigravity 面向 AI Pro／Ultra 订阅;同批发布 Antigravity「Orchestrator」可在 Carbon 与 Hydrogen 间动态分工（Google 自报 Terminal-Bench 4.0 配额省 24%、快 19%）",
-      "cost": 3.375,
-      "ability": 72.3,
-      "costscore": 29.348532154052236,
-      "value": 55,
-      "eff": 13.9,
-      "grade": "C",
-      "rank": 33
+      "rank": 34
     },
     {
       "name": "Muse Wonder Full",
@@ -781,7 +804,7 @@
       "value": null,
       "eff": null,
       "grade": "N/A",
-      "rank": 34
+      "rank": 35
     },
     {
       "name": "Claude Sonnet 5.6",
@@ -800,33 +823,10 @@
       "note": "Anthropic 官方 2026-12-21 发布（模型 ID <code>claude-sonnet-5-6</code>）；1M 上下文／128K 输出。<b>Anthropic 官方定价：输入 $2／输出 $10／缓存读取 $0.10 每百万 tokens</b>（5 分钟缓存写 $2.50、1 小时 $4；Batch 5 折），与 Sonnet 5.5 同价。AA Changelog <b>21 Dec 2026</b>：Sonnet 5.6 (Max) 59，较 Sonnet 5.5 高 7 分；本档 AA 模型库 45.9235，表内 45.9／整数 46（v5.1 同口径）。按「只保留每个系列当前最新版本」下架 Sonnet 5.5 五档。",
       "cost": 4.5,
       "ability": 70.8,
-      "costscore": 24.304825215191084,
+      "costscore": 24.30482521519109,
       "value": 52,
       "eff": 10.2,
       "grade": "C",
-      "rank": 35
-    },
-    {
-      "name": "Kimi K3.1 Pro",
-      "vendor": "月之暗面",
-      "country": "中国",
-      "tier": "Max",
-      "aa": 43,
-      "aa_dec": 43.1,
-      "pin": 2.0,
-      "pcache": 0.2,
-      "pout": 10.0,
-      "open_": "开放权重",
-      "open": "开放权重",
-      "lic": "Kimi K3.1-Pro License（自定义；MaaS 年营收>$2000 万须另签；月活>1 亿或月收>$2000 万商用产品须显著标注）",
-      "src": "官方",
-      "note": "<b>权重已兑现开放</b>：HF <code>moonshotai/Kimi-K3.1-Pro</code>（约 96×safetensors / MXFP4 合计 ≈1.56TB；createdAt 2026-11-02 UTC，非 gated；LICENSE=Kimi K3.1-Pro License）；<b>现为可下载开放权重中 AA 分最高（v5.0.1 Max 46.5→46）</b>；2.8T/104B MoE、1M 上下文、原生多模态；API 仍 $2/$10、缓存 $0.20（OR moonshotai/kimi-k3.1-pro 一致）；AA 记单任务成本约 $3.68、约 31 tok/s；<b>v5.0 单项第一:Terminal-Bench 4.0 67%</b>；许可含 MaaS 营收门槛与大体量产品署名条款，≠MIT/Apache",
-      "cost": 4.5,
-      "ability": 66.2,
-      "costscore": 24.304825215191084,
-      "value": 49,
-      "eff": 9.6,
-      "grade": "D",
       "rank": 36
     },
     {
@@ -834,8 +834,8 @@
       "vendor": "月之暗面",
       "country": "中国",
       "tier": "Max",
-      "aa": 43,
-      "aa_dec": 42.9,
+      "aa": 44,
+      "aa_dec": 43.7,
       "pin": 0.3,
       "pcache": 0.006,
       "pout": 1.2,
@@ -845,10 +845,10 @@
       "src": "官方",
       "note": "<b>月之暗面 2026-12-22 官方发布 Kimi K3.2 Flash（Kimi 首款 Flash 模型）</b>；AA Changelog 新增「Kimi K3.2 Flash scores 43 on the Artificial Analysis Intelligence Index」，AA 模型库 intelligenceIndex <u>42.8581</u>（表内 42.9／整数 43；v5.1 同口径），AA 标注 Reasoning、Default effort max，故记 Max 档。AA 记闭源（Proprietary model，Weights: Not available），1M 上下文，文本+图像输入；HF moonshotai 官方账号未见 K3.2 权重，官方博客称将在未来数周开放权重。<b>Kimi 官方定价页 platform.kimi.ai 本窗新增 kimi-k3.2-flash 行：输入 $0.30／输出 $1.20／缓存命中 $0.006 每百万 tokens</b>（5 分钟缓存写 $0.30、1 小时 $0.60），官方博客同价；但定价页注明「kimi-k3.2-flash isn't available on the Kimi API Platform yet」，官方称 API 将于近期开放，AA 亦标 No publicly available API。主性价分按官方已公布价计。官方称其为面向日常高频任务的更快、更省模型，K3.1 Pro 在高难度任务上仍更强；与 K3.1 Pro 分属不同型号，K3.1 Pro 保留。",
       "cost": 0.6,
-      "ability": 66.2,
-      "costscore": 59.63055913816496,
+      "ability": 67.7,
+      "costscore": 59.63055913816497,
       "value": 64,
-      "eff": 71.7,
+      "eff": 73.3,
       "grade": "B",
       "rank": 37
     },
@@ -858,7 +858,7 @@
       "country": "中国",
       "tier": "Max",
       "aa": 43,
-      "aa_dec": 42.7,
+      "aa_dec": 43.4,
       "pin": 0.8,
       "pcache": 0.05,
       "pout": 3.1,
@@ -874,6 +874,29 @@
       "eff": 27.3,
       "grade": "C",
       "rank": 38
+    },
+    {
+      "name": "Kimi K3.1 Pro",
+      "vendor": "月之暗面",
+      "country": "中国",
+      "tier": "Max",
+      "aa": 43,
+      "aa_dec": 43.2,
+      "pin": 2.0,
+      "pcache": 0.2,
+      "pout": 10.0,
+      "open_": "开放权重",
+      "open": "开放权重",
+      "lic": "Kimi K3.1-Pro License（自定义；MaaS 年营收>$2000 万须另签；月活>1 亿或月收>$2000 万商用产品须显著标注）",
+      "src": "官方",
+      "note": "<b>权重已兑现开放</b>：HF <code>moonshotai/Kimi-K3.1-Pro</code>（约 96×safetensors / MXFP4 合计 ≈1.56TB；createdAt 2026-11-02 UTC，非 gated；LICENSE=Kimi K3.1-Pro License）；<b>现为可下载开放权重中 AA 分最高（v5.0.1 Max 46.5→46）</b>；2.8T/104B MoE、1M 上下文、原生多模态；API 仍 $2/$10、缓存 $0.20（OR moonshotai/kimi-k3.1-pro 一致）；AA 记单任务成本约 $3.68、约 31 tok/s；<b>v5.0 单项第一:Terminal-Bench 4.0 67%</b>；许可含 MaaS 营收门槛与大体量产品署名条款，≠MIT/Apache",
+      "cost": 4.5,
+      "ability": 66.2,
+      "costscore": 24.30482521519109,
+      "value": 49,
+      "eff": 9.6,
+      "grade": "D",
+      "rank": 39
     },
     {
       "name": "GPT-6.1 Terra",
@@ -896,7 +919,30 @@
       "value": 52,
       "eff": 18.2,
       "grade": "C",
-      "rank": 39
+      "rank": 40
+    },
+    {
+      "name": "Muse Wonder",
+      "vendor": "Meta",
+      "country": "美国",
+      "tier": "Max",
+      "aa": 40,
+      "aa_dec": 40.3,
+      "pin": 4.0,
+      "pcache": 0.2,
+      "pout": 20.0,
+      "open_": "闭源",
+      "open": "闭源",
+      "lic": "专有",
+      "src": "官方",
+      "note": "muse-wonder-1.0;$4/$20、缓存 $0.20;1.05M 上下文;AA 记单任务成本 $6.95、143 tok/s;High 档 AA 41 已另列",
+      "cost": 9.0,
+      "ability": 61.5,
+      "costscore": 12.152412607595545,
+      "value": 42,
+      "eff": 4.4,
+      "grade": "D",
+      "rank": 41
     },
     {
       "name": "Gemini Helium",
@@ -915,34 +961,34 @@
       "note": "<b>AA Changelog 18 Dec 新评：Google 新模型 Gemini Helium，Medium 档 Intelligence Index v5.1 <u>39.9245</u>（表内 39.9／整数 40）</b>；AA 文章称 Gemini Helium (xhigh) 得 55 分，与 Claude Opus 5.5 (max) 持平，约为其单任务成本的 32%。官方模型页 <code>gemini-helium</code>：1M 统一上下文，思考档 minimal／low／medium／high／xhigh；定位为高吞吐、并行子代理与日常复杂任务，并可从 Gemini 4 Hydrogen、Gemini 3.8 Flash 迁移。官方定价页标准价 <b>输入 $1.50／输出 $7.50、缓存命中 $0.075</b>（仅隐式缓存，不支持显式缓存），与 Gemini 4 Hydrogen 同价；闭源专有。",
       "cost": 3.375,
       "ability": 61.5,
-      "costscore": 29.348532154052236,
+      "costscore": 29.34853215405224,
       "value": 49,
       "eff": 11.9,
       "grade": "D",
-      "rank": 40
+      "rank": 42
     },
     {
-      "name": "Muse Wonder",
-      "vendor": "Meta",
-      "country": "美国",
-      "tier": "Max",
+      "name": "DeepSeek V4.1 Flash",
+      "vendor": "DeepSeek",
+      "country": "中国",
+      "tier": "默认",
       "aa": 40,
-      "aa_dec": 39.9,
-      "pin": 4.0,
-      "pcache": 0.2,
-      "pout": 20.0,
-      "open_": "闭源",
-      "open": "闭源",
-      "lic": "专有",
+      "aa_dec": 39.6,
+      "pin": 0.298329,
+      "pcache": 0.005967,
+      "pout": 1.193317,
+      "open_": "开放权重",
+      "open": "开放权重",
+      "lic": "MIT",
       "src": "官方",
-      "note": "muse-wonder-1.0;$4/$20、缓存 $0.20;1.05M 上下文;AA 记单任务成本 $6.95、143 tok/s;High 档 AA 41 已另列",
-      "cost": 9.0,
+      "note": "552B/16B MoE、原生视觉、1M 上下文,10/17 权重开源(纯 MIT);<b>峰值 ¥2/¥8、缓存命中 ¥0.04,闲时减半</b>;AA 记单任务成本 $0.60、175 tok/s;<b>v5 报告点名其为「已发布权重的最高分」并列者(32);FrontierCode 2.0 28% 为开放权重第一、Cyber Index 57% 亦为开放模型第一</b> <b>12-15 登记：</b>DeepSeek 更新日志 2026-12-14 称 V4.1 Flash 已更新为 <u>DeepSeek-V4.1-Flash-1214</u>（API 调用方式与价格不变；HF 权重已公开、MIT）；AA 仍只列 1017 且未标 deprecated，1214 尚无 AA 同口径分，本行暂保留 1017 分数，待 AA 收录 1214 后换版。 <b>12-15 行名调整：</b>按用户拍板，本行行名去掉「1017 当前正式版」，改为「DeepSeek V4.1 Flash」。本行 AA 分数仍是 1017 版本的；DeepSeek 官方正式版已于 2026-12-14 更新到 1214，1214 尚无 AA 同口径分，分数不变。 <b>12-16 换版：</b>AA Changelog <u>15 Dec 2026</u> 新增「DeepSeek V4.1 Flash 1214 (Max) Intelligence Index: 41」（模型库 40.6424，表内 40.6／整数 41；v5.0.2 同口径），AA 模型库同时移除 DeepSeek V4.1 Flash 1017 的 Max／High／Non-reasoning 三档；1214 目前只有 Max 一档同口径分，High／Non-reasoning 两档在 AA 已无同口径分，按「无独立同口径分不入主榜」下架。本行即 1017 默认档（AA 标 Max）的延续，分数由 1017 的 32.4／32 换为 1214 的 40.6／41。AA 模型页：Default effort high；输出速度约 235 tok/s，单任务成本 $0.86，单任务约 14.7 分钟；MIT 开放权重。价格不变（峰值 ¥2／¥8、缓存 ¥0.04，按 CFETS 6.7040 折美元）。",
+      "cost": 0.59665825,
       "ability": 61.5,
-      "costscore": 12.152412607595537,
-      "value": 42,
-      "eff": 4.4,
-      "grade": "D",
-      "rank": 41
+      "costscore": 59.728479269569284,
+      "value": 61,
+      "eff": 67.0,
+      "grade": "B",
+      "rank": 43
     },
     {
       "name": "Qwen4 Max",
@@ -950,7 +996,7 @@
       "country": "中国",
       "tier": "默认",
       "aa": 39,
-      "aa_dec": 39.2,
+      "aa_dec": 39.4,
       "pin": 1.5,
       "pcache": 0.075,
       "pout": 4.5,
@@ -965,7 +1011,7 @@
       "value": 50,
       "eff": 14.9,
       "grade": "C",
-      "rank": 42
+      "rank": 44
     },
     {
       "name": "Gemini 4 Neon",
@@ -984,11 +1030,11 @@
       "note": "<b>AA v5.0.1 Intelligence Index 44.1（44）</b>；官方价同 xHigh 档 $3/$15、缓存命中 $0.15；1M 上下文；AA 记单任务成本 $0.75、约 3.7 分钟/任务、约 97 tok/s",
       "cost": 6.75,
       "ability": 60.0,
-      "costscore": 17.19611954645669,
+      "costscore": 17.196119546456693,
       "value": 43,
       "eff": 5.8,
       "grade": "D",
-      "rank": 43
+      "rank": 45
     },
     {
       "name": "GPT-6.3 Astra",
@@ -1011,7 +1057,7 @@
       "value": 36,
       "eff": 2.2,
       "grade": "D",
-      "rank": 44
+      "rank": 46
     },
     {
       "name": "GPT-6.1 Terra",
@@ -1034,38 +1080,38 @@
       "value": 50,
       "eff": 16.9,
       "grade": "C",
-      "rank": 45
+      "rank": 47
     },
     {
-      "name": "DeepSeek V4.1 Flash",
-      "vendor": "DeepSeek",
+      "name": "MiniMax M4",
+      "vendor": "MiniMax",
       "country": "中国",
-      "tier": "默认",
+      "tier": "Low",
       "aa": 38,
-      "aa_dec": 37.7,
-      "pin": 0.298329,
-      "pcache": 0.005967,
-      "pout": 1.193317,
-      "open_": "开放权重",
-      "open": "开放权重",
-      "lic": "MIT",
+      "aa_dec": 37.8,
+      "pin": 0.8,
+      "pcache": 0.05,
+      "pout": 3.1,
+      "open_": "闭源",
+      "open": "闭源",
+      "lic": "专有",
       "src": "官方",
-      "note": "552B/16B MoE、原生视觉、1M 上下文,10/17 权重开源(纯 MIT);<b>峰值 ¥2/¥8、缓存命中 ¥0.04,闲时减半</b>;AA 记单任务成本 $0.60、175 tok/s;<b>v5 报告点名其为「已发布权重的最高分」并列者(32);FrontierCode 2.0 28% 为开放权重第一、Cyber Index 57% 亦为开放模型第一</b> <b>12-15 登记：</b>DeepSeek 更新日志 2026-12-14 称 V4.1 Flash 已更新为 <u>DeepSeek-V4.1-Flash-1214</u>（API 调用方式与价格不变；HF 权重已公开、MIT）；AA 仍只列 1017 且未标 deprecated，1214 尚无 AA 同口径分，本行暂保留 1017 分数，待 AA 收录 1214 后换版。 <b>12-15 行名调整：</b>按用户拍板，本行行名去掉「1017 当前正式版」，改为「DeepSeek V4.1 Flash」。本行 AA 分数仍是 1017 版本的；DeepSeek 官方正式版已于 2026-12-14 更新到 1214，1214 尚无 AA 同口径分，分数不变。 <b>12-16 换版：</b>AA Changelog <u>15 Dec 2026</u> 新增「DeepSeek V4.1 Flash 1214 (Max) Intelligence Index: 41」（模型库 40.6424，表内 40.6／整数 41；v5.0.2 同口径），AA 模型库同时移除 DeepSeek V4.1 Flash 1017 的 Max／High／Non-reasoning 三档；1214 目前只有 Max 一档同口径分，High／Non-reasoning 两档在 AA 已无同口径分，按「无独立同口径分不入主榜」下架。本行即 1017 默认档（AA 标 Max）的延续，分数由 1017 的 32.4／32 换为 1214 的 40.6／41。AA 模型页：Default effort high；输出速度约 235 tok/s，单任务成本 $0.86，单任务约 14.7 分钟；MIT 开放权重。价格不变（峰值 ¥2／¥8、缓存 ¥0.04，按 CFETS 6.7040 折美元）。",
-      "cost": 0.59665825,
+      "note": "AA Changelog <b>09 Dec</b> 新评 MiniMax-M4 推理档 <b>Low</b> Intelligence Index <b>40</b>（模型库 40.1593847055452，表内 40.2／整数 40；v5.0.2）。与已在榜的 MiniMax M4 Max（46.7／47）同系列，<code>deprecated=false</code>、闭源。<b>官方国际定价 platform.minimax.io：输入 $0.80／输出 $3.10／缓存读取 $0.05 每百万 tokens</b>，与 Max 档及 AA 标价一致，入主性价分。更高推理档位可能生成更多隐藏推理 token，单次任务实际费用通常高于表面单价。",
+      "cost": 1.5750000000000002,
       "ability": 58.5,
-      "costscore": 59.728479269569284,
-      "value": 59,
-      "eff": 63.7,
+      "costscore": 42.710543335813426,
+      "value": 52,
+      "eff": 24.1,
       "grade": "C",
-      "rank": 46
+      "rank": 48
     },
     {
       "name": "SubQ Savant 1.5",
       "vendor": "Subquadratic",
       "country": "美国",
       "tier": "默认",
-      "aa": 37,
-      "aa_dec": 37.4,
+      "aa": 38,
+      "aa_dec": 37.5,
       "pin": 0.05,
       "pcache": 0.005,
       "pout": 0.25,
@@ -1075,12 +1121,58 @@
       "src": "官方",
       "note": "Subquadratic 官方 2026-12-21 发布 SubQ Savant 1.5（API 名 <code>subq-savant-1.5</code>）：4M token 上下文长上下文推理模型，官方定位编码与大规模多文档分析、工具调用；闭源。AA 模型库 Intelligence Index <b>37.4213</b>，表内 37.4／整数 37（v5.1 同口径）；AA 记输出约 267 tok/s。<b>官方定价页：按量付费 50% off through December 27th</b>，Savant 输入 原 $0.10 现 <u>$0.05</u>、输出 原 $0.50 现 <u>$0.25</u>、缓存输入 原 $0.01 现 <u>$0.005</u> 每百万 tokens，任意提示长度同价；官方博客称 1.5 发布后 7 天内全渠道 5 折。按「有公开可核验官方限时折扣时主分用折后有效价」以 $0.05／$0.25 计；标价 $0.10／$0.50／缓存 $0.01，到期后回标价。",
       "cost": 0.1125,
-      "ability": 56.9,
+      "ability": 58.5,
       "costscore": 88.9790912922172,
-      "value": 70,
-      "eff": 328.9,
+      "value": 71,
+      "eff": 337.8,
       "grade": "A",
-      "rank": 47
+      "rank": 49
+    },
+    {
+      "name": "Muse Ember 1.1",
+      "vendor": "Meta",
+      "country": "美国",
+      "tier": "Max",
+      "aa": 37,
+      "aa_dec": 37.4,
+      "pin": 0.07,
+      "pcache": 0.002,
+      "pout": 0.35,
+      "open_": "闭源",
+      "open": "闭源",
+      "lic": "专有",
+      "src": "官方",
+      "note": "AA Changelog <b>08 Dec</b> 首评 Muse Ember 1.1 (Max) Intelligence Index <b>41</b>（模型库 40.7613，表内 40.8／整数 41；v5.0.2），较上一代 Muse Ember (Max) 36 高 5 分；AA 文章称单任务成本约降为 1/1.75。AA 发布列表将 <code>muse-ember</code> 标 <code>deprecated=true</code>（deprecatedTo <code>muse-ember-1-1</code>），旧版 Muse Ember Max／xHigh 两档本窗下架。Meta 官方 Muse Ember 文档：<code>muse-ember-1.1</code> 上下文 1,048,576、最长输出 524,288，推理强度 minimal–max（默认 max），文本／图像／视频／音频／PDF 入、文本出。<b>Meta Model API 官方定价：输入 $0.07／输出 $0.35／缓存输入 $0.002 每百万 tokens，无长上下文加价</b>（较 1.0 的 $0.10／$0.50／$0.004 下调 30%），与 AA 标价一致。<u>官方限时免费：Muse Ember 1.1 自 12-08 起至 2026-12-15 23:59 太平洋时间（上海 12-16 15:59）在 Meta Model API 免费（免费期限速 150 RPM／3M TPM）</u>；免费限时、对数成本分无法取 0，主分按官方常规价 $0.07／$0.35 计，到期后仍为该价。AA 记闭源（<code>isOpenWeights=false</code>）。",
+      "cost": 0.1575,
+      "ability": 56.9,
+      "costscore": 83.07998419764846,
+      "value": 67,
+      "eff": 234.9,
+      "grade": "B",
+      "rank": 50
+    },
+    {
+      "name": "DeepSeek V4.1 Flash",
+      "vendor": "DeepSeek",
+      "country": "中国",
+      "tier": "High",
+      "aa": 37,
+      "aa_dec": 37.4,
+      "pin": 0.298329,
+      "pcache": 0.005967,
+      "pout": 1.193317,
+      "open_": "开放权重",
+      "open": "开放权重",
+      "lic": "MIT",
+      "src": "官方",
+      "note": "AA Changelog <b>17 Dec 2026</b>「New language model evaluation results available <u>DeepSeek V4.1 Flash 1214 (High)</u> Intelligence Index: 39」（模型库 38.9442，表内 38.9／整数 39；v5.0.2 同口径），<code>deprecated=false</code>、开放权重 MIT。12-16 换版时 1214 仅有 Max 一档同口径分，High 档因 AA 无同口径分下架；本轮 AA 补评 High 档，按「同一基础模型的不同推理档位有独立可比成绩则分别列出」补入。价格同默认档（AA 标 Max，40.6／41）：DeepSeek 官方峰值价 ¥2／¥8、缓存命中 ¥0.04 每百万 tokens（闲时减半），按中国货币网 2026-12-24 9:15 中间价 6.7040 折美元 <u>$0.298329／$1.193317／缓存 $0.005967</u>；AA 模型库该档未列价格与速度。High 档 38.9 低于默认档 40.6 约 1.7 分。",
+      "cost": 0.59665825,
+      "ability": 56.9,
+      "costscore": 59.728479269569284,
+      "value": 58,
+      "eff": 62.0,
+      "grade": "C",
+      "rank": 51
     },
     {
       "name": "GLM-5.4",
@@ -1099,57 +1191,34 @@
       "note": "AA Changelog <b>03 Dec</b> 首评 GLM-5.4 (Max) Intelligence Index <b>42</b>（模型库 41.6819，表内 41.7／整数 42；v5.0.2）。AA 记闭源；HF <code>zai-org/GLM-5.4</code> 本窗 401，未见公开权重。<b>Z.ai 国际定价页：输入 $1.4／缓存命中 $0.26／输出 $4.4 每百万 tokens</b>；智谱国内定价页 ¥8／¥28／缓存命中 ¥2。主分用国际美元官价。旧版 GLM-5.3（Max／Low）已被 AA 发布列表标 deprecated 并移出带综合 Index 的模型集，本窗下架；GLM-5.3-Flash 仍在库。<b>12-24 全日量：智谱 12-23 宣布 GLM-5.4 开放权重。</b>Hugging Face <code>zai-org/GLM-5.4</code> 已公开可下载（<code>gated=false</code>，sha <code>e123c583d8cea643b7fec941d9b4b925a4ca4c2b</code>，lastModified 2026-12-23 23:32 上海）；官方仓为 FP8（e4m3），usedStorage 780,272,037,940 字节（≈726.68GiB）；<code>zai-org/GLM-5.4-BF16</code> usedStorage 1,508,000,378,526 字节（≈1,404.43GiB）。safetensors 总参 753,985,860,610（754B）。AA 模型库 <code>isOpenWeights</code> 由 false 改为 true，参数记 754。许可为自定义 <b>GLM-5.4 License</b>（HF <code>license: other</code>）：一般可商用；若被许可方或其关联方运营模型即服务，且任意连续 12 个月累计总收入超过 10 亿美元，商业用途前须通过 Z.AI 安全审查。主榜由闭源／专有改为开放权重。能力分、价格、综合分、等级、名次不变。本地部署价值榜补入数据中心级第⑪（官方 FP8 ≈726.68GiB，未见官方 INT4，不入 512GB 档）。",
       "cost": 2.5,
       "ability": 56.9,
-      "costscore": 34.61003351361148,
+      "costscore": 34.610033513611484,
       "value": 48,
       "eff": 14.8,
       "grade": "D",
-      "rank": 48
+      "rank": 52
     },
     {
-      "name": "Muse Ember 1.1",
+      "name": "Muse Wonder",
       "vendor": "Meta",
       "country": "美国",
-      "tier": "Max",
+      "tier": "High",
       "aa": 37,
-      "aa_dec": 37.1,
-      "pin": 0.07,
-      "pcache": 0.002,
-      "pout": 0.35,
+      "aa_dec": 36.7,
+      "pin": 4.0,
+      "pcache": 0.2,
+      "pout": 20.0,
       "open_": "闭源",
       "open": "闭源",
       "lic": "专有",
       "src": "官方",
-      "note": "AA Changelog <b>08 Dec</b> 首评 Muse Ember 1.1 (Max) Intelligence Index <b>41</b>（模型库 40.7613，表内 40.8／整数 41；v5.0.2），较上一代 Muse Ember (Max) 36 高 5 分；AA 文章称单任务成本约降为 1/1.75。AA 发布列表将 <code>muse-ember</code> 标 <code>deprecated=true</code>（deprecatedTo <code>muse-ember-1-1</code>），旧版 Muse Ember Max／xHigh 两档本窗下架。Meta 官方 Muse Ember 文档：<code>muse-ember-1.1</code> 上下文 1,048,576、最长输出 524,288，推理强度 minimal–max（默认 max），文本／图像／视频／音频／PDF 入、文本出。<b>Meta Model API 官方定价：输入 $0.07／输出 $0.35／缓存输入 $0.002 每百万 tokens，无长上下文加价</b>（较 1.0 的 $0.10／$0.50／$0.004 下调 30%），与 AA 标价一致。<u>官方限时免费：Muse Ember 1.1 自 12-08 起至 2026-12-15 23:59 太平洋时间（上海 12-16 15:59）在 Meta Model API 免费（免费期限速 150 RPM／3M TPM）</u>；免费限时、对数成本分无法取 0，主分按官方常规价 $0.07／$0.35 计，到期后仍为该价。AA 记闭源（<code>isOpenWeights=false</code>）。",
-      "cost": 0.1575,
+      "note": "muse-wonder-1.0 High 档；AA Changelog <b>04 Nov</b> 新增 Intelligence Index <b>41</b>（slug <code>muse-wonder-high</code>）；与 Max 同价 $4/$20、缓存 $0.20；1.05M 上下文；闭源专有；同模型 Max 档 AA 44 已在榜",
+      "cost": 9.0,
       "ability": 56.9,
-      "costscore": 83.07998419764846,
-      "value": 67,
-      "eff": 234.9,
-      "grade": "B",
-      "rank": 49
-    },
-    {
-      "name": "MiniMax M4",
-      "vendor": "MiniMax",
-      "country": "中国",
-      "tier": "Low",
-      "aa": 37,
-      "aa_dec": 36.9,
-      "pin": 0.8,
-      "pcache": 0.05,
-      "pout": 3.1,
-      "open_": "闭源",
-      "open": "闭源",
-      "lic": "专有",
-      "src": "官方",
-      "note": "AA Changelog <b>09 Dec</b> 新评 MiniMax-M4 推理档 <b>Low</b> Intelligence Index <b>40</b>（模型库 40.1593847055452，表内 40.2／整数 40；v5.0.2）。与已在榜的 MiniMax M4 Max（46.7／47）同系列，<code>deprecated=false</code>、闭源。<b>官方国际定价 platform.minimax.io：输入 $0.80／输出 $3.10／缓存读取 $0.05 每百万 tokens</b>，与 Max 档及 AA 标价一致，入主性价分。更高推理档位可能生成更多隐藏推理 token，单次任务实际费用通常高于表面单价。",
-      "cost": 1.5750000000000002,
-      "ability": 56.9,
-      "costscore": 42.710543335813426,
-      "value": 51,
-      "eff": 23.5,
-      "grade": "C",
-      "rank": 50
+      "costscore": 12.152412607595545,
+      "value": 39,
+      "eff": 4.1,
+      "grade": "D",
+      "rank": 53
     },
     {
       "name": "Step 5",
@@ -1157,7 +1226,7 @@
       "country": "中国",
       "tier": "默认",
       "aa": 37,
-      "aa_dec": 36.5,
+      "aa_dec": 36.6,
       "pin": 1.044153,
       "pcache": 0.104415,
       "pout": 2.983294,
@@ -1172,30 +1241,7 @@
       "value": 50,
       "eff": 20.7,
       "grade": "C",
-      "rank": 51
-    },
-    {
-      "name": "Muse Wonder",
-      "vendor": "Meta",
-      "country": "美国",
-      "tier": "High",
-      "aa": 36,
-      "aa_dec": 36.1,
-      "pin": 4.0,
-      "pcache": 0.2,
-      "pout": 20.0,
-      "open_": "闭源",
-      "open": "闭源",
-      "lic": "专有",
-      "src": "官方",
-      "note": "muse-wonder-1.0 High 档；AA Changelog <b>04 Nov</b> 新增 Intelligence Index <b>41</b>（slug <code>muse-wonder-high</code>）；与 Max 同价 $4/$20、缓存 $0.20；1.05M 上下文；闭源专有；同模型 Max 档 AA 44 已在榜",
-      "cost": 9.0,
-      "ability": 55.4,
-      "costscore": 12.152412607595537,
-      "value": 38,
-      "eff": 4.0,
-      "grade": "D",
-      "rank": 52
+      "rank": 54
     },
     {
       "name": "Gemini 4 Hydrogen",
@@ -1203,7 +1249,7 @@
       "country": "美国",
       "tier": "Medium",
       "aa": 36,
-      "aa_dec": 36.0,
+      "aa_dec": 36.4,
       "pin": 1.5,
       "pcache": 0.075,
       "pout": 7.5,
@@ -1214,11 +1260,11 @@
       "note": "AA v5.0.1 Medium 档 41；价格同档 $1.50／$7.50（AA 记单任务成本 $0.80）；<b>四档近乎线性递进（27／41／51／54），Medium 是本代 Gemini 4 的「成本-能力」折中点</b>；AA 记 GDP.pdf 在该档取得 33% all-pass，称与榜首并列；<b>Medium 41 分已高于上代 Gemini 3.8 Flash 的全部三档（31／30／23）</b>",
       "cost": 3.375,
       "ability": 55.4,
-      "costscore": 29.348532154052236,
+      "costscore": 29.34853215405224,
       "value": 45,
       "eff": 10.7,
       "grade": "D",
-      "rank": 53
+      "rank": 55
     },
     {
       "name": "GPT-6.2 Sol",
@@ -1237,42 +1283,19 @@
       "note": "<b>AA 11-17 同批 <u>41 分</u>——五档 57→41（16 分），<u>低档仍高于 GPT-6.1 Terra Medium（38）与 Gemini 4 Hydrogen Medium（41）持平</u></b>;价格同 Max 档",
       "cost": 4.5,
       "ability": 55.4,
-      "costscore": 24.304825215191084,
+      "costscore": 24.30482521519109,
       "value": 43,
       "eff": 8.0,
       "grade": "D",
-      "rank": 54
-    },
-    {
-      "name": "DeepSeek V4.1 Flash",
-      "vendor": "DeepSeek",
-      "country": "中国",
-      "tier": "High",
-      "aa": 36,
-      "aa_dec": 35.6,
-      "pin": 0.298329,
-      "pcache": 0.005967,
-      "pout": 1.193317,
-      "open_": "开放权重",
-      "open": "开放权重",
-      "lic": "MIT",
-      "src": "官方",
-      "note": "AA Changelog <b>17 Dec 2026</b>「New language model evaluation results available <u>DeepSeek V4.1 Flash 1214 (High)</u> Intelligence Index: 39」（模型库 38.9442，表内 38.9／整数 39；v5.0.2 同口径），<code>deprecated=false</code>、开放权重 MIT。12-16 换版时 1214 仅有 Max 一档同口径分，High 档因 AA 无同口径分下架；本轮 AA 补评 High 档，按「同一基础模型的不同推理档位有独立可比成绩则分别列出」补入。价格同默认档（AA 标 Max，40.6／41）：DeepSeek 官方峰值价 ¥2／¥8、缓存命中 ¥0.04 每百万 tokens（闲时减半），按中国货币网 2026-12-24 9:15 中间价 6.7040 折美元 <u>$0.298329／$1.193317／缓存 $0.005967</u>；AA 模型库该档未列价格与速度。High 档 38.9 低于默认档 40.6 约 1.7 分。",
-      "cost": 0.59665825,
-      "ability": 55.4,
-      "costscore": 59.728479269569284,
-      "value": 57,
-      "eff": 60.3,
-      "grade": "C",
-      "rank": 55
+      "rank": 56
     },
     {
       "name": "Muse Ember 1.1",
       "vendor": "Meta",
       "country": "美国",
       "tier": "xHigh",
-      "aa": 35,
-      "aa_dec": 35.4,
+      "aa": 36,
+      "aa_dec": 35.7,
       "pin": 0.07,
       "pcache": 0.002,
       "pout": 0.35,
@@ -1282,12 +1305,12 @@
       "src": "官方",
       "note": "AA Changelog 新增 <u>Muse Ember 1.1 (Xhigh)</u> Intelligence Index（模型库 35.4378，表内 35.4／整数 35；v5.1 同口径），deprecated=false、闭源。按「同一基础模型不同推理档位有独立可比成绩则分别列出」补入。价格同 Max 档：<b>Meta Model API 官方 $0.07／$0.35／缓存输入 $0.002 每百万 tokens，无长上下文加价</b>；官方推理强度 minimal–max，默认 max。",
       "cost": 0.1575,
-      "ability": 53.8,
+      "ability": 55.4,
       "costscore": 83.07998419764846,
       "value": 66,
-      "eff": 222.2,
+      "eff": 228.6,
       "grade": "B",
-      "rank": 56
+      "rank": 57
     },
     {
       "name": "Amazon Ergo",
@@ -1295,7 +1318,7 @@
       "country": "美国",
       "tier": "默认",
       "aa": 35,
-      "aa_dec": 34.8,
+      "aa_dec": 35.1,
       "pin": 1.0,
       "pcache": 0.03,
       "pout": 3.0,
@@ -1310,7 +1333,30 @@
       "value": 49,
       "eff": 20.0,
       "grade": "D",
-      "rank": 57
+      "rank": 58
+    },
+    {
+      "name": "Grok 4.7",
+      "vendor": "xAI",
+      "country": "美国",
+      "tier": "xHigh",
+      "aa": 34,
+      "aa_dec": 34.4,
+      "pin": 2.0,
+      "pcache": 0.5,
+      "pout": 6.0,
+      "open_": "闭源",
+      "open": "闭源",
+      "lic": "专有",
+      "src": "官方",
+      "note": "AA v5.0 xHigh 档 35.0——<b>本期由 34.3 修正为 35.0,与 High 档同分;AA 记单任务成本 $7.77(High 档 $6.18),即「同分但贵 26%」</b>;价格同 High 档;<b>实务仍应直接用 High</b>",
+      "cost": 3.5,
+      "ability": 52.3,
+      "costscore": 28.710926419042735,
+      "value": 43,
+      "eff": 9.7,
+      "grade": "D",
+      "rank": 59
     },
     {
       "name": "Claude Haiku 5.5",
@@ -1318,7 +1364,7 @@
       "country": "美国",
       "tier": "Max",
       "aa": 34,
-      "aa_dec": 34.1,
+      "aa_dec": 34.2,
       "pin": 0.1,
       "pcache": 0.01,
       "pout": 0.5,
@@ -1333,30 +1379,30 @@
       "value": 62,
       "eff": 151.1,
       "grade": "B",
-      "rank": 58
+      "rank": 60
     },
     {
-      "name": "Grok 4.7",
-      "vendor": "xAI",
+      "name": "Muse Ember 1.1",
+      "vendor": "Meta",
       "country": "美国",
-      "tier": "xHigh",
+      "tier": "High",
       "aa": 34,
-      "aa_dec": 34.0,
-      "pin": 2.0,
-      "pcache": 0.5,
-      "pout": 6.0,
+      "aa_dec": 33.8,
+      "pin": 0.07,
+      "pcache": 0.002,
+      "pout": 0.35,
       "open_": "闭源",
       "open": "闭源",
       "lic": "专有",
       "src": "官方",
-      "note": "AA v5.0 xHigh 档 35.0——<b>本期由 34.3 修正为 35.0,与 High 档同分;AA 记单任务成本 $7.77(High 档 $6.18),即「同分但贵 26%」</b>;价格同 High 档;<b>实务仍应直接用 High</b>",
-      "cost": 3.5,
+      "note": "AA Changelog 新增 <u>Muse Ember 1.1 (High)</u> Intelligence Index（模型库 33.5740，表内 33.6／整数 34；v5.1 同口径），deprecated=false、闭源。按「同一基础模型不同推理档位有独立可比成绩则分别列出」补入。价格同 Max 档：<b>Meta Model API 官方 $0.07／$0.35／缓存输入 $0.002 每百万 tokens，无长上下文加价</b>；官方推理强度 minimal–max，默认 max。",
+      "cost": 0.1575,
       "ability": 52.3,
-      "costscore": 28.71092641904273,
-      "value": 43,
-      "eff": 9.7,
-      "grade": "D",
-      "rank": 59
+      "costscore": 83.07998419764846,
+      "value": 65,
+      "eff": 215.9,
+      "grade": "B",
+      "rank": 61
     },
     {
       "name": "GPT-6.1 Terra",
@@ -1379,38 +1425,15 @@
       "value": 46,
       "eff": 15.1,
       "grade": "D",
-      "rank": 60
-    },
-    {
-      "name": "Muse Ember 1.1",
-      "vendor": "Meta",
-      "country": "美国",
-      "tier": "High",
-      "aa": 34,
-      "aa_dec": 33.6,
-      "pin": 0.07,
-      "pcache": 0.002,
-      "pout": 0.35,
-      "open_": "闭源",
-      "open": "闭源",
-      "lic": "专有",
-      "src": "官方",
-      "note": "AA Changelog 新增 <u>Muse Ember 1.1 (High)</u> Intelligence Index（模型库 33.5740，表内 33.6／整数 34；v5.1 同口径），deprecated=false、闭源。按「同一基础模型不同推理档位有独立可比成绩则分别列出」补入。价格同 Max 档：<b>Meta Model API 官方 $0.07／$0.35／缓存输入 $0.002 每百万 tokens，无长上下文加价</b>；官方推理强度 minimal–max，默认 max。",
-      "cost": 0.1575,
-      "ability": 52.3,
-      "costscore": 83.07998419764846,
-      "value": 65,
-      "eff": 215.9,
-      "grade": "B",
-      "rank": 61
+      "rank": 62
     },
     {
       "name": "Grok 4.7",
       "vendor": "xAI",
       "country": "美国",
       "tier": "High",
-      "aa": 33,
-      "aa_dec": 33.3,
+      "aa": 34,
+      "aa_dec": 33.7,
       "pin": 2.0,
       "pcache": 0.5,
       "pout": 6.0,
@@ -1420,12 +1443,12 @@
       "src": "官方",
       "note": "9/12 发布;500K 上下文;$2/$6、缓存 $0.50;<b>v5.0 下三档几乎不分高下:High 35.0 ＝ xHigh 35.0 &gt; Low 30.9——抬档位不增分,实务直接用 High</b>;AA 记单任务成本 $6.18、78 tok/s;<b>xAI 自 11-7 起对 Grok API 文本输出默认加水印</b>",
       "cost": 3.5,
-      "ability": 50.8,
-      "costscore": 28.71092641904273,
-      "value": 42,
-      "eff": 9.4,
+      "ability": 52.3,
+      "costscore": 28.710926419042735,
+      "value": 43,
+      "eff": 9.7,
       "grade": "D",
-      "rank": 62
+      "rank": 63
     },
     {
       "name": "Hy4",
@@ -1448,7 +1471,7 @@
       "value": 52,
       "eff": 40.9,
       "grade": "C",
-      "rank": 63
+      "rank": 64
     },
     {
       "name": "Claude Haiku 5.5",
@@ -1471,7 +1494,7 @@
       "value": 59,
       "eff": 137.8,
       "grade": "C",
-      "rank": 64
+      "rank": 65
     },
     {
       "name": "Muse Glimmer 1.5",
@@ -1494,14 +1517,14 @@
       "value": null,
       "eff": null,
       "grade": "N/A",
-      "rank": 65
+      "rank": 66
     },
     {
       "name": "Ling 3.2 Flash",
       "vendor": "蚂蚁百灵 inclusionAI",
       "country": "中国",
       "tier": "默认",
-      "aa": 29,
+      "aa": 30,
       "aa_dec": 29.5,
       "pin": 0.298329,
       "pcache": 0.059666,
@@ -1512,12 +1535,12 @@
       "src": "官方",
       "note": "AA 模型库本窗（2026-12-19 09:00 上海半点）新给出 Ling 3.2 Flash 的 <b>v5.1</b> Intelligence Index <b>29.4667</b>（06:30 全日量时该条 intelligenceIndex 为空，故 12-19 换版 v5.1 全表重算时以「无 v5.1 同口径分」退出主表，原 v5.0.2 为 32.7／33、原第 62 位）；AA 模型页 ling-3-2-flash 显示 29，标注 Intelligence Index v5.1；表内 <u>29.5／整数 29</u>。HF 官方仓 <code>inclusionAI/Ling-3.2-flash</code>（created 2026-12-07T02:55:30Z，sha e3042e5f…，非 gated、非私有），许可 <u>MIT</u>；官方卡 <b>560B 总参／25B 激活</b>原生多模态 MoE，1M 上下文。<b>蚂蚁百灵官方定价页 Ling-3.2-flash ¥2.00／¥6.00／缓存读取 ¥0.40 每百万 tokens</b>，未列入该页限时优惠点名模型，按标价；本窗该定价页（developer.ant-ling.com）返回 522 未能重抓，沿用仓内此前已核验的官方人民币标价；按中国货币网 2026-12-24 9:15 中间价 6.7040 折美元 <u>$0.298329／$0.894988／缓存 $0.059666</u>。AA 所列 $0.075／$0.22／缓存 $0.015 与 Ling-3.2-air 的第三方美元价相同，不采用、不以第三方价冒充官价。",
       "cost": 0.522076,
-      "ability": 44.6,
-      "costscore": 62.06958069411798,
-      "value": 52,
-      "eff": 55.5,
+      "ability": 46.2,
+      "costscore": 62.06958069411799,
+      "value": 53,
+      "eff": 57.5,
       "grade": "C",
-      "rank": 66
+      "rank": 67
     },
     {
       "name": "文心 5.5 Flash Preview",
@@ -1540,7 +1563,7 @@
       "value": 56,
       "eff": 97.2,
       "grade": "C",
-      "rank": 67
+      "rank": 68
     },
     {
       "name": "GPT-6.1 Terra",
@@ -1548,7 +1571,7 @@
       "country": "美国",
       "tier": "Non-reasoning",
       "aa": 28,
-      "aa_dec": 28.2,
+      "aa_dec": 28.3,
       "pin": 1.0,
       "pcache": 0.05,
       "pout": 5.0,
@@ -1563,7 +1586,7 @@
       "value": 40,
       "eff": 12.4,
       "grade": "D",
-      "rank": 68
+      "rank": 69
     },
     {
       "name": "Inkling 2 Small",
@@ -1571,7 +1594,7 @@
       "country": "美国",
       "tier": "默认",
       "aa": 28,
-      "aa_dec": 27.8,
+      "aa_dec": 27.9,
       "pin": 0.3,
       "pcache": 0.03,
       "pout": 1.0,
@@ -1586,7 +1609,7 @@
       "value": 50,
       "eff": 50.9,
       "grade": "C",
-      "rank": 69
+      "rank": 70
     },
     {
       "name": "Grok 4.7",
@@ -1594,7 +1617,7 @@
       "country": "美国",
       "tier": "Low",
       "aa": 28,
-      "aa_dec": 27.8,
+      "aa_dec": 27.9,
       "pin": 2.0,
       "pcache": 0.5,
       "pout": 6.0,
@@ -1605,19 +1628,19 @@
       "note": "AA v5.0 Low 档 30.9;价格同 High 档;AA 记单任务成本 $2.92——降档省 53% 只少 4.1 分",
       "cost": 3.5,
       "ability": 43.1,
-      "costscore": 28.71092641904273,
+      "costscore": 28.710926419042735,
       "value": 37,
       "eff": 8.0,
       "grade": "D",
-      "rank": 70
+      "rank": 71
     },
     {
       "name": "MiMo-V2.6-Pro",
       "vendor": "小米",
       "country": "中国",
       "tier": "默认",
-      "aa": 27,
-      "aa_dec": 27.4,
+      "aa": 28,
+      "aa_dec": 27.5,
       "pin": 0.435,
       "pcache": 0.0036,
       "pout": 0.87,
@@ -1627,12 +1650,12 @@
       "src": "官方",
       "note": "1.02T/42B,1M 上下文,9/22 发布(纯 MIT);$0.435/$0.87、缓存 $0.0036;<b>Cyber Index 56% 为开放模型第二</b>;AA 记单任务成本 $0.26、49 tok/s——<b>开放权重里单位成本最低的大模型之一</b>",
       "cost": 0.6525,
-      "ability": 41.5,
-      "costscore": 58.15993005380883,
-      "value": 48,
-      "eff": 41.4,
+      "ability": 43.1,
+      "costscore": 58.15993005380884,
+      "value": 49,
+      "eff": 42.9,
       "grade": "D",
-      "rank": 71
+      "rank": 72
     },
     {
       "name": "GLM-5.4",
@@ -1651,11 +1674,11 @@
       "note": "AA Changelog <b>07 Dec</b> 补出 GLM-5.4 (Low) 独立分 Intelligence Index <b>31</b>（模型库 31.0190，表内 31.0／整数 31；v5.0.2）。价格同 Max 档：Z.ai 国际官价 $1.4／$4.4／缓存命中 $0.26。闭源。<b>12-24 全日量：智谱 12-23 宣布 GLM-5.4 开放权重。</b>Hugging Face <code>zai-org/GLM-5.4</code> 已公开可下载（<code>gated=false</code>，sha <code>e123c583d8cea643b7fec941d9b4b925a4ca4c2b</code>，lastModified 2026-12-23 23:32 上海）；官方仓为 FP8（e4m3），usedStorage 780,272,037,940 字节（≈726.68GiB）；<code>zai-org/GLM-5.4-BF16</code> usedStorage 1,508,000,378,526 字节（≈1,404.43GiB）。safetensors 总参 753,985,860,610（754B）。AA 模型库 <code>isOpenWeights</code> 由 false 改为 true，参数记 754。许可为自定义 <b>GLM-5.4 License</b>（HF <code>license: other</code>）：一般可商用；若被许可方或其关联方运营模型即服务，且任意连续 12 个月累计总收入超过 10 亿美元，商业用途前须通过 Z.AI 安全审查。主榜由闭源／专有改为开放权重。能力分、价格、综合分、等级、名次不变。本地部署价值榜补入数据中心级第⑪（官方 FP8 ≈726.68GiB，未见官方 INT4，不入 512GB 档）。",
       "cost": 2.5,
       "ability": 41.5,
-      "costscore": 34.61003351361148,
+      "costscore": 34.610033513611484,
       "value": 39,
       "eff": 10.8,
       "grade": "D",
-      "rank": 72
+      "rank": 73
     },
     {
       "name": "Claude Haiku 5.5",
@@ -1678,7 +1701,7 @@
       "value": 55,
       "eff": 115.6,
       "grade": "C",
-      "rank": 73
+      "rank": 74
     },
     {
       "name": "GLM-5.3-Flash",
@@ -1701,7 +1724,7 @@
       "value": 55,
       "eff": 116.2,
       "grade": "C",
-      "rank": 74
+      "rank": 75
     },
     {
       "name": "Gemini Helium",
@@ -1720,11 +1743,11 @@
       "note": "<b>AA Changelog 18 Dec 新评：Google 新模型 Gemini Helium，Low 档 Intelligence Index v5.1 <u>25.1092</u>（表内 25.1／整数 25）</b>；AA 文章称 Gemini Helium (xhigh) 得 55 分，与 Claude Opus 5.5 (max) 持平，约为其单任务成本的 32%。官方模型页 <code>gemini-helium</code>：1M 统一上下文，思考档 minimal／low／medium／high／xhigh；定位为高吞吐、并行子代理与日常复杂任务，并可从 Gemini 4 Hydrogen、Gemini 3.8 Flash 迁移。官方定价页标准价 <b>输入 $1.50／输出 $7.50、缓存命中 $0.075</b>（仅隐式缓存，不支持显式缓存），与 Gemini 4 Hydrogen 同价；闭源专有。",
       "cost": 3.375,
       "ability": 38.5,
-      "costscore": 29.348532154052236,
+      "costscore": 29.34853215405224,
       "value": 35,
       "eff": 7.4,
       "grade": "D",
-      "rank": 75
+      "rank": 76
     },
     {
       "name": "GPT-6.1 Terra",
@@ -1747,7 +1770,7 @@
       "value": 38,
       "eff": 11.1,
       "grade": "D",
-      "rank": 76
+      "rank": 77
     },
     {
       "name": "GPT-6 Luna",
@@ -1770,7 +1793,7 @@
       "value": 53,
       "eff": 106.7,
       "grade": "C",
-      "rank": 77
+      "rank": 78
     },
     {
       "name": "Mistral Large 4",
@@ -1793,7 +1816,7 @@
       "value": 41,
       "eff": 19.6,
       "grade": "D",
-      "rank": 78
+      "rank": 79
     },
     {
       "name": "Qwen4 35B A3B",
@@ -1801,7 +1824,7 @@
       "country": "中国",
       "tier": "xHigh",
       "aa": 24,
-      "aa_dec": 23.9,
+      "aa_dec": 24.0,
       "pin": 0.059666,
       "pcache": null,
       "pout": 0.357995,
@@ -1812,11 +1835,11 @@
       "note": "AA Changelog <b>03 Dec</b> 首评 Qwen4 35B A3B (Xhigh) Intelligence Index <b>25</b>（模型库 24.7146，表内 24.7／整数 25；v5.0.2）。HF 官方仓 <code>Qwen/Qwen4-35B-A3B</code>，许可 <u>Apache 2.0</u>。<b>阿里云百炼官方定价：华北 2（北京）及全球部署范围输入 0.4 元／输出 2.4 元每百万 tokens</b>；新加坡「国际」部署范围 0.438 元／2.625 元。主分用北京／全球 0.4／2.4 元，按中国货币网 2026-12-24 9:15 中间价 6.7040 折美元 <u>$0.059666／$0.357995</u>。页面写上下文缓存「享有折扣」但未给缓存命中单价，缓存列留空，不把 AA 的 $0.003 写入官价。与闭源旗舰 Qwen4 Max 不是同一规格。",
       "cost": 0.14916475,
       "ability": 36.9,
-      "costscore": 84.03328244674984,
+      "costscore": 84.03328244674985,
       "value": 56,
       "eff": 160.9,
       "grade": "C",
-      "rank": 79
+      "rank": 80
     },
     {
       "name": "Solar Mini 4.5",
@@ -1824,7 +1847,7 @@
       "country": "韩国",
       "tier": "默认",
       "aa": 23,
-      "aa_dec": 22.7,
+      "aa_dec": 22.8,
       "pin": 0.03,
       "pcache": 0.003,
       "pout": 0.12,
@@ -1839,7 +1862,7 @@
       "value": 61,
       "eff": 383.3,
       "grade": "B",
-      "rank": 80
+      "rank": 81
     },
     {
       "name": "Hy4 Flash",
@@ -1862,7 +1885,7 @@
       "value": 54,
       "eff": 156.9,
       "grade": "C",
-      "rank": 81
+      "rank": 82
     },
     {
       "name": "Claude Haiku 5.5",
@@ -1885,7 +1908,7 @@
       "value": 51,
       "eff": 97.8,
       "grade": "C",
-      "rank": 82
+      "rank": 83
     },
     {
       "name": "Gemini 4 Hydrogen",
@@ -1904,11 +1927,11 @@
       "note": "AA v5.0.1 Low 档 27（AA 记单任务成本 $0.29，四档中最快）；<b>须注意：Low 档 27 分低于同门 Gemini 3.8 Flash 的 Medium（30）与 High（31）——低思考档并不必然优于上一代中档，选型必须按档位比对而非按代际</b>；价格同档 $1.50／$7.50（同一模型各推理档 API 单价相同）",
       "cost": 3.375,
       "ability": 33.8,
-      "costscore": 29.348532154052236,
+      "costscore": 29.34853215405224,
       "value": 32,
       "eff": 6.5,
       "grade": "D",
-      "rank": 83
+      "rank": 84
     },
     {
       "name": "Gemini Helium",
@@ -1927,11 +1950,11 @@
       "note": "<b>AA Changelog 18 Dec 新评：Google 新模型 Gemini Helium，Minimal 档 Intelligence Index v5.1 <u>20.8786</u>（表内 20.9／整数 21）</b>；AA 文章称 Gemini Helium (xhigh) 得 55 分，与 Claude Opus 5.5 (max) 持平，约为其单任务成本的 32%。官方模型页 <code>gemini-helium</code>：1M 统一上下文，思考档 minimal／low／medium／high／xhigh；定位为高吞吐、并行子代理与日常复杂任务，并可从 Gemini 4 Hydrogen、Gemini 3.8 Flash 迁移。官方定价页标准价 <b>输入 $1.50／输出 $7.50、缓存命中 $0.075</b>（仅隐式缓存，不支持显式缓存），与 Gemini 4 Hydrogen 同价；闭源专有。",
       "cost": 3.375,
       "ability": 32.3,
-      "costscore": 29.348532154052236,
+      "costscore": 29.34853215405224,
       "value": 31,
       "eff": 6.2,
       "grade": "D",
-      "rank": 84
+      "rank": 85
     },
     {
       "name": "GPT-6 Luna",
@@ -1954,7 +1977,7 @@
       "value": 50,
       "eff": 93.3,
       "grade": "C",
-      "rank": 85
+      "rank": 86
     },
     {
       "name": "Inkling 2 Mini",
@@ -1977,7 +2000,7 @@
       "value": 47,
       "eff": 69.1,
       "grade": "D",
-      "rank": 86
+      "rank": 87
     },
     {
       "name": "GPT-6 Luna",
@@ -2000,7 +2023,7 @@
       "value": 48,
       "eff": 84.4,
       "grade": "D",
-      "rank": 87
+      "rank": 88
     },
     {
       "name": "Claude Haiku 5.5",
@@ -2023,7 +2046,7 @@
       "value": 46,
       "eff": 75.6,
       "grade": "D",
-      "rank": 88
+      "rank": 89
     },
     {
       "name": "GPT-6 Luna",
@@ -2046,7 +2069,7 @@
       "value": 45,
       "eff": 71.1,
       "grade": "D",
-      "rank": 89
+      "rank": 90
     },
     {
       "name": "Beam 1.0",
@@ -2069,7 +2092,7 @@
       "value": 37,
       "eff": 21.4,
       "grade": "D",
-      "rank": 90
+      "rank": 91
     },
     {
       "name": "Qwen4 35B A3B",
@@ -2088,11 +2111,11 @@
       "note": "AA Changelog <b>10 Dec 2026</b>「New language model evaluation results available Qwen4 35B A3B (Non-reasoning) Intelligence Index: 14」（模型库 13.6945690761147，表内 13.7／整数 14；v5.0.2），deprecated=false、开放权重；此前主榜仅收录 03 Dec 首评的 xHigh 档，本轮按推理档位拆开规则补入该独立评分档。HF 官方仓 <code>Qwen/Qwen4-35B-A3B</code>，许可 Apache 2.0。阿里云百炼官方定价：华北 2（北京）及全球部署范围输入 0.4 元／输出 2.4 元每百万 tokens；新加坡「国际」部署范围 0.438 元／2.625 元。主分用北京／全球 0.4／2.4 元，按中国货币网 2026-12-24 9:15 中间价 6.7040 折美元 <u>$0.059666／$0.357995</u>。页面写上下文缓存「享有折扣」但未给缓存命中单价，缓存列留空。",
       "cost": 0.14916475,
       "ability": 21.5,
-      "costscore": 84.03328244674984,
+      "costscore": 84.03328244674985,
       "value": 47,
       "eff": 93.9,
       "grade": "D",
-      "rank": 91
+      "rank": 92
     },
     {
       "name": "Nemotron 3.5 Super VL",
@@ -2115,7 +2138,7 @@
       "value": 41,
       "eff": 47.3,
       "grade": "D",
-      "rank": 92
+      "rank": 93
     },
     {
       "name": "GPT-6 Luna",
@@ -2138,7 +2161,7 @@
       "value": 39,
       "eff": 40.0,
       "grade": "D",
-      "rank": 93
+      "rank": 94
     },
     {
       "name": "GPT-6 Luna",
@@ -2161,7 +2184,7 @@
       "value": 39,
       "eff": 40.0,
       "grade": "D",
-      "rank": 94
+      "rank": 95
     },
     {
       "name": "Command A+",
@@ -2184,10 +2207,23 @@
       "value": null,
       "eff": null,
       "grade": "N/A",
-      "rank": 95
+      "rank": 96
     }
   ],
   "changes": [
+    {
+      "d": "12-24",
+      "t": "AA Index v5.1→v5.1.1 全表重算：GPT-6.3 Astra Persistent 以 60.7／61 回到主榜第 6 位，主表 95→96；DeepSeek V4.1 Flash 默认档综合分 59→61（C→B）",
+      "m": [
+        "GPT-6.3 Astra",
+        "DeepSeek V4.1 Flash",
+        "Kimi K3.2 Flash",
+        "Ling 3.2 Flash",
+        "Gemini 4 Hydrogen",
+        "MiMo-V2.6-Pro"
+      ],
+      "s": "<b>Artificial Analysis Intelligence Index 由 v5.1 升至 <u>v5.1.1</u></b>（Changelog 记 23 Dec 2026；Index 页写明 Updated Intelligence Index v5.1 → v5.1.1）。变更内容：Terminal-Bench 4.1 与 Terminal-Bench-Science 0.1 改用 mini-swe-agent 3.1.0（含 context compaction）；FrontierPhysics 评分纳入在工具调用期间达到 20 小时时限的运行。四类权重仍各 25%。本轮按现行 v5.1.1 全表重算能力分、名次与性价比。<b>GPT-6.3 Astra Persistent</b> 在 12-19 因无 v5.1 同口径分退出，本轮模型库 intelligenceIndex 由空变为 <u>60.7478</u>（表内 60.7／61），重新入主榜第 <b>6</b> 位，综合分 56（C）；主表 <u>95→96</u>。整数能力分变化：Gemini 4 Carbon Medium 53→54；Gemini 4 Hydrogen xHigh 50→51；Kimi K3.2 Flash Max 43→44；DeepSeek V4.1 Flash 默认 38→40、High 36→37；MiniMax M4 Low 37→38；SubQ Savant 1.5 37→38；Muse Wonder High 36→37；Muse Ember 1.1 xHigh 35→36；Grok 4.7 High 33→34；Ling 3.2 Flash 29→30（模型页现显示 30）；MiMo-V2.6-Pro 27→28。综合分变化：Gemini 4 Carbon Medium 54→55；Gemini 4 Hydrogen xHigh 58→59；DeepSeek V4.1 Flash 默认 <u>59→61（C→B）</u>、High 57→58；MiniMax M4 Low 51→52；SubQ Savant 1.5 70→71；Muse Wonder High 38→39；Grok 4.7 High 42→43；Ling 3.2 Flash 52→53；MiMo-V2.6-Pro 48→49。唯一等级变化为 DeepSeek V4.1 Flash 默认档 C→B。榜首仍为 Claude Opus 5.6 Max，65.2／65，综合分 65（B）。本地部署价值榜 AA 列同步：512GB 档 DeepSeek-V4.1-Flash 38→40；数据中心级 MiMo-V2.6-Pro 27→28。汇率仍为中国货币网 2026-12-24 9:15 中间价 <u>6.7040</u>。官方定价页与 OpenRouter 相对 09:00 无价格变化。"
+    },
     {
       "d": "12-24",
       "t": "汇率 6.7081→6.7040（调降 41 基点）：人民币定价七组 9 个配置美元价上移约 0.061%",
@@ -3405,5 +3441,5 @@
       "s": "<b>国内平台官方按量牌价继续横盘（第 4 周），价格动作仍在渠道与套餐层</b>：<b>① 火山方舟 Agent Plan 个人版包年 5 折（Small 480→240 元/年）<u>11-12 24:00 收官</u>；② 腾讯云 V4.1-Flash-1017 缓存命中折扣活动至 11-16；③ 阶跃 stepaudio-3 语音全系限免至 11-17、蚂蚁 Ling-3.2-flash 上线前两周全免至 11-19；④ 腾讯混元 Hy4 TokenHub 5 折至 12-31、Token Plan 个人版 2.5 折至 11-17；⑤ MiniMax H3-Image API 首周五折（16.6MP 及以上）至 11-17；⑥ Gemini 4 Carbon／Argon 介绍期 $2／$10 至 11-30</b>。<b>处置：渠道层与套餐层一律<u>不写入主表价格列、不计入性价比分</u>，仅作备查。另本期对 Hy4 的价格口径作书面澄清（见第九节）：主表实际按现行 5 折价 ¥3／¥9／缓存 ¥0.15 折算，此前后文「促销不计入评分」的表述与数据不一致，本期统一明确为「按促销价折算并标注恢复价与截止日」</b>。"
     }
   ],
-  "aa_index_version": "v5.1"
+  "aa_index_version": "v5.1.1"
 }
