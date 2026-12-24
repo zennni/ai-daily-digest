@@ -2213,6 +2213,14 @@
   "changes": [
     {
       "d": "12-24",
+      "t": "Hy4.1 flash GGUF 齐套：本地部署价值榜 192GB 档补入第⑩（Q4_K_M ≈156.79GiB）；主榜不变",
+      "m": [
+        "Hy4.1 flash"
+      ],
+      "s": "<b>腾讯 AngelSlim 公开 Hy4.1 flash 的 GGUF</b>。Hugging Face <code>AngelSlim/Hy4.1-flash-GGUF</code> 于 12-24 14:17（上海）建仓，Q4_K_M 两片在 15:45 与 16:08（上海）上传完毕；官方仓 <code>tencent/Hy4.1-flash</code>／<code>-INT4</code> 于 16:06（上海）在 README 加入该 GGUF 链接，LICENSE 未变。Q4_K_M 两片合计 168,347,133,664 字节（≈156.79GiB），与 README 安全默认一致，可入 192GB 档，附于第<b>⑩</b>，无 AA 同口径分，不参与档内名次。Q3_K 仅见第 2 片，SPARK-4Bit 尚未上传，不入档。IQ2-AH ≈125.73GiB 对 128GB 临界，沿用 Hy4 flash 先例，不写入 128GB 档。512GB 档第⑰仍用官方 INT4 ≈200.60GiB，并改正「未见 GGUF」的说明。主表仍 96，AA 仍 v5.1.1，汇率仍为 2026-12-24 9:15 中间价 6.7040。许可为 Tencent Hy License v1.0（非 Apache 2.0）。"
+    },
+    {
+      "d": "12-24",
       "t": "Hy4.1 flash 开放权重公开：无 AA 同口径分，不入主榜；本地部署价值榜 512GB 档补入第⑰、数据中心级补入第⑫（均不参与档内名次）",
       "m": [
         "Hy4.1 flash"
