@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-24",
+  "date": "2026-12-25",
   "models": [
     {
       "name": "Claude Opus 5.6",
@@ -2211,6 +2211,14 @@
     }
   ],
   "changes": [
+    {
+      "d": "12-25",
+      "t": "Hy4.1 flash 的 Q3_K 与 SPARK-4Bit 齐套：本地部署价值榜 192GB 档仍用 Q4_K_M，补记二者亦可入本档；主榜不变",
+      "m": [
+        "Hy4.1 flash"
+      ],
+      "s": "<b>AngelSlim/Hy4.1-flash-GGUF 在 12-24 17:00 半点之后补齐了此前未齐套的量化</b>。Hugging Face 提交记录：<code>Hy4.1-flash-Q3_K-00001-of-00002.gguf</code> 于 2026-12-24 09:50 UTC（上海 17:50）上传，Q3_K 两片合计 155,371,005,664 字节（≈144.70GiB）；<code>Hy4.1-flash-SPARK-4Bit.gguf</code> 于 13:11 UTC（上海 21:11）上传，162,509,777,344 字节（≈151.35GiB）。仓 sha 现为 <code>68a67da720ac2fe79f950a713855cbf538ee4915</code>，lastModified 2026-12-24 21:11（上海）。二者体积均在 192GB 档内，沿用 Hy4 flash 先例记为亦入本档；192GB 档第<b>⑩</b>仍采用安全默认 Q4_K_M ≈156.79GiB，不改档内位置。Q3_K ≈144.70GiB 超过 128GB，不写入 128GB 档；IQ2-AH ≈125.73GiB 仍按临界先例不写入 128GB 档。IQ2-CH 两片合计 ≈117.44GiB，README 未将其列为推荐量化，不入档。GGUF 仓 LICENSE 仍与 <code>tencent/Hy4.1-flash</code> 逐字一致，为 Tencent Hy License v1.0（非 Apache 2.0）。无 AA 同口径分，不入主榜，不参与档内名次。主表仍 96，AA 仍 v5.1.1。汇率：中国货币网最新中间价仍为 2026-12-24 9:15 的 6.7040（本窗 12-25 06:30，当日 9:15 中间价未出）。"
+    },
     {
       "d": "12-24",
       "t": "Hy4.1 flash GGUF 齐套：本地部署价值榜 192GB 档补入第⑩（Q4_K_M ≈156.79GiB）；主榜不变",
