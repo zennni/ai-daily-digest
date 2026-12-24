@@ -2213,6 +2213,14 @@
   "changes": [
     {
       "d": "12-24",
+      "t": "Hy4.1 flash 开放权重公开：无 AA 同口径分，不入主榜；本地部署价值榜 512GB 档补入第⑰、数据中心级补入第⑫（均不参与档内名次）",
+      "m": [
+        "Hy4.1 flash"
+      ],
+      "s": "<b>腾讯混元 Hy4.1 flash 开放权重于 2026-12-24 公开</b>。Hugging Face 官方仓 <code>tencent/Hy4.1-flash</code>（BF16）与 <code>tencent/Hy4.1-flash-INT4</code> 本窗进入腾讯官方仓列表（gated=false，sha <code>0db36964</code>／<code>2e1120e7</code>，lastModified <u>2026-12-24 12:05 上海</u>；仓库建于 12-22），ModelScope <code>Tencent-Hunyuan/Hy4.1-flash</code> 同步可见（最后更新 12:08 上海）；OpenRouter 于 12:01（上海）新增 <code>tencent/hy4.1-flash</code>，标 is_open_weight=true。总参 220B（含 63.5B Engram）、每 token 激活约 12B，原生图文输入，1M 上下文。体积按 HF usedStorage：BF16 440,536,118,384 字节（≈410.28GiB），INT4 215,394,008,328 字节（≈200.60GiB）。许可 Tencent Hy License v1.0，LICENSE 与 <code>tencent/Hy4-flash</code> 逐字一致（非 Apache 2.0）。<b>AA 模型库尚无 Hy4.1 flash 条目，无 v5.1.1 同口径分，不入主榜</b>；主表仍 96 个配置，既有能力分、价格、综合分、等级、名次不变。本地部署价值榜按 11-18 Hy4 flash 无 AA 分仍入本地档的先例补入：官方 INT4 ≈200.60GiB 可入 512GB 档，附于第<b>⑰</b>；数据中心级附于第<b>⑫</b>；INT4 超过 192GB 档且未见 GGUF，不写入 192GB 及以下档位；无同口径分，不参与档内名次。官方 README 称 Hy4.1 flash 定价与 Hy4 flash 相同、Hy4 定价不变；腾讯云价格页本窗仍为验证码页，未能直接复核。AA 仍 v5.1.1。汇率仍为中国货币网 2026-12-24 9:15 中间价 6.7040。"
+    },
+    {
+      "d": "12-24",
       "t": "AA Index v5.1→v5.1.1 全表重算：GPT-6.3 Astra Persistent 以 60.7／61 回到主榜第 6 位，主表 95→96；DeepSeek V4.1 Flash 默认档综合分 59→61（C→B）",
       "m": [
         "GPT-6.3 Astra",
