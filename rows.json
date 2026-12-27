@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-26",
+  "date": "2026-12-28",
   "models": [
     {
       "name": "Claude Opus 5.6",
@@ -2234,6 +2234,14 @@
     }
   ],
   "changes": [
+    {
+      "d": "12-28",
+      "t": "Hy4.1 flash 视觉投影文件公开：本地部署价值榜 192GB 档第⑩补记 mmproj ≈0.97GiB；主榜不变",
+      "m": [
+        "Hy4.1 flash"
+      ],
+      "s": "<b>AngelSlim/Hy4.1-flash-GGUF 新增视觉投影文件</b>。Hugging Face 提交记录：<code>mmproj-hy4.1-flash-bf16.gguf</code> 于 2026-12-27 09:46 UTC（上海 17:46）上传，1,044,397,440 字节（≈0.97GiB）。仓 sha 由 <code>68a67da720ac2fe79f950a713855cbf538ee4915</code> 变为 <code>a5fecdf3d22005a259ffb6ba1fbe79305bcf0847</code>，lastModified 2026-12-27 17:46（上海）。量化文件未增减：192GB 档第⑩仍采用安全默认 Q4_K_M 两片合计 168,347,133,664 字节（≈156.79GiB）；加上该 mmproj 合计 ≈157.76GiB，仍在 192GB 档内，不改档内位置。显存列按同门 Hy4 flash 先例补记「＋ mmproj ≈0.97GiB」。GGUF 仓 LICENSE 仍与 <code>tencent/Hy4.1-flash</code> 逐字一致，为 Tencent Hy License v1.0（非 Apache 2.0）。无 AA 同口径分，不入主榜，不参与档内名次。主表仍 97，AA 仍 v5.1.1。汇率：中国货币网最新中间价仍为 2026-12-25 9:15 的 6.7004（本窗 12-28 06:30，当日 9:15 中间价未出；12-26、12-27 周末无新中间价）。SubQ Savant 1.5 官方仍标「50% off through December 27th」，页面写明 until Dec 27, 11:59 PM PST，本窗仍为折后价。"
+    },
     {
       "d": "12-26",
       "t": "Ling 3.3 Flash 入主榜第 40 位（AA v5.1.1 41.1／41，官方价 ¥2.20／¥8.80）；主表 96→97",
