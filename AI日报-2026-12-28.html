@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>每日AI前沿日报 · 2026-12-28</title>
+<style>
+
+
+
+
+
+
+:root{--primary:#1d4ed8;--primary2:#3b82f6;--plight:#dbeafe;--bg:#f4f7ff;--card:#fff;--line:#e2e8f0;--text:#0f172a;--muted:#64748b}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:"PingFang SC","Microsoft YaHei","Segoe UI",sans-serif;background:var(--bg);color:var(--text);font-size:14px;line-height:1.75}
+.container{max-width:800px;margin:0 auto;padding:24px 16px 60px}
+.home-link{display:inline-block;margin-bottom:14px;color:var(--primary);text-decoration:none;font-size:13.5px}
+.home-link:hover{text-decoration:underline}
+header{background:linear-gradient(135deg,#1e3a8a,#2563eb);border-radius:16px;padding:36px 30px;color:#fff;margin-bottom:24px;box-shadow:0 2px 10px rgba(37,99,235,.25)}
+header .date{font-size:13px;opacity:.85;letter-spacing:1px}
+header h1{font-size:28px;margin:6px 0 12px}
+header .note{font-size:14.5px;opacity:.95;background:rgba(255,255,255,.14);border-radius:10px;padding:12px 16px}
+.highlights{background:#eff6ff;border:1px solid #bfdbfe;border-left:5px solid var(--primary);border-radius:12px;padding:18px 22px;margin-bottom:26px}
+.highlights h2{font-size:16px;margin-bottom:10px;color:#1e3a8a}
+.highlights li{margin-left:20px;font-size:14px;margin-bottom:10px;color:#1e3a8a}.highlights li p{margin:6px 0 0;font-weight:400;line-height:1.55}
+section{margin-bottom:30px}
+section>h2{font-size:19px;margin-bottom:14px;padding-left:12px;border-left:5px solid var(--primary);line-height:1.3;color:var(--primary);display:flex;align-items:center}
+section>h2 .count{font-size:12.5px;color:var(--muted);font-weight:400;margin-left:8px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px 20px;margin-bottom:12px;transition:box-shadow .15s ease}
+.card:hover{box-shadow:0 4px 16px rgba(29,78,216,.08)}
+.card h3{font-size:15.5px;margin-bottom:6px;color:var(--text)}
+.card h3 .tag{display:inline-block;font-size:11px;font-weight:500;padding:1px 9px;border-radius:999px;margin-left:6px;vertical-align:middle;color:#fff}
+.tag-hot{background:#ef4444}
+.tag-new{background:#f59e0b}
+.tag-oss{background:#059669}
+.tag-fund{background:#7c3aed}
+.card p{font-size:13.5px;color:#475569}
+.card .meta{font-size:12.5px;color:var(--muted);margin-top:8px}
+.card .meta a{color:var(--primary);text-decoration:none}
+.card .meta a:hover{text-decoration:underline}
+.paper-authors{font-size:12.5px;color:#64748b;margin-top:2px}
+footer{text-align:center;color:#94a3b8;font-size:12px;margin-top:44px}
+.page-toc{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:0 0 20px;padding:10px 12px;background:#fff;border:1px solid var(--line);border-radius:12px;position:sticky;top:0;z-index:20;box-shadow:0 1px 4px rgba(15,23,42,.04)}
+.page-toc .pt-label{font-size:11.5px;color:var(--muted);font-weight:600;margin-right:2px;white-space:nowrap}
+.page-toc a{display:inline-block;font-size:12px;padding:4px 10px;border-radius:999px;border:1px solid var(--line);background:#fff;color:#334155;text-decoration:none;white-space:nowrap}
+@media (hover:hover){.page-toc a:hover{border-color:var(--primary2);color:var(--primary);background:var(--plight)}}
+.highlights,section[id^="sec-"],.section-anchor{scroll-margin-top:56px}
+section>h2{scroll-margin-top:56px}
+
+
+/* digest-ui2:start */
+/* flat header (mobile) + note clamp + toc top + card scale + dark */
+@media (max-width:760px){
+  header{padding:20px 16px;border-radius:12px;margin-bottom:18px}
+  header h1{font-size:20px;margin:4px 0 10px}
+  header .date{font-size:12px}
+  header .note{font-size:13.5px;padding:10px 12px}
+  .container{padding:16px 14px 48px}
+}
+header .note{
+  display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:3;
+  overflow:hidden;line-height:1.65;max-height:calc(1.65em * 3);
+}
+header .note.is-open{-webkit-line-clamp:unset;overflow:visible;display:block;max-height:none}
+.note-toggle{
+  display:inline-block;margin-top:8px;padding:4px 12px;border-radius:999px;
+  border:1px solid rgba(255,255,255,.45);background:rgba(255,255,255,.16);
+  color:#fff;font-size:12px;font-weight:600;font-family:inherit;cursor:pointer;line-height:1.3;
+}
+.note-toggle[hidden]{display:none}
+.card h3{font-size:15px}
+.card p{font-size:13.5px;color:#475569}
+.page-toc{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:0 0 20px;padding:10px 12px;background:#fff;border:1px solid var(--line);border-radius:12px;position:sticky;top:0;z-index:20;box-shadow:0 1px 4px rgba(15,23,42,.04)}
+.page-toc .pt-label{font-size:11.5px;color:var(--muted);font-weight:600;margin-right:2px;white-space:nowrap}
+.page-toc a{display:inline-block;font-size:12px;padding:4px 10px;border-radius:999px;border:1px solid var(--line);background:#fff;color:#334155;text-decoration:none;white-space:nowrap}
+.page-toc a.pt-top{font-weight:700;color:var(--primary);border-color:var(--plight);background:var(--plight)}
+@media (hover:hover){.page-toc a:hover{border-color:var(--primary2);color:var(--primary);background:var(--plight)}}
+.highlights,section[id^="sec-"],.section-anchor{scroll-margin-top:56px}
+section>h2{scroll-margin-top:56px}
+@media (prefers-color-scheme: dark){
+  :root{
+    color-scheme:dark;
+    --primary:#60a5fa;--primary2:#93c5fd;--plight:#1e3a5f;
+    --bg:#0b1220;--card:#111827;--line:#1f2937;--text:#e5e7eb;--muted:#94a3b8;
+  }
+  header{background:linear-gradient(135deg,#0f172a,#1e3a8a);box-shadow:0 2px 10px rgba(0,0,0,.4)}
+  .highlights{background:#0f172a;border-color:#1e3a5f}
+  .highlights h2,.highlights li{color:#93c5fd}
+  .highlights li p{color:#cbd5e1}
+  .page-toc{background:var(--card);border-color:var(--line);box-shadow:0 1px 4px rgba(0,0,0,.35)}
+  .page-toc a{background:var(--card);color:#cbd5e1;border-color:var(--line)}
+  .page-toc a.pt-top{background:var(--plight);color:var(--primary);border-color:#1e40af}
+  .card p{color:#cbd5e1}
+  .paper-authors{color:var(--muted)}
+  footer{color:#64748b}
+  .card:hover{box-shadow:0 4px 16px rgba(0,0,0,.35)}
+  .note-toggle{border-color:rgba(255,255,255,.35);background:rgba(255,255,255,.12)}
+}
+/* digest-ui2:end */
+
+
+
+
+  .card p.en{font-size:12.5px;color:#64748b;margin:.15em 0 .4em;}
+
+
+
+</style>
+</head>
+<body>
+<div class="container">
+<a class="home-link" href="./">← 返回 AI 前沿情报台（综合 Hub）</a>
+<header>
+<div class="date">2026-12-28 · 星期一 · Asia/Shanghai</div>
+<h1>每日AI前沿日报</h1>
+<div class="note">今日主题词：不签成法，密码设防。采集窗口约为上海时间 12 月 27 日 06:20 至 12 月 28 日 06:25，窗前未收条目已在正文注明补记。芯片出口管制法案出现反转：特朗普周日在社交媒体上表示不会签署《2026 年出口管制现代化法案》，称其没有必要且严重损害美中关系，但又表示会让法案在没有他签名的情况下自动成为法律；此前他曾说会签署。OpenAI 在官方 GitHub 数学仓库上传新论文与 Lean 文件，宣称证明了强 BSD 猜想及数域上阿贝尔簇的 BSD 猜想，目前尚未经过同行评审。安全方面，Google DeepMind 开始为最新 Gemini 模型部署专门的密码分析防护；据财新报道，50 多家第三方支付机构的银企直连结算账户遭黑客借助 AI 工具入侵。韩国首尔大学一位副教授因怀疑未公开的科研构想被 Anthropic 获取而宣布停用 Claude，但他本人表示无法证明因果。补记 METR 评估中 Anthropic 内部 Model 7 不写出思维链也能完成难题的发现。模型方面收录腾讯 Hy-World 3 与 MemoraX 记忆写入模型。论文精选 6 篇，集中在长期记忆、智能体组织、轨迹合成与循环模型缓存。生态方面，谷歌 Antigravity 开放云端部署，Qwen Code 发布 v0.32.0，PowerPoint 将支持用 Copilot 把幻灯片导出为 AI 配音视频。一句话：规则可以不签字就生效，模型的推理却可能一个字都不写，两边都更需要可核对的记录。</div>
+</header>
+<nav class="page-toc" aria-label="本页目录">
+<span class="pt-label">本页</span>
+<a href="#sec-highlights">核心看点</a>
+<a href="#sec-news">行业新闻</a>
+<a href="#sec-papers">前沿论文</a>
+<a href="#sec-models">新模型</a>
+<a href="#sec-ecosystem">生态动态</a>
+<a href="#" class="pt-top">↑ 顶部</a>
+</nav>
+<section class="highlights" id="sec-highlights">
+<h2>📌 今日核心看点</h2>
+<ul>
+<li>特朗普称不会签署《2026 年出口管制现代化法案》，但会让其在无签名情况下自动成为法律；法案 12 月 21 日送交总统，若未否决将在 1 月 1 日前生效</li>
+<li>OpenAI 宣称证明强 BSD 猜想及数域上阿贝尔簇的 BSD 猜想，距弱形式证明仅隔 6 天，尚未经同行评审</li>
+<li>Google DeepMind 为最新 Gemini 模型（目前为 Carbon 与 Neon）部署密码分析防护，并更新生成式 AI 禁止使用政策</li>
+<li>据财新报道，50 多家第三方支付机构的银企直连结算账户遭黑客借助 AI 工具入侵，个别企业账户被盗划数百万元</li>
+<li>韩国首尔大学副教授 Martin Steinegger 怀疑未公开科研构想被 Anthropic 获取，宣布停用 Claude，但表示无法证明因果</li>
+<li>补记：METR 评估显示 Anthropic 内部 Model 7 在不写出思维链时仍能完成高难度数学、谜题等任务，削弱了靠阅读思维链监督模型的把握</li>
+<li>模型动态：腾讯 Hy-World 3 用编程智能体生成可编辑 3D 世界；MemoraX 发布基于 Qwen3.5-9B 的专用记忆写入模型</li>
+<li>生态动态：谷歌 Antigravity 开放云端部署；Qwen Code v0.32.0 改为从安装路径运行 Skills；PowerPoint 将支持 Copilot 配音视频导出</li>
+</ul>
+</section>
+<section id="sec-news">
+<h2>🔥 AI 行业新闻 <span class="count">共 12 条</span></h2>
+<div class="card">
+<h3>特朗普称不会签署芯片出口管制法案，但允许其自动成为法律 <span class="tag tag-hot">重磅</span></h3>
+<p>NBC News 美国东部时间 12 月 27 日 17:03（上海时间 12 月 28 日 06:03）报道，美国总统特朗普周日在社交媒体发文称：“我不会签署《2026 年出口管制现代化法案》，因为它没有必要，并且严重损害我们与中国的关系。”他在同一帖文末尾表示，会让这项“被误导的立法”继续推进，但不会签字。据 Congress.gov，法案 12 月 21 日送交总统，此前在国会两院均获全票通过；若特朗普在 1 月 1 日前既不签署也不否决，法案将自动成为法律。三天前，特朗普还对 NBC News 表示“我会签署”。TechCrunch 援引 Axios 报道，白宫代表特朗普向国会共和党人传递的信息称，新出口管制“可能最终真的导致第三次世界大战”。本条是 12 月 25 日、26 日两期“特朗普称将签署”及商务部回应的后续。</p>
+<div class="meta">NBC News / TechCrunch · 2026-12-28 · <a href="https://www.nbcnews.com/politics/white-house/trump-wont-sign-ai-chip-export-bill-unanimously-passed-cong-rcna616142" target="_blank" rel="noopener">原文 ↗</a></div>
+</div>
+<div class="card">
+<h3>OpenAI 宣称证明强 BSD 猜想，距弱形式证明仅隔 6 天 <span class="tag tag-hot">重磅</span></h3>
+<p>IT之家 12 月 27 日 22:42 报道，OpenAI 于当地时间 12 月 25 日在其官方 GitHub 数学仓库上传新的预印本与配套文件，宣称证明了包含首项非零系数公式的强 BSD 猜想，以及更广泛的数域上阿贝尔簇的 BSD 猜想。同期上传的还有《Synthetic arithmetic cohomology》（I–IV）、《Artin holomorphy and positive interpolation》等配套论文及 Lean 形式化证明文件。OpenAI 还对 12 月 19 日发布的一篇论文做了一处单句更正，称不影响定理本身。6 天前，OpenAI 曾发布一篇 896 页论文，声称证明了有理数域上椭圆曲线的 BSD 秩猜想；MIT 数论学家 Andrew Sutherland 12 月 20 日表示，该弱形式版本的 Lean 证明通过了他的 48 项独立内核检查。新增的强形式证明尚未经过同行评审，也暂无主流科学媒体的独立核实。按克雷数学研究所规则，千禧年大奖需成果发表并经过至少两年、获得数学界普遍认可后才可能评定，其官网仍将 BSD 猜想列为未解决。</p>
+<div class="meta">IT之家 / OpenAI GitHub · 2026-12-27 · <a href="https://www.ithome.com/1/048/260.htm" target="_blank" rel="noopener">原文 ↗</a></div>
+</div>
+<div class="card">
+<h3>Google DeepMind 为 Gemini 部署专门的密码分析防护</h3>
+<p>Google DeepMind 12 月 27 日发布博客《Dedicated cryptanalysis safeguards for Gemini》，称近期密码分析进展显示，一些广泛使用的密码方案面对借助 AI 或量子计算机的攻击者时，并不像此前认为的那样安全。DeepMind 表示，将更新生成式 AI 禁止使用政策，更明确地禁止用其模型降低广泛使用的密码体系的安全性；并已开始在最新 Gemini 模型（目前为 Carbon 与 Neon）上部署防护，防止用 Gemini 破解广泛使用的密码方案、削弱密码学依赖的困难性假设，或以影响密码学的方式缩小计算复杂性类别之间的差距。DeepMind 称会尽量减少对防御性安全、教育和科研的影响，防御者仍可用 Gemini 将代码迁移到后量子密码，学术研究仍可借助 Gemini 学习密码分析算法、生成和检查数学证明，但也承认此类防护偶尔会造成不必要的拒答。</p>
+<div class="meta">Google DeepMind · 2026-12-27 · <a href="https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/" target="_blank" rel="noopener">原文 ↗</a></div>
+</div>
+<div class="card">
+<h3>据财新报道，50 多家支付机构银企直连结算账户遭 AI 辅助入侵</h3>
+<p>IT之家 12 月 27 日 23:20 援引财新报道，多位支付行业人士称，50 多家第三方支付机构的银企直连业务端口结算账户遭到黑客借助 AI 工具发起的入侵，个别企业账户资金被盗划数百万元，最近一波攻击发生在 12 月 24 日夜间。报道称，这是今年 9 月以来 AI 辅助攻击全球金融系统浪潮中的首个中国大陆案例。据每日经济新闻，12 月 27 日多家支付机构证实近日确实受到攻击；有机构称通过系统防控和安全认证确保了资金和信息安全。金蝶软件在紧急通知中建议银企直联客户在银行端增加二次确认。网络安全公司 Group-IB 统计，2026 年 8 月至 12 月初其监测到的 AI 驱动入侵活动波及全球 54 家金融机构，上半年仅 1 家。</p>
+<div class="meta">IT之家 / 财新 / 每日经济新闻 · 2026-12-27 · <a href="https://www.ithome.com/1/048/264.htm" target="_blank" rel="noopener">原文 ↗</a></div>
+</div>
+<div class="card">
+<h3>怀疑未公开科研构想被 Anthropic 获取，首尔大学副教授宣布停用 Claude</h3>
+<p>IT之家 12 月 27 日 15:12 援引韩联社报道，计算生物学家、首尔大学生命科学部副教授 Martin Steinegger 近日宣布停止使用 Anthropic 的 Claude。他向韩联社表示，自己此前曾在 Claude 中讨论尚未公开的科研构想，最近却收到 Anthropic 员工发来的相关邮件，两者内容明显重合；但他也表示，目前无法证明两者之间存在因果关系。报道提到，Anthropic 近期在美国旧金山设立了一家由 AI 和机器人开展实验的生物学研究实验室。Steinegger 认为，科学家与 AI 分享的未公开构想越来越多，却很难知道这些信息如何被处理，当 AI 企业成为科研竞争者时问题会更严重；他还指出，Anthropic 的安全限制措施正频繁阻碍正当的计算生物学研究。</p>
+<div class="meta">IT之家 / 韩联社 · 2026-12-27 · <a href="https://www.ithome.com/1/048/160.htm" target="_blank" rel="noopener">原文 ↗</a></div>
+</div>
+<div class="card">
+<h3>补记：METR 评估称 Anthropic 内部 Model 7 不写出思维链也能完成难题</h3>
+<p>The Decoder 上海时间 12 月 27 日 03:10 报道，METR 对 Anthropic 的评估显示，内部模型 Model 7 在关闭书面推理后，仍能完成数学证明、高难度填字和编写攻击代码等任务。METR 12 月 22 日发布的报告称，在限制输出长度、不使用思维链的条件下，Model 7 在 2026 年 12 月普特南试题的 12 道题上 5 次尝试全部获得 AI 评分满分；在输出限制为 320 字符以内时，它也能写出逃逸文本编辑器沙箱的短脚本。METR 估计，Model 7 不使用思维链的任务时间跨度可能比 Mythos 5.2 长约 10 至 50 倍，但强调测量非常不确定。METR 认为，这意味着思维链未必完整反映模型的思考过程，依赖阅读思维链的监督因此更不可靠。该报道发布于本期窗口开始前，此前日报未单独收录这一发现，今日补记。</p>
+<div class="meta">METR / The Decoder · 2026-12-27 · <a href="https://metr.org/blog/2026-12-22-anthropic-alignment-assessment/" target="_blank" rel="noopener">原文 ↗</a></div>
+</div>
+<div class="card">
+<h3>微软确认 OneDrive 和 SharePoint 开发已引入 AI 智能体编程</h3>
+<p>IT之家 12 月 27 日 06:44 报道，微软应用与智能体业务执行副总裁 Jeff Teper 12 月 24 日在 X 发文，确认 OneDrive 和 SharePoint 团队正在借助 AI 智能体进行软件开发，以提升服务的安全性、可靠性和运行速度。报道回顾，纳德拉 2025 年 4 月曾表示微软部分项目代码仓库中可能已有 20% 至 30% 的代码由软件自动生成；微软 2026 年 2 月也曾确认正在使用新一代工程智能体，把代码开发、问题追踪、遥测数据和用户反馈等环节连接起来。目前无法确定 OneDrive 和 SharePoint 中究竟有多少代码由 AI 智能体编写。</p>
+<div class="meta">IT之家 / X · 2026-12-27 · <a href="https://www.ithome.com/1/047/993.htm" target="_blank" rel="noopener">原文 ↗</a></div>
+</div>
+<div class="card">
+<h3>SK 海力士宣布完成 HBM4E 研发并进入量产</h3>
+<p>IT之家 12 月 27 日 08:13 报道，SK 海力士当天宣布新一代 HBM4E 研发完成，正式进入量产。此次率先量产的是 8 层堆叠 HBM4E，由 8 颗容量 32Gb 的 DRAM 裸片堆叠而成，容量 32GB。SK 海力士称，客户所需的 HBM 容量与堆叠层数正重新聚焦于 8 层 32GB 产品；公司今年 6 月已向客户提供 12 层 48GB HBM4E 样品。SK 海力士表示，与上一代 HBM4 相比，HBM4E 单引脚数据传输速率超过 16Gbps，能效提升超过 20%；产品采用第六代 10nm 级（1c）制程 DRAM 裸片、12nm 基底裸片及 MR-MUF 封装。公司还将扩大 8 层和 12 层标准型产品供应，并与主要客户开发定制化 HBM。</p>
+<div class="meta">IT之家 / SK 海力士 · 2026-12-27 · <a href="https://www.ithome.com/1/048/009.htm" target="_blank" rel="noopener">原文 ↗</a></div>
+</div>
+<div class="card">
+<h3>索尼 PlayStation 隐私政策写明可用玩家个人信息训练 AI，未提供退出选项</h3>
+<p>IT之家 12 月 27 日 09:07 报道，索尼近日通过邮件通知用户更新 PlayStation 隐私政策，明确表示可能使用玩家个人信息开发与训练人工智能和机器学习模型。新版政策版本号为 10（08.2026），已于 2026 年 9 月 29 日生效，但多数玩家直到最近才收到通知。此次更新把各地区隐私政策整合为全球统一文件。新政策未说明哪些数据可用于训练，只笼统提及“个人信息”；按 PlayStation 的定义，个人信息涵盖语音及文字消息、客服通话录音、用户生成内容、游戏录像、游戏内操作等。索尼没有为不希望数据用于训练 AI 的玩家提供退出选项。截至报道时，索尼尚未证实是否已开始用玩家数据训练模型，也未解释通知为何延迟数月。</p>
+<div class="meta">IT之家 · 2026-12-27 · <a href="https://www.ithome.com/1/048/017.htm" target="_blank" rel="noopener">原文 ↗</a></div>
+</div>
+<div class="card">
+<h3>韩国“全民 AI”上线 12 天频出常识错误，三大运营商展开整改</h3>
+<p>IT之家 12 月 27 日 19:33 援引韩联社报道，韩国科学技术信息通信部当天表示，为减少面向公众的 AI 服务“全民 AI”上线以来暴露的推理错误，SK 电讯、KT 和 Kakao 已通过追加模型训练等方式展开整改。该服务 12 月 15 日上线。典型错误包括：用户问洗车场离家 50 米是走路还是开车去，AI 以距离近为由建议步行；比较 9.11 和 9.9 时回答 9.11 更大。开发团队为此追加训练了 102 组同类问答，要求 AI 作答前重新核对提问前提；针对数字比较，改为先核对小数点后的位数。针对韩国历史文化类提问，研发方额外补充了 1000 条基础常识数据，并扩大实时网页搜索容量。本条是 12 月 27 日日报所收“韩国总统力推全民 AI 服务”的后续。</p>
+<div class="meta">IT之家 / 韩联社 · 2026-12-27 · <a href="https://www.ithome.com/1/048/223.htm" target="_blank" rel="noopener">原文 ↗</a></div>
+</div>
+<div class="card">
+<h3>WIRED：AI 加速发现漏洞，苹果 iOS 2026 年修复漏洞数已超去年两倍</h3>
+<p>IT之家 12 月 27 日 16:58 援引 WIRED 美国当地时间 12 月 26 日报道，随着 AI 工具加快漏洞挖掘，苹果、谷歌和微软 2026 年均迎来史上规模最大的补丁周期。报道统计，苹果 iOS 修复漏洞数从 2025 年的 356 个增至 2026 年的 798 个，含安全修复的更新从 20 次增至 27 次；谷歌 Android 从 555 个增至 755 个；Chrome 自 9 月起由四周一更缩短为两周一更。苹果 12 月的一次 iPhone 安全更新修复了超过 130 个漏洞。Rapid7 的 Rik Ferguson 警告，厂商推送补丁的窗口期可能不断缩短。安全顾问 Daniel Card 则指出，修复需要经过测试和灰度发布，操之过急容易引入新问题。</p>
+<div class="meta">IT之家 / WIRED · 2026-12-27 · <a href="https://www.ithome.com/1/048/200.htm" target="_blank" rel="noopener">原文 ↗</a></div>
+</div>
+<div class="card">
+<h3>国家数据局：我国智算规模达 308 万 PFLOPS</h3>
+<p>IT之家 12 月 27 日 17:50 报道，据中青报 26 日从国家数据局了解到，截至目前我国智算规模已达 308 万 PFLOPS。国家数据局表示，2027 年将深化全国一体化数据市场建设，包括研究形成涵盖数据产权、收益分配、安全治理等方面的细化指引，加快出台完善数据规则赋能人工智能创新发展的政策，支持合法获取的数据用于 AI 训练和推理，推动建立公共数据资源开发利用责任制，并组织制定《国家数据基础设施建设行动计划》。《中国数据产业发展报告（2026）》显示，截至 2025 年底我国数据产业规模达到 6.78 万亿元，同比增长 15.7%。</p>
+<div class="meta">IT之家 / 中青报 / 国家数据局 · 2026-12-27 · <a href="https://www.ithome.com/1/048/211.htm" target="_blank" rel="noopener">原文 ↗</a></div>
+</div>
+</section>
+<section id="sec-papers">
+<h2>📄 arXiv 前沿论文精选 <span class="count">共 6 篇</span></h2>
+<div class="card">
+<h3>Hy-World 3：生成高分辨率、大规模且可编辑的 3D 世界</h3>
+<div class="paper-authors">Hy World 3: Towards High-Resolution, Large-Scale, and Editable 3D Worlds Generation<br>HyWorld Team（腾讯） · arXiv 12-21 提交，The Decoder 12-27 报道</div>
+<p style="margin-top:6px">技术报告介绍 Hy-World 3，在 Hy-World 2 的基础上推进高分辨率、大规模、可编辑的 3D 世界生成。系统由生成器、重建器和编排器三个模块组成：生成器产出全景图和高分辨率新视角，支持创建和探索大型 3D 场景；重建器生成几何准确、视觉逼真的 3D 表示；编排器借助编程智能体编辑和拆分重建后的场景，并整合网格资产，便于下游仿真和应用。报告展示了 3D 世界生成、交互式探索和智能体辅助 3D 编辑等应用。The Decoder 报道称，Hy-World 3 可把文本、图像或全景图转成可探索、可重新布置的 3D 场景。</p>
+<div class="meta"><a href="https://arxiv.org/abs/2612.34622" target="_blank" rel="noopener">arXiv ↗</a></div>
+</div>
+<div class="card">
+<h3>学习该记住什么：面向长期智能体的专用记忆写入模型</h3>
+<div class="paper-authors">Learning What to Remember: Dedicated Memory Writers for Long-Term AI Agents<br>Heng You, Jinyi Liu, Haoran Li 等（共 10 位作者） · Hugging Face Daily Papers 12-24 收录</div>
+<p style="margin-top:6px">长期记忆系统依赖记忆写入器从交互历史中提取和整理重要信息，但仅靠提示词驱动的通用大模型难以同时兼顾信息完整性、结构一致性和输出成本。论文提出基于 Qwen3.5-9B 的专用记忆写入模型 MemoraX-Text-Writer-1.0（MemoraX W1），用统一的五字段协议生成结构化、可追溯的记忆，并经过监督微调和两阶段强化学习，分别得到质量优先的 Quality Writer 和长度优先的 Efficient Writer。在三个内部监测集上，Efficient Writer 的序列化记忆 token 总数比 Quality Writer 少 52.1%，离线问答平均分下降 3.13 分。作者称，在私有基准和八个公开基准上，各设置的最高分均由使用这两种写入器之一的记忆系统取得。</p>
+<div class="meta"><a href="https://arxiv.org/abs/2612.37536" target="_blank" rel="noopener">arXiv ↗</a></div>
+</div>
+<div class="card">
+<h3>组织化 AGI：从自主智能体到自我演化的组织</h3>
+<div class="paper-authors">Organizational AGI: From Autonomous Agents to Self-Evolving Organizations<br>Cheng Yang, Youjin Wang, Kun Liu 等（共 12 位作者） · Hugging Face Daily Papers 12-25 收录</div>
+<p style="margin-top:6px">论文提出 Organizational AGI，把通用智能的目标从单个模型转向持久、自我演化的智能体组织，使其能在严格安全控制下调整角色、沟通结构、共享记忆和协作规则。作者形式化了五个组织工作层级、区分组织自主性与运行保障的双轴成熟度框架，以及包含集体认知、环境执行、组织协调和安全治理的四模块参考架构。对 210 种智能体架构和基准的定量分析显示，调整沟通结构、根据过往运行更新协调代码、保存共享协作规则，有助于团队超过固定流程，并在成员被替换后保持表现。作者也指出，复杂企业任务和多年期模拟中的准确率明显下降，构建可靠的长期智能体组织仍是开放难题。</p>
+<div class="meta"><a href="https://arxiv.org/abs/2612.31967" target="_blank" rel="noopener">arXiv ↗</a></div>
+</div>
+<div class="card">
+<h3>TraceCraft：在可执行环境中合成并验证智能体轨迹</h3>
+<div class="paper-authors">TraceCraft: Synthesizing and Verifying Agent Trajectories in Executable Environments<br>Xingshan Zeng, Haiwei Xue, Jinbin Fu 等（共 9 位作者） · arXiv 12-25 新列表</div>
+<p style="margin-top:6px">训练可靠的工具使用智能体，需要反映真实用户行为、可执行动作和可验证结果的交互数据。论文提出模块化框架 TraceCraft，根据可用能力、用户画像和环境画像组合场景，并基于初始状态同时生成任务和成功判定标准；自适应的用户模拟器与在可执行环境中行动的助手交互。质量控制结合规则检查、模型评估以及由策略和观察推导的不变量。经过质量控制后，流程在四个环境来源中保留了超过 8 千条轨迹、超过 9 万个可训练的助手回合。作者称，用这些数据做监督微调后，Qwen3-4B 和 Qwen3-8B 在四个代表性基准上的平均分均有提升。代码已公开。</p>
+<div class="meta"><a href="https://arxiv.org/abs/2612.40269" target="_blank" rel="noopener">arXiv ↗</a></div>
+</div>
+<div class="card">
+<h3>擅长读取不等于擅长写入：循环语言模型中的 KV 缓存复用</h3>
+<div class="paper-authors">Good Readers Can Be Poor Writers: KV Cache Reuse in Looped Language Models<br>Mengqi Li, Xiao Li（共 2 位作者） · arXiv 12-25 新列表</div>
+<p style="margin-top:6px">循环 Transformer 在每个 token 上重复使用同一组层多次，每一遍都会写入新的键和值。论文在冻结的 Ouro 和 ARLoop 上区分“读取”和“写入”两种角色，发现擅长读取缓存的策略未必擅长构建缓存：在 Ouro-1.4B 的 1,280 道 MMLU-Pro 题上，一种减半 KV 的策略在 Ouro 自身缓存上领先另一种 4.4 分，但当两者各自构建缓存时反而落后 8.0 分。作者据此给出精确的预填充关键路径等分析。在 vLLM 中，按类别区分前缀可避免静默错误；只读的末端复用方法可在不同循环深度间共享同一前缀，预填充速度提升 2.97 倍，12 遍时显存从 72 GiB 降至 24 GiB。</p>
+<div class="meta"><a href="https://arxiv.org/abs/2612.41143" target="_blank" rel="noopener">arXiv ↗</a></div>
+</div>
+<div class="card">
+<h3>Multivac-RSI：用统一循环与统一闸门支持通用递归自我改进</h3>
+<div class="paper-authors">Multivac-RSI: Enabling General Recursive Self-Improvement with a Unified Loop and Gate<br>Guanxu Chen, Qihao Lin, Jingyi Yang 等（共 9 位作者） · Hugging Face Daily Papers 12-25 收录</div>
+<p style="margin-top:6px">论文提出面向通用递归自我改进的平台 Multivac-RSI，作为改进算法与实验环境之间的中介。统一循环支持灵活组合和动态改写演化算法，其自相似的递归嵌套使智能体能够迭代改进自身的改进方法；统一闸门为异构设备和运行环境提供受控访问，以保证安全执行和可靠评估。作者在文本、图像、视频、音频等模态，以及 CPU、GPU、KVM 桌面、容器和 3D 模拟器等环境中进行了验证，实验覆盖科学发现、电脑操作、具身操作和网络优化。</p>
+<div class="meta"><a href="https://arxiv.org/abs/2612.39353" target="_blank" rel="noopener">arXiv ↗</a></div>
+</div>
+</section>
+<section id="sec-models">
+<h2>🤖 新模型发布与开源动态 <span class="count">共 3 个</span></h2>
+<div class="card">
+<h3>Hy-World 3 <span class="tag tag-oss">腾讯</span></h3>
+<p>腾讯混元的 3D 世界模型，可根据文本、图像或全景图生成可探索的 3D 场景，并用编程智能体把场景中的物体拆成可移动、可替换的模型。技术报告称系统由生成器、重建器和编排器组成，面向游戏开发、VR 和机器人虚拟环境等用途。The Decoder 12 月 27 日报道称，Hy-World 3 在腾讯公布的对比中超过同类方案，但几何质量未达到腾讯自己设定的标准。论文页面列出项目页，但本轮未在 Hugging Face 检索到 Hy-World 3 的开放权重。</p>
+<div class="meta"><a href="https://arxiv.org/abs/2612.34622" target="_blank" rel="noopener">详情 ↗</a></div>
+</div>
+<div class="card">
+<h3>MemoraX-Text-Writer-1.0（MemoraX W1） <span class="tag tag-oss">MemoraX AI</span></h3>
+<p>面向长期智能体记忆系统的专用记忆写入模型系列，基于 Qwen3.5-9B，用统一的五字段协议把交互历史整理成结构化、可追溯的记忆。技术报告提供质量优先和长度优先两个版本，并探索用系统提示在同一模型中切换两种模式。报告中的对比数据均为作者自述。</p>
+<div class="meta"><a href="https://arxiv.org/abs/2612.37536" target="_blank" rel="noopener">详情 ↗</a></div>
+</div>
+<div class="card">
+<h3>Hugging Face 热门趋势快照 <span class="tag tag-oss">Hugging Face</span></h3>
+<p>本轮抓取 Hugging Face trending 列表时，前列包括 zai-org/GLM-5.4（1,050 赞）、meta-models/Muse-Glimmer-1.5-30B（2,154 赞）、mistralai/NemoChonk-Nano-95B-A7B-Preview（2,945 赞）、Qwen/Qwen4-35B-A3B（11,953 赞）、deepseek-ai/DeepSeek-V4.1-Flash-1214（5,304 赞）和 FermionResearch/Neutrino-2（617 赞）；inclusionAI/Ling-3.3-flash 为 433 赞，nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF 为 447 赞。本轮新模型列表中未见假期后新发布的知名基础模型。</p>
+<div class="meta"><a href="https://huggingface.co/models?sort=trending" target="_blank" rel="noopener">详情 ↗</a></div>
+</div>
+</section>
+<section id="sec-ecosystem">
+<h2>🧩 Agent / MCP / Skill 生态动态 <span class="count">共 4 条</span></h2>
+<div class="card">
+<h3>谷歌 Antigravity 开放云端部署，用户可直接发布应用</h3>
+<p>IT之家 12 月 27 日 11:32 报道，谷歌 Antigravity 负责人 Varun Mohan 当天在 X 发文称，所有 Antigravity 用户现可直接通过 Google Cloud 远程代理部署应用，无需在本地配置云工具。据官方文档，符合条件的 Google AI Pro 或 Ultra 个人账号可免绑信用卡，最多免费部署 10 个线上应用；系统会自动配置 Cloud Run、Firestore 和 Google 登录，并生成可分享的 HTTPS 链接。应用超出 Google Cloud Starter Tier 额度时可原地升级，无需重新部署。</p>
+<div class="meta">IT之家 / Google · <a href="https://www.ithome.com/1/048/042.htm" target="_blank" rel="noopener">原文 ↗</a></div>
+</div>
+<div class="card">
+<h3>Qwen Code v0.32.0：Skills 改为从安装路径运行，Web Shell 增强表格与团队面板</h3>
+<p>QwenLM/qwen-code 于 2026-12-26 07:10 UTC（上海时间 12 月 26 日 15:10）发布 v0.32.0。发布说明列出一项破坏性变更：Serve 不再每轮复制 Skills，而是从安装路径运行，以保留相对导入以及正常的发现、权限和钩子。新版还为 Web Shell 增加会话级实时 Agent Team 面板，支持表格选区、图表和语音听写设置；一次性运行中需要批准的工具调用会先交给 PermissionRequest 钩子处理。该版本发布于本期窗口之前，此前日报未收录，今日补记。</p>
+<div class="meta">GitHub / QwenLM · <a href="https://github.com/QwenLM/qwen-code/releases/tag/v0.32.0" target="_blank" rel="noopener">原文 ↗</a></div>
+</div>
+<div class="card">
+<h3>PowerPoint 将支持用 Copilot 把幻灯片导出为 AI 配音视频</h3>
+<p>Windows Report 12 月 27 日报道，根据微软消息中心公告 MC1605705，Windows 和 Mac 版 PowerPoint 将提供“Export to Video, Enhanced with Copilot”。Copilot 会根据幻灯片、文字和演讲者备注生成视频脚本和 AI 配音，用户可预览并调整旁白和音乐，再导出为 MP4；后续还可在 Clipchamp 中继续编辑。该功能需要 Microsoft 365 Copilot 许可证，并通过组织账号使用 Clipchamp，演示文稿须保存在 OneDrive 或 SharePoint。微软称全球推送将于 2026 年 12 月下旬开始，预计 2027 年 1 月中旬完成。</p>
+<div class="meta">Windows Report / Microsoft 365 Message Center · <a href="https://windowsreport.com/microsoft-now-lets-copilot-turn-powerpoint-slides-into-narrated-videos/" target="_blank" rel="noopener">原文 ↗</a></div>
+</div>
+<div class="card">
+<h3>Windows 负责人称 AI 智能体成为操作系统的新用户，微软推进容器隔离</h3>
+<p>IT之家 12 月 27 日 18:21 援引 Windows Latest 报道，微软 Windows 负责人 Pavan Davuluri 表示，操作系统现有的许多安全措施基于传统应用使用模式，而 AI 智能体能够持续运行数小时、自行编写代码，因此微软正通过容器技术将其隔离，并施加它们无法自行更改的规则。报道回顾，微软 10 月 7 日在 Windows 11 推出开源的 Microsoft Execution Containers（MXC），允许开发者或企业 IT 管理员预先设定智能体可访问的文件和网络地址，由系统强制执行。微软此前透露，OpenAI 已在 Codex 中默认启用 MXC，Meta 已在数万台 Windows 设备上运行该技术。</p>
+<div class="meta">IT之家 / Windows Latest · <a href="https://www.ithome.com/1/048/214.htm" target="_blank" rel="noopener">原文 ↗</a></div>
+</div>
+</section>
+<footer>由运营 · daily-ai-digest 生成 · 早六日报（采集窗口 12-27 06:20 至 12-28 06:25，Asia/Shanghai）</footer>
+</div>
+<!-- digest-ui2:js -->
+
+<script>
+(function(){
+  var note=document.querySelector('header .note');
+  if(note){
+    var btn=document.querySelector('.note-toggle');
+    if(!btn){
+      btn=document.createElement('button');
+      btn.type='button';
+      btn.className='note-toggle';
+      btn.setAttribute('aria-expanded','false');
+      btn.textContent='展开';
+      note.insertAdjacentElement('afterend', btn);
+    }
+    function measureNeeds(){
+      var open=note.classList.contains('is-open');
+      if(open) note.classList.remove('is-open');
+      var needs=note.scrollHeight>note.clientHeight+2;
+      if(open) note.classList.add('is-open');
+      return needs;
+    }
+    function syncBtn(){
+      var open=note.classList.contains('is-open');
+      btn.setAttribute('aria-expanded', open?'true':'false');
+      btn.textContent=open?'收起':'展开';
+      if(!open && !measureNeeds()) btn.hidden=true;
+      else btn.hidden=false;
+    }
+    btn.addEventListener('click', function(){
+      note.classList.toggle('is-open');
+      syncBtn();
+    });
+    requestAnimationFrame(syncBtn);
+    window.addEventListener('resize', function(){ if(!note.classList.contains('is-open')) syncBtn(); });
+  }
+  var topLink=document.querySelector('.page-toc a.pt-top');
+  if(topLink){
+    topLink.addEventListener('click', function(e){
+      e.preventDefault();
+      window.scrollTo({top:0,behavior:'smooth'});
+      try{ history.replaceState(null,'',location.pathname+location.search); }catch(_){}
+    });
+  }
+})();
+</script>
+</body>
+</html>
