@@ -843,7 +843,7 @@
       "open": "闭源",
       "lic": "专有",
       "src": "官方",
-      "note": "<b>月之暗面 2026-12-22 官方发布 Kimi K3.2 Flash（Kimi 首款 Flash 模型）</b>；AA Changelog 新增「Kimi K3.2 Flash scores 43 on the Artificial Analysis Intelligence Index」，AA 模型库 intelligenceIndex <u>42.8581</u>（表内 42.9／整数 43；v5.1 同口径），AA 标注 Reasoning、Default effort max，故记 Max 档。AA 记闭源（Proprietary model，Weights: Not available），1M 上下文，文本+图像输入；HF moonshotai 官方账号未见 K3.2 权重，官方博客称将在未来数周开放权重。<b>Kimi 官方定价页 platform.kimi.ai 本窗新增 kimi-k3.2-flash 行：输入 $0.30／输出 $1.20／缓存命中 $0.006 每百万 tokens</b>（5 分钟缓存写 $0.30、1 小时 $0.60），官方博客同价；但定价页注明「kimi-k3.2-flash isn't available on the Kimi API Platform yet」，官方称 API 将于近期开放，AA 亦标 No publicly available API。主性价分按官方已公布价计。官方称其为面向日常高频任务的更快、更省模型，K3.1 Pro 在高难度任务上仍更强；与 K3.1 Pro 分属不同型号，K3.1 Pro 保留。",
+      "note": "<b>月之暗面 2026-12-22 官方发布 Kimi K3.2 Flash（Kimi 首款 Flash 模型）</b>；AA Changelog 新增「Kimi K3.2 Flash scores 43 on the Artificial Analysis Intelligence Index」，AA 模型库 intelligenceIndex <u>42.8581</u>（表内 42.9／整数 43；v5.1 同口径），AA 标注 Reasoning、Default effort max，故记 Max 档。AA 记闭源（Proprietary model，Weights: Not available），1M 上下文，文本+图像输入；HF moonshotai 官方账号未见 K3.2 权重，官方博客称将在未来数周开放权重。<b>Kimi 官方定价页 platform.kimi.ai 本窗新增 kimi-k3.2-flash 行：输入 $0.30／输出 $1.20／缓存命中 $0.006 每百万 tokens</b>（5 分钟缓存写 $0.30、1 小时 $0.60），官方博客同价；2026-12-28 17:00（上海）复核：官方定价页已去掉「kimi-k3.2-flash isn’t available on the Kimi API Platform yet. Please contact sales for access.」，单价仍为输入 $0.30／输出 $1.20／缓存命中 $0.006。官方 K3.2 Flash 快速开始页写明调用前确认账户余额，并给出模型名 kimi-k3.2-flash 的 API 示例。HF moonshotai 官方账号仍未见 K3.2 权重。主性价分按官方已公布价计。官方称其为面向日常高频任务的更快、更省模型，K3.1 Pro 在高难度任务上仍更强；与 K3.1 Pro 分属不同型号，K3.1 Pro 保留。",
       "cost": 0.6,
       "ability": 67.7,
       "costscore": 59.63055913816497,
@@ -2234,6 +2234,14 @@
     }
   ],
   "changes": [
+    {
+      "d": "12-28",
+      "t": "Kimi K3.2 Flash 官方定价页去掉「API 平台暂未开放、需联系销售」说明；单价、综合分、等级、名次不变",
+      "m": [
+        "Kimi K3.2 Flash"
+      ],
+      "s": "<b>Kimi 官方定价页 <code>https://platform.kimi.ai/docs/pricing/chat</code> 本窗已不再写「kimi-k3.2-flash isn’t available on the Kimi API Platform yet. Please contact sales for access.」</b>。15:00 窗该句仍在。单价未变：输入 $0.30／输出 $1.20／缓存命中 $0.006 每百万 tokens（5 分钟缓存写 $0.30、1 小时 $0.60）。官方快速开始页写明「Before calling Kimi K3.2 Flash, make sure your account has an available balance」，并给出以 <code>kimi-k3.2-flash</code> 为模型名的调用示例。综合分仍 <b>64（B）</b>，第 37 位。HF moonshotai 官方账号仍未见 K3.2 权重，开放状态仍记闭源。主表仍 97 个配置，AA 仍 v5.1.1。汇率仍为 2026-12-28 9:15 中间价 6.7017。"
+    },
     {
       "d": "12-28",
       "t": "SubQ Savant 1.5 官方 5 折截止由 December 27th 延至 January 3rd, 5 PM PST（上海 2027-01-04 09:00）；折后价、综合分、等级、名次不变",
