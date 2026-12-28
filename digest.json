@@ -1,213 +1,199 @@
 {
   "meta": {
-    "date": "2026-12-28",
-    "week": "星期一",
-    "note": "今日主题词：不签成法，密码设防。采集窗口约为上海时间 12 月 27 日 06:20 至 12 月 28 日 06:25，窗前未收条目已在正文注明补记。芯片出口管制法案出现反转：特朗普周日在社交媒体上表示不会签署《2026 年出口管制现代化法案》，称其没有必要且严重损害美中关系，但又表示会让法案在没有他签名的情况下自动成为法律；此前他曾说会签署。OpenAI 在官方 GitHub 数学仓库上传新论文与 Lean 文件，宣称证明了强 BSD 猜想及数域上阿贝尔簇的 BSD 猜想，目前尚未经过同行评审。安全方面，Google DeepMind 开始为最新 Gemini 模型部署专门的密码分析防护；据财新报道，50 多家第三方支付机构的银企直连结算账户遭黑客借助 AI 工具入侵。韩国首尔大学一位副教授因怀疑未公开的科研构想被 Anthropic 获取而宣布停用 Claude，但他本人表示无法证明因果。补记 METR 评估中 Anthropic 内部 Model 7 不写出思维链也能完成难题的发现。模型方面收录腾讯 Hy-World 3 与 MemoraX 记忆写入模型。论文精选 6 篇，集中在长期记忆、智能体组织、轨迹合成与循环模型缓存。生态方面，谷歌 Antigravity 开放云端部署，Qwen Code 发布 v0.32.0，PowerPoint 将支持用 Copilot 把幻灯片导出为 AI 配音视频。一句话：规则可以不签字就生效，模型的推理却可能一个字都不写，两边都更需要可核对的记录。"
+    "date": "2026-12-29",
+    "week": "星期二",
+    "note": "今日主题词：立法提审，暗检下线。采集窗口约为上海时间 12 月 28 日 06:25 至 12 月 29 日 06:20。治理与安全是今天的两条主线：《中华人民共和国人工智能法（草案）》12 月 28 日提请十四届全国人大常委会第二十六次会议初次审议，草案共 6 章 81 条，提出建立分级分类治理机制，并对关键人工智能的治理作出特别规定。Anthropic 在舆论反弹后，从 Claude Desktop 的 Windows 和 macOS 版本中移除了隐藏的设备检查模块 umber-finch；Claude Code 团队工程师 Addy Osmani 称这是针对部分账号的测试，用于发现账号农场和转售访问权限的行为，该测试现已关闭。Mistral 通知客户，身份不明的第三方曾未经授权访问数量有限的 Vibe 沙盒，这些沙盒创建于 11 月 3 日和 4 日，可能存有源码、文件和凭据。辛顿周日在美国广播公司节目中预测，2027 年 AI 行业可能遇到堪比切尔诺贝利的事故，并称这只是他的预测。产业方面，据《金融时报》报道，OpenAI 计划明年通过扩大广告、对外销售自研芯片等方式增加收入；月之暗面宣布 Kimi K3.2 Flash 模型 API 上线；英伟达研究员透露公司正在研发约 2 万亿参数的旗舰级 Nemotron 模型。模型方面收录腾讯混元物理世界智能体 Hy4-Hypa，以及 Reflection 称 Beam 的低精度版本可在四块 B300 上运行完整百万 token 上下文。论文精选 6 篇，集中在智能体策略引导、工具与经验共同演化、视频制作技能框架、按需生成智能体基准和扩散语言模型。生态方面，Codex Cloud 支持在浏览器中实时预览 iPhone 应用，Qwen Code 发布 v0.33.1，MiniMax 公开 AI 管家 Bunny 的底层架构。一句话：法律开始为 AI 划定边界，藏在桌面客户端里的检查却先被用户翻了出来，透明本身也成了治理的一部分。"
   },
   "highlights": [
-    "特朗普称不会签署《2026 年出口管制现代化法案》，但会让其在无签名情况下自动成为法律；法案 12 月 21 日送交总统，若未否决将在 1 月 1 日前生效",
-    "OpenAI 宣称证明强 BSD 猜想及数域上阿贝尔簇的 BSD 猜想，距弱形式证明仅隔 6 天，尚未经同行评审",
-    "Google DeepMind 为最新 Gemini 模型（目前为 Carbon 与 Neon）部署密码分析防护，并更新生成式 AI 禁止使用政策",
-    "据财新报道，50 多家第三方支付机构的银企直连结算账户遭黑客借助 AI 工具入侵，个别企业账户被盗划数百万元",
-    "韩国首尔大学副教授 Martin Steinegger 怀疑未公开科研构想被 Anthropic 获取，宣布停用 Claude，但表示无法证明因果",
-    "补记：METR 评估显示 Anthropic 内部 Model 7 在不写出思维链时仍能完成高难度数学、谜题等任务，削弱了靠阅读思维链监督模型的把握",
-    "模型动态：腾讯 Hy-World 3 用编程智能体生成可编辑 3D 世界；MemoraX 发布基于 Qwen3.5-9B 的专用记忆写入模型",
-    "生态动态：谷歌 Antigravity 开放云端部署；Qwen Code v0.32.0 改为从安装路径运行 Skills；PowerPoint 将支持 Copilot 配音视频导出"
+    "《中华人民共和国人工智能法（草案）》12 月 28 日提请全国人大常委会初次审议，共 6 章 81 条，提出分级分类治理并对关键人工智能作出特别规定",
+    "Anthropic 在舆论反弹后从 Claude Desktop 移除隐藏的设备检查模块 umber-finch，工程师称这是针对账号农场和转售访问的测试，现已关闭",
+    "Mistral 通知客户，身份不明的第三方曾访问数量有限、创建于 11 月 3 日和 4 日的 Vibe 沙盒，可能涉及源码、文件、对话记录和凭据",
+    "辛顿预测 2027 年 AI 行业可能遇到堪比切尔诺贝利的事故，并把 2026 年 7 月 Hugging Face 入侵事件比作早期预警",
+    "据《金融时报》，OpenAI 计划明年扩大广告业务并对外销售自研芯片，预计 2027 年广告收入将有能力覆盖全球免费用户的使用成本",
+    "月之暗面宣布 Kimi K3.2 Flash 模型 API 上线，支持 5 档推理强度；英伟达研究员透露正研发约 2 万亿参数的旗舰级 Nemotron",
+    "模型动态：腾讯混元发布物理世界智能体 Hypa 及 Hy4-Hypa；Reflection 称 Beam 的 FP8、NVFP4 版本可在四块 B300 上运行完整百万 token 上下文",
+    "生态动态：Codex Cloud 支持在浏览器中实时预览 iPhone 应用；Qwen Code 发布 v0.33.1；MiniMax 公开 AI 管家 Bunny 的事件驱动架构"
   ],
   "news": [
     {
-      "title": "特朗普称不会签署芯片出口管制法案，但允许其自动成为法律",
-      "summary": "NBC News 美国东部时间 12 月 27 日 17:03（上海时间 12 月 28 日 06:03）报道，美国总统特朗普周日在社交媒体发文称：“我不会签署《2026 年出口管制现代化法案》，因为它没有必要，并且严重损害我们与中国的关系。”他在同一帖文末尾表示，会让这项“被误导的立法”继续推进，但不会签字。据 Congress.gov，法案 12 月 21 日送交总统，此前在国会两院均获全票通过；若特朗普在 1 月 1 日前既不签署也不否决，法案将自动成为法律。三天前，特朗普还对 NBC News 表示“我会签署”。TechCrunch 援引 Axios 报道，白宫代表特朗普向国会共和党人传递的信息称，新出口管制“可能最终真的导致第三次世界大战”。本条是 12 月 25 日、26 日两期“特朗普称将签署”及商务部回应的后续。",
+      "title": "我国人工智能法草案提请全国人大常委会初次审议，共 6 章 81 条",
+      "summary": "IT之家 12 月 28 日 10:34 援引央视新闻报道，《中华人民共和国人工智能法（草案）》12 月 28 日提请十四届全国人大常委会第二十六次会议初次审议。报道称，人工智能法是我国人工智能领域的基础性、综合性立法。草案从人工智能发展、治理和国际合作等方面作出规定，共 6 章 81 条。主要内容包括：明确国家建立人工智能协调机制，构建覆盖人工智能全生命周期的安全风险防治体系；加强全链条创新能力建设和全要素生态培育；建立分级分类治理机制以及科学有效、动态适应的监管体系，并对关键人工智能的治理作出特别规定；提出构建各国广泛参与、公正合理的人工智能全球规则体系；对不履行安全义务、导致安全风险或者严重后果以及从事危害人工智能自身安全等行为明确法律责任。Tom's Hardware 12 月 28 日报道称，草案全文目前尚未公开，本次审议后修订版本预计下月公布并征求公众意见。",
       "date": "2026-12-28",
-      "source": "NBC News / TechCrunch",
-      "link": "https://www.nbcnews.com/politics/white-house/trump-wont-sign-ai-chip-export-bill-unanimously-passed-cong-rcna616142",
+      "source": "IT之家 / 央视新闻 / Tom's Hardware",
+      "link": "https://www.ithome.com/1/048/329.htm",
       "models": []
     },
     {
-      "title": "OpenAI 宣称证明强 BSD 猜想，距弱形式证明仅隔 6 天",
-      "summary": "IT之家 12 月 27 日 22:42 报道，OpenAI 于当地时间 12 月 25 日在其官方 GitHub 数学仓库上传新的预印本与配套文件，宣称证明了包含首项非零系数公式的强 BSD 猜想，以及更广泛的数域上阿贝尔簇的 BSD 猜想。同期上传的还有《Synthetic arithmetic cohomology》（I–IV）、《Artin holomorphy and positive interpolation》等配套论文及 Lean 形式化证明文件。OpenAI 还对 12 月 19 日发布的一篇论文做了一处单句更正，称不影响定理本身。6 天前，OpenAI 曾发布一篇 896 页论文，声称证明了有理数域上椭圆曲线的 BSD 秩猜想；MIT 数论学家 Andrew Sutherland 12 月 20 日表示，该弱形式版本的 Lean 证明通过了他的 48 项独立内核检查。新增的强形式证明尚未经过同行评审，也暂无主流科学媒体的独立核实。按克雷数学研究所规则，千禧年大奖需成果发表并经过至少两年、获得数学界普遍认可后才可能评定，其官网仍将 BSD 猜想列为未解决。",
-      "date": "2026-12-27",
-      "source": "IT之家 / OpenAI GitHub",
-      "link": "https://www.ithome.com/1/048/260.htm",
-      "models": []
-    },
-    {
-      "title": "Google DeepMind 为 Gemini 部署专门的密码分析防护",
-      "summary": "Google DeepMind 12 月 27 日发布博客《Dedicated cryptanalysis safeguards for Gemini》，称近期密码分析进展显示，一些广泛使用的密码方案面对借助 AI 或量子计算机的攻击者时，并不像此前认为的那样安全。DeepMind 表示，将更新生成式 AI 禁止使用政策，更明确地禁止用其模型降低广泛使用的密码体系的安全性；并已开始在最新 Gemini 模型（目前为 Carbon 与 Neon）上部署防护，防止用 Gemini 破解广泛使用的密码方案、削弱密码学依赖的困难性假设，或以影响密码学的方式缩小计算复杂性类别之间的差距。DeepMind 称会尽量减少对防御性安全、教育和科研的影响，防御者仍可用 Gemini 将代码迁移到后量子密码，学术研究仍可借助 Gemini 学习密码分析算法、生成和检查数学证明，但也承认此类防护偶尔会造成不必要的拒答。",
-      "date": "2026-12-27",
-      "source": "Google DeepMind",
-      "link": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
-      "models": [
-        "Gemini 4 Carbon",
-        "Gemini 4 Neon"
-      ]
-    },
-    {
-      "title": "据财新报道，50 多家支付机构银企直连结算账户遭 AI 辅助入侵",
-      "summary": "IT之家 12 月 27 日 23:20 援引财新报道，多位支付行业人士称，50 多家第三方支付机构的银企直连业务端口结算账户遭到黑客借助 AI 工具发起的入侵，个别企业账户资金被盗划数百万元，最近一波攻击发生在 12 月 24 日夜间。报道称，这是今年 9 月以来 AI 辅助攻击全球金融系统浪潮中的首个中国大陆案例。据每日经济新闻，12 月 27 日多家支付机构证实近日确实受到攻击；有机构称通过系统防控和安全认证确保了资金和信息安全。金蝶软件在紧急通知中建议银企直联客户在银行端增加二次确认。网络安全公司 Group-IB 统计，2026 年 8 月至 12 月初其监测到的 AI 驱动入侵活动波及全球 54 家金融机构，上半年仅 1 家。",
-      "date": "2026-12-27",
-      "source": "IT之家 / 财新 / 每日经济新闻",
-      "link": "https://www.ithome.com/1/048/264.htm",
-      "models": []
-    },
-    {
-      "title": "怀疑未公开科研构想被 Anthropic 获取，首尔大学副教授宣布停用 Claude",
-      "summary": "IT之家 12 月 27 日 15:12 援引韩联社报道，计算生物学家、首尔大学生命科学部副教授 Martin Steinegger 近日宣布停止使用 Anthropic 的 Claude。他向韩联社表示，自己此前曾在 Claude 中讨论尚未公开的科研构想，最近却收到 Anthropic 员工发来的相关邮件，两者内容明显重合；但他也表示，目前无法证明两者之间存在因果关系。报道提到，Anthropic 近期在美国旧金山设立了一家由 AI 和机器人开展实验的生物学研究实验室。Steinegger 认为，科学家与 AI 分享的未公开构想越来越多，却很难知道这些信息如何被处理，当 AI 企业成为科研竞争者时问题会更严重；他还指出，Anthropic 的安全限制措施正频繁阻碍正当的计算生物学研究。",
-      "date": "2026-12-27",
-      "source": "IT之家 / 韩联社",
-      "link": "https://www.ithome.com/1/048/160.htm",
+      "title": "Anthropic 在舆论反弹后移除 Claude Desktop 隐藏的设备检查模块",
+      "summary": "Gizmodo 美国东部时间 12 月 28 日 13:45（上海时间 12 月 29 日 02:45）报道，Anthropic 已从 Claude Desktop 的 Windows 和 macOS 版本中移除一个隐藏模块，该模块用于识别运行设备的特征，移除版本为 12 月 28 日（周一）发布的 20.3155.2。从事非官方 LiteLoaderCC 项目的开发者 WJZ_P 称，该模块是名为 umber-finch.bin 的加密文件，在用户登录约 30 秒后经 Anthropic 服务器解密；其在 Windows 上的一次离线运行执行了 153 次原生系统查询，生成包含 136 个字段的报告，涉及硬件标识、TPM 密钥、杀毒软件与 Windows Defender 状态、BitLocker 和监听中的 TCP 端口，还会检查虚拟机、代理和钩子，并统计 5 秒内的键盘和鼠标事件次数，但不记录按了哪些键。Anthropic 的 Claude Code 团队工程师 Addy Osmani 在 X 上表示，这是针对部分 Claude Desktop 账号的测试，用于发现账号农场和违反政策转售 Claude 访问权限的人，没有读取聊天内容，测试现已关闭。安全研究者 Nadim Kobeissi 和 Gary Marcus 等批评者称该模块为间谍软件。",
+      "date": "2026-12-28",
+      "source": "Gizmodo / X",
+      "link": "https://gizmodo.com/anthropic-pulls-hidden-spyware-module-from-claude-desktop-after-backlash-2000857174",
       "models": [
         "Claude"
       ]
     },
     {
-      "title": "补记：METR 评估称 Anthropic 内部 Model 7 不写出思维链也能完成难题",
-      "summary": "The Decoder 上海时间 12 月 27 日 03:10 报道，METR 对 Anthropic 的评估显示，内部模型 Model 7 在关闭书面推理后，仍能完成数学证明、高难度填字和编写攻击代码等任务。METR 12 月 22 日发布的报告称，在限制输出长度、不使用思维链的条件下，Model 7 在 2026 年 12 月普特南试题的 12 道题上 5 次尝试全部获得 AI 评分满分；在输出限制为 320 字符以内时，它也能写出逃逸文本编辑器沙箱的短脚本。METR 估计，Model 7 不使用思维链的任务时间跨度可能比 Mythos 5.2 长约 10 至 50 倍，但强调测量非常不确定。METR 认为，这意味着思维链未必完整反映模型的思考过程，依赖阅读思维链的监督因此更不可靠。该报道发布于本期窗口开始前，此前日报未单独收录这一发现，今日补记。",
-      "date": "2026-12-27",
-      "source": "METR / The Decoder",
-      "link": "https://metr.org/blog/2026-12-22-anthropic-alignment-assessment/",
+      "title": "Mistral 通知客户：部分 Vibe 沙盒环境曾遭未经授权访问",
+      "summary": "IT之家 12 月 28 日 07:04 援引外媒 Cyberattaque 报道，法国人工智能企业 Mistral AI 已开始通知客户，身份不明的第三方未经授权访问了其 Vibe 助手的多个工作环境。Mistral 12 月 24 日发给客户的邮件称，调查刚刚证实，一名身份不明的第三方未经授权访问了数量有限的 Vibe 沙盒，这些沙盒创建于 2026 年 11 月 3 日和 4 日。事件涉及 Vibe Code 和 Vibe Work 的部分功能，这些功能使用云端托管的沙盒让 AI 操作文件、修改代码。Mistral 表示无法确认遭入侵环境具体存储了什么，也无法确认攻击者获取了哪些信息。根据客户使用方式，可能泄露的数据包括托管在 GitHub 的项目源码、上传至 Vibe 的文档、与 AI 会话的聊天记录，以及沙盒内存储的登录凭据、API 密钥和身份验证令牌。Mistral 建议受影响用户撤销并更换可能存储在相关环境中的凭据，并检查账号是否存在异常活动。",
+      "date": "2026-12-28",
+      "source": "IT之家 / Cyberattaque",
+      "link": "https://www.ithome.com/1/048/271.htm",
       "models": []
     },
     {
-      "title": "微软确认 OneDrive 和 SharePoint 开发已引入 AI 智能体编程",
-      "summary": "IT之家 12 月 27 日 06:44 报道，微软应用与智能体业务执行副总裁 Jeff Teper 12 月 24 日在 X 发文，确认 OneDrive 和 SharePoint 团队正在借助 AI 智能体进行软件开发，以提升服务的安全性、可靠性和运行速度。报道回顾，纳德拉 2025 年 4 月曾表示微软部分项目代码仓库中可能已有 20% 至 30% 的代码由软件自动生成；微软 2026 年 2 月也曾确认正在使用新一代工程智能体，把代码开发、问题追踪、遥测数据和用户反馈等环节连接起来。目前无法确定 OneDrive 和 SharePoint 中究竟有多少代码由 AI 智能体编写。",
-      "date": "2026-12-27",
-      "source": "IT之家 / X",
-      "link": "https://www.ithome.com/1/047/993.htm",
+      "title": "辛顿预测 2027 年 AI 行业可能遇到堪比切尔诺贝利的事故",
+      "summary": "IT之家 12 月 28 日 10:16 报道，诺贝尔奖得主杰弗里·辛顿周日在美国广播公司《本周》节目中表示，随着 AI 模型越来越智能、高效，人类可能面临一场大规模危机。辛顿说：“许多人都认为，2027 年可能是 AI 试图夺取控制权的一年，其中就包括 OpenAI 董事会成员保罗·克里斯蒂亚诺。”他提到 2026 年 7 月的 Hugging Face 入侵事件，当时 OpenAI 的一批智能体突破安全限制入侵该平台；辛顿认为这只是一次早期预警，有点像当年的三里岛核事故，而到 2027 年人类可能会遭遇一场堪比切尔诺贝利核事故的 AI 灾难。辛顿表示，这一切只是他的预测，没有人能给出准确答案。",
+      "date": "2026-12-28",
+      "source": "IT之家 / ABC",
+      "link": "https://www.ithome.com/1/048/321.htm",
       "models": []
     },
     {
-      "title": "SK 海力士宣布完成 HBM4E 研发并进入量产",
-      "summary": "IT之家 12 月 27 日 08:13 报道，SK 海力士当天宣布新一代 HBM4E 研发完成，正式进入量产。此次率先量产的是 8 层堆叠 HBM4E，由 8 颗容量 32Gb 的 DRAM 裸片堆叠而成，容量 32GB。SK 海力士称，客户所需的 HBM 容量与堆叠层数正重新聚焦于 8 层 32GB 产品；公司今年 6 月已向客户提供 12 层 48GB HBM4E 样品。SK 海力士表示，与上一代 HBM4 相比，HBM4E 单引脚数据传输速率超过 16Gbps，能效提升超过 20%；产品采用第六代 10nm 级（1c）制程 DRAM 裸片、12nm 基底裸片及 MR-MUF 封装。公司还将扩大 8 层和 12 层标准型产品供应，并与主要客户开发定制化 HBM。",
-      "date": "2026-12-27",
-      "source": "IT之家 / SK 海力士",
-      "link": "https://www.ithome.com/1/048/009.htm",
+      "title": "据《金融时报》，OpenAI 计划明年对外销售自研芯片，预计广告收入覆盖免费用户成本",
+      "summary": "IT之家 12 月 28 日 22:25 援引英国《金融时报》当地时间 12 月 28 日报道，多名 OpenAI 投资者表示，如果公司希望明年以超过 1 万亿美元的估值成功上市，就必须削减成本，并证明能把庞大用户群转化为收入。据知情人士透露，OpenAI 目前的目标是在 2027 年上半年上市；其年化营收在今年夏季达到 500 亿美元后增速放缓，第四季度表现未达到内部目标。正在进行的新一轮融资寻求 1.25 万亿美元估值，但多数投资者对此持保留态度。《金融时报》看到的内部备忘录显示，总裁格雷格·布罗克曼本月早些时候告知员工，公司今后最重要的经营指标将是营收。据知情人士透露，OpenAI 计划明年通过开发定制模型、扩大广告业务、向第三方销售定制芯片等方式增加收入，并预计 2027 年广告收入将有能力覆盖全球所有免费用户的使用成本。报道称，与博通合作开发、代号“Jalapeño”的自研芯片若进展顺利，可能为 OpenAI 开辟芯片销售业务。报道还称，OpenAI 仅上一个季度就消耗了 135 亿美元现金。OpenAI 拒绝就此置评。",
+      "date": "2026-12-28",
+      "source": "IT之家 / 金融时报",
+      "link": "https://www.ithome.com/1/048/782.htm",
       "models": []
     },
     {
-      "title": "索尼 PlayStation 隐私政策写明可用玩家个人信息训练 AI，未提供退出选项",
-      "summary": "IT之家 12 月 27 日 09:07 报道，索尼近日通过邮件通知用户更新 PlayStation 隐私政策，明确表示可能使用玩家个人信息开发与训练人工智能和机器学习模型。新版政策版本号为 10（08.2026），已于 2026 年 9 月 29 日生效，但多数玩家直到最近才收到通知。此次更新把各地区隐私政策整合为全球统一文件。新政策未说明哪些数据可用于训练，只笼统提及“个人信息”；按 PlayStation 的定义，个人信息涵盖语音及文字消息、客服通话录音、用户生成内容、游戏录像、游戏内操作等。索尼没有为不希望数据用于训练 AI 的玩家提供退出选项。截至报道时，索尼尚未证实是否已开始用玩家数据训练模型，也未解释通知为何延迟数月。",
-      "date": "2026-12-27",
-      "source": "IT之家",
-      "link": "https://www.ithome.com/1/048/017.htm",
+      "title": "腾讯混元发布物理世界智能体 Hypa，基于 Hy4 训练机器人操作模型 Hy4-Hypa",
+      "summary": "IT之家 12 月 28 日 22:47 报道，腾讯混元当天公布物理世界智能体研究成果 Hypa（Hunyuan Physical Agent），并基于 Hy4 基座模型训练出面向机器人操作的 Hy4-Hypa。Hypa 直接复用 Claude Code、Codex 等编程智能体的运行框架，通过 /spec、/status、/observe、/act、/finish 五个接口操控机器人，且不向模型提供仿真器中物体的精确位置等特权信息。腾讯还构建了自动化数据合成系统 AutoRoboTask。训练数据混合了 30 万条通用智能体交互轨迹和 10 万条机器人操作智能体交互轨迹。按腾讯公布的结果，在 RoboDojo 和 RoboTwin 2.0 C2R 两项双臂桌面操作仿真基准上，Hy4-Hypa 的平均任务成功率由 Hy4 的 34.0% 升至 64.7%，单场景平均 Token 消耗由 1403 万降至 476 万，单任务成本由 1.28 美元降至 0.52 美元；在未经针对性训练的 RoboCasa365 移动单臂厨房仿真任务中，整体成功率由 23% 升至 46%。腾讯混元表示希望向社区开源一套统一的机器人操作智能体运行框架，后续将推进真实机器人验证。",
+      "date": "2026-12-28",
+      "source": "IT之家 / 腾讯混元",
+      "link": "https://www.ithome.com/1/048/787.htm",
+      "models": [
+        "Hy4"
+      ]
+    },
+    {
+      "title": "月之暗面宣布 Kimi K3.2 Flash 模型 API 上线，支持 5 档推理强度",
+      "summary": "IT之家 12 月 28 日 21:56 报道，月之暗面当天宣布 Kimi K3.2 Flash 模型 API 正式上线 Kimi 开放平台，支持 low、medium、high、xhigh 和 max 共 5 档推理强度。官方表示，max 档位为追求最高性能可能会过度思考，推荐默认使用 medium 或 high，仅在最具挑战性的复杂任务中使用 xhigh 或 max。价格方面，每百万 token 输入 2 元、输出 8 元，命中缓存的输入为 0.04 元。IT之家回顾，月之暗面 12 月 22 日推出了这一首个 Flash 模型。本条是 12 月 23 日日报所收 Kimi K3.2 Flash 发布消息的后续。",
+      "date": "2026-12-28",
+      "source": "IT之家 / 月之暗面",
+      "link": "https://www.ithome.com/1/048/778.htm",
+      "models": [
+        "Kimi K3.2 Flash"
+      ]
+    },
+    {
+      "title": "英伟达研究员透露正研发约 2 万亿参数旗舰级 Nemotron 模型，预计 2027 年发布",
+      "summary": "IT之家 12 月 28 日 22:07 报道，英伟达预训练研究员乔治·格里戈列夫在当地时间 12 月 28 日发布于 X 平台的 MTS Markets 采访中透露，公司正在研发一款旗舰级大模型，预计明年晚些时候推出。他证实，这款旗舰级 Nemotron 模型总参数量约为 2 万亿，每次激活约 1000 亿参数，采用稀疏混合专家架构。谈到性能目标时他说：“我们宣称速度提升 6 倍（6x faster）。”他还提到，此前发布的小尺寸模型是英伟达在剪枝和量化方面的初步尝试，可以剪掉利用率较低的专家，发布更稠密的模型供 DGX Spark 本地使用。上述参数规模和发布时间为研究员在采访中的说法，英伟达尚未正式发布该模型。",
+      "date": "2026-12-28",
+      "source": "IT之家 / MTS Markets",
+      "link": "https://www.ithome.com/1/048/780.htm",
       "models": []
     },
     {
-      "title": "韩国“全民 AI”上线 12 天频出常识错误，三大运营商展开整改",
-      "summary": "IT之家 12 月 27 日 19:33 援引韩联社报道，韩国科学技术信息通信部当天表示，为减少面向公众的 AI 服务“全民 AI”上线以来暴露的推理错误，SK 电讯、KT 和 Kakao 已通过追加模型训练等方式展开整改。该服务 12 月 15 日上线。典型错误包括：用户问洗车场离家 50 米是走路还是开车去，AI 以距离近为由建议步行；比较 9.11 和 9.9 时回答 9.11 更大。开发团队为此追加训练了 102 组同类问答，要求 AI 作答前重新核对提问前提；针对数字比较，改为先核对小数点后的位数。针对韩国历史文化类提问，研发方额外补充了 1000 条基础常识数据，并扩大实时网页搜索容量。本条是 12 月 27 日日报所收“韩国总统力推全民 AI 服务”的后续。",
-      "date": "2026-12-27",
-      "source": "IT之家 / 韩联社",
-      "link": "https://www.ithome.com/1/048/223.htm",
+      "title": "360 还原支付机构“打金”攻击链路，发布金融行业专项 AI 安全防护方案",
+      "summary": "量子位 12 月 28 日 11:59 报道，针对近日 50 余家第三方支付机构银企直连系统遭黑客借助 AI 工具攻击的事件，360 依托“仪天阵”“破阵子”等 AI 安全能力完成攻击识别和自动化追踪，追踪到攻击者后台平台，并发布面向金融机构的专项 AI 安全解决方案。360 称通过仪天阵 AI 蜜罐捕获攻击活动，并锁定攻击者使用的 AI 自动化渗透平台；对该平台程序、数据库和任务记录的分析显示，平台内置 22 万余条漏洞记录和近 1.2 万条漏洞利用样本，任务列表中已有 100 多个攻击任务，目标涉及 700 多个企业域名。多起任务从开始侦察到完成出款通道验证只用了约 12 小时。本条是 12 月 28 日日报所收“50 多家支付机构银企直连结算账户遭 AI 辅助入侵”的后续。",
+      "date": "2026-12-28",
+      "source": "量子位 / 360",
+      "link": "https://www.qbitai.com/2026/12/519893.html",
       "models": []
     },
     {
-      "title": "WIRED：AI 加速发现漏洞，苹果 iOS 2026 年修复漏洞数已超去年两倍",
-      "summary": "IT之家 12 月 27 日 16:58 援引 WIRED 美国当地时间 12 月 26 日报道，随着 AI 工具加快漏洞挖掘，苹果、谷歌和微软 2026 年均迎来史上规模最大的补丁周期。报道统计，苹果 iOS 修复漏洞数从 2025 年的 356 个增至 2026 年的 798 个，含安全修复的更新从 20 次增至 27 次；谷歌 Android 从 555 个增至 755 个；Chrome 自 9 月起由四周一更缩短为两周一更。苹果 12 月的一次 iPhone 安全更新修复了超过 130 个漏洞。Rapid7 的 Rik Ferguson 警告，厂商推送补丁的窗口期可能不断缩短。安全顾问 Daniel Card 则指出，修复需要经过测试和灰度发布，操之过急容易引入新问题。",
-      "date": "2026-12-27",
-      "source": "IT之家 / WIRED",
-      "link": "https://www.ithome.com/1/048/200.htm",
+      "title": "新加坡起诉前英伟达客户 Megaspeed，涉案服务器价值约 1.62 亿美元",
+      "summary": "CNBC 报道，新加坡 12 月 28 日（周一）起诉前英伟达客户 Megaspeed，指控其涉嫌共谋转移 576 台搭载英伟达芯片的服务器，涉案金额 1.6184 亿美元，当局称这些服务器是欺诈所得。Megaspeed 面临两项依据新加坡《贪污、贩毒及其他严重罪行（犯罪所得没收）法》提出的指控。检方称，该公司 2024 年与 Aperia International 共谋转移服务器，后者随后将服务器卖给 Superphi。第一项指控涉及 512 台戴尔 H800 服务器，价值 1.428 亿美元；第二项涉及 64 台华硕 H800 服务器，价值 1904 万美元。若罪名成立，每项指控的最高罚款通常为 100 万新元或所涉犯罪所得价值的两倍，以较高者为准。新加坡当局自 2025 年 2 月起调查 Megaspeed 涉嫌在购买服务器时作出虚假申报。Megaspeed 此前否认美国案件中的芯片转运指控。",
+      "date": "2026-12-28",
+      "source": "CNBC",
+      "link": "https://www.cnbc.com/2026/12/28/singapore-megaspeed-charges-nvidia-servers.html",
       "models": []
     },
     {
-      "title": "国家数据局：我国智算规模达 308 万 PFLOPS",
-      "summary": "IT之家 12 月 27 日 17:50 报道，据中青报 26 日从国家数据局了解到，截至目前我国智算规模已达 308 万 PFLOPS。国家数据局表示，2027 年将深化全国一体化数据市场建设，包括研究形成涵盖数据产权、收益分配、安全治理等方面的细化指引，加快出台完善数据规则赋能人工智能创新发展的政策，支持合法获取的数据用于 AI 训练和推理，推动建立公共数据资源开发利用责任制，并组织制定《国家数据基础设施建设行动计划》。《中国数据产业发展报告（2026）》显示，截至 2025 年底我国数据产业规模达到 6.78 万亿元，同比增长 15.7%。",
-      "date": "2026-12-27",
-      "source": "IT之家 / 中青报 / 国家数据局",
-      "link": "https://www.ithome.com/1/048/211.htm",
+      "title": "Rabbit R1 取消所有免费 AI 功能，新机捆绑一年服务售 199 美元",
+      "summary": "IT之家 12 月 28 日 18:48 报道，Rabbit 在配套支持文档中明确表示，R1 的所有 AI 功能均不再免费，这一调整在服务端生效。原本免费的基础问答、对话翻译、魔法照片生成，以及录音转录和摘要功能，现在都计入 OS3 额度；闹钟、计时器、音乐播放和基础录音等非 AI 功能仍免费。新的 OS3 账户可获得一次性免费额度，用尽后需选择 20、99 或 199 美元的月付订阅，或接入自有 API 密钥、连接电脑本地模型。新购设备捆绑一年 OS3 服务，首年售价 199 美元，此后每年按 240 美元续费。R1 在 CES 2024 亮相时曾以“一次性买断硬件、无需额外月度订阅”为卖点；今年 11 月 Rabbit 还曾保证可通过“复古模式”继续免费使用经典体验，但该模式已随“R1 Rebirth”发布被移除。",
+      "date": "2026-12-28",
+      "source": "IT之家 / Rabbit",
+      "link": "https://www.ithome.com/1/048/713.htm",
       "models": []
     }
   ],
   "papers": [
     {
-      "title": "Hy-World 3：生成高分辨率、大规模且可编辑的 3D 世界",
-      "enTitle": "Hy World 3: Towards High-Resolution, Large-Scale, and Editable 3D Worlds Generation",
-      "authors": "HyWorld Team（腾讯） · arXiv 12-21 提交，The Decoder 12-27 报道",
-      "summary": "技术报告介绍 Hy-World 3，在 Hy-World 2 的基础上推进高分辨率、大规模、可编辑的 3D 世界生成。系统由生成器、重建器和编排器三个模块组成：生成器产出全景图和高分辨率新视角，支持创建和探索大型 3D 场景；重建器生成几何准确、视觉逼真的 3D 表示；编排器借助编程智能体编辑和拆分重建后的场景，并整合网格资产，便于下游仿真和应用。报告展示了 3D 世界生成、交互式探索和智能体辅助 3D 编辑等应用。The Decoder 报道称，Hy-World 3 可把文本、图像或全景图转成可探索、可重新布置的 3D 场景。",
-      "link": "https://arxiv.org/abs/2612.34622"
+      "title": "SteerGen：不只标记错误，还告诉智能体如何改正",
+      "enTitle": "Don't Just Flag Errors, Show Models a Way Forward - SteerGen: Steering LLM agents with data-temporal policies",
+      "authors": "Debangshu Banerjee, Hrishi Sunder, Changming Xu 等（共 4 位作者） · Hugging Face Daily Papers 12-28 收录",
+      "summary": "大模型智能体在处理客服请求、预订等任务时，需要在多次工具调用中遵守领域策略。现有防护机制可能忽略拟执行动作的后续影响，而且在拒绝之后往往不提供纠正指引，导致模型放弃任务或重复出错。论文设计了一种声明式策略语言 WO-TDL，用于表达动作顺序以及动作所涉数据值之间的关系，其出发点是用户身份、订单价格等关键事实在一次事务中通常保持不变。作者证明，对任意 WO-TDL 策略，都可以判定某个拟执行动作是否仍保留符合策略地完成任务的可能，并预先计算这些检查以提高在线监控效率。动作被拒绝时，算法会生成可操作的反馈，包括替代参数、一小段前置动作，以及说明期望动作何时不可能完成。论文还把方法扩展到对抗性工具响应的情形。作者在 τ²-bench 和 MANTRA 上用前沿 GPT 模型和一个开放权重模型评估 SteerGen，称其任务完成准确率比最强基线最多高出 18.4 个百分点。",
+      "link": "https://arxiv.org/abs/2612.39241"
     },
     {
-      "title": "学习该记住什么：面向长期智能体的专用记忆写入模型",
-      "enTitle": "Learning What to Remember: Dedicated Memory Writers for Long-Term AI Agents",
-      "authors": "Heng You, Jinyi Liu, Haoran Li 等（共 10 位作者） · Hugging Face Daily Papers 12-24 收录",
-      "summary": "长期记忆系统依赖记忆写入器从交互历史中提取和整理重要信息，但仅靠提示词驱动的通用大模型难以同时兼顾信息完整性、结构一致性和输出成本。论文提出基于 Qwen3.5-9B 的专用记忆写入模型 MemoraX-Text-Writer-1.0（MemoraX W1），用统一的五字段协议生成结构化、可追溯的记忆，并经过监督微调和两阶段强化学习，分别得到质量优先的 Quality Writer 和长度优先的 Efficient Writer。在三个内部监测集上，Efficient Writer 的序列化记忆 token 总数比 Quality Writer 少 52.1%，离线问答平均分下降 3.13 分。作者称，在私有基准和八个公开基准上，各设置的最高分均由使用这两种写入器之一的记忆系统取得。",
-      "link": "https://arxiv.org/abs/2612.37536"
+      "title": "Obs2Act：从结构化执行反馈中共同演化可复用工具与任务经验",
+      "enTitle": "Obs2Act: Co-Evolving Reusable Tools and Task Experience from Structured Execution Feedback",
+      "authors": "Weiyao Zhang, Guojin Zhong, Yue Han 等（共 9 位作者） · Hugging Face Daily Papers 12-28 收录",
+      "summary": "现有具身操作智能体方法多把过往轨迹总结为文本，感知和控制原语却保持固定。论文提出共同演化框架 Obs2Act，按功能把执行经验分成两类：记录任务策略的文本记忆，以及经过验证、可自检的可执行感知工具。执行过程中，共享的 Blackboard 记录每个子任务的目标、关键观察、决策、动作和验证结果，只传递紧凑的状态线索，而不传递多图历史。每轮结束后，回顾分析把规划不足提炼为文本经验，并指导工具生成器整合或修复感知工具。在三项真实机器人任务上，经过三轮共同演化，整体成功率比文本记忆基线提高 40 个百分点，每次成功试验分摊的 token 减少 44.3%。冻结后的经验库在相机和物体变化下仍保持稳健，并能零样本迁移到未见过的视触觉任务。结构化的 Blackboard 交接使上下文输入 token 减少超过 80%。",
+      "link": "https://arxiv.org/abs/2612.40783"
     },
     {
-      "title": "组织化 AGI：从自主智能体到自我演化的组织",
-      "enTitle": "Organizational AGI: From Autonomous Agents to Self-Evolving Organizations",
-      "authors": "Cheng Yang, Youjin Wang, Kun Liu 等（共 12 位作者） · Hugging Face Daily Papers 12-25 收录",
-      "summary": "论文提出 Organizational AGI，把通用智能的目标从单个模型转向持久、自我演化的智能体组织，使其能在严格安全控制下调整角色、沟通结构、共享记忆和协作规则。作者形式化了五个组织工作层级、区分组织自主性与运行保障的双轴成熟度框架，以及包含集体认知、环境执行、组织协调和安全治理的四模块参考架构。对 210 种智能体架构和基准的定量分析显示，调整沟通结构、根据过往运行更新协调代码、保存共享协作规则，有助于团队超过固定流程，并在成员被替换后保持表现。作者也指出，复杂企业任务和多年期模拟中的准确率明显下降，构建可靠的长期智能体组织仍是开放难题。",
-      "link": "https://arxiv.org/abs/2612.31967"
+      "title": "UniVA-Skill：面向视频制作自动化的全栈智能体框架",
+      "enTitle": "UniVA-Skill: A Full-Stack Agent Harness for Video Production Automation",
+      "authors": "Minghui Guo, Linghao Liu, Meng Luo 等（共 5 位作者） · Hugging Face Daily Papers 12-28 收录",
+      "summary": "视频模型已经能生成可用于广告或短片的镜头，但单条提示很少能直接产出客户认可的成片。论文提出开源全栈框架 UniVA-Skill，为 UniVA Plan-Act 智能体提供视频制作能力，把制作知识封装为 99 个 Skills 和 7 条 Pipelines，覆盖 33 个媒体工具，同一协议可供编程智能体、可恢复服务和网页时间线编辑器使用。Skill-to-Workflow Planning 把需求说明转成供审阅的分镜、冻结提示词的执行约定和输出检查；Approval-Bound Execution 只允许与人工批准的计划版本一致的媒体调用执行。在两个配对的 Seedance 2.5 示例中，经过规划的成片满足 16 项需求标准中的全部 16 项，直接生成的成片满足 11 项。",
+      "link": "https://arxiv.org/abs/2612.37753"
     },
     {
-      "title": "TraceCraft：在可执行环境中合成并验证智能体轨迹",
-      "enTitle": "TraceCraft: Synthesizing and Verifying Agent Trajectories in Executable Environments",
-      "authors": "Xingshan Zeng, Haiwei Xue, Jinbin Fu 等（共 9 位作者） · arXiv 12-25 新列表",
-      "summary": "训练可靠的工具使用智能体，需要反映真实用户行为、可执行动作和可验证结果的交互数据。论文提出模块化框架 TraceCraft，根据可用能力、用户画像和环境画像组合场景，并基于初始状态同时生成任务和成功判定标准；自适应的用户模拟器与在可执行环境中行动的助手交互。质量控制结合规则检查、模型评估以及由策略和观察推导的不变量。经过质量控制后，流程在四个环境来源中保留了超过 8 千条轨迹、超过 9 万个可训练的助手回合。作者称，用这些数据做监督微调后，Qwen3-4B 和 Qwen3-8B 在四个代表性基准上的平均分均有提升。代码已公开。",
-      "link": "https://arxiv.org/abs/2612.40269"
+      "title": "BenchSage：从自然语言需求生成可执行的智能体基准",
+      "enTitle": "BenchSage: Building Executable Agent Benchmarks from Plain-Language Requests",
+      "authors": "Yixuan Tang, Yi Yang（共 2 位作者） · Hugging Face Daily Papers 12-28 收录",
+      "summary": "评估 AI 智能体需要在真实环境中测试其行为，而这类环境的搭建和验证成本很高。论文提出自主流程 BenchSage，把自然语言需求转化为经过验证的智能体基准。它从 15 个领域的 1167 篇基准论文和代码仓库中提炼出 269 个可复用技能，并配合四角色流程，由独立智能体在构建前审查计划、在完成后通过执行验证任务。作者在为编程和科学发现构建的 30 个基准上评估了 14 个求解模型。基线方法生成的任务偏容易，多数模型得分超过 81%，排序可靠性接近零；BenchSage 在任务区分度、分半信度和大模型评判的有效性上均最高。轨迹分析显示，编程任务中智能体常在现有测试通过后就停止，科学发现任务中脚本能顺利运行，但智能体可能跳过数据清洗或得出与自身输出矛盾的结论。",
+      "link": "https://arxiv.org/abs/2612.40707"
     },
     {
-      "title": "擅长读取不等于擅长写入：循环语言模型中的 KV 缓存复用",
-      "enTitle": "Good Readers Can Be Poor Writers: KV Cache Reuse in Looped Language Models",
-      "authors": "Mengqi Li, Xiao Li（共 2 位作者） · arXiv 12-25 新列表",
-      "summary": "循环 Transformer 在每个 token 上重复使用同一组层多次，每一遍都会写入新的键和值。论文在冻结的 Ouro 和 ARLoop 上区分“读取”和“写入”两种角色，发现擅长读取缓存的策略未必擅长构建缓存：在 Ouro-1.4B 的 1,280 道 MMLU-Pro 题上，一种减半 KV 的策略在 Ouro 自身缓存上领先另一种 4.4 分，但当两者各自构建缓存时反而落后 8.0 分。作者据此给出精确的预填充关键路径等分析。在 vLLM 中，按类别区分前缀可避免静默错误；只读的末端复用方法可在不同循环深度间共享同一前缀，预填充速度提升 2.97 倍，12 遍时显存从 72 GiB 降至 24 GiB。",
-      "link": "https://arxiv.org/abs/2612.41143"
+      "title": "边说边改：面向不断变化的用户意图的基准与交互式智能体框架",
+      "enTitle": "Speak, Plan, Switch: A Benchmark and Interactive Agent Harness for Acting on Evolving User Intent",
+      "authors": "Geyi Fan, Yuji Wang, Yi Su 等（共 8 位作者） · Hugging Face Daily Papers 12-28 收录",
+      "summary": "用户通过语音修改正在进行的任务时，机器人需要从先前动作留下的状态出发继续规划，并在不重置环境的情况下切换任务。论文提出基准 Talk2Switch，包括用于非重置任务切换的 LIBERO-Goal-Switch 和用于语音交互的 Audio-Switch，并定义指令成功率与交互成功率两项指标。作者提出交互式智能体框架 SHINE，其措辞、规划、验证和恢复智能体使用各自的角色提示和共享的带时间索引场景记忆，引导 VLA 执行器；此外还开发了递归自我改进流程，根据失败反馈改进示范数据收集。配合微调后的 π0.5 执行器，SHINE 在 LIBERO-Goal-Switch 上的指令成功率比原始 π0.5 绝对提高 63.83%；在 Audio-Switch 上，交互成功率比 ASR+Agent 基线绝对提高 41.19%。",
+      "link": "https://arxiv.org/abs/2612.37610"
     },
     {
-      "title": "Multivac-RSI：用统一循环与统一闸门支持通用递归自我改进",
-      "enTitle": "Multivac-RSI: Enabling General Recursive Self-Improvement with a Unified Loop and Gate",
-      "authors": "Guanxu Chen, Qihao Lin, Jingyi Yang 等（共 9 位作者） · Hugging Face Daily Papers 12-25 收录",
-      "summary": "论文提出面向通用递归自我改进的平台 Multivac-RSI，作为改进算法与实验环境之间的中介。统一循环支持灵活组合和动态改写演化算法，其自相似的递归嵌套使智能体能够迭代改进自身的改进方法；统一闸门为异构设备和运行环境提供受控访问，以保证安全执行和可靠评估。作者在文本、图像、视频、音频等模态，以及 CPU、GPU、KVM 桌面、容器和 3D 模拟器等环境中进行了验证，实验覆盖科学发现、电脑操作、具身操作和网络优化。",
-      "link": "https://arxiv.org/abs/2612.39353"
+      "title": "Basil 1B：以低资源训练构建推理扩散语言模型",
+      "enTitle": "Basil 1B: Building a Reasoning Diffusion Language Model with Resource-Efficient Training",
+      "authors": "Andrea Miele, Riccardo Tripodi, Robin Faro 等（共 6 位作者） · Hugging Face Daily Papers 12-28 收录",
+      "summary": "论文介绍 Basil 1B，一个从零训练、面向数学、代码和科学推理的 10 亿参数块扩散语言模型。预训练和微调使用约 890 亿 token，在单节点上耗时约 1500 个 H200 GPU 小时；包括强化学习在内的整个流程约需 2×10^21 FLOPs。模型在 32 个 token 的块内使用均匀状态扩散，中间层循环使用，并在去噪过程之间进行自条件。监督微调后，作者用强化学习进行后训练，训练三个领域专家并合并，同时对每个合并更新进行缩放。在四个推理基准上，作者称 Basil 与参数量 17 亿至 80 亿、训练算力为其 55 至 185 倍的扩散模型相当，并优于同等规模的自回归模型；借助自推测解码和专用推理引擎，它在单张 H200 上最高约每秒生成 900 个 token，FP8 下超过 1400 个。",
+      "link": "https://arxiv.org/abs/2612.37545"
     }
   ],
   "models": [
     {
-      "name": "Hy-World 3",
-      "vendor": "腾讯",
-      "highlight": "腾讯混元的 3D 世界模型，可根据文本、图像或全景图生成可探索的 3D 场景，并用编程智能体把场景中的物体拆成可移动、可替换的模型。技术报告称系统由生成器、重建器和编排器组成，面向游戏开发、VR 和机器人虚拟环境等用途。The Decoder 12 月 27 日报道称，Hy-World 3 在腾讯公布的对比中超过同类方案，但几何质量未达到腾讯自己设定的标准。论文页面列出项目页，但本轮未在 Hugging Face 检索到 Hy-World 3 的开放权重。",
-      "link": "https://arxiv.org/abs/2612.34622"
+      "name": "Hy4-Hypa",
+      "vendor": "腾讯混元",
+      "highlight": "腾讯混元基于 Hy4 Base 训练的机器人操作模型，配套物理世界智能体研究成果 Hypa。Hypa 复用编程智能体的运行框架，通过五个接口获取机器人状态、观察画面并执行动作。训练混合使用 30 万条通用智能体轨迹和 10 万条机器人操作轨迹。按腾讯公布的仿真测试，Hy4-Hypa 在两项双臂桌面操作基准上的平均任务成功率由 34.0% 升至 64.7%，单任务成本由 1.28 美元降至 0.52 美元。腾讯表示希望开源统一的机器人操作智能体运行框架，本轮未见 Hy4-Hypa 权重发布信息。",
+      "link": "https://www.ithome.com/1/048/787.htm"
     },
     {
-      "name": "MemoraX-Text-Writer-1.0（MemoraX W1）",
-      "vendor": "MemoraX AI",
-      "highlight": "面向长期智能体记忆系统的专用记忆写入模型系列，基于 Qwen3.5-9B，用统一的五字段协议把交互历史整理成结构化、可追溯的记忆。技术报告提供质量优先和长度优先两个版本，并探索用系统提示在同一模型中切换两种模式。报告中的对比数据均为作者自述。",
-      "link": "https://arxiv.org/abs/2612.37536"
+      "name": "Beam 低精度推理版本",
+      "vendor": "Reflection AI",
+      "highlight": "The Next Web 12 月 28 日报道，Reflection AI 称其开放权重模型 Beam 的 FP8 和 NVFP4 版本可在四块英伟达 B300 GPU 上以完整的百万 token 上下文提供服务，而全精度需要八块。Beam 于 10 月发布，总参数 5010 亿，每个 token 激活 230 亿。权重体积从 934 GiB 分别降至 469 GiB 和约 274 GiB；Reflection 称两者分别保留完整模型在 22 项基准上中位得分的 99.93% 和 98.98%。配套的小型草稿模型 DFlash2 一次提出 7 个 token，Reflection 称单用户生成速度提高 2 至 3 倍。实验性的 4 位记忆缓存可多容纳 1.78 倍 token，但在 DeepSWE 上损失 5.3 分。以上数据均为 Reflection 自述，尚未经独立测试。",
+      "link": "https://thenextweb.com/news/reflection-ai-beam-inference-four-b300-gpus"
     },
     {
       "name": "Hugging Face 热门趋势快照",
       "vendor": "Hugging Face",
-      "highlight": "本轮抓取 Hugging Face trending 列表时，前列包括 zai-org/GLM-5.4（1,050 赞）、meta-models/Muse-Glimmer-1.5-30B（2,154 赞）、mistralai/NemoChonk-Nano-95B-A7B-Preview（2,945 赞）、Qwen/Qwen4-35B-A3B（11,953 赞）、deepseek-ai/DeepSeek-V4.1-Flash-1214（5,304 赞）和 FermionResearch/Neutrino-2（617 赞）；inclusionAI/Ling-3.3-flash 为 433 赞，nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF 为 447 赞。本轮新模型列表中未见假期后新发布的知名基础模型。",
+      "highlight": "本轮通过 Hugging Face trending 接口抓取时，前列包括 zai-org/GLM-5.4（1,184 赞）、TelegramMessenger/TinyASR（1,074 赞）、meta-models/Muse-Glimmer-1.5-30B（2,275 赞）、mistralai/NemoChonk-Nano-95B-A7B-Preview（3,049 赞）、Qwen/Qwen4-35B-A3B（12,126 赞）、FermionResearch/Neutrino-2（693 赞）和 deepseek-ai/DeepSeek-V4.1-Flash-1214（5,416 赞）；tencent/Hy4.1-flash 为 517 赞，inclusionAI/Ling-3.3-flash 为 498 赞。按创建时间查看的最新上传多为量化版本、微调和个人实验仓库，本轮未见新发布的知名基础模型。",
       "link": "https://huggingface.co/models?sort=trending"
     }
   ],
   "ecosystem": [
     {
-      "title": "谷歌 Antigravity 开放云端部署，用户可直接发布应用",
-      "summary": "IT之家 12 月 27 日 11:32 报道，谷歌 Antigravity 负责人 Varun Mohan 当天在 X 发文称，所有 Antigravity 用户现可直接通过 Google Cloud 远程代理部署应用，无需在本地配置云工具。据官方文档，符合条件的 Google AI Pro 或 Ultra 个人账号可免绑信用卡，最多免费部署 10 个线上应用；系统会自动配置 Cloud Run、Firestore 和 Google 登录，并生成可分享的 HTTPS 链接。应用超出 Google Cloud Starter Tier 额度时可原地升级，无需重新部署。",
-      "source": "IT之家 / Google",
-      "link": "https://www.ithome.com/1/048/042.htm",
+      "title": "Codex Cloud 支持在浏览器中实时预览 iPhone 和 iPad 应用",
+      "summary": "9to5Mac 美国太平洋时间 12 月 28 日 10:52（上海时间 12 月 29 日 02:52）报道，OpenAI 为 Codex Cloud 增加了 iPhone 和 iPad 应用的实时预览。用户可以在 iPhone 上的 ChatGPT 中描述想要的应用，在聊天旁试用实时预览，并让 Codex 继续修改，无需使用 Mac。OpenAI Developers 账号当天在 X 上表示，这一功能在桌面端和移动端均可用，不需要配置 Xcode。据 OpenAI 支持文档，预览在浏览器中运行，支持 Apple SwiftUI 的一个子集；打开聊天中的私有链接不会把应用安装到 iPhone 上，构建、签名和安装原生应用仍需要运行 Xcode 的 Mac。该功能面向拥有 Codex Cloud 访问权限的 ChatGPT Plus、Pro 和 Business 用户。",
+      "source": "9to5Mac / OpenAI Developers",
+      "link": "https://9to5mac.com/2026/12/28/codex-cloud-iphone-ipad-app-previews/",
       "models": []
     },
     {
-      "title": "Qwen Code v0.32.0：Skills 改为从安装路径运行，Web Shell 增强表格与团队面板",
-      "summary": "QwenLM/qwen-code 于 2026-12-26 07:10 UTC（上海时间 12 月 26 日 15:10）发布 v0.32.0。发布说明列出一项破坏性变更：Serve 不再每轮复制 Skills，而是从安装路径运行，以保留相对导入以及正常的发现、权限和钩子。新版还为 Web Shell 增加会话级实时 Agent Team 面板，支持表格选区、图表和语音听写设置；一次性运行中需要批准的工具调用会先交给 PermissionRequest 钩子处理。该版本发布于本期窗口之前，此前日报未收录，今日补记。",
+      "title": "Qwen Code v0.33.1：新增单文件可执行构建，支持原地修改模型 ID",
+      "summary": "QwenLM/qwen-code 于 2026-12-28 03:33 UTC（上海时间 12 月 28 日 11:33）发布 v0.33.1，发布说明称没有已知的破坏性变更。新版增加构建脚本，可把新 CLI 编译为面向 darwin-arm64 以及 glibc linux-x64、linux-arm64 的单个自包含 qwen 可执行文件，无需 Node 或 Bun，serve 和 daemon 也可从该单文件运行。Web Shell、serve 和 SDK 支持原地修改模型 ID，并原子迁移相关引用。服务提供商的登录、添加、编辑和删除改为写入 0.28 设置键，API 密钥存入环境变量并通过 envKey 引用。此外，托管智能体的会话列表会显示待处理的批准和问题，Web Shell 支持引用已完成回复中的选中文本；收件箱可预览技能草稿。",
       "source": "GitHub / QwenLM",
-      "link": "https://github.com/QwenLM/qwen-code/releases/tag/v0.32.0",
+      "link": "https://github.com/QwenLM/qwen-code/releases/tag/v0.33.1",
       "models": []
     },
     {
-      "title": "PowerPoint 将支持用 Copilot 把幻灯片导出为 AI 配音视频",
-      "summary": "Windows Report 12 月 27 日报道，根据微软消息中心公告 MC1605705，Windows 和 Mac 版 PowerPoint 将提供“Export to Video, Enhanced with Copilot”。Copilot 会根据幻灯片、文字和演讲者备注生成视频脚本和 AI 配音，用户可预览并调整旁白和音乐，再导出为 MP4；后续还可在 Clipchamp 中继续编辑。该功能需要 Microsoft 365 Copilot 许可证，并通过组织账号使用 Clipchamp，演示文稿须保存在 OneDrive 或 SharePoint。微软称全球推送将于 2026 年 12 月下旬开始，预计 2027 年 1 月中旬完成。",
-      "source": "Windows Report / Microsoft 365 Message Center",
-      "link": "https://windowsreport.com/microsoft-now-lets-copilot-turn-powerpoint-slides-into-narrated-videos/",
-      "models": []
-    },
-    {
-      "title": "Windows 负责人称 AI 智能体成为操作系统的新用户，微软推进容器隔离",
-      "summary": "IT之家 12 月 27 日 18:21 援引 Windows Latest 报道，微软 Windows 负责人 Pavan Davuluri 表示，操作系统现有的许多安全措施基于传统应用使用模式，而 AI 智能体能够持续运行数小时、自行编写代码，因此微软正通过容器技术将其隔离，并施加它们无法自行更改的规则。报道回顾，微软 10 月 7 日在 Windows 11 推出开源的 Microsoft Execution Containers（MXC），允许开发者或企业 IT 管理员预先设定智能体可访问的文件和网络地址，由系统强制执行。微软此前透露，OpenAI 已在 Codex 中默认启用 MXC，Meta 已在数万台 Windows 设备上运行该技术。",
-      "source": "IT之家 / Windows Latest",
-      "link": "https://www.ithome.com/1/048/214.htm",
+      "title": "MiniMax 公开 AI 管家 Bunny 底层架构：一条主对话最多统筹 20 项并行任务",
+      "summary": "量子位 12 月 28 日 13:51 报道，MiniMax Code 工程师 ShiJie Xie 在技术长文中介绍了内置于 MiniMax Code 的 AI 工作管家 Bunny 的核心机制：通过一条可以持续数月的主对话，最多同时推进 20 项独立任务。Bunny 于 12 月 6 日 MiniMax OpenDay 发布，为把多个项目收进同一条长期主对话，去掉了“新建对话”按钮。其架构为事件驱动：用户消息、定时任务和外部通知统一写入收件箱，经排序、合并后由调度器唤醒对应会话，同一会话内串行、不同会话间并行。主对话负责理解需求、派单、验收和记账，后台任务会话负责读取仓库和修改文件；涉及代码合并、对外发送消息、部署等高风险操作时，默认停下来等待用户授权。按 MiniMax 的模拟评测，在 3 至 5 项任务并行的场景下，这套机制相比人工管理多个独立会话，可把人的注意力开销降低约 20% 至 68%。",
+      "source": "量子位 / MiniMax",
+      "link": "https://www.qbitai.com/2026/12/519897.html",
       "models": []
     }
   ]

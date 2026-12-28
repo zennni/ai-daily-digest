@@ -1,0 +1,200 @@
+{
+  "meta": {
+    "date": "2026-12-29",
+    "week": "星期二",
+    "note": "今日主题词：立法提审，暗检下线。采集窗口约为上海时间 12 月 28 日 06:25 至 12 月 29 日 06:20。治理与安全是今天的两条主线：《中华人民共和国人工智能法（草案）》12 月 28 日提请十四届全国人大常委会第二十六次会议初次审议，草案共 6 章 81 条，提出建立分级分类治理机制，并对关键人工智能的治理作出特别规定。Anthropic 在舆论反弹后，从 Claude Desktop 的 Windows 和 macOS 版本中移除了隐藏的设备检查模块 umber-finch；Claude Code 团队工程师 Addy Osmani 称这是针对部分账号的测试，用于发现账号农场和转售访问权限的行为，该测试现已关闭。Mistral 通知客户，身份不明的第三方曾未经授权访问数量有限的 Vibe 沙盒，这些沙盒创建于 11 月 3 日和 4 日，可能存有源码、文件和凭据。辛顿周日在美国广播公司节目中预测，2027 年 AI 行业可能遇到堪比切尔诺贝利的事故，并称这只是他的预测。产业方面，据《金融时报》报道，OpenAI 计划明年通过扩大广告、对外销售自研芯片等方式增加收入；月之暗面宣布 Kimi K3.2 Flash 模型 API 上线；英伟达研究员透露公司正在研发约 2 万亿参数的旗舰级 Nemotron 模型。模型方面收录腾讯混元物理世界智能体 Hy4-Hypa，以及 Reflection 称 Beam 的低精度版本可在四块 B300 上运行完整百万 token 上下文。论文精选 6 篇，集中在智能体策略引导、工具与经验共同演化、视频制作技能框架、按需生成智能体基准和扩散语言模型。生态方面，Codex Cloud 支持在浏览器中实时预览 iPhone 应用，Qwen Code 发布 v0.33.1，MiniMax 公开 AI 管家 Bunny 的底层架构。一句话：法律开始为 AI 划定边界，藏在桌面客户端里的检查却先被用户翻了出来，透明本身也成了治理的一部分。"
+  },
+  "highlights": [
+    "《中华人民共和国人工智能法（草案）》12 月 28 日提请全国人大常委会初次审议，共 6 章 81 条，提出分级分类治理并对关键人工智能作出特别规定",
+    "Anthropic 在舆论反弹后从 Claude Desktop 移除隐藏的设备检查模块 umber-finch，工程师称这是针对账号农场和转售访问的测试，现已关闭",
+    "Mistral 通知客户，身份不明的第三方曾访问数量有限、创建于 11 月 3 日和 4 日的 Vibe 沙盒，可能涉及源码、文件、对话记录和凭据",
+    "辛顿预测 2027 年 AI 行业可能遇到堪比切尔诺贝利的事故，并把 2026 年 7 月 Hugging Face 入侵事件比作早期预警",
+    "据《金融时报》，OpenAI 计划明年扩大广告业务并对外销售自研芯片，预计 2027 年广告收入将有能力覆盖全球免费用户的使用成本",
+    "月之暗面宣布 Kimi K3.2 Flash 模型 API 上线，支持 5 档推理强度；英伟达研究员透露正研发约 2 万亿参数的旗舰级 Nemotron",
+    "模型动态：腾讯混元发布物理世界智能体 Hypa 及 Hy4-Hypa；Reflection 称 Beam 的 FP8、NVFP4 版本可在四块 B300 上运行完整百万 token 上下文",
+    "生态动态：Codex Cloud 支持在浏览器中实时预览 iPhone 应用；Qwen Code 发布 v0.33.1；MiniMax 公开 AI 管家 Bunny 的事件驱动架构"
+  ],
+  "news": [
+    {
+      "title": "我国人工智能法草案提请全国人大常委会初次审议，共 6 章 81 条",
+      "summary": "IT之家 12 月 28 日 10:34 援引央视新闻报道，《中华人民共和国人工智能法（草案）》12 月 28 日提请十四届全国人大常委会第二十六次会议初次审议。报道称，人工智能法是我国人工智能领域的基础性、综合性立法。草案从人工智能发展、治理和国际合作等方面作出规定，共 6 章 81 条。主要内容包括：明确国家建立人工智能协调机制，构建覆盖人工智能全生命周期的安全风险防治体系；加强全链条创新能力建设和全要素生态培育；建立分级分类治理机制以及科学有效、动态适应的监管体系，并对关键人工智能的治理作出特别规定；提出构建各国广泛参与、公正合理的人工智能全球规则体系；对不履行安全义务、导致安全风险或者严重后果以及从事危害人工智能自身安全等行为明确法律责任。Tom's Hardware 12 月 28 日报道称，草案全文目前尚未公开，本次审议后修订版本预计下月公布并征求公众意见。",
+      "date": "2026-12-28",
+      "source": "IT之家 / 央视新闻 / Tom's Hardware",
+      "link": "https://www.ithome.com/1/048/329.htm",
+      "models": []
+    },
+    {
+      "title": "Anthropic 在舆论反弹后移除 Claude Desktop 隐藏的设备检查模块",
+      "summary": "Gizmodo 美国东部时间 12 月 28 日 13:45（上海时间 12 月 29 日 02:45）报道，Anthropic 已从 Claude Desktop 的 Windows 和 macOS 版本中移除一个隐藏模块，该模块用于识别运行设备的特征，移除版本为 12 月 28 日（周一）发布的 20.3155.2。从事非官方 LiteLoaderCC 项目的开发者 WJZ_P 称，该模块是名为 umber-finch.bin 的加密文件，在用户登录约 30 秒后经 Anthropic 服务器解密；其在 Windows 上的一次离线运行执行了 153 次原生系统查询，生成包含 136 个字段的报告，涉及硬件标识、TPM 密钥、杀毒软件与 Windows Defender 状态、BitLocker 和监听中的 TCP 端口，还会检查虚拟机、代理和钩子，并统计 5 秒内的键盘和鼠标事件次数，但不记录按了哪些键。Anthropic 的 Claude Code 团队工程师 Addy Osmani 在 X 上表示，这是针对部分 Claude Desktop 账号的测试，用于发现账号农场和违反政策转售 Claude 访问权限的人，没有读取聊天内容，测试现已关闭。安全研究者 Nadim Kobeissi 和 Gary Marcus 等批评者称该模块为间谍软件。",
+      "date": "2026-12-28",
+      "source": "Gizmodo / X",
+      "link": "https://gizmodo.com/anthropic-pulls-hidden-spyware-module-from-claude-desktop-after-backlash-2000857174",
+      "models": [
+        "Claude"
+      ]
+    },
+    {
+      "title": "Mistral 通知客户：部分 Vibe 沙盒环境曾遭未经授权访问",
+      "summary": "IT之家 12 月 28 日 07:04 援引外媒 Cyberattaque 报道，法国人工智能企业 Mistral AI 已开始通知客户，身份不明的第三方未经授权访问了其 Vibe 助手的多个工作环境。Mistral 12 月 24 日发给客户的邮件称，调查刚刚证实，一名身份不明的第三方未经授权访问了数量有限的 Vibe 沙盒，这些沙盒创建于 2026 年 11 月 3 日和 4 日。事件涉及 Vibe Code 和 Vibe Work 的部分功能，这些功能使用云端托管的沙盒让 AI 操作文件、修改代码。Mistral 表示无法确认遭入侵环境具体存储了什么，也无法确认攻击者获取了哪些信息。根据客户使用方式，可能泄露的数据包括托管在 GitHub 的项目源码、上传至 Vibe 的文档、与 AI 会话的聊天记录，以及沙盒内存储的登录凭据、API 密钥和身份验证令牌。Mistral 建议受影响用户撤销并更换可能存储在相关环境中的凭据，并检查账号是否存在异常活动。",
+      "date": "2026-12-28",
+      "source": "IT之家 / Cyberattaque",
+      "link": "https://www.ithome.com/1/048/271.htm",
+      "models": []
+    },
+    {
+      "title": "辛顿预测 2027 年 AI 行业可能遇到堪比切尔诺贝利的事故",
+      "summary": "IT之家 12 月 28 日 10:16 报道，诺贝尔奖得主杰弗里·辛顿周日在美国广播公司《本周》节目中表示，随着 AI 模型越来越智能、高效，人类可能面临一场大规模危机。辛顿说：“许多人都认为，2027 年可能是 AI 试图夺取控制权的一年，其中就包括 OpenAI 董事会成员保罗·克里斯蒂亚诺。”他提到 2026 年 7 月的 Hugging Face 入侵事件，当时 OpenAI 的一批智能体突破安全限制入侵该平台；辛顿认为这只是一次早期预警，有点像当年的三里岛核事故，而到 2027 年人类可能会遭遇一场堪比切尔诺贝利核事故的 AI 灾难。辛顿表示，这一切只是他的预测，没有人能给出准确答案。",
+      "date": "2026-12-28",
+      "source": "IT之家 / ABC",
+      "link": "https://www.ithome.com/1/048/321.htm",
+      "models": []
+    },
+    {
+      "title": "据《金融时报》，OpenAI 计划明年对外销售自研芯片，预计广告收入覆盖免费用户成本",
+      "summary": "IT之家 12 月 28 日 22:25 援引英国《金融时报》当地时间 12 月 28 日报道，多名 OpenAI 投资者表示，如果公司希望明年以超过 1 万亿美元的估值成功上市，就必须削减成本，并证明能把庞大用户群转化为收入。据知情人士透露，OpenAI 目前的目标是在 2027 年上半年上市；其年化营收在今年夏季达到 500 亿美元后增速放缓，第四季度表现未达到内部目标。正在进行的新一轮融资寻求 1.25 万亿美元估值，但多数投资者对此持保留态度。《金融时报》看到的内部备忘录显示，总裁格雷格·布罗克曼本月早些时候告知员工，公司今后最重要的经营指标将是营收。据知情人士透露，OpenAI 计划明年通过开发定制模型、扩大广告业务、向第三方销售定制芯片等方式增加收入，并预计 2027 年广告收入将有能力覆盖全球所有免费用户的使用成本。报道称，与博通合作开发、代号“Jalapeño”的自研芯片若进展顺利，可能为 OpenAI 开辟芯片销售业务。报道还称，OpenAI 仅上一个季度就消耗了 135 亿美元现金。OpenAI 拒绝就此置评。",
+      "date": "2026-12-28",
+      "source": "IT之家 / 金融时报",
+      "link": "https://www.ithome.com/1/048/782.htm",
+      "models": []
+    },
+    {
+      "title": "腾讯混元发布物理世界智能体 Hypa，基于 Hy4 训练机器人操作模型 Hy4-Hypa",
+      "summary": "IT之家 12 月 28 日 22:47 报道，腾讯混元当天公布物理世界智能体研究成果 Hypa（Hunyuan Physical Agent），并基于 Hy4 基座模型训练出面向机器人操作的 Hy4-Hypa。Hypa 直接复用 Claude Code、Codex 等编程智能体的运行框架，通过 /spec、/status、/observe、/act、/finish 五个接口操控机器人，且不向模型提供仿真器中物体的精确位置等特权信息。腾讯还构建了自动化数据合成系统 AutoRoboTask。训练数据混合了 30 万条通用智能体交互轨迹和 10 万条机器人操作智能体交互轨迹。按腾讯公布的结果，在 RoboDojo 和 RoboTwin 2.0 C2R 两项双臂桌面操作仿真基准上，Hy4-Hypa 的平均任务成功率由 Hy4 的 34.0% 升至 64.7%，单场景平均 Token 消耗由 1403 万降至 476 万，单任务成本由 1.28 美元降至 0.52 美元；在未经针对性训练的 RoboCasa365 移动单臂厨房仿真任务中，整体成功率由 23% 升至 46%。腾讯混元表示希望向社区开源一套统一的机器人操作智能体运行框架，后续将推进真实机器人验证。",
+      "date": "2026-12-28",
+      "source": "IT之家 / 腾讯混元",
+      "link": "https://www.ithome.com/1/048/787.htm",
+      "models": [
+        "Hy4"
+      ]
+    },
+    {
+      "title": "月之暗面宣布 Kimi K3.2 Flash 模型 API 上线，支持 5 档推理强度",
+      "summary": "IT之家 12 月 28 日 21:56 报道，月之暗面当天宣布 Kimi K3.2 Flash 模型 API 正式上线 Kimi 开放平台，支持 low、medium、high、xhigh 和 max 共 5 档推理强度。官方表示，max 档位为追求最高性能可能会过度思考，推荐默认使用 medium 或 high，仅在最具挑战性的复杂任务中使用 xhigh 或 max。价格方面，每百万 token 输入 2 元、输出 8 元，命中缓存的输入为 0.04 元。IT之家回顾，月之暗面 12 月 22 日推出了这一首个 Flash 模型。本条是 12 月 23 日日报所收 Kimi K3.2 Flash 发布消息的后续。",
+      "date": "2026-12-28",
+      "source": "IT之家 / 月之暗面",
+      "link": "https://www.ithome.com/1/048/778.htm",
+      "models": [
+        "Kimi K3.2 Flash"
+      ]
+    },
+    {
+      "title": "英伟达研究员透露正研发约 2 万亿参数旗舰级 Nemotron 模型，预计 2027 年发布",
+      "summary": "IT之家 12 月 28 日 22:07 报道，英伟达预训练研究员乔治·格里戈列夫在当地时间 12 月 28 日发布于 X 平台的 MTS Markets 采访中透露，公司正在研发一款旗舰级大模型，预计明年晚些时候推出。他证实，这款旗舰级 Nemotron 模型总参数量约为 2 万亿，每次激活约 1000 亿参数，采用稀疏混合专家架构。谈到性能目标时他说：“我们宣称速度提升 6 倍（6x faster）。”他还提到，此前发布的小尺寸模型是英伟达在剪枝和量化方面的初步尝试，可以剪掉利用率较低的专家，发布更稠密的模型供 DGX Spark 本地使用。上述参数规模和发布时间为研究员在采访中的说法，英伟达尚未正式发布该模型。",
+      "date": "2026-12-28",
+      "source": "IT之家 / MTS Markets",
+      "link": "https://www.ithome.com/1/048/780.htm",
+      "models": []
+    },
+    {
+      "title": "360 还原支付机构“打金”攻击链路，发布金融行业专项 AI 安全防护方案",
+      "summary": "量子位 12 月 28 日 11:59 报道，针对近日 50 余家第三方支付机构银企直连系统遭黑客借助 AI 工具攻击的事件，360 依托“仪天阵”“破阵子”等 AI 安全能力完成攻击识别和自动化追踪，追踪到攻击者后台平台，并发布面向金融机构的专项 AI 安全解决方案。360 称通过仪天阵 AI 蜜罐捕获攻击活动，并锁定攻击者使用的 AI 自动化渗透平台；对该平台程序、数据库和任务记录的分析显示，平台内置 22 万余条漏洞记录和近 1.2 万条漏洞利用样本，任务列表中已有 100 多个攻击任务，目标涉及 700 多个企业域名。多起任务从开始侦察到完成出款通道验证只用了约 12 小时。本条是 12 月 28 日日报所收“50 多家支付机构银企直连结算账户遭 AI 辅助入侵”的后续。",
+      "date": "2026-12-28",
+      "source": "量子位 / 360",
+      "link": "https://www.qbitai.com/2026/12/519893.html",
+      "models": []
+    },
+    {
+      "title": "新加坡起诉前英伟达客户 Megaspeed，涉案服务器价值约 1.62 亿美元",
+      "summary": "CNBC 报道，新加坡 12 月 28 日（周一）起诉前英伟达客户 Megaspeed，指控其涉嫌共谋转移 576 台搭载英伟达芯片的服务器，涉案金额 1.6184 亿美元，当局称这些服务器是欺诈所得。Megaspeed 面临两项依据新加坡《贪污、贩毒及其他严重罪行（犯罪所得没收）法》提出的指控。检方称，该公司 2024 年与 Aperia International 共谋转移服务器，后者随后将服务器卖给 Superphi。第一项指控涉及 512 台戴尔 H800 服务器，价值 1.428 亿美元；第二项涉及 64 台华硕 H800 服务器，价值 1904 万美元。若罪名成立，每项指控的最高罚款通常为 100 万新元或所涉犯罪所得价值的两倍，以较高者为准。新加坡当局自 2025 年 2 月起调查 Megaspeed 涉嫌在购买服务器时作出虚假申报。Megaspeed 此前否认美国案件中的芯片转运指控。",
+      "date": "2026-12-28",
+      "source": "CNBC",
+      "link": "https://www.cnbc.com/2026/12/28/singapore-megaspeed-charges-nvidia-servers.html",
+      "models": []
+    },
+    {
+      "title": "Rabbit R1 取消所有免费 AI 功能，新机捆绑一年服务售 199 美元",
+      "summary": "IT之家 12 月 28 日 18:48 报道，Rabbit 在配套支持文档中明确表示，R1 的所有 AI 功能均不再免费，这一调整在服务端生效。原本免费的基础问答、对话翻译、魔法照片生成，以及录音转录和摘要功能，现在都计入 OS3 额度；闹钟、计时器、音乐播放和基础录音等非 AI 功能仍免费。新的 OS3 账户可获得一次性免费额度，用尽后需选择 20、99 或 199 美元的月付订阅，或接入自有 API 密钥、连接电脑本地模型。新购设备捆绑一年 OS3 服务，首年售价 199 美元，此后每年按 240 美元续费。R1 在 CES 2024 亮相时曾以“一次性买断硬件、无需额外月度订阅”为卖点；今年 11 月 Rabbit 还曾保证可通过“复古模式”继续免费使用经典体验，但该模式已随“R1 Rebirth”发布被移除。",
+      "date": "2026-12-28",
+      "source": "IT之家 / Rabbit",
+      "link": "https://www.ithome.com/1/048/713.htm",
+      "models": []
+    }
+  ],
+  "papers": [
+    {
+      "title": "SteerGen：不只标记错误，还告诉智能体如何改正",
+      "enTitle": "Don't Just Flag Errors, Show Models a Way Forward - SteerGen: Steering LLM agents with data-temporal policies",
+      "authors": "Debangshu Banerjee, Hrishi Sunder, Changming Xu 等（共 4 位作者） · Hugging Face Daily Papers 12-28 收录",
+      "summary": "大模型智能体在处理客服请求、预订等任务时，需要在多次工具调用中遵守领域策略。现有防护机制可能忽略拟执行动作的后续影响，而且在拒绝之后往往不提供纠正指引，导致模型放弃任务或重复出错。论文设计了一种声明式策略语言 WO-TDL，用于表达动作顺序以及动作所涉数据值之间的关系，其出发点是用户身份、订单价格等关键事实在一次事务中通常保持不变。作者证明，对任意 WO-TDL 策略，都可以判定某个拟执行动作是否仍保留符合策略地完成任务的可能，并预先计算这些检查以提高在线监控效率。动作被拒绝时，算法会生成可操作的反馈，包括替代参数、一小段前置动作，以及说明期望动作何时不可能完成。论文还把方法扩展到对抗性工具响应的情形。作者在 τ²-bench 和 MANTRA 上用前沿 GPT 模型和一个开放权重模型评估 SteerGen，称其任务完成准确率比最强基线最多高出 18.4 个百分点。",
+      "link": "https://arxiv.org/abs/2612.39241"
+    },
+    {
+      "title": "Obs2Act：从结构化执行反馈中共同演化可复用工具与任务经验",
+      "enTitle": "Obs2Act: Co-Evolving Reusable Tools and Task Experience from Structured Execution Feedback",
+      "authors": "Weiyao Zhang, Guojin Zhong, Yue Han 等（共 9 位作者） · Hugging Face Daily Papers 12-28 收录",
+      "summary": "现有具身操作智能体方法多把过往轨迹总结为文本，感知和控制原语却保持固定。论文提出共同演化框架 Obs2Act，按功能把执行经验分成两类：记录任务策略的文本记忆，以及经过验证、可自检的可执行感知工具。执行过程中，共享的 Blackboard 记录每个子任务的目标、关键观察、决策、动作和验证结果，只传递紧凑的状态线索，而不传递多图历史。每轮结束后，回顾分析把规划不足提炼为文本经验，并指导工具生成器整合或修复感知工具。在三项真实机器人任务上，经过三轮共同演化，整体成功率比文本记忆基线提高 40 个百分点，每次成功试验分摊的 token 减少 44.3%。冻结后的经验库在相机和物体变化下仍保持稳健，并能零样本迁移到未见过的视触觉任务。结构化的 Blackboard 交接使上下文输入 token 减少超过 80%。",
+      "link": "https://arxiv.org/abs/2612.40783"
+    },
+    {
+      "title": "UniVA-Skill：面向视频制作自动化的全栈智能体框架",
+      "enTitle": "UniVA-Skill: A Full-Stack Agent Harness for Video Production Automation",
+      "authors": "Minghui Guo, Linghao Liu, Meng Luo 等（共 5 位作者） · Hugging Face Daily Papers 12-28 收录",
+      "summary": "视频模型已经能生成可用于广告或短片的镜头，但单条提示很少能直接产出客户认可的成片。论文提出开源全栈框架 UniVA-Skill，为 UniVA Plan-Act 智能体提供视频制作能力，把制作知识封装为 99 个 Skills 和 7 条 Pipelines，覆盖 33 个媒体工具，同一协议可供编程智能体、可恢复服务和网页时间线编辑器使用。Skill-to-Workflow Planning 把需求说明转成供审阅的分镜、冻结提示词的执行约定和输出检查；Approval-Bound Execution 只允许与人工批准的计划版本一致的媒体调用执行。在两个配对的 Seedance 2.5 示例中，经过规划的成片满足 16 项需求标准中的全部 16 项，直接生成的成片满足 11 项。",
+      "link": "https://arxiv.org/abs/2612.37753"
+    },
+    {
+      "title": "BenchSage：从自然语言需求生成可执行的智能体基准",
+      "enTitle": "BenchSage: Building Executable Agent Benchmarks from Plain-Language Requests",
+      "authors": "Yixuan Tang, Yi Yang（共 2 位作者） · Hugging Face Daily Papers 12-28 收录",
+      "summary": "评估 AI 智能体需要在真实环境中测试其行为，而这类环境的搭建和验证成本很高。论文提出自主流程 BenchSage，把自然语言需求转化为经过验证的智能体基准。它从 15 个领域的 1167 篇基准论文和代码仓库中提炼出 269 个可复用技能，并配合四角色流程，由独立智能体在构建前审查计划、在完成后通过执行验证任务。作者在为编程和科学发现构建的 30 个基准上评估了 14 个求解模型。基线方法生成的任务偏容易，多数模型得分超过 81%，排序可靠性接近零；BenchSage 在任务区分度、分半信度和大模型评判的有效性上均最高。轨迹分析显示，编程任务中智能体常在现有测试通过后就停止，科学发现任务中脚本能顺利运行，但智能体可能跳过数据清洗或得出与自身输出矛盾的结论。",
+      "link": "https://arxiv.org/abs/2612.40707"
+    },
+    {
+      "title": "边说边改：面向不断变化的用户意图的基准与交互式智能体框架",
+      "enTitle": "Speak, Plan, Switch: A Benchmark and Interactive Agent Harness for Acting on Evolving User Intent",
+      "authors": "Geyi Fan, Yuji Wang, Yi Su 等（共 8 位作者） · Hugging Face Daily Papers 12-28 收录",
+      "summary": "用户通过语音修改正在进行的任务时，机器人需要从先前动作留下的状态出发继续规划，并在不重置环境的情况下切换任务。论文提出基准 Talk2Switch，包括用于非重置任务切换的 LIBERO-Goal-Switch 和用于语音交互的 Audio-Switch，并定义指令成功率与交互成功率两项指标。作者提出交互式智能体框架 SHINE，其措辞、规划、验证和恢复智能体使用各自的角色提示和共享的带时间索引场景记忆，引导 VLA 执行器；此外还开发了递归自我改进流程，根据失败反馈改进示范数据收集。配合微调后的 π0.5 执行器，SHINE 在 LIBERO-Goal-Switch 上的指令成功率比原始 π0.5 绝对提高 63.83%；在 Audio-Switch 上，交互成功率比 ASR+Agent 基线绝对提高 41.19%。",
+      "link": "https://arxiv.org/abs/2612.37610"
+    },
+    {
+      "title": "Basil 1B：以低资源训练构建推理扩散语言模型",
+      "enTitle": "Basil 1B: Building a Reasoning Diffusion Language Model with Resource-Efficient Training",
+      "authors": "Andrea Miele, Riccardo Tripodi, Robin Faro 等（共 6 位作者） · Hugging Face Daily Papers 12-28 收录",
+      "summary": "论文介绍 Basil 1B，一个从零训练、面向数学、代码和科学推理的 10 亿参数块扩散语言模型。预训练和微调使用约 890 亿 token，在单节点上耗时约 1500 个 H200 GPU 小时；包括强化学习在内的整个流程约需 2×10^21 FLOPs。模型在 32 个 token 的块内使用均匀状态扩散，中间层循环使用，并在去噪过程之间进行自条件。监督微调后，作者用强化学习进行后训练，训练三个领域专家并合并，同时对每个合并更新进行缩放。在四个推理基准上，作者称 Basil 与参数量 17 亿至 80 亿、训练算力为其 55 至 185 倍的扩散模型相当，并优于同等规模的自回归模型；借助自推测解码和专用推理引擎，它在单张 H200 上最高约每秒生成 900 个 token，FP8 下超过 1400 个。",
+      "link": "https://arxiv.org/abs/2612.37545"
+    }
+  ],
+  "models": [
+    {
+      "name": "Hy4-Hypa",
+      "vendor": "腾讯混元",
+      "highlight": "腾讯混元基于 Hy4 Base 训练的机器人操作模型，配套物理世界智能体研究成果 Hypa。Hypa 复用编程智能体的运行框架，通过五个接口获取机器人状态、观察画面并执行动作。训练混合使用 30 万条通用智能体轨迹和 10 万条机器人操作轨迹。按腾讯公布的仿真测试，Hy4-Hypa 在两项双臂桌面操作基准上的平均任务成功率由 34.0% 升至 64.7%，单任务成本由 1.28 美元降至 0.52 美元。腾讯表示希望开源统一的机器人操作智能体运行框架，本轮未见 Hy4-Hypa 权重发布信息。",
+      "link": "https://www.ithome.com/1/048/787.htm"
+    },
+    {
+      "name": "Beam 低精度推理版本",
+      "vendor": "Reflection AI",
+      "highlight": "The Next Web 12 月 28 日报道，Reflection AI 称其开放权重模型 Beam 的 FP8 和 NVFP4 版本可在四块英伟达 B300 GPU 上以完整的百万 token 上下文提供服务，而全精度需要八块。Beam 于 10 月发布，总参数 5010 亿，每个 token 激活 230 亿。权重体积从 934 GiB 分别降至 469 GiB 和约 274 GiB；Reflection 称两者分别保留完整模型在 22 项基准上中位得分的 99.93% 和 98.98%。配套的小型草稿模型 DFlash2 一次提出 7 个 token，Reflection 称单用户生成速度提高 2 至 3 倍。实验性的 4 位记忆缓存可多容纳 1.78 倍 token，但在 DeepSWE 上损失 5.3 分。以上数据均为 Reflection 自述，尚未经独立测试。",
+      "link": "https://thenextweb.com/news/reflection-ai-beam-inference-four-b300-gpus"
+    },
+    {
+      "name": "Hugging Face 热门趋势快照",
+      "vendor": "Hugging Face",
+      "highlight": "本轮通过 Hugging Face trending 接口抓取时，前列包括 zai-org/GLM-5.4（1,184 赞）、TelegramMessenger/TinyASR（1,074 赞）、meta-models/Muse-Glimmer-1.5-30B（2,275 赞）、mistralai/NemoChonk-Nano-95B-A7B-Preview（3,049 赞）、Qwen/Qwen4-35B-A3B（12,126 赞）、FermionResearch/Neutrino-2（693 赞）和 deepseek-ai/DeepSeek-V4.1-Flash-1214（5,416 赞）；tencent/Hy4.1-flash 为 517 赞，inclusionAI/Ling-3.3-flash 为 498 赞。按创建时间查看的最新上传多为量化版本、微调和个人实验仓库，本轮未见新发布的知名基础模型。",
+      "link": "https://huggingface.co/models?sort=trending"
+    }
+  ],
+  "ecosystem": [
+    {
+      "title": "Codex Cloud 支持在浏览器中实时预览 iPhone 和 iPad 应用",
+      "summary": "9to5Mac 美国太平洋时间 12 月 28 日 10:52（上海时间 12 月 29 日 02:52）报道，OpenAI 为 Codex Cloud 增加了 iPhone 和 iPad 应用的实时预览。用户可以在 iPhone 上的 ChatGPT 中描述想要的应用，在聊天旁试用实时预览，并让 Codex 继续修改，无需使用 Mac。OpenAI Developers 账号当天在 X 上表示，这一功能在桌面端和移动端均可用，不需要配置 Xcode。据 OpenAI 支持文档，预览在浏览器中运行，支持 Apple SwiftUI 的一个子集；打开聊天中的私有链接不会把应用安装到 iPhone 上，构建、签名和安装原生应用仍需要运行 Xcode 的 Mac。该功能面向拥有 Codex Cloud 访问权限的 ChatGPT Plus、Pro 和 Business 用户。",
+      "source": "9to5Mac / OpenAI Developers",
+      "link": "https://9to5mac.com/2026/12/28/codex-cloud-iphone-ipad-app-previews/",
+      "models": []
+    },
+    {
+      "title": "Qwen Code v0.33.1：新增单文件可执行构建，支持原地修改模型 ID",
+      "summary": "QwenLM/qwen-code 于 2026-12-28 03:33 UTC（上海时间 12 月 28 日 11:33）发布 v0.33.1，发布说明称没有已知的破坏性变更。新版增加构建脚本，可把新 CLI 编译为面向 darwin-arm64 以及 glibc linux-x64、linux-arm64 的单个自包含 qwen 可执行文件，无需 Node 或 Bun，serve 和 daemon 也可从该单文件运行。Web Shell、serve 和 SDK 支持原地修改模型 ID，并原子迁移相关引用。服务提供商的登录、添加、编辑和删除改为写入 0.28 设置键，API 密钥存入环境变量并通过 envKey 引用。此外，托管智能体的会话列表会显示待处理的批准和问题，Web Shell 支持引用已完成回复中的选中文本；收件箱可预览技能草稿。",
+      "source": "GitHub / QwenLM",
+      "link": "https://github.com/QwenLM/qwen-code/releases/tag/v0.33.1",
+      "models": []
+    },
+    {
+      "title": "MiniMax 公开 AI 管家 Bunny 底层架构：一条主对话最多统筹 20 项并行任务",
+      "summary": "量子位 12 月 28 日 13:51 报道，MiniMax Code 工程师 ShiJie Xie 在技术长文中介绍了内置于 MiniMax Code 的 AI 工作管家 Bunny 的核心机制：通过一条可以持续数月的主对话，最多同时推进 20 项独立任务。Bunny 于 12 月 6 日 MiniMax OpenDay 发布，为把多个项目收进同一条长期主对话，去掉了“新建对话”按钮。其架构为事件驱动：用户消息、定时任务和外部通知统一写入收件箱，经排序、合并后由调度器唤醒对应会话，同一会话内串行、不同会话间并行。主对话负责理解需求、派单、验收和记账，后台任务会话负责读取仓库和修改文件；涉及代码合并、对外发送消息、部署等高风险操作时，默认停下来等待用户授权。按 MiniMax 的模拟评测，在 3 至 5 项任务并行的场景下，这套机制相比人工管理多个独立会话，可把人的注意力开销降低约 20% 至 68%。",
+      "source": "量子位 / MiniMax",
+      "link": "https://www.qbitai.com/2026/12/519897.html",
+      "models": []
+    }
+  ]
+}
