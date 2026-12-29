@@ -441,6 +441,31 @@ html[data-theme="dark"] .cmp-fab{box-shadow:0 6px 20px rgba(0,0,0,.45)}
   .dpts li{margin:2px 0 2px 16px}
 }
 
+/* github-stars:css:start */
+/* GitHub 新星栏目（日报时间线 Tab 底部，静态块，由 scripts/render_github_stars.py 写入） */
+#ghStars{margin-top:18px}
+#ghStars .gh-lead{font-size:12.5px;color:var(--muted);margin:-6px 0 12px}
+#ghStars .gh-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:var(--bc-gap,10px)}
+#ghStars .gh-item{border:1px solid var(--line);border-radius:8px;padding:var(--bc-pad,12px);background:var(--card);display:flex;flex-direction:column;min-width:0}
+#ghStars .gh-item h4{font-size:var(--bc-name-fs,13px);font-weight:700;line-height:1.3;margin-bottom:3px;word-break:break-all}
+#ghStars .gh-item h4 a{color:var(--text);text-decoration:none}
+#ghStars .gh-item p{font-size:var(--bc-meta-fs,12.5px);color:var(--ink-soft);line-height:1.45;margin-bottom:6px;word-break:break-word}
+#ghStars .gh-item .meta{font-size:11.5px;color:var(--muted);margin-top:auto}
+#ghStars .gh-stars{display:inline-block;font-size:11px;font-weight:600;color:#92400e;background:#fef3c7;border:1px solid #fcd34d;border-radius:999px;padding:0 7px;margin-left:5px;white-space:nowrap;vertical-align:middle}
+#ghStars .gh-more{font-size:12px;margin-top:10px}
+#ghStars .gh-more a{color:var(--primary);text-decoration:none}
+@media (hover:hover){
+  #ghStars .gh-item h4 a:hover{color:var(--primary);text-decoration:underline}
+  #ghStars .gh-more a:hover{text-decoration:underline}
+}
+@media (max-width:760px){
+  #ghStars .gh-grid{grid-template-columns:1fr}
+}
+@media (prefers-color-scheme: dark){
+  html:not([data-theme="light"]) #ghStars .gh-stars{color:#fcd34d;background:#3b2f0b;border-color:#854d0e}
+}
+html[data-theme="dark"] #ghStars .gh-stars{color:#fcd34d;background:#3b2f0b;border-color:#854d0e}
+/* github-stars:css:end */
 </style>
 <script>(function(){try{var t=localStorage.getItem("hub_theme")||"system";if(t==="light"||t==="dark")document.documentElement.setAttribute("data-theme",t);else document.documentElement.removeAttribute("data-theme");}catch(e){}})();</script>
 </head>
@@ -470,6 +495,55 @@ html[data-theme="dark"] .cmp-fab{box-shadow:0 6px 20px rgba(0,0,0,.45)}
   <div id="dailyList" class="card"></div>
   <h2 class="sec" id="pickHead">今日精选（关联模型自动打标）</h2>
   <div id="newsList"></div>
+<!-- github-stars:start -->
+<div id="ghStars">
+<h2 class="sec" id="ghStarsHead">GitHub 新星 · 2026-12-29（近 30 天新建的高星 AI／开发者项目）</h2>
+<p class="gh-lead">星数为 GitHub API 实时值，抓取于 2026-12-29 23:15 Asia/Shanghai。</p>
+<div class="gh-grid">
+<div class="gh-item">
+<h4><a href="https://github.com/walidboulanouar/freefall" target="_blank" rel="noopener">walidboulanouar/freefall</a><span class="gh-stars">★ 46,794</span></h4>
+<p>面向桌面的语音加屏幕智能体：对着电脑说话，它就读取屏幕并执行点击等操作，支持 OpenAI、Anthropic、Gemini、OpenRouter 或本地模型；Windows 和 Linux 版仍为预览。</p>
+<div class="meta">Python · 创建 2026-12-15 · MIT</div>
+</div>
+<div class="gh-item">
+<h4><a href="https://github.com/wrong-nebula/sculta" target="_blank" rel="noopener">wrong-nebula/sculta</a><span class="gh-stars">★ 41,712</span></h4>
+<p>给 AI 智能体用的纯 Rust 三维建模引擎：用几行文本描述零件，即可得到经过检查的 3D 模型、预览图和 CAD 文件，不需要 Blender 或 GPU。</p>
+<div class="meta">Rust · 创建 2026-12-02 · MIT</div>
+</div>
+<div class="gh-item">
+<h4><a href="https://github.com/HKUDS/Game-Anything" target="_blank" rel="noopener">HKUDS/Game-Anything</a><span class="gh-stars">★ 9,969</span></h4>
+<p>用 AI 把想学的内容变成可交互的小游戏，主打「玩中学」，提供 npx 一键初始化。</p>
+<div class="meta">JavaScript · 创建 2026-12-06 · MIT</div>
+</div>
+<div class="gh-item">
+<h4><a href="https://github.com/ACE-Music/ACE-Music-V1-Flash" target="_blank" rel="noopener">ACE-Music/ACE-Music-V1-Flash</a><span class="gh-stars">★ 8,562</span></h4>
+<p>面向本地推理的文本生成整曲模型，基于改造成循环 Transformer 的 Qwen3.5 2B，可在自己电脑上以快于播放的速度流式生成完整歌曲，支持 MLX、PyTorch/vLLM 和 C++。</p>
+<div class="meta">JavaScript · 创建 2026-12-11 · Apache-2.0</div>
+</div>
+<div class="gh-item">
+<h4><a href="https://github.com/yetone/alma" target="_blank" rel="noopener">yetone/alma</a><span class="gh-stars">★ 7,994</span></h4>
+<p>AI 智能体运行框架，也是 herdr 的图形客户端：把 Claude Code、Codex 等智能体会话显示成聊天并提示哪个需要你处理，覆盖桌面端和手机端，自带支持 MCP、技能和本地记忆的智能体。</p>
+<div class="meta">Go · 创建 2026-12-24 · MIT</div>
+</div>
+<div class="gh-item">
+<h4><a href="https://github.com/future-agi/omega" target="_blank" rel="noopener">future-agi/omega</a><span class="gh-stars">★ 7,620</span></h4>
+<p>面向长时间运行、可自我改进的自主智能体和智能体团队的开源框架（Apache-2.0），提供 TypeScript 框架和 Python 客户端。</p>
+<div class="meta">TypeScript · 创建 2026-12-10 · Apache-2.0</div>
+</div>
+<div class="gh-item">
+<h4><a href="https://github.com/sai2fast/zword" target="_blank" rel="noopener">sai2fast/zword</a><span class="gh-stars">★ 7,208</span></h4>
+<p>为 AI 智能体打造的逆向工程引擎：数秒内反编译整个二进制文件，并给出函数、调用关系和伪代码，每个结论都能对应到原始字节；附命令行工具和 MCP 服务器。</p>
+<div class="meta">Rust · 创建 2026-12-07 · Apache-2.0</div>
+</div>
+<div class="gh-item">
+<h4><a href="https://github.com/openai/mcpfs" target="_blank" rel="noopener">openai/mcpfs</a><span class="gh-stars">★ 4,301</span></h4>
+<p>OpenAI 开源的开发者演示：把一个或多个 MCP 服务器挂载成只读文件系统，用普通 Unix 工具浏览资源和技能文件，并把工具当作 shell 命令调用；官方注明尚不适合生产环境。</p>
+<div class="meta">Rust · 创建 2026-12-01 · Apache-2.0</div>
+</div>
+</div>
+<div class="gh-more"><a href="AI日报-2026-12-29.html#sec-github" target="_blank">在 2026-12-29 日报中查看 ↗</a></div>
+</div>
+<!-- github-stars:end -->
 </div>
 
 <!-- 模型主榜 -->

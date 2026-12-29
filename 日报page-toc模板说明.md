@@ -38,3 +38,8 @@ node scripts/preflight-check.mjs
 ```
 
 详见 `架构-HUB单源与推前自检.md`。
+
+## GitHub 新星（2026-12-29 起）
+
+当天 digest 有 `github` 板块时，日报页在「生态动态」之后有 `#sec-github` 一节，目录在「生态动态」后多一粒 `<a href="#sec-github">GitHub 新星</a>`。
+这一节和目录粒由 `python3 scripts/render_github_stars.py` 写入，生成日报页后运行即可，不要手写。详见 `GitHub新星栏目说明.md`。
