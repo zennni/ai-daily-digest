@@ -1,5 +1,29 @@
 [
   {
+    "d": "2026-12-30",
+    "w": "星期三",
+    "pts": [
+      "谷歌披露 12 月 24 日至 25 日一处独立云测试环境遭入侵，攻击者利用与员工凭据有关的漏洞复制了 Gemini 4 Hydrogen 和 Gemini 4 Carbon 的部分代码，谷歌称未见模型被篡改或用户、训练数据被访问",
+      "Anthropic 公布 Claude Desktop 欺诈防范测试细节：12 月 15 日至 27 日覆盖不到 10% 的 Free、Pro、Max、Ultra 账户，承认代码范围过宽，正在删除数据，移动端类似测试也已关闭",
+      "据路透社，七名 OpenAI、Anthropic 和 Meta 现任及前任研究员在法庭宣誓声明中称公司为推出产品降低安全标准，支持四州要求暂停先进 AI 发布的诉讼；两家公司均否认",
+      "《纽约时报》获得录音：Meta 首席 AI 官亚历山大·王今年夏天对创业者称 AI 将比人类更会赚钱、更擅长创业，与扎克伯格「赋能而非取代」的公开表态相左",
+      "蚂蚁灵波完成 60 亿元 A 轮融资，20 余家机构参投；字节跳动推出 SeedWorld 世界模型，1.0 Preview 向受邀企业伙伴开放；智元发布「具身偶像」NORA 概念版",
+      "DeepSeek 12 月 29 日下午服务异常约 33 分钟，涉及 V4 Pro、V4.1 Flash API 和对话服务，为本月持续最久的一次",
+      "模型动态：Sand.ai 开源 4820 亿参数音视频生成模型 MAGI-2；蚂蚁 inclusionAI 开源全双工语音模型 LLaDA3.0-Live；OpenBMB 上架 MiniCPM-o 5.5；智平方开源 AlphaBrain 2.0",
+      "生态动态：Qwen Code v0.34.0 支持自动重连断开的 MCP 服务器；Lupovis 披露攻击者窃取 LiteLLM 主密钥并铸造 100 万美元预算的虚拟密钥；Pydantic AI v2.85.0 支持延迟加载 MCP 技能"
+    ],
+    "link": "AI日报-2026-12-30.html",
+    "m": [
+      "Gemini 4 Hydrogen",
+      "Gemini 4 Carbon",
+      "Claude",
+      "GPT-5.6 Sol",
+      "DeepSeek V4 Pro",
+      "DeepSeek V4.1 Flash"
+    ],
+    "bf": false
+  },
+  {
     "d": "2026-12-29",
     "w": "星期二",
     "pts": [
