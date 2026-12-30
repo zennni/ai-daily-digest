@@ -1,5 +1,72 @@
 [
   {
+    "t": "《纽约时报》：SpaceX 曾秘密用 Claude 训练 Grok，马斯克否认由 Anthropic 切断权限",
+    "s": "据《纽约时报》12 月 30 日报道，SpaceX 工程师一年多来秘密使用 Anthropic 的 Claude 等模型帮助训练 Grok；Anthropic 管理层上个月向 SpaceX 提出交涉后，SpaceX 停止了相关项目。报道称，参与 Grok 训练的 SpaceX 员工被永久切断访问权限，Anthropic 获得了审计 SpaceX 使用其模型情况的权利。马斯克随后在 X 上表示，是他本人因所谓「受污染数据」（tainted data）争议，短暂切断了 SpaceX 和特斯拉对 Anthropic 的使用权限，并非 Anthropic 切断了他们。",
+    "d": "2026-12-30",
+    "src": "纽约时报 / IT之家 / 路透社",
+    "link": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
+    "m": []
+  },
+  {
+    "t": "最高法知识产权法庭：人工智能系统不能作为专利法意义上的发明人",
+    "s": "最高人民法院知识产权法庭 12 月 30 日公布，其已对 Stephen Thaler 提起的发明专利申请驳回复审行政纠纷案作出终审判决，驳回上诉、维持原判。Thaler 要求将自己创造的人工智能系统 DABUS 登记为发明人。法院认为，我国现行法律未赋予人工智能系统民事主体资格，专利法中的「发明人」是指对发明创造作出创造性贡献的自然人；这一结论并不意味着人工智能完成的发明不能被授予专利权。",
+    "d": "2026-12-30",
+    "src": "IT之家 / 最高人民法院知识产权法庭",
+    "link": "https://www.ithome.com/1/050/031.htm",
+    "m": []
+  },
+  {
+    "t": "字节跳动否认 Seedance 年化收入接近 45 亿美元",
+    "s": "IT之家 12 月 30 日援引第一财经报道，针对视频生成模型 Seedance 年化收入（ARR）接近 45 亿美元的消息，字节跳动回应称相关信息「完全错误，与实际差距较大」。字节跳动还表示，近期获得的国产算力没有用于 Seedance 的推理，后者主要由老旧型号芯片完成。",
+    "d": "2026-12-30",
+    "src": "IT之家 / 第一财经",
+    "link": "https://www.ithome.com/1/050/001.htm",
+    "m": []
+  },
+  {
+    "t": "FBI 据报介入调查谷歌 Gemini 代码失窃事件",
+    "s": "The Verge 12 月 30 日援引《金融时报》报道，一名知情人士称 FBI 正在调查谷歌 Gemini 模型代码被窃的网络攻击，谷歌正与该机构合作处理此事。这是昨日所报事件的新进展：Gemini 4 Hydrogen 和 Gemini 4 Carbon 具体有哪些内容被窃仍未确认，谷歌未回应 The Verge 关于失窃内容的置评请求。",
+    "d": "2026-12-30",
+    "src": "The Verge / 金融时报",
+    "link": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+    "m": [
+      "Gemini 4 Hydrogen",
+      "Gemini 4 Carbon"
+    ]
+  },
+  {
+    "t": "1X 开始交付家用机器人 NEO，首批用户仅限团队亲友",
+    "s": "1X 首席执行官 Bernt Børnich 在当地时间 12 月 29 日发布的年终公开信中宣布，公司本月已开始交付早期版本的家用人形机器人 NEO，首批用户是团队成员的亲友。IT之家 12 月 30 日报道，1X 同时从核心产品中移除了允许远程操作员接管机器人的「专家模式」。NEO 售价 2 万美元或每月订阅 499 美元，公司计划 2027 年逐步扩大交付范围，尚未公布具体交付数量。",
+    "d": "2026-12-30",
+    "src": "IT之家",
+    "link": "https://www.ithome.com/1/050/017.htm",
+    "m": []
+  },
+  {
+    "t": "地平线 11 月高阶智驾域控芯片装机量首次超过英伟达",
+    "s": "地平线 12 月 30 日发文称，根据 NE 时代发布的 2026 年 11 月新能源域控芯片榜单，地平线高阶智驾域控芯片当月装机量为 282,002 颗，市场份额 29.6%，首次位居中国市场第一。10 月时，英伟达和地平线的市场份额分别为 30.5% 和 26.3%。",
+    "d": "2026-12-30",
+    "src": "IT之家 / 地平线",
+    "link": "https://www.ithome.com/1/050/007.htm",
+    "m": []
+  },
+  {
+    "t": "伦敦 AI 实验室 Vertical 获 1500 万美元融资，打造工程设计自主助手",
+    "s": "The AI Insider 12 月 30 日报道，伦敦 AI 实验室 Vertical 结束隐身状态并宣布获得 1500 万美元融资，由 Founders Fund 和 Creandum 共同领投，估值未披露。公司开发与人类工程师协作、加快设计流程的自主 AI 系统，已在美国和欧洲拥有五家客户，涉及核能、航空航天与卫星、电池等领域。",
+    "d": "2026-12-30",
+    "src": "The AI Insider",
+    "link": "https://theaiinsider.tech/2026/12/30/vertical-secures-15m-to-build-autonomous-ai-teammate-for-engineers/",
+    "m": []
+  },
+  {
+    "t": "谷歌将于 1 月 31 日下架 Pixel 的 AI 拍摄指导功能 Camera Coach",
+    "s": "The Verge 12 月 30 日报道，谷歌通过邮件通知用户，将于 2027 年 1 月 31 日自动从 Pixel 10 和 Pixel 11 系列的相机应用中移除 Camera Coach，已有照片和视频不受影响。该功能随 Pixel 10 推出，用于帮助用户拍出更好的照片；谷歌对 Android Authority 表示，下架原因是使用人数有限。",
+    "d": "2026-12-30",
+    "src": "The Verge",
+    "link": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
+    "m": []
+  },
+  {
     "t": "谷歌披露云测试环境遭入侵，Gemini 4 Hydrogen 和 Carbon 部分代码被复制",
     "s": "谷歌安全工程副总裁 Heather Adkins 与谷歌云首席信息安全官 Chris Betz 12 月 29 日在官方博客发文称，12 月 24 日和 25 日，一处托管 Gemini 模型的独立云测试环境遭到网络入侵。攻击者利用一个与员工凭据有关的漏洞，获取了两个已广泛可用模型版本——Gemini 4 Hydrogen 和 Gemini 4 Carbon——的部分代码副本。谷歌称安全团队已阻断攻击者访问，没有发现模型被篡改、内部人员参与，或客户、用户、训练数据遭未授权访问，也未见攻击者访问其他模型，包括尚未发布的下一代模型；产品与业务运行正常，公司正与执法部门合作调查。博客还称，近期已看到多起试图访问、蒸馏或窃取谷歌及其他 AI 公司模型代码的行为，谷歌通过自动检测、反蒸馏采样和快速封禁账户等手段应对。Engadget 指出，谷歌未说明攻击者是否获得了模型的底层架构。",
     "d": "2026-12-29",

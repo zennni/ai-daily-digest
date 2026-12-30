@@ -1,0 +1,303 @@
+{
+  "meta": {
+    "date": "2026-12-31",
+    "week": "星期四",
+    "note": "今日主题词：蒸馏起争端，机器人落地。采集窗口约为上海时间 12 月 30 日 06:20 至 12 月 31 日 06:20。《纽约时报》报道 SpaceX 工程师曾秘密利用 Anthropic 的 Claude 训练 Grok，马斯克则称是他本人因数据争议短暂切断了 Anthropic 的使用权限；谷歌 Gemini 代码失窃事件有了新进展，据报道 FBI 正在调查。最高人民法院知识产权法庭公布 DABUS 案终审判决，明确人工智能系统不能作为专利法意义上的发明人。字节跳动否认 Seedance 年化收入接近 45 亿美元。机器人方面，1X 开始向团队亲友交付 NEO，地平线在 11 月中国高阶智驾域控芯片装机榜上首次超过英伟达。模型方面，小米发布 Xiaomi-Robotics-2，阿里发布 Qwen-Audio-4 和 Qwen-Image-3.5，蚂蚁 inclusionAI 上架 LLaDA3.0-Air-Preview。生态条目中的字节 TRAE Agent Team 本地运行功能于 12 月 29 日宣布，经 12 月 30 日报道核实后补记，昨日日报未收入。"
+  },
+  "highlights": [
+    "《纽约时报》报道 SpaceX 工程师曾秘密利用 Anthropic 的 Claude 等模型训练 Grok；马斯克称是他本人因数据争议短暂切断了 Anthropic 的使用权限",
+    "最高人民法院知识产权法庭公布 DABUS 案终审判决：人工智能系统不能作为专利法意义上的发明人",
+    "字节跳动否认 Seedance 年化收入接近 45 亿美元，称相关信息完全错误",
+    "据报道 FBI 正在调查谷歌 Gemini 4 Hydrogen 和 Carbon 代码失窃事件，具体失窃范围仍未确认",
+    "1X 开始交付家用机器人 NEO，首批用户仅限团队亲友；地平线 11 月高阶智驾域控芯片装机量首次超过英伟达",
+    "伦敦 AI 实验室 Vertical 带着 1500 万美元融资亮相，开发面向工程师的自主 AI 助手",
+    "模型动态：小米发布 Xiaomi-Robotics-2 并计划近期开源；阿里发布 Qwen-Audio-4 和 Qwen-Image-3.5；蚂蚁 inclusionAI 上架 LLaDA3.0-Air-Preview",
+    "生态动态：Qwen Code v0.35.0 新增实验性多会话 Swarm；字节 TRAE Agent Team 支持本地运行；OpenAI Python SDK 3.77.0 扩展智能体会话功能"
+  ],
+  "news": [
+    {
+      "title": "《纽约时报》：SpaceX 曾秘密用 Claude 训练 Grok，马斯克否认由 Anthropic 切断权限",
+      "summary": "据《纽约时报》12 月 30 日报道，SpaceX 工程师一年多来秘密使用 Anthropic 的 Claude 等模型帮助训练 Grok；Anthropic 管理层上个月向 SpaceX 提出交涉后，SpaceX 停止了相关项目。报道称，参与 Grok 训练的 SpaceX 员工被永久切断访问权限，Anthropic 获得了审计 SpaceX 使用其模型情况的权利。马斯克随后在 X 上表示，是他本人因所谓「受污染数据」（tainted data）争议，短暂切断了 SpaceX 和特斯拉对 Anthropic 的使用权限，并非 Anthropic 切断了他们。",
+      "date": "2026-12-30",
+      "source": "纽约时报 / IT之家 / 路透社",
+      "link": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
+      "models": []
+    },
+    {
+      "title": "最高法知识产权法庭：人工智能系统不能作为专利法意义上的发明人",
+      "summary": "最高人民法院知识产权法庭 12 月 30 日公布，其已对 Stephen Thaler 提起的发明专利申请驳回复审行政纠纷案作出终审判决，驳回上诉、维持原判。Thaler 要求将自己创造的人工智能系统 DABUS 登记为发明人。法院认为，我国现行法律未赋予人工智能系统民事主体资格，专利法中的「发明人」是指对发明创造作出创造性贡献的自然人；这一结论并不意味着人工智能完成的发明不能被授予专利权。",
+      "date": "2026-12-30",
+      "source": "IT之家 / 最高人民法院知识产权法庭",
+      "link": "https://www.ithome.com/1/050/031.htm",
+      "models": []
+    },
+    {
+      "title": "字节跳动否认 Seedance 年化收入接近 45 亿美元",
+      "summary": "IT之家 12 月 30 日援引第一财经报道，针对视频生成模型 Seedance 年化收入（ARR）接近 45 亿美元的消息，字节跳动回应称相关信息「完全错误，与实际差距较大」。字节跳动还表示，近期获得的国产算力没有用于 Seedance 的推理，后者主要由老旧型号芯片完成。",
+      "date": "2026-12-30",
+      "source": "IT之家 / 第一财经",
+      "link": "https://www.ithome.com/1/050/001.htm",
+      "models": []
+    },
+    {
+      "title": "FBI 据报介入调查谷歌 Gemini 代码失窃事件",
+      "summary": "The Verge 12 月 30 日援引《金融时报》报道，一名知情人士称 FBI 正在调查谷歌 Gemini 模型代码被窃的网络攻击，谷歌正与该机构合作处理此事。这是昨日所报事件的新进展：Gemini 4 Hydrogen 和 Gemini 4 Carbon 具体有哪些内容被窃仍未确认，谷歌未回应 The Verge 关于失窃内容的置评请求。",
+      "date": "2026-12-30",
+      "source": "The Verge / 金融时报",
+      "link": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+      "models": [
+        "Gemini 4 Hydrogen",
+        "Gemini 4 Carbon"
+      ]
+    },
+    {
+      "title": "1X 开始交付家用机器人 NEO，首批用户仅限团队亲友",
+      "summary": "1X 首席执行官 Bernt Børnich 在当地时间 12 月 29 日发布的年终公开信中宣布，公司本月已开始交付早期版本的家用人形机器人 NEO，首批用户是团队成员的亲友。IT之家 12 月 30 日报道，1X 同时从核心产品中移除了允许远程操作员接管机器人的「专家模式」。NEO 售价 2 万美元或每月订阅 499 美元，公司计划 2027 年逐步扩大交付范围，尚未公布具体交付数量。",
+      "date": "2026-12-30",
+      "source": "IT之家",
+      "link": "https://www.ithome.com/1/050/017.htm",
+      "models": []
+    },
+    {
+      "title": "地平线 11 月高阶智驾域控芯片装机量首次超过英伟达",
+      "summary": "地平线 12 月 30 日发文称，根据 NE 时代发布的 2026 年 11 月新能源域控芯片榜单，地平线高阶智驾域控芯片当月装机量为 282,002 颗，市场份额 29.6%，首次位居中国市场第一。10 月时，英伟达和地平线的市场份额分别为 30.5% 和 26.3%。",
+      "date": "2026-12-30",
+      "source": "IT之家 / 地平线",
+      "link": "https://www.ithome.com/1/050/007.htm",
+      "models": []
+    },
+    {
+      "title": "伦敦 AI 实验室 Vertical 获 1500 万美元融资，打造工程设计自主助手",
+      "summary": "The AI Insider 12 月 30 日报道，伦敦 AI 实验室 Vertical 结束隐身状态并宣布获得 1500 万美元融资，由 Founders Fund 和 Creandum 共同领投，估值未披露。公司开发与人类工程师协作、加快设计流程的自主 AI 系统，已在美国和欧洲拥有五家客户，涉及核能、航空航天与卫星、电池等领域。",
+      "date": "2026-12-30",
+      "source": "The AI Insider",
+      "link": "https://theaiinsider.tech/2026/12/30/vertical-secures-15m-to-build-autonomous-ai-teammate-for-engineers/",
+      "models": []
+    },
+    {
+      "title": "谷歌将于 1 月 31 日下架 Pixel 的 AI 拍摄指导功能 Camera Coach",
+      "summary": "The Verge 12 月 30 日报道，谷歌通过邮件通知用户，将于 2027 年 1 月 31 日自动从 Pixel 10 和 Pixel 11 系列的相机应用中移除 Camera Coach，已有照片和视频不受影响。该功能随 Pixel 10 推出，用于帮助用户拍出更好的照片；谷歌对 Android Authority 表示，下架原因是使用人数有限。",
+      "date": "2026-12-30",
+      "source": "The Verge",
+      "link": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
+      "models": []
+    }
+  ],
+  "papers": [
+    {
+      "title": "YiMu：用多种方式实时导演虚拟人物",
+      "titleEn": "YiMu: Direct Your Avatar in Real Time with Versatile Control",
+      "summary": "YiMu v1 面向实时音视频虚拟人物生成：给定参考图像、参考声音和连续的文本指令，同时生成同步的语音和视频，用户可在生成过程中选择音色、指挥说话和身体动作、指定与物体的交互方式，并编辑场景。论文将双向的 MiniMax-H3 改造为因果自回归模型，并通过蒸馏减少生成步数、降低长时间生成的误差累积。在分钟级交互场景中，模型以并行执行和低精度推理输出每秒 24 帧的 768p 视频，首次输出延迟（TTFT）为 900 毫秒。",
+      "authors": "Yanghao Wang, Hongrui Wang, Dong Liang 等（共 20 位作者） · Hugging Face Daily Papers 12-30 收录",
+      "link": "https://arxiv.org/abs/2612.45409"
+    },
+    {
+      "title": "当智能体能够改写模型权重",
+      "titleEn": "When Agents Can Rewrite Model Weights",
+      "summary": "论文研究不依赖梯度、由智能体直接编辑模型权重的能力范围，在 Qwen3.5 上比较了四个智能体的 48 次配对编辑。结果显示，智能体能在相当程度上控制模型已有行为，例如执行规则、抵御未见过的攻击和修复训练故障，但能赋予新推理技能的证据有限，效果很大程度上取决于执行编辑的智能体。作者据此提出，可在梯度更新之间让智能体诊断故障、修复当前检查点并验证已有收益是否保留。",
+      "authors": "Yutao Sun, Yue Xu, Mingshuai Chen 等（共 4 位作者） · Hugging Face Daily Papers 12-30 收录",
+      "link": "https://arxiv.org/abs/2612.44245"
+    },
+    {
+      "title": "PixelWorld：通过编写像素程序生成符合物理规律的视频",
+      "titleEn": "PixelWorld: Physically Consistent Video Generation with Pixel Programming",
+      "summary": "PixelWorld 是一个无需训练的框架，让大语言模型编写并执行 Python 代码，计算场景动态并直接输出 RGB 帧，不使用外部物理引擎、3D 渲染器或扩散模型。在涵盖物理视频、具身视频和图像任务的 9 个基准上，使用 GPT-6.3-Astra 的 PixelWorld 在主要指标上超过了所有对比的扩散模型和混合方法。",
+      "authors": "Siyuan Ma, Ruotian Peng, Yuntian Wang 等（共 14 位作者） · Hugging Face Daily Papers 12-30 收录",
+      "link": "https://arxiv.org/abs/2612.47147"
+    },
+    {
+      "title": "MemGist：让大语言模型自主管理混合记忆",
+      "titleEn": "MemGist: Towards Autonomous Hybrid Memory for Large Language Models",
+      "summary": "MemGist 把历史信息编码为选定记忆 token 的隐藏状态，这些状态既是紧凑的工作表示，也能作为索引找回对应的原文。模型可自主决定保留什么、何时回忆潜在记忆、何时检索原文细节，并通过三阶段监督微调和强化学习学习记忆管理。论文报告其在多种基准上优于其他原生记忆架构，在 128K token 历史下，解码速度是完整 KV 缓存基线的 3.66 倍。",
+      "authors": "Kaining Liu, Wuqiang Zheng, Xiang Yu 等（共 10 位作者） · Hugging Face Daily Papers 12-30 收录",
+      "link": "https://arxiv.org/abs/2612.45943"
+    },
+    {
+      "title": "LossSlice：在共享 KV 的 Transformer 中分离上下文读取与 token 更新",
+      "titleEn": "LossSlice: Decoupling Context Access from Token Updates in Shared-KV Transformers",
+      "summary": "多轮智能体训练中，只有少量位置贡献损失，但后续预测可能依赖全部前文。LossSlice 从受监督位置追踪依赖关系；当上层只通过共享 KV 读取上下文时，上层仅更新受监督位置，仍能保留全部参数梯度。在 Gemma-4-E4B 上，三轮微调相比完整训练在搜索任务上加速 1.47 倍、编程任务上加速 1.37 倍，在线 GRPO 策略更新加速 1.20 倍。",
+      "authors": "Zhiyi Hong, Shilin Li, Shoukun Han 等（共 6 位作者） · Hugging Face Daily Papers 12-30 收录",
+      "link": "https://arxiv.org/abs/2612.46746"
+    },
+    {
+      "title": "Cast：合理安排多智能体共享推理实例，提高服务效率",
+      "titleEn": "Cast: Locality-Aware Co-location for Efficient Multi-Agent LLM Serving",
+      "summary": "多智能体系统会在不断增长的上下文中反复调用同一批智能体，哪些智能体共享一个推理实例，会影响前缀 KV 缓存命中率和混合专家模型的权重共享。Cast 用成本模型联合预测前缀保留情况、缓存未命中带来的预填充需求和共享执行时间，并随负载变化调整部署位置。在四种多智能体工作流上，相比 Agentix，Cast 最多将平均调用延迟降低 44%，平均任务完成时间降低 42%。",
+      "authors": "Seungjae Lim, Sukmin Cho, Sumin Lee 等（共 4 位作者） · Hugging Face Daily Papers 12-30 收录",
+      "link": "https://arxiv.org/abs/2612.46239"
+    }
+  ],
+  "models": [
+    {
+      "name": "Xiaomi-Robotics-2",
+      "vendor": "小米",
+      "highlight": "小米 12 月 30 日发布新一代通用机器人基座模型 Xiaomi-Robotics-2，雷军宣布计划近期全面开源。官方称，同一套权重在训练中未见过的环境里零样本完成了 200 多项开放任务；在小米汽车超级工厂，两台机器人连续 20 小时折叠了 3294 个料箱；在 RoboCasa365 上平均任务成功率为 69.2%，位列 Non-agentic 组第一。",
+      "link": "https://www.qbitai.com/2026/12/520099.html"
+    },
+    {
+      "name": "Qwen-Audio-4",
+      "vendor": "阿里巴巴",
+      "highlight": "阿里 12 月 30 日发布 Qwen-Audio-4 系列，包括原生全双工实时交互模型 Live、语音合成模型 TTS 和语音识别模型 ASR。阿里称，TTS 可生成 138 种语言和 24 种方言的语音，并在 Artificial Analysis 语音模型榜的语音合成和声音复刻两项中排名第一；ASR 可识别语言扩展至 153 种，16 个重点语种的平均错误率较上一代下降 42.2%。",
+      "link": "https://www.qbitai.com/2026/12/520085.html"
+    },
+    {
+      "name": "Qwen-Image-3.5",
+      "vendor": "阿里巴巴 / Qwen",
+      "highlight": "阿里 12 月 30 日推出托管式图像生成与编辑模型 Qwen-Image-3.5，通过 QwenCloud 和阿里云百炼提供，未开放本地权重。模型支持文生图、图生图和多轮编辑，阿里称连续编辑 100 轮以上仍能保持画面一致，最多可融合 10 张参考图，并能直接输出带透明通道的图片。每张输入图 0.008 美元，输出图 1K 分辨率 0.012 美元、2K 分辨率 0.024 美元。",
+      "link": "https://www.marktechpost.com/2026/12/30/alibaba-qwen-image-3-5-image-editing-model/"
+    },
+    {
+      "name": "LLaDA3.0-Air-Preview",
+      "vendor": "蚂蚁 inclusionAI",
+      "highlight": "蚂蚁 inclusionAI 于上海时间 12 月 30 日 16:16 在 Hugging Face 创建该视觉语言模型预览版仓库，许可证为 MIT。模型基于 Ling-3.2-Air，这是一个总参数 124B、激活参数 5.5B 的混合专家模型；它用块扩散并行起草 token，再由自身做一次自回归验证，无需单独的草稿模型。模型卡称，与同一模型的自回归解码相比，通用任务端到端加速 3.27 倍，AIME 2026 得分为 93.33。",
+      "link": "https://huggingface.co/inclusionAI/LLaDA3.0-Air-Preview"
+    },
+    {
+      "name": "Hugging Face 热门趋势快照",
+      "vendor": "Hugging Face",
+      "highlight": "上海时间 12 月 31 日 06:25 通过 Hugging Face trending 接口抓取时，前八位依次为 TelegramMessenger/TinyASR（2,999 赞）、FermionResearch/Neutrino-2（1,148 赞）、zai-org/GLM-5.4（1,412 赞）、openbmb/MiniCPM-o-5_5（698 赞）、Qwen/Qwen4-35B-A3B（12,475 赞）、meta-models/Muse-Glimmer-1.5-30B（2,511 赞）、sand-ai/MAGI-2（611 赞）、neuphonic/neutts-mini-1（906 赞）。vllm-sr/mobius-1-flash 排第 32 位（219 赞），这是一个 Apache-2.0 许可的决策模型，可读取文本、图像、视频或 PDF，并同时给出答案和置信度。",
+      "link": "https://huggingface.co/models?sort=trending"
+    }
+  ],
+  "ecosystem": [
+    {
+      "title": "Qwen Code v0.35.0：新增多会话 Swarm 编排，学习所得技能可安装和回滚",
+      "summary": "QwenLM/qwen-code 于上海时间 12 月 30 日 13:02 发布 v0.35.0，发布说明称没有已知的破坏性变更。新版新增多会话 Swarm 编排和 Web Shell 实时 Swarm 面板，默认关闭，需开启 experimental.swarm；学习所得的 SKILL.md 草稿可以受控、可审计地安装到工作区，也可以回滚；托管智能体会话可立即发送排队消息，并中断当前模型输出。",
+      "source": "GitHub / QwenLM",
+      "link": "https://github.com/QwenLM/qwen-code/releases/tag/v0.35.0",
+      "models": []
+    },
+    {
+      "title": "字节 TRAE Agent Team 支持本地运行，可连接多台电脑",
+      "summary": "IT之家 12 月 30 日报道，字节跳动的 TRAE 于 12 月 29 日宣布，TRAE Agent Team 现已支持本地运行，无需把项目上传到 GitHub 即可读写本地代码和文档，并使用本机开发环境和工具。用户可同时连接多台设备，随时授予或撤销每台设备的访问权限；即使在多人协作空间中，本地设备也只对用户本人开放。",
+      "source": "IT之家 / TRAE",
+      "link": "https://www.ithome.com/1/050/050.htm",
+      "models": []
+    },
+    {
+      "title": "LiteLLM v1.116.0：可查看和编辑虚拟密钥的模型别名，MCP 服务器支持限定工具",
+      "summary": "BerriAI/litellm 于上海时间 12 月 30 日 07:57 发布 v1.116.0。该版本允许在界面中查看和编辑虚拟密钥的模型别名，Terraform 中的 MCP 服务器资源新增 allowed_tools 和 AWS SigV4 凭据支持；路由重试和回退不再越过总超时限制，另外修复了流式传输中工具调用名称被拆分、拒答片段丢失等问题。发布说明中含有一项 Terraform 破坏性变更：团队资源会显式发送零值限制，并支持 clear_fields。",
+      "source": "GitHub / BerriAI",
+      "link": "https://github.com/BerriAI/litellm/releases/tag/v1.116.0",
+      "models": []
+    },
+    {
+      "title": "OpenAI Python SDK v3.77.0：智能体会话可带入历史消息和函数调用",
+      "summary": "openai/openai-python 于上海时间 12 月 31 日 04:52 发布 v3.77.0。智能体会话启动时可传入用户、开发者和助手消息，以及过去的函数调用及其结果；新增 agent.session.async_action_requested Webhook 事件，并可处理智能体轮次中的 API 密钥支出超限等错误。模型列表现支持游标分页和自动迭代。",
+      "source": "GitHub / OpenAI",
+      "link": "https://github.com/openai/openai-python/releases/tag/v3.77.0",
+      "models": []
+    },
+    {
+      "title": "高德发布具身仿真平台 ABot-Sim 0，开放 3500 多个物体与场景资产",
+      "summary": "量子位 12 月 30 日转载高德文章，介绍高德近日发布的具身仿真平台 ABot-Sim 0，可从照片或视频还原物体、生成室内场景并自动生成机器人轨迹。高德同时在 Hugging Face 和魔搭社区开放了涵盖 3500 多个 3D 物品及场景的资产。高德称，仅用约 1000 条仿真数据微调后，机器人在真实的补货和拣货测试中成功率均为 91.67%。",
+      "source": "量子位 / 高德",
+      "link": "https://www.qbitai.com/2026/12/520106.html",
+      "models": []
+    },
+    {
+      "title": "AWS 介绍 Senpex 物流 MCP 服务器：调度员用自然语言查询实时运营数据",
+      "summary": "AWS 机器学习博客于上海时间 12 月 31 日 03:26 发布案例文章，介绍美国和加拿大末端配送平台 Senpex 基于 Amazon Bedrock AgentCore 搭建的自助物流智能体。New Math Data 为其构建了 MCP 服务器，调度员无需编写 SQL 即可用自然语言查询实时运营数据，通常不到 60 秒得到答案，司机绩效报告也可自动生成。",
+      "source": "AWS 机器学习博客",
+      "link": "https://aws.amazon.com/blogs/machine-learning/how-senpex-built-a-logistics-mcp-server-on-amazon-bedrock-agentcore/",
+      "models": []
+    }
+  ],
+  "github": {
+    "date": "2026-12-31",
+    "fetched_at": "2026-12-31 06:24 Asia/Shanghai",
+    "note": "本期 10 个，其中 8 个为相比昨日的新面孔；freefall、sculta 连续上榜，星数为本期刷新值。",
+    "items": [
+      {
+        "repo": "walidboulanouar/freefall",
+        "url": "https://github.com/walidboulanouar/freefall",
+        "stars": 47705,
+        "language": "Python",
+        "created": "2026-12-15",
+        "license": "MIT",
+        "summary": "面向桌面的语音加屏幕智能体：对着电脑说话，它就读取屏幕并执行点击等操作，支持 OpenAI、Anthropic、Gemini、OpenRouter 或本地模型；Windows 和 Linux 版仍为预览。"
+      },
+      {
+        "repo": "wrong-nebula/sculta",
+        "url": "https://github.com/wrong-nebula/sculta",
+        "stars": 42472,
+        "language": "Rust",
+        "created": "2026-12-02",
+        "license": "MIT",
+        "summary": "给 AI 智能体用的纯 Rust 三维建模引擎：用几行文本描述零件，即可得到经过检查的 3D 模型、预览图和 CAD 文件，不需要 Blender 或 GPU。"
+      },
+      {
+        "repo": "anomalyco/blood",
+        "url": "https://github.com/anomalyco/blood",
+        "stars": 28478,
+        "language": "C",
+        "created": "2026-12-12",
+        "license": "MIT",
+        "summary": "以速度为卖点的通用编程语言，可编译为原生代码和 WebAssembly，支持增量检查和编译期所有权检查；目前处于早期 pre-alpha 阶段，1.0 之前不保证向后兼容。"
+      },
+      {
+        "repo": "mrnote-ai/MRNote",
+        "url": "https://github.com/mrnote-ai/MRNote",
+        "stars": 4935,
+        "language": "TypeScript",
+        "created": "2026-12-02",
+        "license": "AGPL-3.0",
+        "summary": "集笔记、画布、数据库以及 Word、Excel、PowerPoint 和 PDF 文件于一体的 AI 工作空间，也提供供 AI 应用接入的 MCP 接口。"
+      },
+      {
+        "repo": "xikhar/pixelcore",
+        "url": "https://github.com/xikhar/pixelcore",
+        "stars": 4007,
+        "language": "JavaScript",
+        "created": "2026-12-04",
+        "license": "MIT",
+        "summary": "让智能体根据文字描述或参考图制作带光照和分层效果的像素艺术、游戏与动画的 Agent Skill，可输出网页、PNG、MP4 或 GIF。"
+      },
+      {
+        "repo": "MiniMax-AI/MFlashKV",
+        "url": "https://github.com/MiniMax-AI/MFlashKV",
+        "stars": 3546,
+        "language": "C++",
+        "created": "2026-12-05",
+        "license": "MIT",
+        "summary": "MiniMax 开源的底层 I/O 库，让 CUDA、AMD HIP、摩尔线程 MUSA 和昇腾等加速器上的内核读写 NVMe SSD 上的 4 KiB 数据块；其中共享本地 SSD 模式仍属实验性功能。"
+      },
+      {
+        "repo": "Covex-Code/covex-neuron",
+        "url": "https://github.com/Covex-Code/covex-neuron",
+        "stars": 3421,
+        "language": "Python",
+        "created": "2026-12-05",
+        "license": "Apache-2.0",
+        "summary": "基于 vLLM 构建的 AWS Trainium 开源大语言模型推理引擎，优化并发增加时每位用户收到 token 的速度。"
+      },
+      {
+        "repo": "PycKamil/skyfall",
+        "url": "https://github.com/PycKamil/skyfall",
+        "stars": 3405,
+        "language": "Swift",
+        "created": "2026-12-19",
+        "license": "MIT",
+        "summary": "本地优先的 macOS 电脑操作智能体，在本机理解屏幕并提出操作建议，支持语音或文字输入；目前为 alpha 软件，需 Apple 芯片和 macOS 27 或更高版本。"
+      },
+      {
+        "repo": "QwinkleTee/fastsh",
+        "url": "https://github.com/QwinkleTee/fastsh",
+        "stars": 2942,
+        "language": "Rust",
+        "created": "2026-12-06",
+        "license": "MIT",
+        "summary": "面向 Windows 10/11 上 AI 编程智能体的单文件 Rust 工具，通过常驻程序执行命令，避免每次启动新 shell，并提供网页内容提取和 MCP 服务。"
+      },
+      {
+        "repo": "TiElixir/blender-anything",
+        "url": "https://github.com/TiElixir/blender-anything",
+        "stars": 2850,
+        "language": "Python",
+        "created": "2026-12-16",
+        "license": "MIT",
+        "summary": "让编程智能体根据手机拍摄的真实场景视频，在 Blender 中按实际尺寸重建场景并匹配光照的 Agent Skill，会标明哪些内容是测量、估计或推测所得。"
+      }
+    ]
+  }
+}

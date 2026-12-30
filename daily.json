@@ -1,5 +1,25 @@
 [
   {
+    "d": "2026-12-31",
+    "w": "星期四",
+    "pts": [
+      "《纽约时报》报道 SpaceX 工程师曾秘密利用 Anthropic 的 Claude 等模型训练 Grok；马斯克称是他本人因数据争议短暂切断了 Anthropic 的使用权限",
+      "最高人民法院知识产权法庭公布 DABUS 案终审判决：人工智能系统不能作为专利法意义上的发明人",
+      "字节跳动否认 Seedance 年化收入接近 45 亿美元，称相关信息完全错误",
+      "据报道 FBI 正在调查谷歌 Gemini 4 Hydrogen 和 Carbon 代码失窃事件，具体失窃范围仍未确认",
+      "1X 开始交付家用机器人 NEO，首批用户仅限团队亲友；地平线 11 月高阶智驾域控芯片装机量首次超过英伟达",
+      "伦敦 AI 实验室 Vertical 带着 1500 万美元融资亮相，开发面向工程师的自主 AI 助手",
+      "模型动态：小米发布 Xiaomi-Robotics-2 并计划近期开源；阿里发布 Qwen-Audio-4 和 Qwen-Image-3.5；蚂蚁 inclusionAI 上架 LLaDA3.0-Air-Preview",
+      "生态动态：Qwen Code v0.35.0 新增实验性多会话 Swarm；字节 TRAE Agent Team 支持本地运行；OpenAI Python SDK 3.77.0 扩展智能体会话功能"
+    ],
+    "link": "AI日报-2026-12-31.html",
+    "m": [
+      "Gemini 4 Hydrogen",
+      "Gemini 4 Carbon"
+    ],
+    "bf": false
+  },
+  {
     "d": "2026-12-30",
     "w": "星期三",
     "pts": [

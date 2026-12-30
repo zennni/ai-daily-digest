@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>每日AI前沿日报 · 2026-12-31</title>
+<style>
+
+
+
+
+
+
+:root{--primary:#1d4ed8;--primary2:#3b82f6;--plight:#dbeafe;--bg:#f4f7ff;--card:#fff;--line:#e2e8f0;--text:#0f172a;--muted:#64748b}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:"PingFang SC","Microsoft YaHei","Segoe UI",sans-serif;background:var(--bg);color:var(--text);font-size:14px;line-height:1.75}
+.container{max-width:800px;margin:0 auto;padding:24px 16px 60px}
+.home-link{display:inline-block;margin-bottom:14px;color:var(--primary);text-decoration:none;font-size:13.5px}
+.home-link:hover{text-decoration:underline}
+header{background:linear-gradient(135deg,#1e3a8a,#2563eb);border-radius:16px;padding:36px 30px;color:#fff;margin-bottom:24px;box-shadow:0 2px 10px rgba(37,99,235,.25)}
+header .date{font-size:13px;opacity:.85;letter-spacing:1px}
+header h1{font-size:28px;margin:6px 0 12px}
+header .note{font-size:14.5px;opacity:.95;background:rgba(255,255,255,.14);border-radius:10px;padding:12px 16px}
+.highlights{background:#eff6ff;border:1px solid #bfdbfe;border-left:5px solid var(--primary);border-radius:12px;padding:18px 22px;margin-bottom:26px}
+.highlights h2{font-size:16px;margin-bottom:10px;color:#1e3a8a}
+.highlights li{margin-left:20px;font-size:14px;margin-bottom:10px;color:#1e3a8a}.highlights li p{margin:6px 0 0;font-weight:400;line-height:1.55}
+section{margin-bottom:30px}
+section>h2{font-size:19px;margin-bottom:14px;padding-left:12px;border-left:5px solid var(--primary);line-height:1.3;color:var(--primary);display:flex;align-items:center}
+section>h2 .count{font-size:12.5px;color:var(--muted);font-weight:400;margin-left:8px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px 20px;margin-bottom:12px;transition:box-shadow .15s ease}
+.card:hover{box-shadow:0 4px 16px rgba(29,78,216,.08)}
+.card h3{font-size:15.5px;margin-bottom:6px;color:var(--text)}
+.card h3 .tag{display:inline-block;font-size:11px;font-weight:500;padding:1px 9px;border-radius:999px;margin-left:6px;vertical-align:middle;color:#fff}
+.tag-hot{background:#ef4444}
+.tag-new{background:#f59e0b}
+.tag-oss{background:#059669}
+.tag-fund{background:#7c3aed}
+.card p{font-size:13.5px;color:#475569}
+.card .meta{font-size:12.5px;color:var(--muted);margin-top:8px}
+.card .meta a{color:var(--primary);text-decoration:none}
+.card .meta a:hover{text-decoration:underline}
+.paper-authors{font-size:12.5px;color:#64748b;margin-top:2px}
+footer{text-align:center;color:#94a3b8;font-size:12px;margin-top:44px}
+.page-toc{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:0 0 20px;padding:10px 12px;background:#fff;border:1px solid var(--line);border-radius:12px;position:sticky;top:0;z-index:20;box-shadow:0 1px 4px rgba(15,23,42,.04)}
+.page-toc .pt-label{font-size:11.5px;color:var(--muted);font-weight:600;margin-right:2px;white-space:nowrap}
+.page-toc a{display:inline-block;font-size:12px;padding:4px 10px;border-radius:999px;border:1px solid var(--line);background:#fff;color:#334155;text-decoration:none;white-space:nowrap}
+@media (hover:hover){.page-toc a:hover{border-color:var(--primary2);color:var(--primary);background:var(--plight)}}
+.highlights,section[id^="sec-"],.section-anchor{scroll-margin-top:56px}
+section>h2{scroll-margin-top:56px}
+
+
+/* digest-ui2:start */
+/* flat header (mobile) + note clamp + toc top + card scale + dark */
+@media (max-width:760px){
+  header{padding:20px 16px;border-radius:12px;margin-bottom:18px}
+  header h1{font-size:20px;margin:4px 0 10px}
+  header .date{font-size:12px}
+  header .note{font-size:13.5px;padding:10px 12px}
+  .container{padding:16px 14px 48px}
+}
+header .note{
+  display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:3;
+  overflow:hidden;line-height:1.65;max-height:calc(1.65em * 3);
+}
+header .note.is-open{-webkit-line-clamp:unset;overflow:visible;display:block;max-height:none}
+.note-toggle{
+  display:inline-block;margin-top:8px;padding:4px 12px;border-radius:999px;
+  border:1px solid rgba(255,255,255,.45);background:rgba(255,255,255,.16);
+  color:#fff;font-size:12px;font-weight:600;font-family:inherit;cursor:pointer;line-height:1.3;
+}
+.note-toggle[hidden]{display:none}
+.card h3{font-size:15px}
+.card p{font-size:13.5px;color:#475569}
+.page-toc{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:0 0 20px;padding:10px 12px;background:#fff;border:1px solid var(--line);border-radius:12px;position:sticky;top:0;z-index:20;box-shadow:0 1px 4px rgba(15,23,42,.04)}
+.page-toc .pt-label{font-size:11.5px;color:var(--muted);font-weight:600;margin-right:2px;white-space:nowrap}
+.page-toc a{display:inline-block;font-size:12px;padding:4px 10px;border-radius:999px;border:1px solid var(--line);background:#fff;color:#334155;text-decoration:none;white-space:nowrap}
+.page-toc a.pt-top{font-weight:700;color:var(--primary);border-color:var(--plight);background:var(--plight)}
+@media (hover:hover){.page-toc a:hover{border-color:var(--primary2);color:var(--primary);background:var(--plight)}}
+.highlights,section[id^="sec-"],.section-anchor{scroll-margin-top:56px}
+section>h2{scroll-margin-top:56px}
+@media (prefers-color-scheme: dark){
+  :root{
+    color-scheme:dark;
+    --primary:#60a5fa;--primary2:#93c5fd;--plight:#1e3a5f;
+    --bg:#0b1220;--card:#111827;--line:#1f2937;--text:#e5e7eb;--muted:#94a3b8;
+  }
+  header{background:linear-gradient(135deg,#0f172a,#1e3a8a);box-shadow:0 2px 10px rgba(0,0,0,.4)}
+  .highlights{background:#0f172a;border-color:#1e3a5f}
+  .highlights h2,.highlights li{color:#93c5fd}
+  .highlights li p{color:#cbd5e1}
+  .page-toc{background:var(--card);border-color:var(--line);box-shadow:0 1px 4px rgba(0,0,0,.35)}
+  .page-toc a{background:var(--card);color:#cbd5e1;border-color:var(--line)}
+  .page-toc a.pt-top{background:var(--plight);color:var(--primary);border-color:#1e40af}
+  .card p{color:#cbd5e1}
+  .paper-authors{color:var(--muted)}
+  footer{color:#64748b}
+  .card:hover{box-shadow:0 4px 16px rgba(0,0,0,.35)}
+  .note-toggle{border-color:rgba(255,255,255,.35);background:rgba(255,255,255,.12)}
+}
+/* digest-ui2:end */
+
+
+
+
+  .card p.en{font-size:12.5px;color:#64748b;margin:.15em 0 .4em;}
+
+
+
+/* github-stars:css:start */
+/* GitHub 新星栏目 */
+#sec-github .gh-lead{font-size:12.5px;color:var(--muted);margin:-6px 0 12px}
+#sec-github .gh-card h3{font-size:15px;word-break:break-all}
+#sec-github .gh-card h3 a{color:var(--text);text-decoration:none}
+@media (hover:hover){#sec-github .gh-card h3 a:hover{color:var(--primary);text-decoration:underline}}
+#sec-github .gh-stars{display:inline-block;font-size:12px;font-weight:600;color:#92400e;background:#fef3c7;border:1px solid #fcd34d;border-radius:999px;padding:0 8px;margin-left:6px;vertical-align:middle;white-space:nowrap}
+#sec-github .gh-meta{display:flex;flex-wrap:wrap;gap:4px 12px}
+@media (prefers-color-scheme: dark){
+  #sec-github .gh-stars{color:#fcd34d;background:#3b2f0b;border-color:#854d0e}
+}
+/* github-stars:css:end */
+</style>
+</head>
+<body>
+<div class="container">
+<a class="home-link" href="./">← 返回 AI 前沿情报台（综合 Hub）</a>
+<header>
+<div class="date">2026-12-31 · 星期四 · Asia/Shanghai</div>
+<h1>每日AI前沿日报</h1>
+<div class="note">今日主题词：蒸馏起争端，机器人落地。采集窗口约为上海时间 12 月 30 日 06:20 至 12 月 31 日 06:20。《纽约时报》报道 SpaceX 工程师曾秘密利用 Anthropic 的 Claude 训练 Grok，马斯克则称是他本人因数据争议短暂切断了 Anthropic 的使用权限；谷歌 Gemini 代码失窃事件有了新进展，据报道 FBI 正在调查。最高人民法院知识产权法庭公布 DABUS 案终审判决，明确人工智能系统不能作为专利法意义上的发明人。字节跳动否认 Seedance 年化收入接近 45 亿美元。机器人方面，1X 开始向团队亲友交付 NEO，地平线在 11 月中国高阶智驾域控芯片装机榜上首次超过英伟达。模型方面，小米发布 Xiaomi-Robotics-2，阿里发布 Qwen-Audio-4 和 Qwen-Image-3.5，蚂蚁 inclusionAI 上架 LLaDA3.0-Air-Preview。生态条目中的字节 TRAE Agent Team 本地运行功能于 12 月 29 日宣布，经 12 月 30 日报道核实后补记，昨日日报未收入。</div>
+</header>
+<nav class="page-toc" aria-label="本页目录">
+<span class="pt-label">本页</span>
+<a href="#sec-highlights">核心看点</a>
+<a href="#sec-news">行业新闻</a>
+<a href="#sec-papers">前沿论文</a>
+<a href="#sec-models">新模型</a>
+<a href="#sec-ecosystem">生态动态</a>
+<a href="#sec-github">GitHub 新星</a>
+<a href="#" class="pt-top">↑ 顶部</a>
+</nav>
+<section class="highlights" id="sec-highlights">
+<h2>📌 今日核心看点</h2>
+<ul>
+<li>《纽约时报》报道 SpaceX 工程师曾秘密利用 Anthropic 的 Claude 等模型训练 Grok；马斯克称是他本人因数据争议短暂切断了 Anthropic 的使用权限</li>
+<li>最高人民法院知识产权法庭公布 DABUS 案终审判决：人工智能系统不能作为专利法意义上的发明人</li>
+<li>字节跳动否认 Seedance 年化收入接近 45 亿美元，称相关信息完全错误</li>
+<li>据报道 FBI 正在调查谷歌 Gemini 4 Hydrogen 和 Carbon 代码失窃事件，具体失窃范围仍未确认</li>
+<li>1X 开始交付家用机器人 NEO，首批用户仅限团队亲友；地平线 11 月高阶智驾域控芯片装机量首次超过英伟达</li>
+<li>伦敦 AI 实验室 Vertical 带着 1500 万美元融资亮相，开发面向工程师的自主 AI 助手</li>
+<li>模型动态：小米发布 Xiaomi-Robotics-2 并计划近期开源；阿里发布 Qwen-Audio-4 和 Qwen-Image-3.5；蚂蚁 inclusionAI 上架 LLaDA3.0-Air-Preview</li>
+<li>生态动态：Qwen Code v0.35.0 新增实验性多会话 Swarm；字节 TRAE Agent Team 支持本地运行；OpenAI Python SDK 3.77.0 扩展智能体会话功能</li>
+</ul>
+</section>
+<section id="sec-news">
+<h2>🔥 AI 行业新闻 <span class="count">共 8 条</span></h2>
+<div class="card">
+<h3>《纽约时报》：SpaceX 曾秘密用 Claude 训练 Grok，马斯克否认由 Anthropic 切断权限 <span class="tag tag-hot">重磅</span></h3>
+<p>据《纽约时报》12 月 30 日报道，SpaceX 工程师一年多来秘密使用 Anthropic 的 Claude 等模型帮助训练 Grok；Anthropic 管理层上个月向 SpaceX 提出交涉后，SpaceX 停止了相关项目。报道称，参与 Grok 训练的 SpaceX 员工被永久切断访问权限，Anthropic 获得了审计 SpaceX 使用其模型情况的权利。马斯克随后在 X 上表示，是他本人因所谓「受污染数据」（tainted data）争议，短暂切断了 SpaceX 和特斯拉对 Anthropic 的使用权限，并非 Anthropic 切断了他们。</p>
+<div class="meta">纽约时报 / IT之家 / 路透社 · 2026-12-30 · <a href="https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html" target="_blank" rel="noopener">原文 ↗</a></div>
+</div>
+<div class="card">
+<h3>最高法知识产权法庭：人工智能系统不能作为专利法意义上的发明人 <span class="tag tag-hot">重磅</span></h3>
+<p>最高人民法院知识产权法庭 12 月 30 日公布，其已对 Stephen Thaler 提起的发明专利申请驳回复审行政纠纷案作出终审判决，驳回上诉、维持原判。Thaler 要求将自己创造的人工智能系统 DABUS 登记为发明人。法院认为，我国现行法律未赋予人工智能系统民事主体资格，专利法中的「发明人」是指对发明创造作出创造性贡献的自然人；这一结论并不意味着人工智能完成的发明不能被授予专利权。</p>
+<div class="meta">IT之家 / 最高人民法院知识产权法庭 · 2026-12-30 · <a href="https://www.ithome.com/1/050/031.htm" target="_blank" rel="noopener">原文 ↗</a></div>
+</div>
+<div class="card">
+<h3>字节跳动否认 Seedance 年化收入接近 45 亿美元</h3>
+<p>IT之家 12 月 30 日援引第一财经报道，针对视频生成模型 Seedance 年化收入（ARR）接近 45 亿美元的消息，字节跳动回应称相关信息「完全错误，与实际差距较大」。字节跳动还表示，近期获得的国产算力没有用于 Seedance 的推理，后者主要由老旧型号芯片完成。</p>
+<div class="meta">IT之家 / 第一财经 · 2026-12-30 · <a href="https://www.ithome.com/1/050/001.htm" target="_blank" rel="noopener">原文 ↗</a></div>
+</div>
+<div class="card">
+<h3>FBI 据报介入调查谷歌 Gemini 代码失窃事件</h3>
+<p>The Verge 12 月 30 日援引《金融时报》报道，一名知情人士称 FBI 正在调查谷歌 Gemini 模型代码被窃的网络攻击，谷歌正与该机构合作处理此事。这是昨日所报事件的新进展：Gemini 4 Hydrogen 和 Gemini 4 Carbon 具体有哪些内容被窃仍未确认，谷歌未回应 The Verge 关于失窃内容的置评请求。</p>
+<div class="meta">The Verge / 金融时报 · 2026-12-30 · <a href="https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi" target="_blank" rel="noopener">原文 ↗</a></div>
+</div>
+<div class="card">
+<h3>1X 开始交付家用机器人 NEO，首批用户仅限团队亲友</h3>
+<p>1X 首席执行官 Bernt Børnich 在当地时间 12 月 29 日发布的年终公开信中宣布，公司本月已开始交付早期版本的家用人形机器人 NEO，首批用户是团队成员的亲友。IT之家 12 月 30 日报道，1X 同时从核心产品中移除了允许远程操作员接管机器人的「专家模式」。NEO 售价 2 万美元或每月订阅 499 美元，公司计划 2027 年逐步扩大交付范围，尚未公布具体交付数量。</p>
+<div class="meta">IT之家 · 2026-12-30 · <a href="https://www.ithome.com/1/050/017.htm" target="_blank" rel="noopener">原文 ↗</a></div>
+</div>
+<div class="card">
+<h3>地平线 11 月高阶智驾域控芯片装机量首次超过英伟达</h3>
+<p>地平线 12 月 30 日发文称，根据 NE 时代发布的 2026 年 11 月新能源域控芯片榜单，地平线高阶智驾域控芯片当月装机量为 282,002 颗，市场份额 29.6%，首次位居中国市场第一。10 月时，英伟达和地平线的市场份额分别为 30.5% 和 26.3%。</p>
+<div class="meta">IT之家 / 地平线 · 2026-12-30 · <a href="https://www.ithome.com/1/050/007.htm" target="_blank" rel="noopener">原文 ↗</a></div>
+</div>
+<div class="card">
+<h3>伦敦 AI 实验室 Vertical 获 1500 万美元融资，打造工程设计自主助手</h3>
+<p>The AI Insider 12 月 30 日报道，伦敦 AI 实验室 Vertical 结束隐身状态并宣布获得 1500 万美元融资，由 Founders Fund 和 Creandum 共同领投，估值未披露。公司开发与人类工程师协作、加快设计流程的自主 AI 系统，已在美国和欧洲拥有五家客户，涉及核能、航空航天与卫星、电池等领域。</p>
+<div class="meta">The AI Insider · 2026-12-30 · <a href="https://theaiinsider.tech/2026/12/30/vertical-secures-15m-to-build-autonomous-ai-teammate-for-engineers/" target="_blank" rel="noopener">原文 ↗</a></div>
+</div>
+<div class="card">
+<h3>谷歌将于 1 月 31 日下架 Pixel 的 AI 拍摄指导功能 Camera Coach</h3>
+<p>The Verge 12 月 30 日报道，谷歌通过邮件通知用户，将于 2027 年 1 月 31 日自动从 Pixel 10 和 Pixel 11 系列的相机应用中移除 Camera Coach，已有照片和视频不受影响。该功能随 Pixel 10 推出，用于帮助用户拍出更好的照片；谷歌对 Android Authority 表示，下架原因是使用人数有限。</p>
+<div class="meta">The Verge · 2026-12-30 · <a href="https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature" target="_blank" rel="noopener">原文 ↗</a></div>
+</div>
+</section>
+<section id="sec-papers">
+<h2>📄 arXiv 前沿论文精选 <span class="count">共 6 篇</span></h2>
+<div class="card">
+<h3>YiMu：用多种方式实时导演虚拟人物</h3>
+<div class="paper-authors">YiMu: Direct Your Avatar in Real Time with Versatile Control<br>Yanghao Wang, Hongrui Wang, Dong Liang 等（共 20 位作者） · Hugging Face Daily Papers 12-30 收录</div>
+<p style="margin-top:6px">YiMu v1 面向实时音视频虚拟人物生成：给定参考图像、参考声音和连续的文本指令，同时生成同步的语音和视频，用户可在生成过程中选择音色、指挥说话和身体动作、指定与物体的交互方式，并编辑场景。论文将双向的 MiniMax-H3 改造为因果自回归模型，并通过蒸馏减少生成步数、降低长时间生成的误差累积。在分钟级交互场景中，模型以并行执行和低精度推理输出每秒 24 帧的 768p 视频，首次输出延迟（TTFT）为 900 毫秒。</p>
+<div class="meta"><a href="https://arxiv.org/abs/2612.45409" target="_blank" rel="noopener">arXiv ↗</a></div>
+</div>
+<div class="card">
+<h3>当智能体能够改写模型权重</h3>
+<div class="paper-authors">When Agents Can Rewrite Model Weights<br>Yutao Sun, Yue Xu, Mingshuai Chen 等（共 4 位作者） · Hugging Face Daily Papers 12-30 收录</div>
+<p style="margin-top:6px">论文研究不依赖梯度、由智能体直接编辑模型权重的能力范围，在 Qwen3.5 上比较了四个智能体的 48 次配对编辑。结果显示，智能体能在相当程度上控制模型已有行为，例如执行规则、抵御未见过的攻击和修复训练故障，但能赋予新推理技能的证据有限，效果很大程度上取决于执行编辑的智能体。作者据此提出，可在梯度更新之间让智能体诊断故障、修复当前检查点并验证已有收益是否保留。</p>
+<div class="meta"><a href="https://arxiv.org/abs/2612.44245" target="_blank" rel="noopener">arXiv ↗</a></div>
+</div>
+<div class="card">
+<h3>PixelWorld：通过编写像素程序生成符合物理规律的视频</h3>
+<div class="paper-authors">PixelWorld: Physically Consistent Video Generation with Pixel Programming<br>Siyuan Ma, Ruotian Peng, Yuntian Wang 等（共 14 位作者） · Hugging Face Daily Papers 12-30 收录</div>
+<p style="margin-top:6px">PixelWorld 是一个无需训练的框架，让大语言模型编写并执行 Python 代码，计算场景动态并直接输出 RGB 帧，不使用外部物理引擎、3D 渲染器或扩散模型。在涵盖物理视频、具身视频和图像任务的 9 个基准上，使用 GPT-6.3-Astra 的 PixelWorld 在主要指标上超过了所有对比的扩散模型和混合方法。</p>
+<div class="meta"><a href="https://arxiv.org/abs/2612.47147" target="_blank" rel="noopener">arXiv ↗</a></div>
+</div>
+<div class="card">
+<h3>MemGist：让大语言模型自主管理混合记忆</h3>
+<div class="paper-authors">MemGist: Towards Autonomous Hybrid Memory for Large Language Models<br>Kaining Liu, Wuqiang Zheng, Xiang Yu 等（共 10 位作者） · Hugging Face Daily Papers 12-30 收录</div>
+<p style="margin-top:6px">MemGist 把历史信息编码为选定记忆 token 的隐藏状态，这些状态既是紧凑的工作表示，也能作为索引找回对应的原文。模型可自主决定保留什么、何时回忆潜在记忆、何时检索原文细节，并通过三阶段监督微调和强化学习学习记忆管理。论文报告其在多种基准上优于其他原生记忆架构，在 128K token 历史下，解码速度是完整 KV 缓存基线的 3.66 倍。</p>
+<div class="meta"><a href="https://arxiv.org/abs/2612.45943" target="_blank" rel="noopener">arXiv ↗</a></div>
+</div>
+<div class="card">
+<h3>LossSlice：在共享 KV 的 Transformer 中分离上下文读取与 token 更新</h3>
+<div class="paper-authors">LossSlice: Decoupling Context Access from Token Updates in Shared-KV Transformers<br>Zhiyi Hong, Shilin Li, Shoukun Han 等（共 6 位作者） · Hugging Face Daily Papers 12-30 收录</div>
+<p style="margin-top:6px">多轮智能体训练中，只有少量位置贡献损失，但后续预测可能依赖全部前文。LossSlice 从受监督位置追踪依赖关系；当上层只通过共享 KV 读取上下文时，上层仅更新受监督位置，仍能保留全部参数梯度。在 Gemma-4-E4B 上，三轮微调相比完整训练在搜索任务上加速 1.47 倍、编程任务上加速 1.37 倍，在线 GRPO 策略更新加速 1.20 倍。</p>
+<div class="meta"><a href="https://arxiv.org/abs/2612.46746" target="_blank" rel="noopener">arXiv ↗</a></div>
+</div>
+<div class="card">
+<h3>Cast：合理安排多智能体共享推理实例，提高服务效率</h3>
+<div class="paper-authors">Cast: Locality-Aware Co-location for Efficient Multi-Agent LLM Serving<br>Seungjae Lim, Sukmin Cho, Sumin Lee 等（共 4 位作者） · Hugging Face Daily Papers 12-30 收录</div>
+<p style="margin-top:6px">多智能体系统会在不断增长的上下文中反复调用同一批智能体，哪些智能体共享一个推理实例，会影响前缀 KV 缓存命中率和混合专家模型的权重共享。Cast 用成本模型联合预测前缀保留情况、缓存未命中带来的预填充需求和共享执行时间，并随负载变化调整部署位置。在四种多智能体工作流上，相比 Agentix，Cast 最多将平均调用延迟降低 44%，平均任务完成时间降低 42%。</p>
+<div class="meta"><a href="https://arxiv.org/abs/2612.46239" target="_blank" rel="noopener">arXiv ↗</a></div>
+</div>
+</section>
+<section id="sec-models">
+<h2>🤖 新模型发布与开源动态 <span class="count">共 5 个</span></h2>
+<div class="card">
+<h3>Xiaomi-Robotics-2 <span class="tag tag-oss">小米</span></h3>
+<p>小米 12 月 30 日发布新一代通用机器人基座模型 Xiaomi-Robotics-2，雷军宣布计划近期全面开源。官方称，同一套权重在训练中未见过的环境里零样本完成了 200 多项开放任务；在小米汽车超级工厂，两台机器人连续 20 小时折叠了 3294 个料箱；在 RoboCasa365 上平均任务成功率为 69.2%，位列 Non-agentic 组第一。</p>
+<div class="meta"><a href="https://www.qbitai.com/2026/12/520099.html" target="_blank" rel="noopener">详情 ↗</a></div>
+</div>
+<div class="card">
+<h3>Qwen-Audio-4 <span class="tag tag-oss">阿里巴巴</span></h3>
+<p>阿里 12 月 30 日发布 Qwen-Audio-4 系列，包括原生全双工实时交互模型 Live、语音合成模型 TTS 和语音识别模型 ASR。阿里称，TTS 可生成 138 种语言和 24 种方言的语音，并在 Artificial Analysis 语音模型榜的语音合成和声音复刻两项中排名第一；ASR 可识别语言扩展至 153 种，16 个重点语种的平均错误率较上一代下降 42.2%。</p>
+<div class="meta"><a href="https://www.qbitai.com/2026/12/520085.html" target="_blank" rel="noopener">详情 ↗</a></div>
+</div>
+<div class="card">
+<h3>Qwen-Image-3.5 <span class="tag tag-oss">阿里巴巴 / Qwen</span></h3>
+<p>阿里 12 月 30 日推出托管式图像生成与编辑模型 Qwen-Image-3.5，通过 QwenCloud 和阿里云百炼提供，未开放本地权重。模型支持文生图、图生图和多轮编辑，阿里称连续编辑 100 轮以上仍能保持画面一致，最多可融合 10 张参考图，并能直接输出带透明通道的图片。每张输入图 0.008 美元，输出图 1K 分辨率 0.012 美元、2K 分辨率 0.024 美元。</p>
+<div class="meta"><a href="https://www.marktechpost.com/2026/12/30/alibaba-qwen-image-3-5-image-editing-model/" target="_blank" rel="noopener">详情 ↗</a></div>
+</div>
+<div class="card">
+<h3>LLaDA3.0-Air-Preview <span class="tag tag-oss">蚂蚁 inclusionAI</span></h3>
+<p>蚂蚁 inclusionAI 于上海时间 12 月 30 日 16:16 在 Hugging Face 创建该视觉语言模型预览版仓库，许可证为 MIT。模型基于 Ling-3.2-Air，这是一个总参数 124B、激活参数 5.5B 的混合专家模型；它用块扩散并行起草 token，再由自身做一次自回归验证，无需单独的草稿模型。模型卡称，与同一模型的自回归解码相比，通用任务端到端加速 3.27 倍，AIME 2026 得分为 93.33。</p>
+<div class="meta"><a href="https://huggingface.co/inclusionAI/LLaDA3.0-Air-Preview" target="_blank" rel="noopener">详情 ↗</a></div>
+</div>
+<div class="card">
+<h3>Hugging Face 热门趋势快照 <span class="tag tag-oss">Hugging Face</span></h3>
+<p>上海时间 12 月 31 日 06:25 通过 Hugging Face trending 接口抓取时，前八位依次为 TelegramMessenger/TinyASR（2,999 赞）、FermionResearch/Neutrino-2（1,148 赞）、zai-org/GLM-5.4（1,412 赞）、openbmb/MiniCPM-o-5_5（698 赞）、Qwen/Qwen4-35B-A3B（12,475 赞）、meta-models/Muse-Glimmer-1.5-30B（2,511 赞）、sand-ai/MAGI-2（611 赞）、neuphonic/neutts-mini-1（906 赞）。vllm-sr/mobius-1-flash 排第 32 位（219 赞），这是一个 Apache-2.0 许可的决策模型，可读取文本、图像、视频或 PDF，并同时给出答案和置信度。</p>
+<div class="meta"><a href="https://huggingface.co/models?sort=trending" target="_blank" rel="noopener">详情 ↗</a></div>
+</div>
+</section>
+<section id="sec-ecosystem">
+<h2>🧩 Agent / MCP / Skill 生态动态 <span class="count">共 6 条</span></h2>
+<div class="card">
+<h3>Qwen Code v0.35.0：新增多会话 Swarm 编排，学习所得技能可安装和回滚</h3>
+<p>QwenLM/qwen-code 于上海时间 12 月 30 日 13:02 发布 v0.35.0，发布说明称没有已知的破坏性变更。新版新增多会话 Swarm 编排和 Web Shell 实时 Swarm 面板，默认关闭，需开启 experimental.swarm；学习所得的 SKILL.md 草稿可以受控、可审计地安装到工作区，也可以回滚；托管智能体会话可立即发送排队消息，并中断当前模型输出。</p>
+<div class="meta">GitHub / QwenLM · <a href="https://github.com/QwenLM/qwen-code/releases/tag/v0.35.0" target="_blank" rel="noopener">原文 ↗</a></div>
+</div>
+<div class="card">
+<h3>字节 TRAE Agent Team 支持本地运行，可连接多台电脑</h3>
+<p>IT之家 12 月 30 日报道，字节跳动的 TRAE 于 12 月 29 日宣布，TRAE Agent Team 现已支持本地运行，无需把项目上传到 GitHub 即可读写本地代码和文档，并使用本机开发环境和工具。用户可同时连接多台设备，随时授予或撤销每台设备的访问权限；即使在多人协作空间中，本地设备也只对用户本人开放。</p>
+<div class="meta">IT之家 / TRAE · <a href="https://www.ithome.com/1/050/050.htm" target="_blank" rel="noopener">原文 ↗</a></div>
+</div>
+<div class="card">
+<h3>LiteLLM v1.116.0：可查看和编辑虚拟密钥的模型别名，MCP 服务器支持限定工具</h3>
+<p>BerriAI/litellm 于上海时间 12 月 30 日 07:57 发布 v1.116.0。该版本允许在界面中查看和编辑虚拟密钥的模型别名，Terraform 中的 MCP 服务器资源新增 allowed_tools 和 AWS SigV4 凭据支持；路由重试和回退不再越过总超时限制，另外修复了流式传输中工具调用名称被拆分、拒答片段丢失等问题。发布说明中含有一项 Terraform 破坏性变更：团队资源会显式发送零值限制，并支持 clear_fields。</p>
+<div class="meta">GitHub / BerriAI · <a href="https://github.com/BerriAI/litellm/releases/tag/v1.116.0" target="_blank" rel="noopener">原文 ↗</a></div>
+</div>
+<div class="card">
+<h3>OpenAI Python SDK v3.77.0：智能体会话可带入历史消息和函数调用</h3>
+<p>openai/openai-python 于上海时间 12 月 31 日 04:52 发布 v3.77.0。智能体会话启动时可传入用户、开发者和助手消息，以及过去的函数调用及其结果；新增 agent.session.async_action_requested Webhook 事件，并可处理智能体轮次中的 API 密钥支出超限等错误。模型列表现支持游标分页和自动迭代。</p>
+<div class="meta">GitHub / OpenAI · <a href="https://github.com/openai/openai-python/releases/tag/v3.77.0" target="_blank" rel="noopener">原文 ↗</a></div>
+</div>
+<div class="card">
+<h3>高德发布具身仿真平台 ABot-Sim 0，开放 3500 多个物体与场景资产</h3>
+<p>量子位 12 月 30 日转载高德文章，介绍高德近日发布的具身仿真平台 ABot-Sim 0，可从照片或视频还原物体、生成室内场景并自动生成机器人轨迹。高德同时在 Hugging Face 和魔搭社区开放了涵盖 3500 多个 3D 物品及场景的资产。高德称，仅用约 1000 条仿真数据微调后，机器人在真实的补货和拣货测试中成功率均为 91.67%。</p>
+<div class="meta">量子位 / 高德 · <a href="https://www.qbitai.com/2026/12/520106.html" target="_blank" rel="noopener">原文 ↗</a></div>
+</div>
+<div class="card">
+<h3>AWS 介绍 Senpex 物流 MCP 服务器：调度员用自然语言查询实时运营数据</h3>
+<p>AWS 机器学习博客于上海时间 12 月 31 日 03:26 发布案例文章，介绍美国和加拿大末端配送平台 Senpex 基于 Amazon Bedrock AgentCore 搭建的自助物流智能体。New Math Data 为其构建了 MCP 服务器，调度员无需编写 SQL 即可用自然语言查询实时运营数据，通常不到 60 秒得到答案，司机绩效报告也可自动生成。</p>
+<div class="meta">AWS 机器学习博客 · <a href="https://aws.amazon.com/blogs/machine-learning/how-senpex-built-a-logistics-mcp-server-on-amazon-bedrock-agentcore/" target="_blank" rel="noopener">原文 ↗</a></div>
+</div>
+</section>
+<!-- github-stars:start -->
+<section id="sec-github">
+<h2>⭐ GitHub 新星 <span class="count">共 10 个</span></h2>
+<p class="gh-lead">近 30 天内新建、星数较高的 AI／开发者开源项目；星数为 GitHub API 实时值，抓取于 2026-12-31 06:24 Asia/Shanghai。本期 10 个，其中 8 个为相比昨日的新面孔；freefall、sculta 连续上榜，星数为本期刷新值。</p>
+<div class="card gh-card">
+<h3><a href="https://github.com/walidboulanouar/freefall" target="_blank" rel="noopener">walidboulanouar/freefall</a><span class="gh-stars">★ 47,705</span></h3>
+<p>面向桌面的语音加屏幕智能体：对着电脑说话，它就读取屏幕并执行点击等操作，支持 OpenAI、Anthropic、Gemini、OpenRouter 或本地模型；Windows 和 Linux 版仍为预览。</p>
+<div class="meta gh-meta"><span>主语言：Python</span><span>创建：2026-12-15</span><span>许可证：MIT</span><a href="https://github.com/walidboulanouar/freefall" target="_blank" rel="noopener">GitHub ↗</a></div>
+</div>
+<div class="card gh-card">
+<h3><a href="https://github.com/wrong-nebula/sculta" target="_blank" rel="noopener">wrong-nebula/sculta</a><span class="gh-stars">★ 42,472</span></h3>
+<p>给 AI 智能体用的纯 Rust 三维建模引擎：用几行文本描述零件，即可得到经过检查的 3D 模型、预览图和 CAD 文件，不需要 Blender 或 GPU。</p>
+<div class="meta gh-meta"><span>主语言：Rust</span><span>创建：2026-12-02</span><span>许可证：MIT</span><a href="https://github.com/wrong-nebula/sculta" target="_blank" rel="noopener">GitHub ↗</a></div>
+</div>
+<div class="card gh-card">
+<h3><a href="https://github.com/anomalyco/blood" target="_blank" rel="noopener">anomalyco/blood</a><span class="gh-stars">★ 28,478</span></h3>
+<p>以速度为卖点的通用编程语言，可编译为原生代码和 WebAssembly，支持增量检查和编译期所有权检查；目前处于早期 pre-alpha 阶段，1.0 之前不保证向后兼容。</p>
+<div class="meta gh-meta"><span>主语言：C</span><span>创建：2026-12-12</span><span>许可证：MIT</span><a href="https://github.com/anomalyco/blood" target="_blank" rel="noopener">GitHub ↗</a></div>
+</div>
+<div class="card gh-card">
+<h3><a href="https://github.com/mrnote-ai/MRNote" target="_blank" rel="noopener">mrnote-ai/MRNote</a><span class="gh-stars">★ 4,935</span></h3>
+<p>集笔记、画布、数据库以及 Word、Excel、PowerPoint 和 PDF 文件于一体的 AI 工作空间，也提供供 AI 应用接入的 MCP 接口。</p>
+<div class="meta gh-meta"><span>主语言：TypeScript</span><span>创建：2026-12-02</span><span>许可证：AGPL-3.0</span><a href="https://github.com/mrnote-ai/MRNote" target="_blank" rel="noopener">GitHub ↗</a></div>
+</div>
+<div class="card gh-card">
+<h3><a href="https://github.com/xikhar/pixelcore" target="_blank" rel="noopener">xikhar/pixelcore</a><span class="gh-stars">★ 4,007</span></h3>
+<p>让智能体根据文字描述或参考图制作带光照和分层效果的像素艺术、游戏与动画的 Agent Skill，可输出网页、PNG、MP4 或 GIF。</p>
+<div class="meta gh-meta"><span>主语言：JavaScript</span><span>创建：2026-12-04</span><span>许可证：MIT</span><a href="https://github.com/xikhar/pixelcore" target="_blank" rel="noopener">GitHub ↗</a></div>
+</div>
+<div class="card gh-card">
+<h3><a href="https://github.com/MiniMax-AI/MFlashKV" target="_blank" rel="noopener">MiniMax-AI/MFlashKV</a><span class="gh-stars">★ 3,546</span></h3>
+<p>MiniMax 开源的底层 I/O 库，让 CUDA、AMD HIP、摩尔线程 MUSA 和昇腾等加速器上的内核读写 NVMe SSD 上的 4 KiB 数据块；其中共享本地 SSD 模式仍属实验性功能。</p>
+<div class="meta gh-meta"><span>主语言：C++</span><span>创建：2026-12-05</span><span>许可证：MIT</span><a href="https://github.com/MiniMax-AI/MFlashKV" target="_blank" rel="noopener">GitHub ↗</a></div>
+</div>
+<div class="card gh-card">
+<h3><a href="https://github.com/Covex-Code/covex-neuron" target="_blank" rel="noopener">Covex-Code/covex-neuron</a><span class="gh-stars">★ 3,421</span></h3>
+<p>基于 vLLM 构建的 AWS Trainium 开源大语言模型推理引擎，优化并发增加时每位用户收到 token 的速度。</p>
+<div class="meta gh-meta"><span>主语言：Python</span><span>创建：2026-12-05</span><span>许可证：Apache-2.0</span><a href="https://github.com/Covex-Code/covex-neuron" target="_blank" rel="noopener">GitHub ↗</a></div>
+</div>
+<div class="card gh-card">
+<h3><a href="https://github.com/PycKamil/skyfall" target="_blank" rel="noopener">PycKamil/skyfall</a><span class="gh-stars">★ 3,405</span></h3>
+<p>本地优先的 macOS 电脑操作智能体，在本机理解屏幕并提出操作建议，支持语音或文字输入；目前为 alpha 软件，需 Apple 芯片和 macOS 27 或更高版本。</p>
+<div class="meta gh-meta"><span>主语言：Swift</span><span>创建：2026-12-19</span><span>许可证：MIT</span><a href="https://github.com/PycKamil/skyfall" target="_blank" rel="noopener">GitHub ↗</a></div>
+</div>
+<div class="card gh-card">
+<h3><a href="https://github.com/QwinkleTee/fastsh" target="_blank" rel="noopener">QwinkleTee/fastsh</a><span class="gh-stars">★ 2,942</span></h3>
+<p>面向 Windows 10/11 上 AI 编程智能体的单文件 Rust 工具，通过常驻程序执行命令，避免每次启动新 shell，并提供网页内容提取和 MCP 服务。</p>
+<div class="meta gh-meta"><span>主语言：Rust</span><span>创建：2026-12-06</span><span>许可证：MIT</span><a href="https://github.com/QwinkleTee/fastsh" target="_blank" rel="noopener">GitHub ↗</a></div>
+</div>
+<div class="card gh-card">
+<h3><a href="https://github.com/TiElixir/blender-anything" target="_blank" rel="noopener">TiElixir/blender-anything</a><span class="gh-stars">★ 2,850</span></h3>
+<p>让编程智能体根据手机拍摄的真实场景视频，在 Blender 中按实际尺寸重建场景并匹配光照的 Agent Skill，会标明哪些内容是测量、估计或推测所得。</p>
+<div class="meta gh-meta"><span>主语言：Python</span><span>创建：2026-12-16</span><span>许可证：MIT</span><a href="https://github.com/TiElixir/blender-anything" target="_blank" rel="noopener">GitHub ↗</a></div>
+</div>
+</section>
+<!-- github-stars:end -->
+<footer>由运营 · daily-ai-digest 生成 · 早六日报（采集窗口 12-30 06:20 至 12-31 06:20，Asia/Shanghai）</footer>
+</div>
+<!-- digest-ui2:js -->
+
+<script>
+(function(){
+  var note=document.querySelector('header .note');
+  if(note){
+    var btn=document.querySelector('.note-toggle');
+    if(!btn){
+      btn=document.createElement('button');
+      btn.type='button';
+      btn.className='note-toggle';
+      btn.setAttribute('aria-expanded','false');
+      btn.textContent='展开';
+      note.insertAdjacentElement('afterend', btn);
+    }
+    function measureNeeds(){
+      var open=note.classList.contains('is-open');
+      if(open) note.classList.remove('is-open');
+      var needs=note.scrollHeight>note.clientHeight+2;
+      if(open) note.classList.add('is-open');
+      return needs;
+    }
+    function syncBtn(){
+      var open=note.classList.contains('is-open');
+      btn.setAttribute('aria-expanded', open?'true':'false');
+      btn.textContent=open?'收起':'展开';
+      if(!open && !measureNeeds()) btn.hidden=true;
+      else btn.hidden=false;
+    }
+    btn.addEventListener('click', function(){
+      note.classList.toggle('is-open');
+      syncBtn();
+    });
+    requestAnimationFrame(syncBtn);
+    window.addEventListener('resize', function(){ if(!note.classList.contains('is-open')) syncBtn(); });
+  }
+  var topLink=document.querySelector('.page-toc a.pt-top');
+  if(topLink){
+    topLink.addEventListener('click', function(e){
+      e.preventDefault();
+      window.scrollTo({top:0,behavior:'smooth'});
+      try{ history.replaceState(null,'',location.pathname+location.search); }catch(_){}
+    });
+  }
+})();
+</script>
+</body>
+</html>
