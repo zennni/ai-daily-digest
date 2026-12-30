@@ -2351,6 +2351,14 @@
   "changes": [
     {
       "d": "12-30",
+      "t": "Hy4.1 flash 的 SPARK-4Bit-Fast 上传：本地部署价值榜 192GB 档仍用 Q4_K_M，补记亦可入本档；主榜不变",
+      "m": [
+        "Hy4.1 flash"
+      ],
+      "s": "<b>AngelSlim/Hy4.1-flash-GGUF 新增 SPARK-4Bit-Fast 量化文件</b>。Hugging Face 提交记录：<code>Hy4.1-flash-SPARK-4Bit-Fast.gguf</code> 于 2026-12-30 04:18 UTC（上海 12:18）上传，159,611,554,240 字节（≈148.65GiB）。仓 sha 由 <code>a5fecdf3d22005a259ffb6ba1fbe79305bcf0847</code> 变为 <code>dae81fd333b6400ea9db8749f980235fa92946fe</code>，lastModified 2026-12-30 12:18（上海）。该仓 README 将其列为 SPARK-4Bit 的变体，标称 148.6GiB，亦面向 Spark 设备；README 正文相对上一窗未改，本窗以文件实际入库为准。体积在 192GB 档内，沿用 12-25 Q3_K 与 SPARK-4Bit 齐套先例记为亦可入本档；192GB 档第<b>⑩</b>仍采用安全默认 Q4_K_M ≈156.79GiB，不改档内位置。≈148.65GiB 超过 128GB，不写入 128GB 档。GGUF 仓 LICENSE 仍与 <code>tencent/Hy4.1-flash</code> 逐字一致，为 Tencent Hy License v1.0（非 Apache 2.0）。无 AA 同口径分，不入主榜，不参与档内名次。主表仍 102，AA 仍 v5.1.1。汇率仍为中国货币网 2026-12-30 9:15 中间价 6.6998。"
+    },
+    {
+      "d": "12-30",
       "t": "汇率 6.7002→6.6998（CFETS 12-30 9:15 中间价，调降 4 基点）；Hy4 综合分 52→51",
       "m": [
         "Ling 3.3 Flash",
