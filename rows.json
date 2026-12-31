@@ -1602,7 +1602,7 @@
       "open": "开放权重",
       "lic": "Tencent Hy License v1.0（非 Apache 2.0；预览 Hy4-preview 为 Apache 2.0）",
       "src": "官方",
-      "note": "2026-11-04 GA（TokenHub model=hy4）；AA Intelligence Index <b>35</b>（Changelog 04 Nov / slug hunyuan-dev1030-aa）；原生视觉+电脑操作；<b>TokenHub 目录价 ¥6/¥18、缓存命中 ¥0.3</b>；<b>官方限时 5 折至 2026-12-31 23:59:59 北京时间</b>（折后 ¥3/¥9/缓存 ¥0.15，按 CFETS 6.6988 折美元入主性价分）；到期恢复目录价；OpenRouter tencent/hy4 另挂折后约 $0.417/$1.251（非官价换算源）；<b>正式版权重已于 2026-11-20 10:46（上海）在 HF 公开</b>（<code>tencent/Hy4</code>、<code>tencent/Hy4-FP8</code>、<code>tencent/Hy4-base</code>，许可为 Tencent Hy License v1.0，非 Apache 2.0；官方卡主干 770B 总参／每 token 激活文本 49B＋视觉 1.23B，1M 上下文；同步 ModelScope <code>Tencent-Hunyuan/Hy4</code>、GitHub <code>Tencent-Hunyuan/Hy4</code>；AngelSlim/Hy4-GGUF 于 14:29（上海）上传 Hy4-Q4_K_M.gguF（437.93GiB），512GB 档推荐量化改为 Q4_K_M（合计 ≈440GiB；IQ2 ≈312GiB、STQ1_0 ≈217GiB 仍作同档备选）；官方 FP8 ≈732GiB 仍在数据中心档第②）；<b>Hy4 flash 权重已于 11-18 12:24（上海）公开</b>（HF tencent/Hy4-flash、Hy4-flash-FP8、Hy4-flash-base，许可为 Tencent Hy License，非 Apache 2.0；AA Changelog 03 Dec 已给出同口径 Intelligence Index 24（表内 24.3／整数 24），本窗以独立行「Hy4 Flash」入主榜；入本地 192GB（AngelSlim Q4_K_M GGUF）／512GB／数据中心档）",
+      "note": "2026-11-04 GA（TokenHub model=hy4）；AA Intelligence Index <b>35</b>（Changelog 04 Nov / slug hunyuan-dev1030-aa）；原生视觉+电脑操作；<b>TokenHub 目录价 ¥6/¥18、缓存命中 ¥0.3</b>；<b>官方限时 5 折至 2027-03-31 23:59:59 北京时间</b>（折后 ¥3/¥9/缓存 ¥0.15，按 CFETS 6.6988 折美元入主性价分）；到期恢复目录价；OpenRouter tencent/hy4 另挂折后约 $0.417/$1.251（非官价换算源）；<b>正式版权重已于 2026-11-20 10:46（上海）在 HF 公开</b>（<code>tencent/Hy4</code>、<code>tencent/Hy4-FP8</code>、<code>tencent/Hy4-base</code>，许可为 Tencent Hy License v1.0，非 Apache 2.0；官方卡主干 770B 总参／每 token 激活文本 49B＋视觉 1.23B，1M 上下文；同步 ModelScope <code>Tencent-Hunyuan/Hy4</code>、GitHub <code>Tencent-Hunyuan/Hy4</code>；AngelSlim/Hy4-GGUF 于 14:29（上海）上传 Hy4-Q4_K_M.gguF（437.93GiB），512GB 档推荐量化改为 Q4_K_M（合计 ≈440GiB；IQ2 ≈312GiB、STQ1_0 ≈217GiB 仍作同档备选）；官方 FP8 ≈732GiB 仍在数据中心档第②）；<b>Hy4 flash 权重已于 11-18 12:24（上海）公开</b>（HF tencent/Hy4-flash、Hy4-flash-FP8、Hy4-flash-base，许可为 Tencent Hy License，非 Apache 2.0；AA Changelog 03 Dec 已给出同口径 Intelligence Index 24（表内 24.3／整数 24），本窗以独立行「Hy4 Flash」入主榜；入本地 192GB（AngelSlim Q4_K_M GGUF）／512GB／数据中心档）",
       "cost": 0.783722,
       "ability": 49.2,
       "costscore": 54.9472685042409,
@@ -2372,6 +2372,14 @@
     }
   ],
   "changes": [
+    {
+      "d": "12-31",
+      "t": "Hy4 官方 5 折截止由 2026-12-31 延长至 2027-03-31 23:59:59（北京时间）；折后价、综合分、等级、名次不变",
+      "m": [
+        "Hy4"
+      ],
+      "s": "<b>腾讯云 TokenHub 官方定价页 <code>https://cloud.tencent.com/document/product/1823/130055</code>（页面最近更新时间 2026-12-31 08:59:30）现写明：Hy4 限时折扣<u>延长至 2027 年 03 月 31 日 23:59:59（北京时间）</u>，调用费用按目录价格的 50% 结算</b>。此前表内记录的截止时间为 2026-12-31 23:59:59 北京时间；上一窗该页为人机验证页，本窗通过网页读取核对到官方内容。目录价仍为输入 ¥6／输出 ¥18／缓存命中 ¥0.3 每百万 tokens；折后仍为 ¥3／¥9／缓存 ¥0.15，按 CFETS 2026-12-31 9:15 中间价 6.6988 折美元仍为 <u>$0.447841／$1.343524／缓存 $0.022392</u>。到期恢复目录价。主分继续用折后有效价，标准任务成本仍 $0.783722，综合分仍 <b>51（C）</b>，第 70 位。<b>全表综合分、等级、名次均不变。</b>主表仍 103 个配置，AA 仍 <b>v5.1.1</b>。本地／生图静态章不改。"
+    },
     {
       "d": "12-31",
       "t": "汇率 6.6998→6.6988（CFETS 12-31 9:15 中间价，调降 10 基点）；综合分、等级、名次不变",
