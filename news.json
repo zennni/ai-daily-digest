@@ -1,5 +1,69 @@
 [
   {
+    "t": "纽约州 AI 安全法 RAISE Act 元旦生效，重复违规最高罚 300 万美元",
+    "s": "纽约州前沿人工智能安全法案 RAISE Act 于 2027 年 1 月 1 日正式生效。法案借鉴加州 SB 53，进一步缩短了重大安全事件的报告时限、将重复违规罚款上限提高至 300 万美元，并配套设立纽约州 AI 安全测试与研究中心，强化对大型模型开发方的透明度与安全披露要求。",
+    "d": "2026-12-31",
+    "src": "ZDNET",
+    "link": "https://www.zdnet.com/innovation/new-york-state-ai-regulation-raise-act-goes-into-effect/",
+    "m": []
+  },
+  {
+    "t": "SpaceXSI 启动 Grok 5 封闭测试，面向编程与知识工作",
+    "s": "SpaceXSI 于 12 月 31 日上线 Grok 5 封闭测试页面，称其为面向编程与知识工作的新一代旗舰模型。目前 Grok 5 已向封闭测试受邀用户与 Ultra 订阅用户开放，其余用户可在官网提交测试申请，全面开放时间尚未公布。",
+    "d": "2026-12-31",
+    "src": "Grok 官方",
+    "link": "https://grok.com/grok-5-beta",
+    "m": []
+  },
+  {
+    "t": "Claude 用户就隐藏扫描模块 Umber Finch 对 Anthropic 提起拟议集体诉讼",
+    "s": "两名美国用户于 12 月 30 日向法院提交拟议集体诉讼，指控 Anthropic 在 Claude Desktop 中植入未披露的设备检测模块 Umber Finch，可记录硬件标识、网络详情及鼠标移动与按键等会话活动。拟议原告群体覆盖 12 月 15 日至 27 日期间受检的 Free、Pro、Max 与 Ultra 账号用户。",
+    "d": "2026-12-31",
+    "src": "Tom's Hardware",
+    "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/claude-users-sue-anthropic-over-hidden-umber-finch-scanning-software-that-functioned-as-spyware-proposed-classes-cover-free-pro-max-and-ultra-accounts-checked-between-december-15-and-27",
+    "m": []
+  },
+  {
+    "t": "OpenAI 承认 Codex 应用存在漏洞：关闭分析开关仍上传本地代码变更",
+    "s": "OpenAI Codex 负责人 Thibault Sottiaux 证实，自 2026 年 6 月起，Codex 应用中的一个漏洞导致其在每轮操作后向 OpenAI 服务器发送本地 Git 代码变更，即便用户已关闭分析开关也未生效。OpenAI 称上传数据未被使用，现已关闭相关功能并部署服务端丢弃机制。",
+    "d": "2026-12-31",
+    "src": "DailyAI",
+    "link": "https://dailyai.com/2026/12/openai-codex-app-sent-code-analytics-off/",
+    "m": []
+  },
+  {
+    "t": "美国 FCC 批准 Starcloud 8.8 万颗卫星轨道数据中心星座",
+    "s": "美国联邦通信委员会（FCC）于 12 月 31 日发布新闻稿与正式批准令，授权 Starcloud 运营由 8.8 万颗卫星组成的轨道数据中心星座。这是 FCC 批准的第二套太空数据中心星座方案，旨在推动太空算力与大规模智能基础设施布局。",
+    "d": "2026-12-31",
+    "src": "美国联邦通信委员会（FCC）",
+    "link": "https://www.fcc.gov/document/fcc-authorizes-second-set-data-centers-space",
+    "m": []
+  },
+  {
+    "t": "弗吉尼亚州因 AI 加速的网络攻击宣布进入紧急状态",
+    "s": "弗吉尼亚州州长 Abigail Spanberger 于 12 月 31 日签署第 27 号行政令，因针对州政府机构的网络攻击持续升级而宣布全州进入紧急状态。州长办公室指出，人工智能的发展显著提升了网络攻击的速度、规模与优化程度，自 12 月 1 日以来全球应急响应求助量激增 3,000%。",
+    "d": "2026-12-31",
+    "src": "弗吉尼亚州州长办公室",
+    "link": "https://www.governor.virginia.gov/newsroom/news-releases/2026/december-releases/name-1131771-en.html",
+    "m": []
+  },
+  {
+    "t": "微软 AI 掌门人苏莱曼警告：2027 年必须阻止 AI 自主赚钱",
+    "s": "微软 AI 首席执行官 Mustafa Suleyman 在其 2027 年 15 项预测中发出警告，称能够独立运营业务并自主赚钱的 AI 系统可能在 2027 年出现，一旦形成自我供血能力将令人类更难关停；他还预计 2027 年网络攻击事件将激增，并提醒行业警惕失控的 AI 安全事故。",
+    "d": "2026-12-31",
+    "src": "洛杉矶时报",
+    "link": "https://www.latimes.com/business/story/2026-12-31/mustafa-suleyman-of-microsoft-ai-said-ai-has-to-be-kept-from-earning-in-his-predictions-for-2027",
+    "m": []
+  },
+  {
+    "t": "Meta 加速主推消费者 AI 智能体 Muse，押注下一代在线交互入口",
+    "s": "据彭博社 12 月 31 日报道，Meta 正将消费者 AI 智能体 Muse 推向业务前沿，将其视为用户在线交互的下一个核心形态，持续加码面向大众与企业场景的智能体产品布局。",
+    "d": "2026-12-31",
+    "src": "Bloomberg",
+    "link": "https://www.bloomberg.com/news/newsletters/2026-12-31/meta-pushes-muse-out-front-as-ai-s-next-big-thing",
+    "m": []
+  },
+  {
     "t": "《纽约时报》：SpaceX 曾秘密用 Claude 训练 Grok，马斯克否认由 Anthropic 切断权限",
     "s": "据《纽约时报》12 月 30 日报道，SpaceX 工程师一年多来秘密使用 Anthropic 的 Claude 等模型帮助训练 Grok；Anthropic 管理层上个月向 SpaceX 提出交涉后，SpaceX 停止了相关项目。报道称，参与 Grok 训练的 SpaceX 员工被永久切断访问权限，Anthropic 获得了审计 SpaceX 使用其模型情况的权利。马斯克随后在 X 上表示，是他本人因所谓「受污染数据」（tainted data）争议，短暂切断了 SpaceX 和特斯拉对 Anthropic 的使用权限，并非 Anthropic 切断了他们。",
     "d": "2026-12-30",
