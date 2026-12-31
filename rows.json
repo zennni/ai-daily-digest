@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "models": [
     {
       "name": "Claude Opus 5.6",
@@ -140,6 +140,52 @@
       "rank": 6
     },
     {
+      "name": "Grok 5",
+      "vendor": "xAI",
+      "country": "美国",
+      "tier": "High",
+      "aa": 60,
+      "aa_dec": 59.8,
+      "pin": 1.0,
+      "pcache": 0.1,
+      "pout": 3.0,
+      "open_": "闭源",
+      "open": "闭源",
+      "lic": "专有",
+      "src": "官方",
+      "note": "AA 模型库 Grok 5 (High) intelligenceIndex <b>59.7771491570772</b>，表内 59.8／整数 60；AA Changelog <b>31 Dec 2026</b>「New language model evaluation results available」给出 Grok 5 四档同口径 <b>v5.1.1</b> 分。AA 文章 31 Dec 2026：Grok 5 在 Intelligence Index 上得 60，较 Grok 4.7 高 25 分；努力档 low／medium／high／max。官方 SpaceXSI 文档将 API 名写作 <code>grok-5-beta</code>，标注 Beta，<b>API 访问在 beta 期间限于选定企业团队</b>；公开推荐的通用模型仍写 Grok 4.7，或在团队有 beta 权限时用 Grok 5 Beta。官方定价页：短上下文（&lt;256k）标价输入 $2.00／缓存 $0.20／输出 $6.00 每百万 tokens；<b>beta 期间公开 5 折</b>，折后 <u>$1.00／$0.10／$3.00</u>；长上下文 ≥256k 标价 $4.00／$0.40／$12.00，beta 价 $2.00／$0.20／$6.00。官方未公布 beta 折扣截止日，只写 during the beta。按「有公开可核验官方限时折扣时，主分用折后有效入／出价」以折后 $1.00／$3.00 计，标准任务成本 <u>$1.75</u>；表内备注保留标价，beta 结束后回标价。AA 模型页标价仍为 $2.00／$6.00／缓存 $0.20，与官方标价一致，未计入 beta 5 折，不作主分。闭源专有，不入本地部署榜。 High 小数分 59.8 略高于 Max 的 59.6，按 aa_dec 排序，High 在 Max 之前。AA 文章称 high 与 max 整数分均为 60，high 的单任务成本更低（$2.98 vs $6.97），那是评测用量成本，不是挂牌单价差异。",
+      "cost": 1.75,
+      "ability": 92.3,
+      "costscore": 40.86333902663828,
+      "value": 72,
+      "eff": 34.3,
+      "grade": "A",
+      "rank": 7
+    },
+    {
+      "name": "Grok 5",
+      "vendor": "xAI",
+      "country": "美国",
+      "tier": "Max",
+      "aa": 60,
+      "aa_dec": 59.6,
+      "pin": 1.0,
+      "pcache": 0.1,
+      "pout": 3.0,
+      "open_": "闭源",
+      "open": "闭源",
+      "lic": "专有",
+      "src": "官方",
+      "note": "AA 模型库 Grok 5 (Max) intelligenceIndex <b>59.6375163284732</b>，表内 59.6／整数 60；AA Changelog <b>31 Dec 2026</b>「New language model evaluation results available」给出 Grok 5 四档同口径 <b>v5.1.1</b> 分。AA 文章 31 Dec 2026：Grok 5 在 Intelligence Index 上得 60，较 Grok 4.7 高 25 分；努力档 low／medium／high／max。官方 SpaceXSI 文档将 API 名写作 <code>grok-5-beta</code>，标注 Beta，<b>API 访问在 beta 期间限于选定企业团队</b>；公开推荐的通用模型仍写 Grok 4.7，或在团队有 beta 权限时用 Grok 5 Beta。官方定价页：短上下文（&lt;256k）标价输入 $2.00／缓存 $0.20／输出 $6.00 每百万 tokens；<b>beta 期间公开 5 折</b>，折后 <u>$1.00／$0.10／$3.00</u>；长上下文 ≥256k 标价 $4.00／$0.40／$12.00，beta 价 $2.00／$0.20／$6.00。官方未公布 beta 折扣截止日，只写 during the beta。按「有公开可核验官方限时折扣时，主分用折后有效入／出价」以折后 $1.00／$3.00 计，标准任务成本 <u>$1.75</u>；表内备注保留标价，beta 结束后回标价。AA 模型页标价仍为 $2.00／$6.00／缓存 $0.20，与官方标价一致，未计入 beta 5 折，不作主分。闭源专有，不入本地部署榜。",
+      "cost": 1.75,
+      "ability": 92.3,
+      "costscore": 40.86333902663828,
+      "value": 72,
+      "eff": 34.3,
+      "grade": "A",
+      "rank": 8
+    },
+    {
       "name": "Gemini 4 Neon",
       "vendor": "Google",
       "country": "美国",
@@ -160,7 +206,7 @@
       "value": 61,
       "eff": 8.7,
       "grade": "B",
-      "rank": 7
+      "rank": 9
     },
     {
       "name": "Claude Sonnet 5.6",
@@ -183,7 +229,7 @@
       "value": 64,
       "eff": 13.1,
       "grade": "B",
-      "rank": 8
+      "rank": 10
     },
     {
       "name": "Claude Fable 5.2",
@@ -206,7 +252,7 @@
       "value": 54,
       "eff": 3.3,
       "grade": "C",
-      "rank": 9
+      "rank": 11
     },
     {
       "name": "Claude Opus 5.6",
@@ -229,7 +275,7 @@
       "value": 59,
       "eff": 6.6,
       "grade": "C",
-      "rank": 10
+      "rank": 12
     },
     {
       "name": "GPT-6.3 Astra",
@@ -252,7 +298,7 @@
       "value": 54,
       "eff": 3.3,
       "grade": "C",
-      "rank": 11
+      "rank": 13
     },
     {
       "name": "Claude Opus 5.6",
@@ -275,7 +321,7 @@
       "value": 59,
       "eff": 6.6,
       "grade": "C",
-      "rank": 12
+      "rank": 14
     },
     {
       "name": "Claude Fable 5.2",
@@ -298,7 +344,7 @@
       "value": 54,
       "eff": 3.2,
       "grade": "C",
-      "rank": 13
+      "rank": 15
     },
     {
       "name": "GPT-6.3 Astra",
@@ -321,7 +367,7 @@
       "value": 54,
       "eff": 3.2,
       "grade": "C",
-      "rank": 14
+      "rank": 16
     },
     {
       "name": "Claude Sonnet 5.6",
@@ -344,7 +390,30 @@
       "value": 62,
       "eff": 12.7,
       "grade": "B",
-      "rank": 15
+      "rank": 17
+    },
+    {
+      "name": "Grok 5",
+      "vendor": "xAI",
+      "country": "美国",
+      "tier": "Medium",
+      "aa": 57,
+      "aa_dec": 56.8,
+      "pin": 1.0,
+      "pcache": 0.1,
+      "pout": 3.0,
+      "open_": "闭源",
+      "open": "闭源",
+      "lic": "专有",
+      "src": "官方",
+      "note": "AA 模型库 Grok 5 (Medium) intelligenceIndex <b>56.7695362644906</b>，表内 56.8／整数 57；AA Changelog <b>31 Dec 2026</b>「New language model evaluation results available」给出 Grok 5 四档同口径 <b>v5.1.1</b> 分。AA 文章 31 Dec 2026：Grok 5 在 Intelligence Index 上得 60，较 Grok 4.7 高 25 分；努力档 low／medium／high／max。官方 SpaceXSI 文档将 API 名写作 <code>grok-5-beta</code>，标注 Beta，<b>API 访问在 beta 期间限于选定企业团队</b>；公开推荐的通用模型仍写 Grok 4.7，或在团队有 beta 权限时用 Grok 5 Beta。官方定价页：短上下文（&lt;256k）标价输入 $2.00／缓存 $0.20／输出 $6.00 每百万 tokens；<b>beta 期间公开 5 折</b>，折后 <u>$1.00／$0.10／$3.00</u>；长上下文 ≥256k 标价 $4.00／$0.40／$12.00，beta 价 $2.00／$0.20／$6.00。官方未公布 beta 折扣截止日，只写 during the beta。按「有公开可核验官方限时折扣时，主分用折后有效入／出价」以折后 $1.00／$3.00 计，标准任务成本 <u>$1.75</u>；表内备注保留标价，beta 结束后回标价。AA 模型页标价仍为 $2.00／$6.00／缓存 $0.20，与官方标价一致，未计入 beta 5 折，不作主分。闭源专有，不入本地部署榜。",
+      "cost": 1.75,
+      "ability": 87.7,
+      "costscore": 40.86333902663828,
+      "value": 69,
+      "eff": 32.6,
+      "grade": "B",
+      "rank": 18
     },
     {
       "name": "Gemini 4 Neon",
@@ -367,7 +436,7 @@
       "value": 59,
       "eff": 8.4,
       "grade": "C",
-      "rank": 16
+      "rank": 19
     },
     {
       "name": "Gemini Helium",
@@ -390,7 +459,7 @@
       "value": 62,
       "eff": 16.3,
       "grade": "B",
-      "rank": 17
+      "rank": 20
     },
     {
       "name": "Gemini 4 Carbon",
@@ -413,7 +482,7 @@
       "value": 56,
       "eff": 6.1,
       "grade": "C",
-      "rank": 18
+      "rank": 21
     },
     {
       "name": "Claude Sonnet 5.6",
@@ -436,7 +505,7 @@
       "value": 60,
       "eff": 12.0,
       "grade": "B",
-      "rank": 19
+      "rank": 22
     },
     {
       "name": "GPT-6.2 Sol",
@@ -459,7 +528,7 @@
       "value": 60,
       "eff": 12.0,
       "grade": "B",
-      "rank": 20
+      "rank": 23
     },
     {
       "name": "GPT-6.3 Astra",
@@ -482,7 +551,7 @@
       "value": 50,
       "eff": 3.0,
       "grade": "C",
-      "rank": 21
+      "rank": 24
     },
     {
       "name": "Claude Fable 5.2",
@@ -505,7 +574,7 @@
       "value": 50,
       "eff": 3.0,
       "grade": "C",
-      "rank": 22
+      "rank": 25
     },
     {
       "name": "Gemini 4 Carbon",
@@ -528,7 +597,7 @@
       "value": 55,
       "eff": 6.0,
       "grade": "C",
-      "rank": 23
+      "rank": 26
     },
     {
       "name": "GPT-6.2 Sol",
@@ -551,7 +620,7 @@
       "value": 58,
       "eff": 11.6,
       "grade": "C",
-      "rank": 24
+      "rank": 27
     },
     {
       "name": "GPT-6.2 Sol",
@@ -574,7 +643,7 @@
       "value": 57,
       "eff": 11.3,
       "grade": "C",
-      "rank": 25
+      "rank": 28
     },
     {
       "name": "Gemini 4 Hydrogen",
@@ -597,7 +666,7 @@
       "value": 59,
       "eff": 15.1,
       "grade": "C",
-      "rank": 26
+      "rank": 29
     },
     {
       "name": "Claude Fable 5.2",
@@ -620,7 +689,7 @@
       "value": 47,
       "eff": 2.8,
       "grade": "D",
-      "rank": 27
+      "rank": 30
     },
     {
       "name": "Gemini 4 Neon",
@@ -643,7 +712,7 @@
       "value": 54,
       "eff": 7.6,
       "grade": "C",
-      "rank": 28
+      "rank": 31
     },
     {
       "name": "Gemini 4 Carbon",
@@ -666,7 +735,7 @@
       "value": 51,
       "eff": 5.6,
       "grade": "C",
-      "rank": 29
+      "rank": 32
     },
     {
       "name": "Gemini Helium",
@@ -689,7 +758,7 @@
       "value": 58,
       "eff": 14.8,
       "grade": "C",
-      "rank": 30
+      "rank": 33
     },
     {
       "name": "Claude Sonnet 5.6",
@@ -712,7 +781,7 @@
       "value": 55,
       "eff": 10.9,
       "grade": "C",
-      "rank": 31
+      "rank": 34
     },
     {
       "name": "GPT-6.2 Sol",
@@ -735,7 +804,30 @@
       "value": 54,
       "eff": 10.7,
       "grade": "C",
-      "rank": 32
+      "rank": 35
+    },
+    {
+      "name": "Grok 5",
+      "vendor": "xAI",
+      "country": "美国",
+      "tier": "Low",
+      "aa": 48,
+      "aa_dec": 47.7,
+      "pin": 1.0,
+      "pcache": 0.1,
+      "pout": 3.0,
+      "open_": "闭源",
+      "open": "闭源",
+      "lic": "专有",
+      "src": "官方",
+      "note": "AA 模型库 Grok 5 (Low) intelligenceIndex <b>47.7188989529773</b>，表内 47.7／整数 48；AA Changelog <b>31 Dec 2026</b>「New language model evaluation results available」给出 Grok 5 四档同口径 <b>v5.1.1</b> 分。AA 文章 31 Dec 2026：Grok 5 在 Intelligence Index 上得 60，较 Grok 4.7 高 25 分；努力档 low／medium／high／max。官方 SpaceXSI 文档将 API 名写作 <code>grok-5-beta</code>，标注 Beta，<b>API 访问在 beta 期间限于选定企业团队</b>；公开推荐的通用模型仍写 Grok 4.7，或在团队有 beta 权限时用 Grok 5 Beta。官方定价页：短上下文（&lt;256k）标价输入 $2.00／缓存 $0.20／输出 $6.00 每百万 tokens；<b>beta 期间公开 5 折</b>，折后 <u>$1.00／$0.10／$3.00</u>；长上下文 ≥256k 标价 $4.00／$0.40／$12.00，beta 价 $2.00／$0.20／$6.00。官方未公布 beta 折扣截止日，只写 during the beta。按「有公开可核验官方限时折扣时，主分用折后有效入／出价」以折后 $1.00／$3.00 计，标准任务成本 <u>$1.75</u>；表内备注保留标价，beta 结束后回标价。AA 模型页标价仍为 $2.00／$6.00／缓存 $0.20，与官方标价一致，未计入 beta 5 折，不作主分。闭源专有，不入本地部署榜。",
+      "cost": 1.75,
+      "ability": 73.8,
+      "costscore": 40.86333902663828,
+      "value": 61,
+      "eff": 27.4,
+      "grade": "B",
+      "rank": 36
     },
     {
       "name": "Gemini 4 Hydrogen",
@@ -758,7 +850,7 @@
       "value": 55,
       "eff": 13.9,
       "grade": "C",
-      "rank": 33
+      "rank": 37
     },
     {
       "name": "GPT-6.1 Terra",
@@ -781,7 +873,7 @@
       "value": 58,
       "eff": 20.9,
       "grade": "C",
-      "rank": 34
+      "rank": 38
     },
     {
       "name": "Muse Wonder Full",
@@ -804,7 +896,7 @@
       "value": null,
       "eff": null,
       "grade": "N/A",
-      "rank": 35
+      "rank": 39
     },
     {
       "name": "Claude Sonnet 5.6",
@@ -827,7 +919,7 @@
       "value": 52,
       "eff": 10.2,
       "grade": "C",
-      "rank": 36
+      "rank": 40
     },
     {
       "name": "Kimi K3.2 Flash",
@@ -850,7 +942,7 @@
       "value": 64,
       "eff": 73.3,
       "grade": "B",
-      "rank": 37
+      "rank": 41
     },
     {
       "name": "MiniMax M4",
@@ -873,7 +965,7 @@
       "value": 57,
       "eff": 27.3,
       "grade": "C",
-      "rank": 38
+      "rank": 42
     },
     {
       "name": "Kimi K3.1 Pro",
@@ -896,7 +988,7 @@
       "value": 49,
       "eff": 9.6,
       "grade": "D",
-      "rank": 39
+      "rank": 43
     },
     {
       "name": "Ling 3.3 Flash",
@@ -919,7 +1011,7 @@
       "value": 61,
       "eff": 62.4,
       "grade": "B",
-      "rank": 40
+      "rank": 44
     },
     {
       "name": "GPT-6.1 Terra",
@@ -942,7 +1034,7 @@
       "value": 52,
       "eff": 18.2,
       "grade": "C",
-      "rank": 41
+      "rank": 45
     },
     {
       "name": "Kimi K3.2 Flash",
@@ -965,7 +1057,7 @@
       "value": 62,
       "eff": 68.3,
       "grade": "B",
-      "rank": 42
+      "rank": 46
     },
     {
       "name": "Muse Wonder",
@@ -988,7 +1080,7 @@
       "value": 42,
       "eff": 4.4,
       "grade": "D",
-      "rank": 43
+      "rank": 47
     },
     {
       "name": "Gemini Helium",
@@ -1011,7 +1103,7 @@
       "value": 49,
       "eff": 11.9,
       "grade": "D",
-      "rank": 44
+      "rank": 48
     },
     {
       "name": "DeepSeek V4.1 Flash",
@@ -1034,7 +1126,7 @@
       "value": 61,
       "eff": 67.0,
       "grade": "B",
-      "rank": 45
+      "rank": 49
     },
     {
       "name": "Kimi K3.2 Flash",
@@ -1057,7 +1149,7 @@
       "value": 60,
       "eff": 65.0,
       "grade": "B",
-      "rank": 46
+      "rank": 50
     },
     {
       "name": "Qwen4 Max",
@@ -1080,7 +1172,7 @@
       "value": 50,
       "eff": 14.9,
       "grade": "C",
-      "rank": 47
+      "rank": 51
     },
     {
       "name": "Gemini 4 Neon",
@@ -1103,7 +1195,7 @@
       "value": 43,
       "eff": 5.8,
       "grade": "D",
-      "rank": 48
+      "rank": 52
     },
     {
       "name": "GPT-6.3 Astra",
@@ -1126,7 +1218,7 @@
       "value": 36,
       "eff": 2.2,
       "grade": "D",
-      "rank": 49
+      "rank": 53
     },
     {
       "name": "GPT-6.1 Terra",
@@ -1149,7 +1241,7 @@
       "value": 50,
       "eff": 16.9,
       "grade": "C",
-      "rank": 50
+      "rank": 54
     },
     {
       "name": "MiniMax M4",
@@ -1172,7 +1264,7 @@
       "value": 52,
       "eff": 24.1,
       "grade": "C",
-      "rank": 51
+      "rank": 55
     },
     {
       "name": "SubQ Savant 1.5",
@@ -1195,7 +1287,7 @@
       "value": 71,
       "eff": 337.8,
       "grade": "A",
-      "rank": 52
+      "rank": 56
     },
     {
       "name": "Muse Ember 1.1",
@@ -1218,7 +1310,7 @@
       "value": 67,
       "eff": 234.9,
       "grade": "B",
-      "rank": 53
+      "rank": 57
     },
     {
       "name": "DeepSeek V4.1 Flash",
@@ -1241,7 +1333,7 @@
       "value": 58,
       "eff": 62.0,
       "grade": "C",
-      "rank": 54
+      "rank": 58
     },
     {
       "name": "GLM-5.4",
@@ -1264,7 +1356,7 @@
       "value": 48,
       "eff": 14.8,
       "grade": "D",
-      "rank": 55
+      "rank": 59
     },
     {
       "name": "Muse Wonder",
@@ -1287,7 +1379,7 @@
       "value": 39,
       "eff": 4.1,
       "grade": "D",
-      "rank": 56
+      "rank": 60
     },
     {
       "name": "Step 5",
@@ -1310,7 +1402,7 @@
       "value": 50,
       "eff": 20.7,
       "grade": "C",
-      "rank": 57
+      "rank": 61
     },
     {
       "name": "Gemini 4 Hydrogen",
@@ -1333,7 +1425,7 @@
       "value": 45,
       "eff": 10.7,
       "grade": "D",
-      "rank": 58
+      "rank": 62
     },
     {
       "name": "GPT-6.2 Sol",
@@ -1356,7 +1448,7 @@
       "value": 43,
       "eff": 8.0,
       "grade": "D",
-      "rank": 59
+      "rank": 63
     },
     {
       "name": "Muse Ember 1.1",
@@ -1379,7 +1471,7 @@
       "value": 66,
       "eff": 228.6,
       "grade": "B",
-      "rank": 60
+      "rank": 64
     },
     {
       "name": "DeepSeek V4.1 Flash",
@@ -1402,7 +1494,7 @@
       "value": 56,
       "eff": 58.6,
       "grade": "C",
-      "rank": 61
+      "rank": 65
     },
     {
       "name": "Amazon Ergo",
@@ -1425,30 +1517,7 @@
       "value": 49,
       "eff": 20.0,
       "grade": "D",
-      "rank": 62
-    },
-    {
-      "name": "Grok 4.7",
-      "vendor": "xAI",
-      "country": "美国",
-      "tier": "xHigh",
-      "aa": 34,
-      "aa_dec": 34.4,
-      "pin": 2.0,
-      "pcache": 0.5,
-      "pout": 6.0,
-      "open_": "闭源",
-      "open": "闭源",
-      "lic": "专有",
-      "src": "官方",
-      "note": "AA v5.0 xHigh 档 35.0——<b>本期由 34.3 修正为 35.0,与 High 档同分;AA 记单任务成本 $7.77(High 档 $6.18),即「同分但贵 26%」</b>;价格同 High 档;<b>实务仍应直接用 High</b>",
-      "cost": 3.5,
-      "ability": 52.3,
-      "costscore": 28.71092641904273,
-      "value": 43,
-      "eff": 9.7,
-      "grade": "D",
-      "rank": 63
+      "rank": 66
     },
     {
       "name": "Claude Haiku 5.5",
@@ -1471,7 +1540,7 @@
       "value": 62,
       "eff": 151.1,
       "grade": "B",
-      "rank": 64
+      "rank": 67
     },
     {
       "name": "Muse Ember 1.1",
@@ -1494,7 +1563,7 @@
       "value": 65,
       "eff": 215.9,
       "grade": "B",
-      "rank": 65
+      "rank": 68
     },
     {
       "name": "GPT-6.1 Terra",
@@ -1517,30 +1586,7 @@
       "value": 46,
       "eff": 15.1,
       "grade": "D",
-      "rank": 66
-    },
-    {
-      "name": "Grok 4.7",
-      "vendor": "xAI",
-      "country": "美国",
-      "tier": "High",
-      "aa": 34,
-      "aa_dec": 33.7,
-      "pin": 2.0,
-      "pcache": 0.5,
-      "pout": 6.0,
-      "open_": "闭源",
-      "open": "闭源",
-      "lic": "专有",
-      "src": "官方",
-      "note": "9/12 发布;500K 上下文;$2/$6、缓存 $0.50;<b>v5.0 下三档几乎不分高下:High 35.0 ＝ xHigh 35.0 &gt; Low 30.9——抬档位不增分,实务直接用 High</b>;AA 记单任务成本 $6.18、78 tok/s;<b>xAI 自 11-7 起对 Grok API 文本输出默认加水印</b>",
-      "cost": 3.5,
-      "ability": 52.3,
-      "costscore": 28.71092641904273,
-      "value": 43,
-      "eff": 9.7,
-      "grade": "D",
-      "rank": 67
+      "rank": 69
     },
     {
       "name": "Kimi K3.2 Flash",
@@ -1563,7 +1609,7 @@
       "value": 54,
       "eff": 55.0,
       "grade": "C",
-      "rank": 68
+      "rank": 70
     },
     {
       "name": "Xing4.1-Flash",
@@ -1586,7 +1632,7 @@
       "value": null,
       "eff": null,
       "grade": "N/A",
-      "rank": 69
+      "rank": 71
     },
     {
       "name": "Hy4",
@@ -1609,7 +1655,7 @@
       "value": 51,
       "eff": 40.8,
       "grade": "C",
-      "rank": 70
+      "rank": 72
     },
     {
       "name": "Claude Haiku 5.5",
@@ -1632,7 +1678,7 @@
       "value": 59,
       "eff": 137.8,
       "grade": "C",
-      "rank": 71
+      "rank": 73
     },
     {
       "name": "Muse Glimmer 1.5",
@@ -1655,7 +1701,7 @@
       "value": null,
       "eff": null,
       "grade": "N/A",
-      "rank": 72
+      "rank": 74
     },
     {
       "name": "文心 5.5 Flash Preview",
@@ -1678,7 +1724,7 @@
       "value": 56,
       "eff": 97.1,
       "grade": "C",
-      "rank": 73
+      "rank": 75
     },
     {
       "name": "GPT-6.1 Terra",
@@ -1701,7 +1747,7 @@
       "value": 40,
       "eff": 12.4,
       "grade": "D",
-      "rank": 74
+      "rank": 76
     },
     {
       "name": "Inkling 2 Small",
@@ -1724,7 +1770,7 @@
       "value": 50,
       "eff": 50.9,
       "grade": "C",
-      "rank": 75
+      "rank": 77
     },
     {
       "name": "Kimi K3.2 Flash",
@@ -1747,30 +1793,7 @@
       "value": 50,
       "eff": 46.7,
       "grade": "C",
-      "rank": 76
-    },
-    {
-      "name": "Grok 4.7",
-      "vendor": "xAI",
-      "country": "美国",
-      "tier": "Low",
-      "aa": 28,
-      "aa_dec": 27.9,
-      "pin": 2.0,
-      "pcache": 0.5,
-      "pout": 6.0,
-      "open_": "闭源",
-      "open": "闭源",
-      "lic": "专有",
-      "src": "官方",
-      "note": "AA v5.0 Low 档 30.9;价格同 High 档;AA 记单任务成本 $2.92——降档省 53% 只少 4.1 分",
-      "cost": 3.5,
-      "ability": 43.1,
-      "costscore": 28.71092641904273,
-      "value": 37,
-      "eff": 8.0,
-      "grade": "D",
-      "rank": 77
+      "rank": 78
     },
     {
       "name": "MiMo-V2.6-Pro",
@@ -1793,7 +1816,7 @@
       "value": 49,
       "eff": 42.9,
       "grade": "D",
-      "rank": 78
+      "rank": 79
     },
     {
       "name": "GLM-5.4",
@@ -1816,7 +1839,7 @@
       "value": 39,
       "eff": 10.8,
       "grade": "D",
-      "rank": 79
+      "rank": 80
     },
     {
       "name": "Claude Haiku 5.5",
@@ -1839,7 +1862,7 @@
       "value": 55,
       "eff": 115.6,
       "grade": "C",
-      "rank": 80
+      "rank": 81
     },
     {
       "name": "GLM-5.3-Flash",
@@ -1862,7 +1885,7 @@
       "value": 55,
       "eff": 116.1,
       "grade": "C",
-      "rank": 81
+      "rank": 82
     },
     {
       "name": "DeepSeek V4.1 Flash",
@@ -1885,7 +1908,7 @@
       "value": 47,
       "eff": 41.9,
       "grade": "D",
-      "rank": 82
+      "rank": 83
     },
     {
       "name": "Gemini Helium",
@@ -1908,7 +1931,7 @@
       "value": 35,
       "eff": 7.4,
       "grade": "D",
-      "rank": 83
+      "rank": 84
     },
     {
       "name": "GPT-6.1 Terra",
@@ -1931,7 +1954,7 @@
       "value": 38,
       "eff": 11.1,
       "grade": "D",
-      "rank": 84
+      "rank": 85
     },
     {
       "name": "GPT-6 Luna",
@@ -1954,7 +1977,7 @@
       "value": 53,
       "eff": 106.7,
       "grade": "C",
-      "rank": 85
+      "rank": 86
     },
     {
       "name": "Mistral Large 4",
@@ -1977,7 +2000,7 @@
       "value": 41,
       "eff": 19.6,
       "grade": "D",
-      "rank": 86
+      "rank": 87
     },
     {
       "name": "Qwen4 35B A3B",
@@ -2000,7 +2023,7 @@
       "value": 56,
       "eff": 160.8,
       "grade": "C",
-      "rank": 87
+      "rank": 88
     },
     {
       "name": "Solar Mini 4.5",
@@ -2023,7 +2046,7 @@
       "value": 61,
       "eff": 383.3,
       "grade": "B",
-      "rank": 88
+      "rank": 89
     },
     {
       "name": "Hy4 Flash",
@@ -2046,7 +2069,7 @@
       "value": 54,
       "eff": 156.9,
       "grade": "C",
-      "rank": 89
+      "rank": 90
     },
     {
       "name": "Claude Haiku 5.5",
@@ -2069,7 +2092,7 @@
       "value": 51,
       "eff": 97.8,
       "grade": "C",
-      "rank": 90
+      "rank": 91
     },
     {
       "name": "Gemini 4 Hydrogen",
@@ -2092,7 +2115,7 @@
       "value": 32,
       "eff": 6.5,
       "grade": "D",
-      "rank": 91
+      "rank": 92
     },
     {
       "name": "Gemini Helium",
@@ -2115,7 +2138,7 @@
       "value": 31,
       "eff": 6.2,
       "grade": "D",
-      "rank": 92
+      "rank": 93
     },
     {
       "name": "GPT-6 Luna",
@@ -2138,7 +2161,7 @@
       "value": 50,
       "eff": 93.3,
       "grade": "C",
-      "rank": 93
+      "rank": 94
     },
     {
       "name": "Inkling 2 Mini",
@@ -2161,7 +2184,7 @@
       "value": 47,
       "eff": 69.1,
       "grade": "D",
-      "rank": 94
+      "rank": 95
     },
     {
       "name": "GPT-6 Luna",
@@ -2184,7 +2207,7 @@
       "value": 48,
       "eff": 84.4,
       "grade": "D",
-      "rank": 95
+      "rank": 96
     },
     {
       "name": "Claude Haiku 5.5",
@@ -2207,7 +2230,7 @@
       "value": 46,
       "eff": 75.6,
       "grade": "D",
-      "rank": 96
+      "rank": 97
     },
     {
       "name": "GPT-6 Luna",
@@ -2230,7 +2253,7 @@
       "value": 45,
       "eff": 71.1,
       "grade": "D",
-      "rank": 97
+      "rank": 98
     },
     {
       "name": "Beam 1.0",
@@ -2253,7 +2276,7 @@
       "value": 37,
       "eff": 21.4,
       "grade": "D",
-      "rank": 98
+      "rank": 99
     },
     {
       "name": "Qwen4 35B A3B",
@@ -2276,7 +2299,7 @@
       "value": 47,
       "eff": 93.8,
       "grade": "D",
-      "rank": 99
+      "rank": 100
     },
     {
       "name": "Nemotron 3.5 Super VL",
@@ -2299,7 +2322,7 @@
       "value": 41,
       "eff": 47.3,
       "grade": "D",
-      "rank": 100
+      "rank": 101
     },
     {
       "name": "GPT-6 Luna",
@@ -2322,7 +2345,7 @@
       "value": 39,
       "eff": 40.0,
       "grade": "D",
-      "rank": 101
+      "rank": 102
     },
     {
       "name": "GPT-6 Luna",
@@ -2345,7 +2368,7 @@
       "value": 39,
       "eff": 40.0,
       "grade": "D",
-      "rank": 102
+      "rank": 103
     },
     {
       "name": "Command A+",
@@ -2368,10 +2391,19 @@
       "value": null,
       "eff": null,
       "grade": "N/A",
-      "rank": 103
+      "rank": 104
     }
   ],
   "changes": [
+    {
+      "d": "01-01",
+      "t": "Grok 5 四档新入主榜（High 第 7、Max 第 8，beta 5 折）；下架 AA 标 deprecated 的 Grok 4.7 三档；主表 103→104",
+      "m": [
+        "Grok 5",
+        "Grok 4.7"
+      ],
+      "s": "<b>AA Changelog 31 Dec 2026</b> 新评 SpaceX <u>Grok 5</u> 四档：Low 48、Medium 57、High 60、Max 60。模型库小数：High <b>59.7771491570772</b>（表内 59.8／60）、Max <b>59.6375163284732</b>（59.6／60）、Medium <b>56.7695362644906</b>（56.8／57）、Low <b>47.7188989529773</b>（47.7／48）；口径 <b>v5.1.1</b>，四档 <code>deprecated=false</code>、闭源。AA 文章同日写明 Grok 5 较 Grok 4.7 高 25 分。<b>下架 Grok 4.7 三档</b>（xHigh（34.4／34，原第 63 位）、High（33.7／34，原第 67 位）、Low（27.9／28，原第 77 位））：AA 模型页 grok-4-7 横幅「This model is deprecated… SpaceX has launched a newer release, Grok 5」，三档 <code>deprecated=true</code>、<code>deprecatedTo=grok-5</code>，且已移出 AA 榜单带综合 Index 的模型集（12-31 17:00 半点快照仍在集内）。按 12-08／12-09／12-15／12-29「AA 标 deprecated 且移出综合 Index 集」先例下架。SpaceXSI 官方模型页仍把 Grok 4.7 列为无 beta 权限时的文本／推理／代码推荐，官方尚未下线，但本表按 AA 综合 Index 集处置。<b>价格：</b>官方 <code>https://docs.x.ai/docs/pricing</code> 与 <code>https://docs.x.ai/docs/models/grok-5-beta</code> 写明 grok-5-beta 为 Beta，短上下文标价输入 $2.00／缓存 $0.20／输出 $6.00，<u>beta 期间 50% off</u>，折后 $1.00／$0.10／$3.00；长上下文 ≥256k 标价 $4.00／$0.40／$12.00，beta 价减半。官方未给折扣截止日，只写 during the beta。API 访问 beta 期间限于选定企业团队。主分按公开可核验官方 beta 5 折价 $1.00／$3.00，标准任务成本 <b>$1.75</b>。AA 标价 $2／$6／缓存 $0.20 与官方标价一致，未采用为当前有效价。<b>新入：</b>High 59.8／60 第 7 位，综合分 72（A）；Max 59.6／60 第 8 位，综合分 72（A）；Medium 56.8／57 第 18 位，综合分 69（B）；Low 47.7／48 第 36 位，综合分 61（B）。High 小数分高于 Max，故 High 排在 Max 前。主表 <u>103→104</u>（下架 3、新入 4）。Top 15：Grok 5 High 第 7、Max 第 8 进入；原第 14 位 GPT-6.3 Astra High、原第 15 位 Claude Sonnet 5.6 xHigh 离开 Top 15。榜首仍为 Claude Opus 5.6 Max（65.2／65）。成本锚点仍为 $0.06–$18.00；既有留存行的能力分、成本分、综合分、等级不变，仅名次顺延。<b>其他核对：</b>AA Index 仍 <b>v5.1.1</b>。中国外汇交易中心中间价最新仍为 <u>2026-12-31 9:15</u> 的 <b>6.6988</b>（历史查询无 2027-01-01 记录，元旦沿用上一交易日），与表内一致。Solar Mini 4.5 仍为 70% 限时价至 2027-01-07 08:00（上海）；SubQ Savant 1.5 仍为五折至 January 3rd, 5 PM PST（上海 2027-01-04 09:00）；Hy4 官方 5 折仍延长至 2027-03-31 23:59:59 北京时间。River-1-Base、Agnes 3.1 未见 AA 同口径综合 Index，不入主榜。Grok 5 闭源，本地部署／生图静态章不改。"
+    },
     {
       "d": "12-31",
       "t": "Hy4 官方 5 折截止由 2026-12-31 延长至 2027-03-31 23:59:59（北京时间）；折后价、综合分、等级、名次不变",
