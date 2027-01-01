@@ -1,286 +1,309 @@
 {
   "meta": {
-    "date": "2027-01-01",
-    "week": "星期五",
-    "note": "今日主题词：安全法案落地，开源巨兽登场。采集窗口约为上海时间 2026 年 12 月 31 日 06:20 至 2027 年 1 月 1 日 06:20。纽约州前沿 AI 安全法 RAISE Act 于元旦正式生效，弗吉尼亚州同日因 AI 加速的网络攻击宣布进入紧急状态；Anthropic 就 Claude Desktop 隐藏扫描模块 Umber Finch 遭用户提起拟议集体诉讼，OpenAI 亦承认 Codex 应用存在长达半年的代码变更上传漏洞。算力与治理方面，美国 FCC 批准 Starcloud 8.8 万颗卫星轨道数据中心星座，微软 AI 掌门人苏莱曼发出 2027 年须阻止 AI 自主赚钱的警告。模型方面，SpaceXSI 启动 Grok 5 封闭测试，River AI 开源 2.66 万亿参数稀疏 MoE 基座 River-1-Base，Agnes AI 同步开源多模态 MoE 模型 Agnes 3.1 Pro 与 Apache-2.0 许可的 Flash 版本。生态方面，llama.cpp 发布 v1.3.0，Qwen Code 推出 v0.35.1，Stripe MCP 宣布 1 月 11 日起停用全权限密钥，三星账号 SRE 团队公开基于 Amazon Bedrock AgentCore 的多智能体 AIOps 实践。"
+    "date": "2027-01-02",
+    "week": "星期六",
+    "note": "今日主题词：隐私风波再起，循环基座开源。采集窗口约为上海时间 2027 年 1 月 1 日 06:00 至 2027 年 1 月 2 日 06:00。Anthropic 披露曾误将 Claude 聊天标题、页面地址及部分移动端位置数据发送给防欺诈供应商 Sift，AI 笔记公司 Plaud 也通知用户部分录音与转写内容遭未授权访问；即将出任美国众议院议长的 Hakeem Jeffries 呼吁暂停开发先进 AI 模型，中国移动启动拟采购 1.1 万张平头哥加速卡的资格预审。模型方面，Arcee AI 发布循环超稀疏 MoE 基座 Neo-Flash-Base，微软公开 TRELLIS.3 三维生成推理代码。本期另补记 Grok 5 官方工程评测、Anthropic 安全优先表态、加州 AB 853 及美国五州州长 AI 倡议等昨日未收入事项。生态方面，Qwen Code 发布 v0.36.0，DeepSeek Harness 与 OpenCode 推出预览版本，是石科技开源推理引擎 Meta-Infer。"
   },
   "highlights": [
-    "纽约州前沿 AI 安全法 RAISE Act 于 2027 年 1 月 1 日正式生效，缩短重大安全事件报告时限并将重复违规罚款上限提至 300 万美元。",
-    "SpaceXSI 于 12 月 31 日启动 Grok 5 封闭测试，主打编程与知识工作，已向封闭测试与 Ultra 订阅用户开放。",
-    "River AI 开源 2.66 万亿参数稀疏 MoE 基座模型 River-1-Base（激活 528 亿、100 万上下文），由 4 人团队基于 GB300 在约 60 天内训练完成。",
-    "Anthropic 与 OpenAI 同日遭遇隐私遥测风波：Claude 用户就隐藏模块 Umber Finch 提起拟议集体诉讼；OpenAI 承认 Codex 应用漏洞曾在关闭分析时上传本地代码变更。",
-    "美国 FCC 批准 Starcloud 8.8 万颗卫星轨道数据中心星座；弗吉尼亚州同日因 AI 加速的网络攻击宣布进入紧急状态。",
-    "开源与工具生态密集更新：Agnes AI 开源多模态 MoE 模型 Agnes 3.1 Pro/Flash，llama.cpp 发布 v1.3.0，Qwen Code 推出 v0.35.1，Stripe MCP 将于 1 月 11 日起停用全权限密钥。"
+    "Anthropic 披露曾误将 Claude 聊天、项目和作品标题发送给防欺诈供应商 Sift，少数情况下还包括移动端位置数据；完整对话未共享。",
+    "AI 笔记公司 Plaud 通知用户，部分客户的录音、转写文本和 AI 摘要曾被未授权访问。",
+    "即将出任美国众议院议长的 Hakeem Jeffries 呼吁放缓并暂停先进 AI 模型开发，直至安全得到保障。",
+    "Arcee AI 发布 4260 亿参数循环 MoE 基座 Neo-Flash-Base 与 2060 亿参数 Neo-Lite-Base；微软公开 TRELLIS.3 推理代码，预训练权重尚待批准。",
+    "补记：SpaceXSI 官方公布 Grok 5 在 TeslaBench 上得分为 85.3%；加州 AB 853 面向大型在线平台的内容溯源要求于元旦开始生效。",
+    "生态更新：Qwen Code 发布 v0.36.0，收紧只读 shell 命令审批；Hugging Face 的 Banyan 通过 ARD 1.0 与 MCP 帮助智能体查找公共数据。"
   ],
   "news": [
     {
-      "title": "纽约州 AI 安全法 RAISE Act 元旦生效，重复违规最高罚 300 万美元",
-      "summary": "纽约州前沿人工智能安全法案 RAISE Act 于 2027 年 1 月 1 日正式生效。法案借鉴加州 SB 53，进一步缩短了重大安全事件的报告时限、将重复违规罚款上限提高至 300 万美元，并配套设立纽约州 AI 安全测试与研究中心，强化对大型模型开发方的透明度与安全披露要求。",
-      "source": "ZDNET",
-      "date": "2026-12-31",
-      "link": "https://www.zdnet.com/innovation/new-york-state-ai-regulation-raise-act-goes-into-effect/",
+      "title": "Anthropic 披露误将 Claude 聊天标题及部分位置数据发送给 Sift",
+      "summary": "Anthropic 在帮助中心承认，曾无意中将聊天、项目和作品的标题发送给用于检测虚假账号与欺诈的供应商 Sift，涉及 2024 年 6 月至 2026 年 12 月期间所有套餐的 Claude 网页版和桌面版等；部分用户若向移动端授权定位，设备位置也可能被收集。公司表示完整对话未共享，正在修复问题并要求 Sift 删除数据，同时审计与其他供应商共享的数据。这与昨日报道的 Claude Desktop 模块 Umber Finch 诉讼是另一起事件。",
+      "source": "Claude 帮助中心",
+      "date": "2027-01-01",
+      "link": "https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider",
       "models": []
     },
     {
-      "title": "SpaceXSI 启动 Grok 5 封闭测试，面向编程与知识工作",
-      "summary": "SpaceXSI 于 12 月 31 日上线 Grok 5 封闭测试页面，称其为面向编程与知识工作的新一代旗舰模型。目前 Grok 5 已向封闭测试受邀用户与 Ultra 订阅用户开放，其余用户可在官网提交测试申请，全面开放时间尚未公布。",
-      "source": "Grok 官方",
-      "date": "2026-12-31",
-      "link": "https://grok.com/grok-5-beta",
+      "title": "Plaud 披露数据泄露：部分用户录音、转写文本与 AI 摘要遭访问",
+      "summary": "AI 笔记公司 Plaud 通知客户，其于 2026 年 12 月 15 日发现 AWS 云存储的有限部分存在潜在未授权活动，并于 12 月 31 日确定部分客户工作区的文件受到影响，包括录音、转写文本和 AI 摘要。Plaud 表示目前没有证据表明受影响数据被滥用，将为受影响客户提供 90 天免费会员权益。",
+      "source": "9to5Mac",
+      "date": "2027-01-01",
+      "link": "https://9to5mac.com/2027/01/01/plaud-discloses-data-breach-says-recordings-transcriptions-and-ai-summaries-were-accessed/",
       "models": []
     },
     {
-      "title": "Claude 用户就隐藏扫描模块 Umber Finch 对 Anthropic 提起拟议集体诉讼",
-      "summary": "两名美国用户于 12 月 30 日向法院提交拟议集体诉讼，指控 Anthropic 在 Claude Desktop 中植入未披露的设备检测模块 Umber Finch，可记录硬件标识、网络详情及鼠标移动与按键等会话活动。拟议原告群体覆盖 12 月 15 日至 27 日期间受检的 Free、Pro、Max 与 Ultra 账号用户。",
-      "source": "Tom's Hardware",
-      "date": "2026-12-31",
-      "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/claude-users-sue-anthropic-over-hidden-umber-finch-scanning-software-that-functioned-as-spyware-proposed-classes-cover-free-pro-max-and-ultra-accounts-checked-between-december-15-and-27",
+      "title": "Hakeem Jeffries 呼吁暂停开发先进 AI 模型",
+      "summary": "即将出任美国众议院议长的 Hakeem Jeffries 在 1 月 1 日刊发的《金融时报》采访中表示，需要放缓先进 AI 模型的开发，并暂停开发，直至将美国民众和全人类的安全置于核心位置。他认为不受约束的 AI 发展导致模型多次出现失控行为，并造成了经济中的 AI 泡沫。",
+      "source": "New York Post",
+      "date": "2027-01-01",
+      "link": "https://nypost.com/2027/01/01/us-news/hakeem-jeffries-calls-for-pause-on-advanced-ai-development-days-before-democrats-take-control-of-congress/",
       "models": []
     },
     {
-      "title": "OpenAI 承认 Codex 应用存在漏洞：关闭分析开关仍上传本地代码变更",
-      "summary": "OpenAI Codex 负责人 Thibault Sottiaux 证实，自 2026 年 6 月起，Codex 应用中的一个漏洞导致其在每轮操作后向 OpenAI 服务器发送本地 Git 代码变更，即便用户已关闭分析开关也未生效。OpenAI 称上传数据未被使用，现已关闭相关功能并部署服务端丢弃机制。",
-      "source": "DailyAI",
-      "date": "2026-12-31",
-      "link": "https://dailyai.com/2026/12/openai-codex-app-sent-code-analytics-off/",
+      "title": "中国移动启动 AI 服务器集采资格预审，拟采购 1.1 万张平头哥加速卡",
+      "summary": "中国移动针对 2027 年至 2028 年人工智能服务器（类 CUDA 生态）集中采购项目发布资格预审公告，拟采购 1,375 台搭载平头哥 PPU 1.5 的服务器，每台 8 张卡，共 1.1 万张，其中 144GB 版本 3,000 张、96GB 版本 8,000 张。采购资金由中国移动自筹，资格预审申请截至 2027 年 1 月 11 日 9 时。",
+      "source": "经济日报",
+      "date": "2027-01-01",
+      "link": "https://money.udn.com/money/story/5603/9975400",
       "models": []
     },
     {
-      "title": "美国 FCC 批准 Starcloud 8.8 万颗卫星轨道数据中心星座",
-      "summary": "美国联邦通信委员会（FCC）于 12 月 31 日发布新闻稿与正式批准令，授权 Starcloud 运营由 8.8 万颗卫星组成的轨道数据中心星座。这是 FCC 批准的第二套太空数据中心星座方案，旨在推动太空算力与大规模智能基础设施布局。",
-      "source": "美国联邦通信委员会（FCC）",
-      "date": "2026-12-31",
-      "link": "https://www.fcc.gov/document/fcc-authorizes-second-set-data-centers-space",
+      "title": "中国联通「元景算力」接入腾讯 WorkBuddy，词元包 10 元/月起",
+      "summary": "中国联通宣布「元景算力」接入腾讯 WorkBuddy，用户可选择 DeepSeek-V4-Flash 等模型。开发者词元包每月 10 元起；2027 年 1 月 1 日至 2 月 28 日试商用期间，订购任一 MaaS 套餐到账额度为三倍。",
+      "source": "IT之家",
+      "date": "2027-01-01",
+      "link": "https://www.ithome.com/1/050/822.htm",
+      "models": [
+        "DeepSeek V4 Flash"
+      ]
+    },
+    {
+      "title": "【补记】加州 AB 853 元旦起要求大型在线平台检测 AI 内容溯源数据",
+      "summary": "加州 AB 853 规定，自 2027 年 1 月 1 日起，大型在线平台须检测其分发内容中是否嵌入或附带符合广泛采用标准的溯源数据；生成式 AI 托管平台也不得故意提供未按要求放置披露信息的生成式 AI 系统。拍摄设备制造商的相关义务则从 2028 年 1 月 1 日起实施。",
+      "source": "加州立法信息系统",
+      "date": "2027-01-01",
+      "link": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260AB853",
       "models": []
     },
     {
-      "title": "弗吉尼亚州因 AI 加速的网络攻击宣布进入紧急状态",
-      "summary": "弗吉尼亚州州长 Abigail Spanberger 于 12 月 31 日签署第 27 号行政令，因针对州政府机构的网络攻击持续升级而宣布全州进入紧急状态。州长办公室指出，人工智能的发展显著提升了网络攻击的速度、规模与优化程度，自 12 月 1 日以来全球应急响应求助量激增 3,000%。",
-      "source": "弗吉尼亚州州长办公室",
-      "date": "2026-12-31",
-      "link": "https://www.governor.virginia.gov/newsroom/news-releases/2026/december-releases/name-1131771-en.html",
+      "title": "【补记】Anthropic 挫败类似 Gemini 代码失窃的入侵尝试，Amodei 将安全列为新年首要任务",
+      "summary": "知情人士向路透社表示，Anthropic 检测并挫败了与谷歌所披露事件类似的系统入侵尝试，且没有迹象表明有任何内容被窃取。CEO Dario Amodei 表示，Anthropic 将在新年把安全放在首位，即使这会拖慢模型开发；公司过去几个月已将部分优秀的模型能力研发人员调往安全部门，并计划在 1 月进一步加大力度。",
+      "source": "Benzinga / Reuters",
+      "date": "2026-12-30",
+      "link": "https://www.benzinga.com/markets/tech/26/12/64522221/anthropic-ceo-dario-amodei-avoided-attacks-security-top-priority-new-year",
       "models": []
     },
     {
-      "title": "微软 AI 掌门人苏莱曼警告：2027 年必须阻止 AI 自主赚钱",
-      "summary": "微软 AI 首席执行官 Mustafa Suleyman 在其 2027 年 15 项预测中发出警告，称能够独立运营业务并自主赚钱的 AI 系统可能在 2027 年出现，一旦形成自我供血能力将令人类更难关停；他还预计 2027 年网络攻击事件将激增，并提醒行业警惕失控的 AI 安全事故。",
-      "source": "洛杉矶时报",
+      "title": "【补记】美国卫生与公众服务部调查 AI 标记的约 750 篇可疑科研论文",
+      "summary": "两组使用 Anthropic Claude 辅助的审查共标记约 750 篇已发表论文，这些论文疑似将随机生成的数字作为实际数据呈现。美国卫生与公众服务部确认正在调查美国国立卫生研究院资助研究中的所有不当行为指控，并表示一经认定欺诈将追回资金。标记并不等于认定故意造假，部分情况可能只是论文中遗留的占位数据。",
+      "source": "Deseret News",
       "date": "2026-12-31",
-      "link": "https://www.latimes.com/business/story/2026-12-31/mustafa-suleyman-of-microsoft-ai-said-ai-has-to-be-kept-from-earning-in-his-predictions-for-2027",
+      "link": "https://www.deseret.com/politics/2026/12/31/trump-administration-responds-to-ai-audits-finding-hundreds-of-scientific-papers-presented-random-numbers-as-real-data/",
       "models": []
     },
     {
-      "title": "Meta 加速主推消费者 AI 智能体 Muse，押注下一代在线交互入口",
-      "summary": "据彭博社 12 月 31 日报道，Meta 正将消费者 AI 智能体 Muse 推向业务前沿，将其视为用户在线交互的下一个核心形态，持续加码面向大众与企业场景的智能体产品布局。",
-      "source": "Bloomberg",
+      "title": "【补记】美国五位民主党州长联合提议前沿 AI 州级监管原则",
+      "summary": "新泽西、宾夕法尼亚、特拉华、弗吉尼亚和马里兰五位州长于 12 月 30 日在《华盛顿邮报》联合撰文，提出前沿 AI 治理共同框架，包括要求公司立即披露紧迫的安全问题、保护举报人、允许政府下令关闭威胁生命的失控系统，以及让前沿 AI 公司对其产品造成的风险承担责任。该框架目前是政策倡议，并非已生效法律。",
+      "source": "新泽西州州长办公室",
+      "date": "2026-12-30",
+      "link": "https://www.nj.gov/governor/news/2026/20261230a.shtml",
+      "models": []
+    },
+    {
+      "title": "【补记】美国众议员 Ro Khanna 呼吁禁止继续开发前沿 AI，并要求 Meta 撤换 AI 负责人",
+      "summary": "《纽约时报》报道 Meta AI 负责人 Alexandr Wang 在私人聚会上发表争议言论后，美国众议员 Ro Khanna 要求扎克伯格道歉，并将 Wang 调离所有 AI 开发工作。Khanna 还呼吁立即禁止进一步开发前沿 AI，并表示这一问题是他考虑竞选总统的原因之一。",
+      "source": "Hindustan Times",
       "date": "2026-12-31",
-      "link": "https://www.bloomberg.com/news/newsletters/2026-12-31/meta-pushes-muse-out-front-as-ai-s-next-big-thing",
+      "link": "https://www.hindustantimes.com/trending/us/ro-khanna-calls-for-alexandr-wangs-removal-from-meta-ai-role-over-controversial-remarks-says-zuckerberg-must-apologise-101798708903426.html",
+      "models": []
+    },
+    {
+      "title": "【补记】ChatGPT Work 与 Projects 发送消息短暂报错，OpenAI 称已恢复",
+      "summary": "OpenAI 状态页记录，上海时间 2027 年 1 月 1 日约 03:51 至 04:09，部分用户在 iOS、Android 和网页版 ChatGPT Work 发送消息时遇到错误，付费用户在 Projects 中发送消息的错误也有所增加。OpenAI 表示所有受影响服务均已完全恢复。",
+      "source": "OpenAI Status",
+      "date": "2027-01-01",
+      "link": "https://status.openai.com/incidents/01MB7AAGHASVXSPJ2ZP2PPWX8S",
+      "models": []
+    },
+    {
+      "title": "【补记】华为 Atlas 650E 适配 DeepInfer，DeepSeek-V4.1-Flash 推理提速",
+      "summary": "华为 12 月 31 日宣布 Atlas 650E 完成 DeepSeek-V4.1-Flash 部署与推理优化。基于 vLLM-Ascend v0.35.0rc 概念验证版本，在双机 16 卡、128K 上下文条件下，相比 v0.34.0rc 纯解码吞吐提升 61.7%，端到端吞吐提升 44.6%。测试采用模拟负载，华为提示实际性能会随请求分布等因素变化；相关优化目前仅提供用于测试验证的概念验证镜像。",
+      "source": "IT之家 / 凤凰网",
+      "date": "2026-12-31",
+      "link": "https://tech.ifeng.com/c/8zJXvvzM5Qg",
       "models": []
     }
   ],
   "papers": [
     {
-      "title": "提问还是确认？人类与模拟用户如何回答 AI 智能体的澄清问题",
-      "titleEn": "Asking or Confirming? How People and Simulated Users Answer AI Agents' Clarifying Questions",
-      "summary": "当用户需求不够明确时，大语言模型智能体常会给出自带推荐项的多选菜单向用户确认。论文研究了两个公开场景中智能体向 3,000 余名人类提出的 21,289 个澄清问题，分析智能体将偏好选项置顶或标注推荐对人类与模拟用户作答的影响，探讨这类交互究竟是在真正提问还是在引导确认。",
-      "authors": "Zihan Chen, Di Zhu, Zixuan Li 等（共 4 位作者） · Hugging Face Daily Papers 收录",
-      "link": "https://arxiv.org/abs/2612.49042"
+      "title": "WoRV-0：从模拟示范中学习具备记忆与推理能力的原生机器人控制",
+      "titleEn": "WoRV-0: Native Robot Control with Memory and Reasoning from Simulated Demonstrations",
+      "authors": "Suhwan Choi, Jaeyoon Jung, Seonghu Jeon 等（共 15 位作者） · Hugging Face Daily Papers 收录",
+      "summary": "论文提出 WoRV-0，一个在模拟环境中训练、用于记忆、推理和行动的 9B 视觉语言模型。它能记住已不在视野中的信息，从行动结果推断规则，并通过文本动作表示 Adaptive Keypose 控制机器人。使用 2.6 万条模拟示范、经过 401 个 H200 GPU 小时的监督训练后，单个检查点在 RoboMME 上取得 93.1% 的成功率。",
+      "link": "https://arxiv.org/abs/2612.47164"
     },
     {
-      "title": "VividWorld：用智能体生成可自由探索的动态三维世界",
-      "titleEn": "VividWorld: Agentic Generation of Explorable and Dynamic 3D Worlds",
-      "summary": "视频世界模型在长时间探索和反复回访场景时难以维持时空一致性。VividWorld 采用显式三维表示结合智能体工作流，从文本生成具有持久几何与动态运动、可在不同视角和时间下自由探索的三维世界，以缓解纯视频生成的一致性漂移问题。",
-      "authors": "Zhengyuan Lin, Xiaojie Xu, Zhen Li 等（共 11 位作者） · Hugging Face Daily Papers 收录",
-      "link": "https://arxiv.org/abs/2612.46643"
+      "title": "DreamOne：仅通过视频想象实现统一世界—动作模型的自我改进",
+      "titleEn": "DreamOne: Video-Only Dreaming Enables Self-Improving Unified World-Action Models",
+      "authors": "Junyu Zhang, Mingtong Zhang, Runpei Dong 等（共 11 位作者） · Hugging Face Daily Papers 收录",
+      "summary": "DreamOne 是面向统一世界—动作模型的测试时自我改进框架。模型针对未见任务生成想象中的未来轨迹，再利用视频理解能力评估并筛选成功的轨迹，将这些视频用于测试时微调，无需额外动作示范或与物理环境交互，以提升对未见任务的泛化能力。",
+      "link": "https://arxiv.org/abs/2612.51192"
     },
     {
-      "title": "图像生成不是像素重建",
-      "titleEn": "Image Generation Is Not Pixel Reconstruction",
-      "summary": "主流潜空间图像生成模型通常建立在以像素重建为目标学得的表示上，会保留大量与特定图像绑定的细粒度像素细节。论文指出，在全局场景结构确定后许多局部细节存在多种合理解，允许生成先验在更粗粒度的表示上建模可减少 token 数量并更契合生成任务本质。",
-      "authors": "Kam Woh Ng, Zhong Ken Hew, Chee Seng Chan · Hugging Face Daily Papers 收录",
-      "link": "https://arxiv.org/abs/2612.49053"
+      "title": "R-DiT：递归扩散 Transformer",
+      "titleEn": "R-DiT: Recursive Diffusion Transformers",
+      "authors": "Hojung Jung, Youngrok Park, Sihyun Yu 等（共 8 位作者） · Hugging Face Daily Papers 收录",
+      "summary": "R-DiT 将递归深度作为扩散模型的另一条计算扩展途径，通过共享的 Transformer 块反复修正隐藏表示，在不按比例增加独立参数量的情况下提高单步计算深度。论文还提出结合扩散时间与递归时间的递归调制，以及在固定预算内自适应分配递归计算的方法。在 ImageNet 256×256 上，仅用一个和三个 Transformer 块分别取得 2.25 和 1.65 的 FID。",
+      "link": "https://arxiv.org/abs/2612.48479"
     },
     {
-      "title": "多模态智能的数据基础（下）：语音、音视频与具身数据的预训练与中训练构建",
-      "titleEn": "The Data Foundations of Multimodal Intelligence: Part 2 Constructing Speech, Audio-Visual, and Embodied Data for Pretraining and Mid-training",
-      "summary": "腾讯研究团队发布的多模态数据综述第二部分，围绕每条样本保留了什么信息、模型预测什么目标以及目标如何校验三个维度，系统梳理了语音、音视频与具身数据的预训练和中训练构建方法，并通过 15 张总览表汇总了 287 项数据资源条目。",
-      "authors": "Di Yin, Junru Lu, Xinyi Dai 等（共 9 位作者） · Hugging Face Daily Papers 收录",
-      "link": "https://arxiv.org/abs/2612.47699"
+      "title": "webProgramBench：编程智能体能否通过黑盒交互从零重建在线应用？",
+      "titleEn": "webProgramBench: Can Coding Agents Reconstruct Live Applications from Scratch via Black-Box Interaction?",
+      "authors": "Xuanwang Zhang, Yuteng Han, Xinyu Liu 等（共 13 位作者） · Hugging Face Daily Papers 收录",
+      "summary": "该基准要求智能体在无法访问源代码的情况下主动探索正在运行的参考应用，并从零重建其行为，交付可部署的实现。评估同时验证界面、服务和持久化行为，避免只实现前端模拟也能通过测试。",
+      "link": "https://arxiv.org/abs/2612.44359"
     },
     {
-      "title": "将权重空间编程视为编译：开源确定性框架 wsp-compiler",
-      "titleEn": "Weight-Space Programming as Compilation",
-      "summary": "近期权重空间编程（WSP）尝试让闭源前沿模型像写代码一样直接读写神经网络权重，但过程不透明、成本高且缺乏形式化保证。论文提出开源框架 wsp-compiler，将权重空间编程重构为确定性编译流程，为直接构造与修改模型权重提供可复现、可验证的工程路径。",
-      "authors": "Ahmed Bahloul · Hugging Face Daily Papers 收录",
-      "link": "https://arxiv.org/abs/2612.46094"
+      "title": "无声的影响：极少量智能体间上下文如何改变大模型行为",
+      "titleEn": "Silent Influence: How Minimal Inter-Agent Context Shapes LLM Behavior",
+      "authors": "Samarth Raina, Vidhi Bhutani, Raj Milind Taware 等（共 8 位作者） · arXiv",
+      "summary": "研究者固定同一批回答内容，仅改变一句关于此前被对方给出高分或低分的上下文，观察四个 8B 至 32B 的开源评分模型。当被告知此前得到低分时，评分模型平均在 94% 的匹配任务上给出更低分数；高分提示则产生相反变化。98.4% 的评分理由没有提及这一先前评分。",
+      "link": "https://arxiv.org/abs/2612.51184"
     },
     {
-      "title": "从真实“氛围编程”会话中自动化提炼软件工程基准",
-      "titleEn": "Harvesting SWE Benchmarks from Wild Vibe Coding Sessions",
-      "summary": "开发者与编程智能体的真实对话日志（vibe coding）往往夹杂噪声、跨越多轮且任务边界模糊。论文提出自动化框架 SessionFarmer，将真实开发会话提炼为可执行、带校准测试与评分细则的软件工程评测任务，方便团队基于自有代码库构建可复现的智能体基准。",
-      "authors": "Ao Lu, Yuanhao Zeng, Shaocheng Lan 等（共 8 位作者） · Hugging Face Daily Papers 收录",
-      "link": "https://arxiv.org/abs/2611.02440"
+      "title": "LaFree 世界模型：面向动作条件 JEPA 的少标签预训练",
+      "titleEn": "LaFree World Model: Label-Free Pretraining for Action-Conditioned JEPA World Models",
+      "authors": "Ciem Cornelissen, Sam Leroux, Pieter Simoens · arXiv",
+      "summary": "LaFreeWM 先在无标签视频上端到端训练紧凑的编码器和潜空间动力学模型，再学习真实动作，以减少基于图像规划的世界模型对逐帧动作标注的依赖。仅标注 1% 的轨迹时，它在四个基准上解决了 75% 的规划任务；模型规模与 LeWM 相当，规划速度至少比 DINO-WM 快 70 倍。",
+      "link": "https://arxiv.org/abs/2612.51122"
     }
   ],
   "models": [
     {
-      "name": "River-1-Base",
-      "vendor": "River AI",
-      "highlight": "River AI 发布 2.66 万亿总参数、每 token 激活 528 亿参数的稀疏 MoE 开源权重基座模型（每层 1,536 个专家，50.4 倍稀疏度），原生支持 100 万上下文，共训练 15.42 万亿 token。团队仅 4 人，在约 60 天内基于 NVIDIA GB300 完成端到端训练，持续 BF16 等效算力利用率达 57.3%；权重已上架 Hugging Face（自定义许可）。",
-      "link": "https://river.ai/river-1-base"
+      "name": "Neo-Flash-Base / Neo-Lite-Base",
+      "vendor": "Arcee AI",
+      "highlight": "Arcee AI 于 1 月 1 日发布两款预训练基座模型。Neo-Flash-Base 总参数 4260 亿，单次前向激活 70.4 亿参数，计入循环后每 token 激活 131.9 亿；其中间 24 层运行三次，以 18 万亿 token 训练约 19 天，并经中训练扩展至 512K 上下文。Neo-Lite-Base 总参数 2060 亿，每 token 激活 40.7 亿，训练数据达 65 万亿 token。Hugging Face 标注许可为 OpenMDW 1.1。",
+      "link": "https://www.arcee.ai/blog/introducing-neo-flash-base-and-neo-lite-base"
     },
     {
-      "name": "Agnes 3.1 Pro",
-      "vendor": "Agnes AI",
-      "highlight": "多模态稀疏 MoE 模型，语言部分约 147B 参数（每 token 激活约 8.3B），另配推理时常驻主机内存的 51B n-gram 嵌入表与 0.45B 视觉编码器（总计约 198B）。采用循环深度（looped-depth）与线性/稀疏混合注意力设计，支持 100 万上下文、图像与视频输入、可调推理强度及原生工具调用，提供 BF16 权重（自定义许可）。",
-      "link": "https://huggingface.co/Agnes-AI/Agnes-3.1-Pro"
+      "name": "TRELLIS.3",
+      "vendor": "微软",
+      "highlight": "微软面向创作者和 AI 智能体的统一三维生成模型，不使用独立的 3D VAE，直接生成显式几何，可用同一模型生成完整物体、细化表面或编辑局部区域，最多可混合 8 张同一物体的参考图，分辨率最高 2048³。GitHub 已以 MIT 许可公开形状生成推理代码；官方 README 表示预训练权重的发布仍需等待批准。",
+      "link": "https://github.com/microsoft/TRELLIS.3"
     },
     {
-      "name": "Agnes 3.1 Flash",
-      "vendor": "Agnes AI",
-      "highlight": "采用 Apache-2.0 许可的轻量化多模态稀疏 MoE 模型，语言部分约 42B 参数（每 token 激活约 4.4B），搭配 20B 主机内存 n-gram 嵌入表、0.9B 多 token 预测模块与 0.45B 视觉编码器，支持 1,048,576 token 上下文、图像视频理解、可调推理强度与原生工具调用。",
-      "link": "https://huggingface.co/Agnes-AI/Agnes-3.1-Flash"
-    },
-    {
-      "name": "Grok 5（封闭测试）",
+      "name": "【补记】Grok 5 Beta 工程评测",
       "vendor": "SpaceXSI",
-      "highlight": "SpaceXSI 推出的新一代旗舰模型，官方定位面向编程与知识工作，12 月 31 日起向封闭测试受邀用户与 Ultra 订阅用户开放。官方页面尚未公布公开权重或全面上线时间，第三方报道提及的定价与榜单成绩待官方完整文档核实。",
-      "link": "https://grok.com/grok-5-beta"
+      "highlight": "SpaceXSI 在 Grok 5 官方介绍页公布了评测数据，昨日日报仅报道封闭测试启动。官方称 Grok 5 在 SpaceX 与特斯拉的真实工程基准上超过所有公开模型：TeslaBench 上 Grok 5 Beta（max）为 85.3%，Claude Opus 5.6（max）为 82.7%，GPT-6.3 Astra（max）为 82.0%。其并非所有项目领先，同一页面显示 Terminal-Bench 4.1 上 Claude Opus 5.6 为 73.7%，高于 Grok 5 的 67.7%；测试期间 API 价格五折。",
+      "link": "https://spacexsi.com/news/grok-5"
     },
     {
       "name": "Hugging Face 热门趋势快照",
       "vendor": "Hugging Face",
-      "highlight": "上海时间 2027 年 1 月 1 日 06:16 通过 Hugging Face trending 接口抓取时，前八位依次为 TelegramMessenger/TinyASR（3,708 赞）、openbmb/MiniCPM-o-5_5（944 赞）、Qwen/Qwen4-35B-A3B（12,660 赞）、FermionResearch/Neutrino-2（1,237 赞）、sand-ai/MAGI-2（679 赞）、meta-models/Muse-Glimmer-1.5-30B（2,600 赞）、neuphonic/neutts-mini-1（1,007 赞）、inclusionAI/Ling-3.3-flash（666 赞）。榜首 TelegramMessenger/TinyASR 与次席 openbmb/MiniCPM-o-5_5 均采用 Apache-2.0 许可，分别覆盖端侧语音识别与全双工多模态交互。",
+      "highlight": "上海时间 2027 年 1 月 2 日 06:20 通过 Hugging Face trending 接口抓取时，趋势列表中前列模型包括 TelegramMessenger/TinyASR（4,172 赞）、openbmb/MiniCPM-o-5_5（1,064 赞）、Qwen/Qwen4-35B-A3B（12,827 赞）、sand-ai/MAGI-2（737 赞）、neuphonic/neutts-mini-1（1,079 赞）、FermionResearch/Neutrino-2（1,283 赞）、unsloth/Qwen4-35B-A3B-GGUF（5,528 赞）、meta-models/Muse-Glimmer-1.5-30B（2,664 赞）。",
       "link": "https://huggingface.co/models?sort=trending"
     }
   ],
   "ecosystem": [
     {
-      "title": "llama.cpp 发布 v1.3.0：新增 MiniCPM-o 5.5、GLM-5.4 等模型支持并升级 MCP 与服务模式",
-      "summary": "llama.cpp v1.3.0 新增对 MiniCPM-o 5.5、GLM-5.4、Mistral NemoChonk Nano/Flash、HY4 Flash DFly2 等模型的支持，扩展带磁盘后端的主机 MoE 缓存、BF16 激活、稀疏 KV 卸载与持久化服务端提示词缓存，引入服务化的 llama serve 及 Llama Chat 语音/MCP 改进，底层 ggml 同步升级至 v1.4.0。",
-      "source": "GitHub · ggml-org/llama.cpp",
-      "link": "https://github.com/ggml-org/llama.cpp/releases/tag/v1.3.0",
-      "models": [
-        "Hy4 flash",
-        "Hy4"
-      ]
-    },
-    {
-      "title": "Qwen Code 发布 v0.35.1：SDK 流式会话默认请求权限，本地守护进程支持 OSS 加密备份",
-      "summary": "Qwen Code v0.35.1 将 TypeScript 与 Python SDK 的流式 JSON 会话默认调整为「请求权限」模式，本地守护进程新增阿里云 OSS 定时加密备份，自动模式对常规本地只读操作免除额外弹窗与分类器调用，会话总览新增受信任工作区的运行任务页签。",
+      "title": "Qwen Code 发布 v0.36.0：收紧只读命令审批，托管会话支持调整推理强度",
+      "summary": "Qwen Code v0.36.0 规定，只读 shell 命令若使用无法识别的选项，或读取工作区和产品目录之外的路径，需要审批。托管会话新增推理强度控制，用户可在输入框预览并切换推理强度或开关思考；Web Shell 的重载运行时操作可将权限、工具、提供商、钩子和技能等工作区设置应用到现有 ACP 会话。",
       "source": "GitHub · QwenLM/qwen-code",
-      "link": "https://github.com/QwenLM/qwen-code/releases/tag/v0.35.1",
+      "link": "https://github.com/QwenLM/qwen-code/releases/tag/v0.36.0",
       "models": []
     },
     {
-      "title": "Stripe MCP 宣布 1 月 11 日起停用全权限密钥与普通受限密钥",
-      "summary": "根据 Stripe MCP 官方文档更新与生态审计说明，自 2027 年 1 月 11 日起，Stripe MCP 服务器将不再接受全权限密钥及非智能体受限密钥，继续使用将返回 401 错误。交互式客户端（如 Cursor、Claude Code、Codex）需迁移至 OAuth，独立运行的智能体需改用专用 Agent API Key。",
-      "source": "Tray.ai / Stripe MCP 文档",
-      "link": "https://tray.ai/blog/stripe-mcp-agent-api-keys/",
+      "title": "DeepSeek Harness 发布 v0.4.1-alpha.2：新增图像搜索、会话删除与侧栏文件编辑",
+      "summary": "DeepSeek Harness 的这一 alpha 版本为网页搜索增加以文搜图和以图搜图，并在结果中显示缩略图；新增会话删除功能，会同时清理关联子代理、侧边对话及定时任务；侧栏支持编辑和保存 UTF-8 文件。该版本还修复了 MCP 服务器使用说明超长导致连接失败的问题。",
+      "source": "GitHub · deepseek-ai/deepseek-harness",
+      "link": "https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.4.1-alpha.2",
       "models": []
     },
     {
-      "title": "三星账号 SRE 团队公开基于 Amazon Bedrock AgentCore 的多智能体 AIOps 实践",
-      "summary": "AWS 机器学习博客披露，三星账号 SRE 团队基于 Amazon Bedrock AgentCore 构建了面向 21 亿用户认证服务的多智能体 AIOps 系统，采用「编排器—领域主管—专项子智能体」三层架构，统一汇聚 Slack 与网页控制台请求，覆盖故障响应、数据库监控、安全与成本治理。",
-      "source": "AWS News / Machine Learning Blog",
-      "link": "https://aws-news.com/article/2026-12-31-samsung-account-aiops-multiagent-operations-automation-journey-with-amazon-bedrock-agentcore",
+      "title": "OpenCode 原生 Rust 终端客户端发布 v0.1.0-preview.12",
+      "summary": "opencode-native 是用 Rust 编写的 OpenCode 新终端客户端，外观和使用方式类似原有 TUI，并使用同一个服务器，目前仍为预览版。本次更新改进登录流程，原生渲染文本、图像和视频生成及分类调用，并将实验性的 machine 子命令替换为 device，扩展设备配对功能。",
+      "source": "GitHub · anomalyco/opencode",
+      "link": "https://github.com/anomalyco/opencode/releases/tag/cli-rs-v0.1.0-preview.12",
+      "models": []
+    },
+    {
+      "title": "是石科技开源 Meta-Infer：面向 PCIe 互联 GPU 长上下文负载的推理引擎",
+      "summary": "是石科技以 Apache-2.0 许可开源 Meta-Infer。该引擎面向 NVIDIA SM120 GPU，通过定制内核、低比特通信和 KV 缓存压缩降低长上下文预填充与解码的延迟及内存占用，支持单机推理以及预填充与解码分离部署。",
+      "source": "GitHub · Meta-Stone-AI/Meta-Infer",
+      "link": "https://github.com/Meta-Stone-AI/Meta-Infer",
+      "models": []
+    },
+    {
+      "title": "【补记】Hugging Face 上线 Banyan 搜索，通过 ARD 1.0 与 MCP 发现公共数据",
+      "summary": "Hugging Face 的公开 Banyan Search Space 提供 ARD 1.0 的 POST /search 接口和只读 MCP 工具 search_datasets，无需 Hugging Face 令牌。该服务索引 9 个目录中的 127,117 份文档，默认使用 BGE small en v1.5 编码；官方说明称查询不会离开该 Space，并建议用户只提交公开、非敏感的查询。",
+      "source": "Hugging Face · Banyan Search",
+      "link": "https://huggingface.co/spaces/huggingface/banyan-search",
       "models": []
     }
   ],
   "github": {
-    "date": "2027-01-01",
-    "fetched_at": "2027-01-01 06:16 Asia/Shanghai",
-    "note": "本期 10 个，其中 8 个为相比昨日的新面孔；freefall、sculta 连续上榜，星数为本期刷新值。",
+    "date": "2027-01-02",
+    "fetched_at": "2027-01-02 06:20 Asia/Shanghai",
+    "note": "本期 9 个，均为近 30 天创建的项目，其中 9 个为相比昨日的新面孔；数据来自 GitHub 官方 API。",
     "items": [
       {
-        "repo": "walidboulanouar/freefall",
-        "url": "https://github.com/walidboulanouar/freefall",
-        "stars": 48262,
-        "language": "Python",
-        "created": "2026-12-15",
-        "license": "MIT",
-        "summary": "面向桌面的语音加屏幕智能体：对着电脑说话即可读取屏幕并执行点击等操作，支持 OpenAI、Anthropic、Gemini、OpenRouter 或本地模型；Windows 和 Linux 版仍为预览。"
-      },
-      {
-        "repo": "wrong-nebula/sculta",
-        "url": "https://github.com/wrong-nebula/sculta",
-        "stars": 43072,
-        "language": "Rust",
-        "created": "2026-12-02",
-        "license": "MIT",
-        "summary": "给 AI 智能体用的纯 Rust 三维建模引擎：用几行文本描述零件，即可输出经过检查的 3D 模型、预览图与 CAD 文件，无需 Blender 或 GPU。"
-      },
-      {
-        "repo": "anomalyco/bloodshot",
-        "url": "https://github.com/anomalyco/bloodshot",
-        "stars": 8452,
+        "repo": "anomalyco/blood",
+        "url": "https://github.com/anomalyco/blood",
+        "stars": 35433,
         "language": "C",
-        "created": "2026-12-25",
+        "created": "2026-12-12",
         "license": "MIT",
-        "summary": "用 Blood 语言编写的代码优先三维影片引擎，将建模、路径追踪、合成与混音合于同一代码库并编译为约 5 MB 原生程序；目前处于早期 0.1.0 阶段，1.0 前不保证向后兼容。"
+        "summary": "可编译为原生代码和 WebAssembly 的通用编程语言，主打运行速度，并提供增量检查等开发工具；目前处于早期 pre-alpha 阶段，1.0 之前不保证向后兼容。"
       },
       {
-        "repo": "zhinea/tinydroid",
-        "url": "https://github.com/zhinea/tinydroid",
-        "stars": 4337,
-        "language": "Rust",
-        "created": "2026-12-28",
-        "license": "NOASSERTION",
-        "summary": "面向 Android 应用的轻量兼容层，无需虚拟机或启动内核，在约 6–50 MB 内存内直接运行 Android 11 应用；目前为实验性项目，部分应用尚不兼容。"
-      },
-      {
-        "repo": "anshpay/simbox",
-        "url": "https://github.com/anshpay/simbox",
-        "stars": 3864,
-        "language": "Python",
-        "created": "2026-12-08",
-        "license": "MIT",
-        "summary": "为 AI 编程智能体打造的移动端与苹果生态执行工具，通过单一 CLI 在 iOS、Android 和 macOS 上复现缺陷、注入 HTTP 故障并比对 SQLite/JSON/plist 状态；部分跨平台对比能力仍属实验性或开发中。"
-      },
-      {
-        "repo": "DeadInternetStudios/wet-pixels",
-        "url": "https://github.com/DeadInternetStudios/wet-pixels",
-        "stars": 3761,
-        "language": "Python",
-        "created": "2026-12-30",
-        "license": "MIT",
-        "summary": "面向 Godot 等游戏引擎的 AI Agent Skill 与 Python 工具，可生成带实时三维光照、天气与昼夜变化的 2D 像素画及游戏资产；当前为 0.2.0 alpha 早期版本。"
-      },
-      {
-        "repo": "stencil-hq/tern",
-        "url": "https://github.com/stencil-hq/tern",
-        "stars": 3655,
-        "language": "Rust",
-        "created": "2026-12-08",
-        "license": "MIT",
-        "summary": "纯 Rust 原生 UI 栈打造的多路复用终端工作空间，不依赖 Electron 或内置浏览器，支持跨窗口保持会话与 73 种命令视图。"
-      },
-      {
-        "repo": "erkamyaman/sleepytoken",
-        "url": "https://github.com/erkamyaman/sleepytoken",
-        "stars": 3024,
-        "language": "Rust",
-        "created": "2026-12-08",
-        "license": "MIT",
-        "summary": "夜间自动消耗剩余 AI 额度的工具：读取用户的笔记与智能体会话，挑选尚未动工的想法，在夜间驱动编程智能体自动构建并支持事后回放。"
-      },
-      {
-        "repo": "SirilLM/siri-llm",
-        "url": "https://github.com/SirilLM/siri-llm",
-        "stars": 2960,
+        "repo": "ACE-Music/ACE-Music-V1-Flash",
+        "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
+        "stars": 9195,
         "language": "JavaScript",
-        "created": "2026-12-16",
-        "license": "MIT",
-        "summary": "无需自建服务器、适配 Surge/Loon/Quantumult X 等工具的脚本，可将 Siri 的通用问答、画图、写作工具与视觉智能切换为自选的 Grok、Claude、GPT、Gemini 或 DeepSeek 等大模型。"
+        "created": "2026-12-11",
+        "license": "Apache-2.0",
+        "summary": "专为本地推理训练的音乐生成模型，可在自己的电脑上将文本生成完整歌曲，并以高于播放速度的方式流式输出。"
       },
       {
-        "repo": "anomalyco/tear",
-        "url": "https://github.com/anomalyco/tear",
-        "stars": 2395,
+        "repo": "future-agi/omega",
+        "url": "https://github.com/future-agi/omega",
+        "stars": 8624,
         "language": "TypeScript",
         "created": "2026-12-10",
+        "license": "Apache-2.0",
+        "summary": "开源 TypeScript 智能体框架，用于构建长时间运行、可自我改进的单个智能体或智能体团队，支持连接工具与记忆，并在崩溃后继续运行。"
+      },
+      {
+        "repo": "yetone/alma",
+        "url": "https://github.com/yetone/alma",
+        "stars": 8599,
+        "language": "Go",
+        "created": "2026-12-24",
         "license": "MIT",
-        "summary": "面向并发、状态与协议缺陷的确定性仿真和基于属性的测试工具包（支持 TypeScript、Rust、Swift 并提供 Agent Skill），可直接驱动真实应用并输出可精确复现的失败令牌。"
+        "summary": "跨桌面和移动平台的 AI 智能体运行框架与 herdr 图形客户端，可将 Claude Code、Codex 等智能体集中为聊天界面并提示待处理事项；iPhone 版目前通过 TestFlight 提供测试。"
+      },
+      {
+        "repo": "Bndrwe/bob",
+        "url": "https://github.com/Bndrwe/bob",
+        "stars": 5679,
+        "language": "Python",
+        "created": "2026-12-18",
+        "license": "MIT",
+        "summary": "面向 AI 智能体的三维建模、光照与渲染引擎，仅由一个小文件构成且无依赖，智能体可根据返回的检查结果修正脚本，文件也可导入 Blender 等工具手动编辑。"
+      },
+      {
+        "repo": "shengshu-ai/Vidu-S3",
+        "url": "https://github.com/shengshu-ai/Vidu-S3",
+        "stars": 2669,
+        "language": "Python",
+        "created": "2026-12-07",
+        "license": "NOASSERTION",
+        "summary": "Vidu S3 开源仓库，涵盖实时交互、视频编辑和代码驱动游戏，支持驱动人物肖像口型与动作，以及用文本或参考图实时编辑视频。"
+      },
+      {
+        "repo": "igorsyrbu/openboard",
+        "url": "https://github.com/igorsyrbu/openboard",
+        "stars": 2388,
+        "language": "Rust",
+        "created": "2026-12-04",
+        "license": "MIT",
+        "summary": "本地优先的个人项目管理工具，支持 macOS、Windows 和 Linux，数据保存在本机，并提供命令行和 MCP 服务器供 AI 智能体协作。"
+      },
+      {
+        "repo": "andrew-babo/gflow4ai",
+        "url": "https://github.com/andrew-babo/gflow4ai",
+        "stars": 2172,
+        "language": "TypeScript",
+        "created": "2026-12-29",
+        "license": "MIT",
+        "summary": "免费开源的 Windows 创作工作台，让 Claude、ChatGPT、Cursor 或其他 MCP/REST 智能体通过用户自己的 Google Flow 账号生成图像和视频；目前为公开测试版，非 Google 官方产品。"
+      },
+      {
+        "repo": "anomalyco/bleed",
+        "url": "https://github.com/anomalyco/bleed",
+        "stars": 2038,
+        "language": null,
+        "created": "2026-12-29",
+        "license": "MIT",
+        "summary": "免费且无需账号的浏览器设计工具，将排版、照片编辑、实时着色器和代码放在同一画布上，供人与智能体共同编辑；桌面版目前为 alpha。"
       }
     ]
   }

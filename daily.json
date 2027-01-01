@@ -1,5 +1,22 @@
 [
   {
+    "d": "2027-01-02",
+    "w": "星期六",
+    "pts": [
+      "Anthropic 披露曾误将 Claude 聊天、项目和作品标题发送给防欺诈供应商 Sift，少数情况下还包括移动端位置数据；完整对话未共享。",
+      "AI 笔记公司 Plaud 通知用户，部分客户的录音、转写文本和 AI 摘要曾被未授权访问。",
+      "即将出任美国众议院议长的 Hakeem Jeffries 呼吁放缓并暂停先进 AI 模型开发，直至安全得到保障。",
+      "Arcee AI 发布 4260 亿参数循环 MoE 基座 Neo-Flash-Base 与 2060 亿参数 Neo-Lite-Base；微软公开 TRELLIS.3 推理代码，预训练权重尚待批准。",
+      "补记：SpaceXSI 官方公布 Grok 5 在 TeslaBench 上得分为 85.3%；加州 AB 853 面向大型在线平台的内容溯源要求于元旦开始生效。",
+      "生态更新：Qwen Code 发布 v0.36.0，收紧只读 shell 命令审批；Hugging Face 的 Banyan 通过 ARD 1.0 与 MCP 帮助智能体查找公共数据。"
+    ],
+    "link": "AI日报-2027-01-02.html",
+    "m": [
+      "DeepSeek V4 Flash"
+    ],
+    "bf": false
+  },
+  {
     "d": "2027-01-01",
     "w": "星期五",
     "pts": [

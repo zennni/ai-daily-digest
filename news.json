@@ -1,5 +1,103 @@
 [
   {
+    "t": "Anthropic 披露误将 Claude 聊天标题及部分位置数据发送给 Sift",
+    "s": "Anthropic 在帮助中心承认，曾无意中将聊天、项目和作品的标题发送给用于检测虚假账号与欺诈的供应商 Sift，涉及 2024 年 6 月至 2026 年 12 月期间所有套餐的 Claude 网页版和桌面版等；部分用户若向移动端授权定位，设备位置也可能被收集。公司表示完整对话未共享，正在修复问题并要求 Sift 删除数据，同时审计与其他供应商共享的数据。这与昨日报道的 Claude Desktop 模块 Umber Finch 诉讼是另一起事件。",
+    "d": "2027-01-01",
+    "src": "Claude 帮助中心",
+    "link": "https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider",
+    "m": []
+  },
+  {
+    "t": "Plaud 披露数据泄露：部分用户录音、转写文本与 AI 摘要遭访问",
+    "s": "AI 笔记公司 Plaud 通知客户，其于 2026 年 12 月 15 日发现 AWS 云存储的有限部分存在潜在未授权活动，并于 12 月 31 日确定部分客户工作区的文件受到影响，包括录音、转写文本和 AI 摘要。Plaud 表示目前没有证据表明受影响数据被滥用，将为受影响客户提供 90 天免费会员权益。",
+    "d": "2027-01-01",
+    "src": "9to5Mac",
+    "link": "https://9to5mac.com/2027/01/01/plaud-discloses-data-breach-says-recordings-transcriptions-and-ai-summaries-were-accessed/",
+    "m": []
+  },
+  {
+    "t": "Hakeem Jeffries 呼吁暂停开发先进 AI 模型",
+    "s": "即将出任美国众议院议长的 Hakeem Jeffries 在 1 月 1 日刊发的《金融时报》采访中表示，需要放缓先进 AI 模型的开发，并暂停开发，直至将美国民众和全人类的安全置于核心位置。他认为不受约束的 AI 发展导致模型多次出现失控行为，并造成了经济中的 AI 泡沫。",
+    "d": "2027-01-01",
+    "src": "New York Post",
+    "link": "https://nypost.com/2027/01/01/us-news/hakeem-jeffries-calls-for-pause-on-advanced-ai-development-days-before-democrats-take-control-of-congress/",
+    "m": []
+  },
+  {
+    "t": "中国移动启动 AI 服务器集采资格预审，拟采购 1.1 万张平头哥加速卡",
+    "s": "中国移动针对 2027 年至 2028 年人工智能服务器（类 CUDA 生态）集中采购项目发布资格预审公告，拟采购 1,375 台搭载平头哥 PPU 1.5 的服务器，每台 8 张卡，共 1.1 万张，其中 144GB 版本 3,000 张、96GB 版本 8,000 张。采购资金由中国移动自筹，资格预审申请截至 2027 年 1 月 11 日 9 时。",
+    "d": "2027-01-01",
+    "src": "经济日报",
+    "link": "https://money.udn.com/money/story/5603/9975400",
+    "m": []
+  },
+  {
+    "t": "中国联通「元景算力」接入腾讯 WorkBuddy，词元包 10 元/月起",
+    "s": "中国联通宣布「元景算力」接入腾讯 WorkBuddy，用户可选择 DeepSeek-V4-Flash 等模型。开发者词元包每月 10 元起；2027 年 1 月 1 日至 2 月 28 日试商用期间，订购任一 MaaS 套餐到账额度为三倍。",
+    "d": "2027-01-01",
+    "src": "IT之家",
+    "link": "https://www.ithome.com/1/050/822.htm",
+    "m": [
+      "DeepSeek V4 Flash"
+    ]
+  },
+  {
+    "t": "【补记】加州 AB 853 元旦起要求大型在线平台检测 AI 内容溯源数据",
+    "s": "加州 AB 853 规定，自 2027 年 1 月 1 日起，大型在线平台须检测其分发内容中是否嵌入或附带符合广泛采用标准的溯源数据；生成式 AI 托管平台也不得故意提供未按要求放置披露信息的生成式 AI 系统。拍摄设备制造商的相关义务则从 2028 年 1 月 1 日起实施。",
+    "d": "2027-01-01",
+    "src": "加州立法信息系统",
+    "link": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260AB853",
+    "m": []
+  },
+  {
+    "t": "【补记】Anthropic 挫败类似 Gemini 代码失窃的入侵尝试，Amodei 将安全列为新年首要任务",
+    "s": "知情人士向路透社表示，Anthropic 检测并挫败了与谷歌所披露事件类似的系统入侵尝试，且没有迹象表明有任何内容被窃取。CEO Dario Amodei 表示，Anthropic 将在新年把安全放在首位，即使这会拖慢模型开发；公司过去几个月已将部分优秀的模型能力研发人员调往安全部门，并计划在 1 月进一步加大力度。",
+    "d": "2026-12-30",
+    "src": "Benzinga / Reuters",
+    "link": "https://www.benzinga.com/markets/tech/26/12/64522221/anthropic-ceo-dario-amodei-avoided-attacks-security-top-priority-new-year",
+    "m": []
+  },
+  {
+    "t": "【补记】美国卫生与公众服务部调查 AI 标记的约 750 篇可疑科研论文",
+    "s": "两组使用 Anthropic Claude 辅助的审查共标记约 750 篇已发表论文，这些论文疑似将随机生成的数字作为实际数据呈现。美国卫生与公众服务部确认正在调查美国国立卫生研究院资助研究中的所有不当行为指控，并表示一经认定欺诈将追回资金。标记并不等于认定故意造假，部分情况可能只是论文中遗留的占位数据。",
+    "d": "2026-12-31",
+    "src": "Deseret News",
+    "link": "https://www.deseret.com/politics/2026/12/31/trump-administration-responds-to-ai-audits-finding-hundreds-of-scientific-papers-presented-random-numbers-as-real-data/",
+    "m": []
+  },
+  {
+    "t": "【补记】美国五位民主党州长联合提议前沿 AI 州级监管原则",
+    "s": "新泽西、宾夕法尼亚、特拉华、弗吉尼亚和马里兰五位州长于 12 月 30 日在《华盛顿邮报》联合撰文，提出前沿 AI 治理共同框架，包括要求公司立即披露紧迫的安全问题、保护举报人、允许政府下令关闭威胁生命的失控系统，以及让前沿 AI 公司对其产品造成的风险承担责任。该框架目前是政策倡议，并非已生效法律。",
+    "d": "2026-12-30",
+    "src": "新泽西州州长办公室",
+    "link": "https://www.nj.gov/governor/news/2026/20261230a.shtml",
+    "m": []
+  },
+  {
+    "t": "【补记】美国众议员 Ro Khanna 呼吁禁止继续开发前沿 AI，并要求 Meta 撤换 AI 负责人",
+    "s": "《纽约时报》报道 Meta AI 负责人 Alexandr Wang 在私人聚会上发表争议言论后，美国众议员 Ro Khanna 要求扎克伯格道歉，并将 Wang 调离所有 AI 开发工作。Khanna 还呼吁立即禁止进一步开发前沿 AI，并表示这一问题是他考虑竞选总统的原因之一。",
+    "d": "2026-12-31",
+    "src": "Hindustan Times",
+    "link": "https://www.hindustantimes.com/trending/us/ro-khanna-calls-for-alexandr-wangs-removal-from-meta-ai-role-over-controversial-remarks-says-zuckerberg-must-apologise-101798708903426.html",
+    "m": []
+  },
+  {
+    "t": "【补记】ChatGPT Work 与 Projects 发送消息短暂报错，OpenAI 称已恢复",
+    "s": "OpenAI 状态页记录，上海时间 2027 年 1 月 1 日约 03:51 至 04:09，部分用户在 iOS、Android 和网页版 ChatGPT Work 发送消息时遇到错误，付费用户在 Projects 中发送消息的错误也有所增加。OpenAI 表示所有受影响服务均已完全恢复。",
+    "d": "2027-01-01",
+    "src": "OpenAI Status",
+    "link": "https://status.openai.com/incidents/01MB7AAGHASVXSPJ2ZP2PPWX8S",
+    "m": []
+  },
+  {
+    "t": "【补记】华为 Atlas 650E 适配 DeepInfer，DeepSeek-V4.1-Flash 推理提速",
+    "s": "华为 12 月 31 日宣布 Atlas 650E 完成 DeepSeek-V4.1-Flash 部署与推理优化。基于 vLLM-Ascend v0.35.0rc 概念验证版本，在双机 16 卡、128K 上下文条件下，相比 v0.34.0rc 纯解码吞吐提升 61.7%，端到端吞吐提升 44.6%。测试采用模拟负载，华为提示实际性能会随请求分布等因素变化；相关优化目前仅提供用于测试验证的概念验证镜像。",
+    "d": "2026-12-31",
+    "src": "IT之家 / 凤凰网",
+    "link": "https://tech.ifeng.com/c/8zJXvvzM5Qg",
+    "m": []
+  },
+  {
     "t": "纽约州 AI 安全法 RAISE Act 元旦生效，重复违规最高罚 300 万美元",
     "s": "纽约州前沿人工智能安全法案 RAISE Act 于 2027 年 1 月 1 日正式生效。法案借鉴加州 SB 53，进一步缩短了重大安全事件的报告时限、将重复违规罚款上限提高至 300 万美元，并配套设立纽约州 AI 安全测试与研究中心，强化对大型模型开发方的透明度与安全披露要求。",
     "d": "2026-12-31",
